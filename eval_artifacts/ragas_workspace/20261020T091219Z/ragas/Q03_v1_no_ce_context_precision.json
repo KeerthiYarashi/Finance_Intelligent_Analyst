@@ -1,0 +1,52 @@
+{
+  "id": "Q03",
+  "system": "v1_no_ce",
+  "metric": "context_precision",
+  "trace_sha256": "de14a45b4650023fce798539c5251c4c0beb68c4af7a90aa6018d11f5dcc240a",
+  "score": 0.0,
+  "status": "scored",
+  "judge_calls": [
+    {
+      "status": "success",
+      "input_tokens": 1236,
+      "output_tokens": 101,
+      "seconds": 0.4529999999995198,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "f0abe34c8018c5bad0578662415ba7b2a23ac7ea3705200754cdbb82ee543929",
+      "completion": "{\n    \"reason\": \"The provided context contains only investor metrics related to bookings, revenue, and margins, and does not mention any figures about dividends, share repurchases, or total returns to shareholders for Q2 FY26.\",\n    \"verdict\": 0\n}",
+      "finish_reason": "stop"
+    },
+    {
+      "status": "success",
+      "input_tokens": 1277,
+      "output_tokens": 117,
+      "seconds": 0.9850000000005821,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "930e9742b48faa3cc76d5c0fc3895e1b55a9773ed526e4f7bdf3f8bfe91a4064",
+      "completion": "{\"reason\":\"The provided context only contains a table of various revenue and growth metrics for Microsoft and does not mention any figures about dividends, share repurchases, or total shareholder returns for FY26 Q2, so it does not support the answer of $12.7\u202fbillion.\",\"verdict\":0}",
+      "finish_reason": "stop"
+    },
+    {
+      "status": "success",
+      "input_tokens": 1183,
+      "output_tokens": 121,
+      "seconds": 0.9680000000007567,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "5f7e4193e6deef25b48c79babad55d4cbcf99838d84f9fdf529dc7e4915a6025",
+      "completion": "{\n  \"reason\": \"The provided context only contains a table of revenue growth metrics for various segments and does not mention any figures related to shareholder returns, dividends, or share repurchases, so it does not help answer the question about how much Microsoft returned to shareholders in Q2 FY26.\",\n  \"verdict\": 0\n}",
+      "finish_reason": "stop"
+    },
+    {
+      "status": "success",
+      "input_tokens": 1237,
+      "output_tokens": 106,
+      "seconds": 1.4529999999995198,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "dde3959c75255080b9f52e001abbb35aa2cfefc6dd5fad88fc2882da2e320e36",
+      "completion": "{\n  \"reason\": \"The provided context only contains a table of investor metrics such as bookings growth, cloud revenue, and gross margin, and does not mention any information about dividends, share repurchases, or total shareholder returns for Q2 FY26.\",\n  \"verdict\": 0\n}",
+      "finish_reason": "stop"
+    }
+  ],
+  "human_review": false,
+  "wall_seconds": 51.82799999999952
+}

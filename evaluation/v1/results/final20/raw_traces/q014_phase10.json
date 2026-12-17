@@ -1,0 +1,521 @@
+{
+  "question_id": "q014",
+  "phase": "phase10",
+  "retrieval_mode": "hybrid_ce",
+  "expected_evidence_ids": [
+    "ev_2c449d4c"
+  ],
+  "rrf_candidates": [
+    {
+      "rank": 1,
+      "chunk_id": "chk_74be168b13df3605",
+      "document_id": "msft_fy25_annual_annual",
+      "evidence_ids": [
+        "ev_bbacdc6f",
+        "ev_c28b59b6",
+        "ev_c7c4af9a",
+        "ev_07326b0b",
+        "ev_1c77a8f2"
+      ],
+      "similarity": 0.771062135696411,
+      "dense_rank": 1,
+      "bm25_rank": 3,
+      "rrf_score": 0.032266458495966696,
+      "cross_encoder_score": -0.13604167103767395,
+      "content_preview": "# Effective Tax Rate\n\nThe items accounting for the difference between income taxes computed at the U.S. federal statutory rate and our effective rate were as follows:\n\n# Annual Report 2025\n\n17.6% 18.2"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "chk_7f8035142cb06801",
+      "document_id": "msft_fy25_annual_annual",
+      "evidence_ids": [
+        "ev_ab29a57d",
+        "ev_b396626b",
+        "ev_cdea8b1a",
+        "ev_d7521a70",
+        "ev_e8aff6d3"
+      ],
+      "similarity": 0.745428875361153,
+      "dense_rank": 5,
+      "bm25_rank": 2,
+      "rrf_score": 0.0315136476426799,
+      "cross_encoder_score": -0.03898998349905014,
+      "content_preview": "Our effective tax rate for both fiscal years 2025 and 2024 was 18%. Our effective tax rate for the fiscal year ended June 30, 2025 was primarily impacted by changes in the mix of our earnings and tax "
+    },
+    {
+      "rank": 3,
+      "chunk_id": "chk_d098d86a8dc7400a",
+      "document_id": "msft_fy25_annual_annual",
+      "evidence_ids": [
+        "ev_9f13566e",
+        "ev_a6be3247",
+        "ev_e3a514d1",
+        "ev_eace182a",
+        "ev_12d57c72",
+        "ev_259cea29",
+        "ev_3f1bfa11",
+        "ev_5ee0ffa5",
+        "ev_66f75e50",
+        "ev_931dfd53",
+        "ev_9bb9e9f9"
+      ],
+      "similarity": 0.728340923786163,
+      "dense_rank": 7,
+      "bm25_rank": 1,
+      "rrf_score": 0.03131881575727918,
+      "cross_encoder_score": -0.936298131942749,
+      "content_preview": "The components of the deferred income tax assets and liabilities were as follows:\n\nReported As\n\nThe decrease in our effective tax rate for fiscal year 2025 compared to fiscal year 2024 was due to chan"
+    },
+    {
+      "rank": 4,
+      "chunk_id": "chk_3b84e55e7971157b",
+      "document_id": "msft_fy25_annual_annual",
+      "evidence_ids": [
+        "ev_33ea51df",
+        "ev_59372c3e",
+        "ev_7736dd4b",
+        "ev_88da807b",
+        "ev_923cbba7",
+        "ev_9d61e06d"
+      ],
+      "similarity": 0.737003803253174,
+      "dense_rank": 6,
+      "bm25_rank": 4,
+      "rrf_score": 0.030776515151515152,
+      "cross_encoder_score": -1.008465051651001,
+      "content_preview": "# Effective Tax Rate\n\n# Annual Report 2025\n\nOur effective tax rate was lower than the U.S. federal statutory rate, primarily due to earnings taxed at lower rates in foreign jurisdictions resulting fro"
+    },
+    {
+      "rank": 5,
+      "chunk_id": "chk_1afc82233c0bfa0d",
+      "document_id": "msft_fy25_annual_annual",
+      "evidence_ids": [
+        "ev_331a31c2",
+        "ev_4f120af1",
+        "ev_61e36d89"
+      ],
+      "similarity": 0.703216135501862,
+      "dense_rank": 15,
+      "bm25_rank": 6,
+      "rrf_score": 0.028484848484848488,
+      "cross_encoder_score": -4.255619525909424,
+      "content_preview": "Cash, Cash Equivalents, and Investments\n\n# Valuation\n\nWe are currently assessing the One Big Beautiful Bill Act (\"OBBBA\") which was enacted on July 4, 2025. The OBBBA provides a U.S. global intangible"
+    },
+    {
+      "rank": 6,
+      "chunk_id": "chk_0168848020f40d36",
+      "document_id": "msft_fy26_q3_investor",
+      "evidence_ids": [
+        "ev_81a4c963"
+      ],
+      "similarity": 0.708437621593475,
+      "dense_rank": 8,
+      "bm25_rank": 17,
+      "rrf_score": 0.027692895339954164,
+      "cross_encoder_score": -2.438107490539551,
+      "content_preview": "# FY26 Q3 Segment Overview: More Personal Computing"
+    },
+    {
+      "rank": 7,
+      "chunk_id": "chk_9f380a7319bba345",
+      "document_id": "msft_fy26_q4_investor",
+      "evidence_ids": [
+        "ev_8eeefe96"
+      ],
+      "similarity": 0.708056053759338,
+      "dense_rank": 10,
+      "bm25_rank": 16,
+      "rrf_score": 0.027443609022556388,
+      "cross_encoder_score": -1.9734493494033813,
+      "content_preview": "| Trended Financial Highlights                       | FY25 Q4   | FY26 Q1   | FY26 Q2   | FY26 Q3   | FY26 Q4   |\n|----------------------------------------------------|-----------|-----------|-------"
+    },
+    {
+      "rank": 8,
+      "chunk_id": "chk_66329f29b6921bdd",
+      "document_id": "msft_fy25_annual_annual",
+      "evidence_ids": [
+        "ev_bfc7367c"
+      ],
+      "similarity": 0.7072514295578,
+      "dense_rank": 12,
+      "bm25_rank": 15,
+      "rrf_score": 0.027222222222222224,
+      "cross_encoder_score": -3.7205049991607666,
+      "content_preview": "Gross unrecognized tax benefits related to uncertain tax positions as of June 30, 2025, 2024, and 2023, were $24.7 billion, $22.8 billion, and $17.1 billion, respectively, which were primarily include"
+    },
+    {
+      "rank": 9,
+      "chunk_id": "chk_6b15d84ae6124dcc",
+      "document_id": "msft_fy26_q4_investor",
+      "evidence_ids": [
+        "ev_1f696bae"
+      ],
+      "similarity": 0.751147866249084,
+      "dense_rank": 2,
+      "bm25_rank": null,
+      "rrf_score": 0.016129032258064516,
+      "cross_encoder_score": -2.6150078773498535,
+      "content_preview": "# FY26 Q4 Financial Summary"
+    },
+    {
+      "rank": 10,
+      "chunk_id": "chk_99a153a6df32119a",
+      "document_id": "msft_fy25_annual_annual",
+      "evidence_ids": [
+        "ev_789e7818",
+        "ev_945b7608"
+      ],
+      "similarity": 0.748414233421432,
+      "dense_rank": 3,
+      "bm25_rank": null,
+      "rrf_score": 0.015873015873015872,
+      "cross_encoder_score": -6.438063621520996,
+      "content_preview": "# NOTE 11 - INCOME TAXES\n\n2043 3.75%-4.88% 3.83%-4.92%"
+    },
+    {
+      "rank": 11,
+      "chunk_id": "chk_a5b7772dddd33916",
+      "document_id": "msft_fy26_q3_investor",
+      "evidence_ids": [
+        "ev_e0c074cc"
+      ],
+      "similarity": 0.748089790344238,
+      "dense_rank": 4,
+      "bm25_rank": null,
+      "rrf_score": 0.015625,
+      "cross_encoder_score": -10.463632583618164,
+      "content_preview": "# Third Quarter r 2026 F Fiscal Year 2 Results"
+    },
+    {
+      "rank": 12,
+      "chunk_id": "chk_86669d1aed67a206",
+      "document_id": "msft_fy26_q3_investor",
+      "evidence_ids": [
+        "ev_fb55d511",
+        "ev_29777027",
+        "ev_2c449d4c",
+        "ev_4a82fee1",
+        "ev_4f6793a5"
+      ],
+      "similarity": null,
+      "dense_rank": null,
+      "bm25_rank": 5,
+      "rrf_score": 0.015384615384615385,
+      "cross_encoder_score": -5.453197956085205,
+      "content_preview": "Financial Summary and Highlights Business Highlights Segment Overview and Highlights Appendix\n\nCost of revenue increased 22% (up 20% CC) driven by growth in Microsoft Cloud\n\nEffective tax rate was 19%"
+    },
+    {
+      "rank": 13,
+      "chunk_id": "chk_d3493baf8a5faeec",
+      "document_id": "msft_fy26_q1_investor",
+      "evidence_ids": [
+        "ev_8f73eafd",
+        "ev_93e72e8d",
+        "ev_b78441ec",
+        "ev_d458a759",
+        "ev_d682df31",
+        "ev_d879412d",
+        "ev_e44d10b6"
+      ],
+      "similarity": null,
+      "dense_rank": null,
+      "bm25_rank": 7,
+      "rrf_score": 0.014925373134328358,
+      "cross_encoder_score": -8.320520401000977,
+      "content_preview": "Operating expenses were $15.7 billion, up 5% (up 4% CC) driven by investments in cloud and \u00c0l engineering, including compute capacity and Al talent to support product development across the portfolio\n"
+    },
+    {
+      "rank": 14,
+      "chunk_id": "chk_d3905cdfb79bdcb8",
+      "document_id": "msft_fy26_q4_investor",
+      "evidence_ids": [
+        "ev_2a0568d7",
+        "ev_36060df9",
+        "ev_4ce21178",
+        "ev_646179b3",
+        "ev_975f39d0",
+        "ev_a2eadc76",
+        "ev_b5828969",
+        "ev_c120e019",
+        "ev_cb8085a2"
+      ],
+      "similarity": null,
+      "dense_rank": null,
+      "bm25_rank": 8,
+      "rrf_score": 0.014705882352941176,
+      "cross_encoder_score": -7.925485134124756,
+      "content_preview": "Operating expenses were $19.9 billion and increased 10% primarily driven by continued investments in R&D compute capacity, talent, and data to support product development that benefits the entire port"
+    },
+    {
+      "rank": 15,
+      "chunk_id": "chk_ffbd084d422bcc0c",
+      "document_id": "msft_fy26_q2_investor",
+      "evidence_ids": [
+        "ev_263d70b2",
+        "ev_5f8cf9a0",
+        "ev_7dc91d7d",
+        "ev_a6c1870f"
+      ],
+      "similarity": 0.708433151245117,
+      "dense_rank": 9,
+      "bm25_rank": null,
+      "rrf_score": 0.014492753623188406,
+      "cross_encoder_score": -1.646864652633667,
+      "content_preview": "# FY26 Q2 Segment Overview: More Personal Computing\n\n# Results\n\nGross margin dollars grew 2% (increased 1% CC) and gross margin percentage increased driven by sales mix shift to higher margin business"
+    },
+    {
+      "rank": 16,
+      "chunk_id": "chk_5ef62f13a8eeb3b0",
+      "document_id": "msft_fy25_annual_annual",
+      "evidence_ids": [
+        "ev_ec90f8a1",
+        "ev_f4d7cf3c"
+      ],
+      "similarity": null,
+      "dense_rank": null,
+      "bm25_rank": 9,
+      "rrf_score": 0.014492753623188406,
+      "cross_encoder_score": -5.347996234893799,
+      "content_preview": "Interest and dividends income decreased primarily due to lower portfolio balances. Interest expense decreased primarily due to maturities of commercial paper and higher capitalization of debt interest"
+    },
+    {
+      "rank": 17,
+      "chunk_id": "chk_c10e5e5e3a1e62bb",
+      "document_id": "msft_fy26_q3_investor",
+      "evidence_ids": [
+        "ev_bcfbe922"
+      ],
+      "similarity": null,
+      "dense_rank": null,
+      "bm25_rank": 10,
+      "rrf_score": 0.014285714285714285,
+      "cross_encoder_score": -1.9869015216827393,
+      "content_preview": "| Investor Metrics                                          | FY25 Q3   | FY25 Q4   | FY26 Q1   | FY26 Q2   | FY26 Q3     |\n|-----------------------------------------------------------|-----------|---"
+    },
+    {
+      "rank": 18,
+      "chunk_id": "chk_03c0acea9451acdb",
+      "document_id": "msft_fy25_annual_annual",
+      "evidence_ids": [
+        "ev_a368d44a"
+      ],
+      "similarity": 0.707909643650055,
+      "dense_rank": 11,
+      "bm25_rank": null,
+      "rrf_score": 0.014084507042253521,
+      "cross_encoder_score": -9.55418586730957,
+      "content_preview": "| Year Ended June 30, Discussion & Analysis   | 2025      | 2024      | 2023      |\n|---------------------------------------------|-----------|-----------|-----------|\n| Current Taxes                 "
+    },
+    {
+      "rank": 19,
+      "chunk_id": "chk_93f164bc1d1460b2",
+      "document_id": "msft_fy26_q3_investor",
+      "evidence_ids": [
+        "ev_f3d1dab2",
+        "ev_f4fa5ae8"
+      ],
+      "similarity": null,
+      "dense_rank": null,
+      "bm25_rank": 11,
+      "rrf_score": 0.014084507042253521,
+      "cross_encoder_score": -1.0448951721191406,
+      "content_preview": "# FY26 Q3 Segment Overview: Intelligent Cloud\n\nGross margin dollars grew 19% (up 18% CC) and gross margin percentage decreased driven by the continued investments in Al infrastructure, partially offse"
+    },
+    {
+      "rank": 20,
+      "chunk_id": "chk_8b735041b6f5dab5",
+      "document_id": "msft_fy25_annual_annual",
+      "evidence_ids": [
+        "ev_12f1feed",
+        "ev_2507533a",
+        "ev_4f3b6700",
+        "ev_6bd094f8",
+        "ev_83dd26a1",
+        "ev_8876e534"
+      ],
+      "similarity": null,
+      "dense_rank": null,
+      "bm25_rank": 12,
+      "rrf_score": 0.013888888888888888,
+      "cross_encoder_score": -4.3156561851501465,
+      "content_preview": "Income Statement - Disaggregation of Income Statement Expenses\n\nIn December 2023, the FASB issued a new standard to improve income tax disclosures. The guidance requires disclosure of disaggregated in"
+    }
+  ],
+  "ranked_chunks": [
+    {
+      "rank": 1,
+      "chunk_id": "chk_7f8035142cb06801",
+      "document_id": "msft_fy25_annual_annual",
+      "evidence_ids": [
+        "ev_ab29a57d",
+        "ev_b396626b",
+        "ev_cdea8b1a",
+        "ev_d7521a70",
+        "ev_e8aff6d3"
+      ],
+      "similarity": 0.745428875361153,
+      "dense_rank": 5,
+      "bm25_rank": 2,
+      "rrf_score": 0.0315136476426799,
+      "cross_encoder_score": -0.03898998349905014,
+      "content_preview": "Our effective tax rate for both fiscal years 2025 and 2024 was 18%. Our effective tax rate for the fiscal year ended June 30, 2025 was primarily impacted by changes in the mix of our earnings and tax "
+    },
+    {
+      "rank": 2,
+      "chunk_id": "chk_74be168b13df3605",
+      "document_id": "msft_fy25_annual_annual",
+      "evidence_ids": [
+        "ev_bbacdc6f",
+        "ev_c28b59b6",
+        "ev_c7c4af9a",
+        "ev_07326b0b",
+        "ev_1c77a8f2"
+      ],
+      "similarity": 0.771062135696411,
+      "dense_rank": 1,
+      "bm25_rank": 3,
+      "rrf_score": 0.032266458495966696,
+      "cross_encoder_score": -0.13604167103767395,
+      "content_preview": "# Effective Tax Rate\n\nThe items accounting for the difference between income taxes computed at the U.S. federal statutory rate and our effective rate were as follows:\n\n# Annual Report 2025\n\n17.6% 18.2"
+    },
+    {
+      "rank": 3,
+      "chunk_id": "chk_d098d86a8dc7400a",
+      "document_id": "msft_fy25_annual_annual",
+      "evidence_ids": [
+        "ev_9f13566e",
+        "ev_a6be3247",
+        "ev_e3a514d1",
+        "ev_eace182a",
+        "ev_12d57c72",
+        "ev_259cea29",
+        "ev_3f1bfa11",
+        "ev_5ee0ffa5",
+        "ev_66f75e50",
+        "ev_931dfd53",
+        "ev_9bb9e9f9"
+      ],
+      "similarity": 0.728340923786163,
+      "dense_rank": 7,
+      "bm25_rank": 1,
+      "rrf_score": 0.03131881575727918,
+      "cross_encoder_score": -0.936298131942749,
+      "content_preview": "The components of the deferred income tax assets and liabilities were as follows:\n\nReported As\n\nThe decrease in our effective tax rate for fiscal year 2025 compared to fiscal year 2024 was due to chan"
+    },
+    {
+      "rank": 4,
+      "chunk_id": "chk_3b84e55e7971157b",
+      "document_id": "msft_fy25_annual_annual",
+      "evidence_ids": [
+        "ev_33ea51df",
+        "ev_59372c3e",
+        "ev_7736dd4b",
+        "ev_88da807b",
+        "ev_923cbba7",
+        "ev_9d61e06d"
+      ],
+      "similarity": 0.737003803253174,
+      "dense_rank": 6,
+      "bm25_rank": 4,
+      "rrf_score": 0.030776515151515152,
+      "cross_encoder_score": -1.008465051651001,
+      "content_preview": "# Effective Tax Rate\n\n# Annual Report 2025\n\nOur effective tax rate was lower than the U.S. federal statutory rate, primarily due to earnings taxed at lower rates in foreign jurisdictions resulting fro"
+    },
+    {
+      "rank": 5,
+      "chunk_id": "chk_93f164bc1d1460b2",
+      "document_id": "msft_fy26_q3_investor",
+      "evidence_ids": [
+        "ev_f3d1dab2",
+        "ev_f4fa5ae8"
+      ],
+      "similarity": null,
+      "dense_rank": null,
+      "bm25_rank": 11,
+      "rrf_score": 0.014084507042253521,
+      "cross_encoder_score": -1.0448951721191406,
+      "content_preview": "# FY26 Q3 Segment Overview: Intelligent Cloud\n\nGross margin dollars grew 19% (up 18% CC) and gross margin percentage decreased driven by the continued investments in Al infrastructure, partially offse"
+    },
+    {
+      "rank": 6,
+      "chunk_id": "chk_ffbd084d422bcc0c",
+      "document_id": "msft_fy26_q2_investor",
+      "evidence_ids": [
+        "ev_263d70b2",
+        "ev_5f8cf9a0",
+        "ev_7dc91d7d",
+        "ev_a6c1870f"
+      ],
+      "similarity": 0.708433151245117,
+      "dense_rank": 9,
+      "bm25_rank": null,
+      "rrf_score": 0.014492753623188406,
+      "cross_encoder_score": -1.646864652633667,
+      "content_preview": "# FY26 Q2 Segment Overview: More Personal Computing\n\n# Results\n\nGross margin dollars grew 2% (increased 1% CC) and gross margin percentage increased driven by sales mix shift to higher margin business"
+    },
+    {
+      "rank": 7,
+      "chunk_id": "chk_9f380a7319bba345",
+      "document_id": "msft_fy26_q4_investor",
+      "evidence_ids": [
+        "ev_8eeefe96"
+      ],
+      "similarity": 0.708056053759338,
+      "dense_rank": 10,
+      "bm25_rank": 16,
+      "rrf_score": 0.027443609022556388,
+      "cross_encoder_score": -1.9734493494033813,
+      "content_preview": "| Trended Financial Highlights                       | FY25 Q4   | FY26 Q1   | FY26 Q2   | FY26 Q3   | FY26 Q4   |\n|----------------------------------------------------|-----------|-----------|-------"
+    },
+    {
+      "rank": 8,
+      "chunk_id": "chk_c10e5e5e3a1e62bb",
+      "document_id": "msft_fy26_q3_investor",
+      "evidence_ids": [
+        "ev_bcfbe922"
+      ],
+      "similarity": null,
+      "dense_rank": null,
+      "bm25_rank": 10,
+      "rrf_score": 0.014285714285714285,
+      "cross_encoder_score": -1.9869015216827393,
+      "content_preview": "| Investor Metrics                                          | FY25 Q3   | FY25 Q4   | FY26 Q1   | FY26 Q2   | FY26 Q3     |\n|-----------------------------------------------------------|-----------|---"
+    },
+    {
+      "rank": 9,
+      "chunk_id": "chk_0168848020f40d36",
+      "document_id": "msft_fy26_q3_investor",
+      "evidence_ids": [
+        "ev_81a4c963"
+      ],
+      "similarity": 0.708437621593475,
+      "dense_rank": 8,
+      "bm25_rank": 17,
+      "rrf_score": 0.027692895339954164,
+      "cross_encoder_score": -2.438107490539551,
+      "content_preview": "# FY26 Q3 Segment Overview: More Personal Computing"
+    },
+    {
+      "rank": 10,
+      "chunk_id": "chk_6b15d84ae6124dcc",
+      "document_id": "msft_fy26_q4_investor",
+      "evidence_ids": [
+        "ev_1f696bae"
+      ],
+      "similarity": 0.751147866249084,
+      "dense_rank": 2,
+      "bm25_rank": null,
+      "rrf_score": 0.016129032258064516,
+      "cross_encoder_score": -2.6150078773498535,
+      "content_preview": "# FY26 Q4 Financial Summary"
+    }
+  ],
+  "ground_truth_in_rrf_pool": true,
+  "ce_effect": "CE_WORSENED",
+  "latency": 0.9471008777618408,
+  "recall_at_1": 0,
+  "recall_at_5": 0,
+  "recall_at_10": 0,
+  "mrr": 0.0,
+  "first_relevant_chunk_rank": null
+}

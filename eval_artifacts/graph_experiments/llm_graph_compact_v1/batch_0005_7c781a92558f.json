@@ -1,0 +1,69 @@
+{
+  "accepted": [
+    {
+      "chunk_id": "chk_060e9a7106fbeac1",
+      "metric": "expense",
+      "metric_name": "Cost of Revenue",
+      "period": "FY25",
+      "value": "$13.7 billion",
+      "unit": "increase",
+      "quote": "Cost of revenue increased $13.7 billion or 19% driven by growth in Microsoft Cloud.",
+      "document_id": "msft_fy25_annual_annual",
+      "evidence_ids": [
+        "ev_c97d793d",
+        "ev_0d65f52a",
+        "ev_2146640b",
+        "ev_2e4412a4",
+        "ev_48d85c8e",
+        "ev_4a44ec5b",
+        "ev_5d33d512",
+        "ev_612c1236",
+        "ev_7f36097b"
+      ]
+    }
+  ],
+  "rejected": [
+    {
+      "fact": {
+        "chunk_id": "chk_d692285ff2bfa36d",
+        "metric": "revenue",
+        "metric_name": "Total Revenue",
+        "period": "FY25",
+        "value": "$ 281,724",
+        "unit": "millions",
+        "quote": "Revenue | $ 281,724 | $ 245,122 | 15%"
+      },
+      "reason": "unsupported_quote_or_value"
+    },
+    {
+      "fact": {
+        "chunk_id": "chk_d692285ff2bfa36d",
+        "metric": "profit",
+        "metric_name": "Net Income",
+        "period": "FY25",
+        "value": "101,832",
+        "unit": "millions",
+        "quote": "Net income | 101,832 | 88,136 | 16%"
+      },
+      "reason": "unsupported_quote_or_value"
+    },
+    {
+      "fact": {
+        "chunk_id": "chk_d692285ff2bfa36d",
+        "metric": "eps",
+        "metric_name": "Diluted Earnings Per Share",
+        "period": "FY25",
+        "value": "13.64",
+        "unit": "dollars",
+        "quote": "Diluted earnings per share | 13.64 | 11.80 | 16%"
+      },
+      "reason": "unsupported_quote_or_value"
+    }
+  ],
+  "raw_response": "{\n  \"facts\": [\n    {\n      \"chunk_id\": \"chk_d692285ff2bfa36d\",\n      \"metric\": \"revenue\",\n      \"metric_name\": \"Total Revenue\",\n      \"period\": \"FY25\",\n      \"value\": \"$ 281,724\",\n      \"unit\": \"millions\",\n      \"quote\": \"Revenue | $ 281,724 | $ 245,122 | 15%\"\n    },\n    {\n      \"chunk_id\": \"chk_d692285ff2bfa36d\",\n      \"metric\": \"profit\",\n      \"metric_name\": \"Net Income\",\n      \"period\": \"FY25\",\n      \"value\": \"101,832\",\n      \"unit\": \"millions\",\n      \"quote\": \"Net income | 101,832 | 88,136 | 16%\"\n    },\n    {\n      \"chunk_id\": \"chk_d692285ff2bfa36d\",\n      \"metric\": \"eps\",\n      \"metric_name\": \"Diluted Earnings Per Share\",\n      \"period\": \"FY25\",\n      \"value\": \"13.64\",\n      \"unit\": \"dollars\",\n      \"quote\": \"Diluted earnings per share | 13.64 | 11.80 | 16%\"\n    },\n    {\n      \"chunk_id\": \"chk_060e9a7106fbeac1\",\n      \"metric\": \"expense\",\n      \"metric_name\": \"Cost of Revenue\",\n      \"period\": \"FY25\",\n      \"value\": \"$13.7 billion\",\n      \"unit\": \"increase\",\n      \"quote\": \"Cost of revenue increased $13.7 billion or 19% driven by growth in Microsoft Cloud.\"\n    }\n  ]\n}",
+  "usage": {
+    "input_tokens": 4123,
+    "output_tokens": 457,
+    "total_tokens": 4580
+  }
+}

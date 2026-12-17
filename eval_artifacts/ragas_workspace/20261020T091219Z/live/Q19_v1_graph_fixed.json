@@ -1,0 +1,529 @@
+{
+  "question_id": "Q19",
+  "run_id": 1,
+  "config": "v1_hybrid_no_ce",
+  "git_commit_hash": "1891c9a7395451dc8c686f5b110f49be8fa81d6e",
+  "timestamp": "2026-10-14T18:37:22.627149",
+  "query": "What was the growth in the latest period?",
+  "category": "ambiguous",
+  "answerable": true,
+  "expected_answer": "Should identify latest quarter as Q4 FY26 and report revenue growth of 18%",
+  "acceptable_keywords": [
+    "18%",
+    "Q4"
+  ],
+  "relevant_sources": [
+    "PressReleaseFY26Q4.pdf"
+  ],
+  "required_quarters": [
+    "Q4"
+  ],
+  "pipeline_revision": "period_selection_v2",
+  "model_settings": {
+    "provider": "groq",
+    "model": "qwen/qwen3.8-27b",
+    "temperature": 0.0,
+    "max_tokens": 400
+  },
+  "analysis": {
+    "query": "What was the growth in the latest period?",
+    "query_type": "NUMERICAL",
+    "fiscal_periods": [
+      "FY26 Q4"
+    ],
+    "fiscal_periods_inferred": true,
+    "target_metrics": [],
+    "document_preference": "earnings",
+    "requires_calculation": true,
+    "requires_visual_reasoning": false,
+    "requires_multi_document": false,
+    "is_conversational": false,
+    "is_conceptual": false
+  },
+  "rewritten_query": "What was the growth in the latest period?",
+  "retrieved_candidates_count": 20,
+  "graph_enabled": true,
+  "graph_added_candidates": 0,
+  "graph_latency": 0.002028226852416992,
+  "graph_available": true,
+  "graph_error": null,
+  "retrieved_candidates": [
+    {
+      "rank": 1,
+      "chunk_id": "chk_3356c308ff83b80e",
+      "document_id": "msft_fy26_q4_earnings",
+      "source_file": "PressReleaseFY26Q4.pdf",
+      "page": 1,
+      "dense_rank": null,
+      "bm25_rank": 1,
+      "rrf_score": 0.022540983606557378,
+      "content_preview": "Net income was $35.8 billion and increased 31% on a GAAP basis, and was $35.3 billion and increased 22% on a non-GAAP ba"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "chk_a03a06cf277c8d6a",
+      "document_id": "msft_fy26_q4_earnings",
+      "source_file": "PressReleaseFY26Q4.pdf",
+      "page": 5,
+      "dense_rank": 12,
+      "bm25_rank": null,
+      "rrf_score": 0.019965277777777776,
+      "content_preview": "|                                     | 2026               | 2025               | Percentage Change Y/Y   |             "
+    },
+    {
+      "rank": 3,
+      "chunk_id": "chk_a723d8e855c44074",
+      "document_id": "msft_fy26_q4_investor",
+      "source_file": "msft_fy26_q4_investor",
+      "page": 18,
+      "dense_rank": 13,
+      "bm25_rank": null,
+      "rrf_score": 0.019691780821917807,
+      "content_preview": "|                                     | 2026               | 2025               | Percentage Change Y/Y   |             "
+    },
+    {
+      "rank": 4,
+      "chunk_id": "chk_435a360b303a6f78",
+      "document_id": "msft_fy25_annual_annual",
+      "source_file": "msft_fy25_annual_annual",
+      "page": 66,
+      "dense_rank": 1,
+      "bm25_rank": null,
+      "rrf_score": 0.01885245901639344,
+      "content_preview": "| (In millions) Year Ended June 30, Discussion & Analysis   | 2025   | 2024   | 2023   |\n|------------------------------"
+    },
+    {
+      "rank": 5,
+      "chunk_id": "chk_85043607cf917623",
+      "document_id": "msft_fy25_annual_annual",
+      "source_file": "msft_fy25_annual_annual",
+      "page": 24,
+      "dense_rank": 2,
+      "bm25_rank": null,
+      "rrf_score": 0.018548387096774192,
+      "content_preview": "| (In millions, except percentages)   | 2025   | 2024   | Percentage Change   |\n|-------------------------------------|-"
+    },
+    {
+      "rank": 6,
+      "chunk_id": "chk_ac8305c24e9b922b",
+      "document_id": "msft_fy25_annual_annual",
+      "source_file": "msft_fy25_annual_annual",
+      "page": 27,
+      "dense_rank": 5,
+      "bm25_rank": null,
+      "rrf_score": 0.01769230769230769,
+      "content_preview": "| (In millions, except percentages) Discussion & Analysis   | 2025     | 2024     | Percentage Change   |\n|-------------"
+    },
+    {
+      "rank": 7,
+      "chunk_id": "chk_9aaa05ce6ae2cb44",
+      "document_id": "msft_fy26_q4_earnings",
+      "source_file": "PressReleaseFY26Q4.pdf",
+      "page": 1,
+      "dense_rank": null,
+      "bm25_rank": 18,
+      "rrf_score": 0.017628205128205128,
+      "content_preview": "Operating income was $40.6 billion and increased 18%\n\nThe following table adjusts for the impact from investments in Ope"
+    },
+    {
+      "rank": 8,
+      "chunk_id": "chk_8364132394537e75",
+      "document_id": "msft_fy25_q4_earnings",
+      "source_file": "msft_fy25_q4_earnings",
+      "page": 1,
+      "dense_rank": null,
+      "bm25_rank": 3,
+      "rrf_score": 0.01746031746031746,
+      "content_preview": "\"Cloud and AI is the driving force of business transformation across every industry and sector, \" said Satya Nadella, ch"
+    },
+    {
+      "rank": 9,
+      "chunk_id": "chk_6a7ae04f9593dd85",
+      "document_id": "msft_fy25_q4_earnings",
+      "source_file": "msft_fy25_q4_earnings",
+      "page": 9,
+      "dense_rank": 7,
+      "bm25_rank": null,
+      "rrf_score": 0.01716417910447761,
+      "content_preview": "| Volume       | 17.82 Mil   |\n|--------------|-------------|\n| Market Cap   | 3842.94 Bil |\n| 52 Week High | 553.72    "
+    },
+    {
+      "rank": 10,
+      "chunk_id": "chk_175aeb226a5b2838",
+      "document_id": "msft_fy25_annual_annual",
+      "source_file": "msft_fy25_annual_annual",
+      "page": 59,
+      "dense_rank": 11,
+      "bm25_rank": null,
+      "rrf_score": 0.01619718309859155,
+      "content_preview": "| (In millions)        |    |        |\n|----------------------|----|--------|\n| Year Ending June 30, |    |        |\n| 2"
+    },
+    {
+      "rank": 11,
+      "chunk_id": "chk_ab9c7000aef708cb",
+      "document_id": "msft_fy25_annual_annual",
+      "source_file": "msft_fy25_annual_annual",
+      "page": 6,
+      "dense_rank": null,
+      "bm25_rank": 4,
+      "rrf_score": 0.015625,
+      "content_preview": "I asked our team: What are you working on today that, 15 years from now, you will look back on and say, \"we got it right"
+    },
+    {
+      "rank": 12,
+      "chunk_id": "chk_433c8148ea9bba96",
+      "document_id": "msft_fy25_annual_annual",
+      "source_file": "msft_fy25_annual_annual",
+      "page": 58,
+      "dense_rank": 15,
+      "bm25_rank": null,
+      "rrf_score": 0.015333333333333332,
+      "content_preview": "| Year Ended June Discussion & Analysis   |         |          |          |          |\n|--------------------------------"
+    },
+    {
+      "rank": 13,
+      "chunk_id": "chk_48dfa8488ec50446",
+      "document_id": "msft_fy25_q4_earnings",
+      "source_file": "msft_fy25_q4_earnings",
+      "page": 1,
+      "dense_rank": null,
+      "bm25_rank": 12,
+      "rrf_score": 0.015277777777777779,
+      "content_preview": "Revenue was $281.7 billion and increased 15%\n\nDiluted earnings per share was $3.65 and increased 24% (up 22% in constant"
+    },
+    {
+      "rank": 14,
+      "chunk_id": "chk_42c43ad98425d120",
+      "document_id": "msft_fy26_q3_earnings",
+      "source_file": "PressReleaseFY26Q3.pdf",
+      "page": 3,
+      "dense_rank": 4,
+      "bm25_rank": null,
+      "rrf_score": 0.015273437499999999,
+      "content_preview": "| Three Months Ended March 31,   | 2026               | 2025               | Percentage Change Y/Y   |                  "
+    },
+    {
+      "rank": 15,
+      "chunk_id": "chk_5b822da743e1e3cd",
+      "document_id": "msft_fy25_annual_annual",
+      "source_file": "msft_fy25_annual_annual",
+      "page": 63,
+      "dense_rank": 16,
+      "bm25_rank": null,
+      "rrf_score": 0.01513157894736842,
+      "content_preview": "| (In millions)       |      |      |      |\n|---------------------|------|------|------|\n| Year Ended June 30, | 2025 |"
+    },
+    {
+      "rank": 16,
+      "chunk_id": "chk_1f784cd278939fa3",
+      "document_id": "msft_fy26_q2_earnings",
+      "source_file": "PressReleaseFY26Q2.pdf",
+      "page": 1,
+      "dense_rank": null,
+      "bm25_rank": 2,
+      "rrf_score": 0.015080645161290323,
+      "content_preview": "REDMOND, Wash. - January 28, 2026 - Microsoft Corp. today announced the following results for the quarter ended December"
+    },
+    {
+      "rank": 17,
+      "chunk_id": "chk_cb72c0e5ee2c0489",
+      "document_id": "msft_fy25_q4_earnings",
+      "source_file": "msft_fy25_q4_earnings",
+      "page": 9,
+      "dense_rank": null,
+      "bm25_rank": 14,
+      "rrf_score": 0.014864864864864867,
+      "content_preview": "# What's new"
+    },
+    {
+      "rank": 18,
+      "chunk_id": "chk_5ef62f13a8eeb3b0",
+      "document_id": "msft_fy25_annual_annual",
+      "source_file": "msft_fy25_annual_annual",
+      "page": 28,
+      "dense_rank": null,
+      "bm25_rank": 8,
+      "rrf_score": 0.014705882352941176,
+      "content_preview": "Interest and dividends income decreased primarily due to lower portfolio balances. Interest expense decreased primarily "
+    },
+    {
+      "rank": 19,
+      "chunk_id": "chk_ed20260e3cc00795",
+      "document_id": "msft_fy25_annual_annual",
+      "source_file": "msft_fy25_annual_annual",
+      "page": 63,
+      "dense_rank": 19,
+      "bm25_rank": null,
+      "rrf_score": 0.014556962025316455,
+      "content_preview": "| (In millions)                                         |           |\n|-------------------------------------------------"
+    },
+    {
+      "rank": 20,
+      "chunk_id": "chk_d4bc06211c765347",
+      "document_id": "msft_fy25_q1_earnings",
+      "source_file": "msft_fy25_q1_earnings",
+      "page": 1,
+      "dense_rank": null,
+      "bm25_rank": 5,
+      "rrf_score": 0.014384615384615386,
+      "content_preview": "Search and news advertising revenue excluding traffic acquisition costs increased 18% (up 19% in constant currency)\n\n# F"
+    }
+  ],
+  "reranked_chunks": [
+    {
+      "rank": 1,
+      "chunk_id": "chk_3356c308ff83b80e",
+      "document_id": "msft_fy26_q4_earnings",
+      "source_file": "PressReleaseFY26Q4.pdf",
+      "page": 1,
+      "cross_encoder_score": null,
+      "content_preview": "Net income was $35.8 billion and increased 31% on a GAAP basis, and was $35.3 billion and increased 22% on a non-GAAP ba"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "chk_9aaa05ce6ae2cb44",
+      "document_id": "msft_fy26_q4_earnings",
+      "source_file": "PressReleaseFY26Q4.pdf",
+      "page": 1,
+      "cross_encoder_score": null,
+      "content_preview": "Operating income was $40.6 billion and increased 18%\n\nThe following table adjusts for the impact from investments in Ope"
+    },
+    {
+      "rank": 3,
+      "chunk_id": "chk_a03a06cf277c8d6a",
+      "document_id": "msft_fy26_q4_earnings",
+      "source_file": "PressReleaseFY26Q4.pdf",
+      "page": 5,
+      "cross_encoder_score": null,
+      "content_preview": "|                                     | 2026               | 2025               | Percentage Change Y/Y   |             "
+    },
+    {
+      "rank": 4,
+      "chunk_id": "chk_8364132394537e75",
+      "document_id": "msft_fy25_q4_earnings",
+      "source_file": "msft_fy25_q4_earnings",
+      "page": 1,
+      "cross_encoder_score": null,
+      "content_preview": "\"Cloud and AI is the driving force of business transformation across every industry and sector, \" said Satya Nadella, ch"
+    }
+  ],
+  "expanded_context": "SOURCE 1 [Directly Retrieved | Type: Audited Report / Press Release]\nEvidence IDs: ev_fcfa2a91, ev_00a8b5fb, ev_044997d8, ev_127dbbbe, ev_1b070a42, ev_24b0fe00, ev_335ff22d, ev_37eedb0b, ev_4fc638ea\nDocument: msft_fy26_q4_earnings\nPage: 1\nSection: None\nContent:\nNet income was $35.8 billion and increased 31% on a GAAP basis, and was $35.3 billion and increased 22% on a non-GAAP basis\n\nNon-GAAP results exclude the impact from investments in OpenAI, explained in the Non-GAAP Definition section below\n\nRevenue in More Personal Computing was $12.9 billion and decreased 4% (down 5% in constant currency), with the following business highlights:\n\nThe following table adjusts for the impact from investments in OpenAI and reconciles our financial results reported in accordance with GAAP to non-GAAP financial results. Additional information regarding our non-GAAP definition is provided below. All growth comparisons relate to the corresponding period in the last fiscal year.\n\nRevenue in Productivity and Business Processes was $37.8 billion and increased 14%, with the following business highlights:\n\nRevenue was $331.8 billion and increased 18% (up 16% in constant currency)\n\nXBOX content and services revenue decreased 10%\n\nLinkedIn revenue increased 12% (up 10% in constant currency)\n\nRevenue in Intelligent Cloud was $39.3 billion and increased 32% (up 31% in constant currency), with the following business highlights:\n\nSOURCE 2 [Directly Retrieved | Type: Audited Report / Press Release]\nEvidence IDs: ev_2d23db3e, ev_4b0cff89, ev_58f1efd0, ev_7036240b, ev_8650476d, ev_8efdaf6c, ev_938b55ae, ev_b72e28d8, ev_e9937e8d, ev_f2e69855\nDocument: msft_fy26_q4_earnings\nPage: 1\nSection: None\nContent:\nOperating income was $40.6 billion and increased 18%\n\nThe following table adjusts for the impact from investments in OpenAI and reconciles our financial results reported in accordance with generally accepted accounting principles (GAAP) to non-GAAP financial results. Additional information regarding our non-GAAP definition is provided below. All growth comparisons relate to the corresponding period in the last fiscal year.\n\nRevenue was $90.0 billion and increased 18% (up 17% in constant currency)\n\nREDMOND, Wash. - July 29, 2026 - Microsoft Corp. today announced the following results for the quarter ended June 30, 2026, as compared to the corresponding period of last fiscal year:\n\n\"We delivered a strong quarter to close out the fiscal year, highlighted by Microsoft Cloud revenue of $59.3 billion, up 27% year-over-year,\" said Amy Hood, executive vice president and chief financial officer of Microsoft.\n\nThree Months Ended June 30,\n\nNon-GAAP results exclude the impact from investments in OpenAI, explained in the Non-GAAP Definition section below\n\n# Microsoft Cloud and AI Strength Fuels Fourth Quarter Results\n\n# Business Highlights\n\nSeveral discrete items impacted our financial results in the quarter when compared to our forwardlooking guidance provided on April 29, 2026, resulting in a benefit of $0.27 on diluted earnings per share. These include a $3.2 billion gain from our investment in Anthropic and lower-than-expected expenses related to the Voluntary Retirement Program which were partially offset by severance expense and impairment charges in XBOX. When adjusting for these items, we exceeded expectations across revenue, operating income, and diluted earnings per share.\n\nSOURCE 3 [Directly Retrieved | Type: Primary Financial Table]\nEvidence IDs: ev_40b54bcf\nDocument: msft_fy26_q4_earnings\nPage: 5\nSection: None\nContent:\n|                                     | 2026               | 2025               | Percentage Change Y/Y   |                          | Percentage Change Y/Y   |\n|-------------------------------------|--------------------|--------------------|-------------------------|--------------------------|-------------------------|\n| ($ in millions)                     | As Reported (GAAP) | As Reported (GAAP) | GAAP                    | Constant Currency Impact | Constant Currency       |\n| Productivity and Business Processes | $37,847            | $33,112            | 14%                     | $244                     | 14%                     |\n| Intelligent Cloud                   | $39,306            | $29,878            | 32%                     | $80                      | 31%                     |\n| More Personal Computing             | $12,854            | $13,451            | (4)%                    | $67                      | (5)%                    |\n\nSOURCE 4 [Directly Retrieved | Type: Audited Report / Press Release]\nEvidence IDs: ev_9f75d13c, ev_9fab7ccb, ev_a0904a5f, ev_a398242c, ev_b7a8fae8, ev_bcfe41cd, ev_be7430c6, ev_c15fa919, ev_c54dd833, ev_d1761f10\nDocument: msft_fy25_q4_earnings\nPage: 1\nSection: None\nContent:\n\"Cloud and AI is the driving force of business transformation across every industry and sector, \" said Satya Nadella, chairman and chief executive officer of Microsoft. \"We're innovating across the tech stack to help customers adapt and grow in this new era, and this year, Azure surpassed $75 billion in revenue, up 34 percent, driven by growth across all workloads. \"\n\nRevenue in More Personal Computing was $13.5 billion and increased 9%, with the following business highlights:\n\nMicrosoft Corp. today announced the following results for the fiscal year ended June 30, 2025, as compared to the corresponding period of last fiscal year:\n\nMicrosoft 365 Commercial products and cloud services revenue increased 16% (up 15% in constant currency) driven by Microsoft 365 Commercial cloud revenue growth of 18% (up 16% in constant currency)\n\n# Microsoft Cloud and AI Strength Fuels Fourth Quarter Results\n\nLinkedIn revenue increased 9% (up 8% in constant currency)\n\nOperating income was $128.5 billion and increased 17% (up 18% in constant currency)\n\n# Webcast Details\n\nNet income was $27.2 billion and increased 24% (up 22% in constant currency)\n\nNet income was $101.8 billion and increased 16% (up 15% in constant currency)\n",
+  "sources": [
+    {
+      "chunk_id": "chk_3356c308ff83b80e",
+      "document_id": "msft_fy26_q4_earnings",
+      "file": "PressReleaseFY26Q4.pdf",
+      "page": 1,
+      "section": null,
+      "content": "Net income was $35.8 billion and increased 31% on a GAAP basis, and was $35.3 billion and increased 22% on a non-GAAP basis\n\nNon-GAAP results exclude the impact from investments in OpenAI, explained in the Non-GAAP Definition section below\n\nRevenue in More Personal Computing was $12.9 billion and decreased 4% (down 5% in constant currency), with the following business highlights:\n\nThe following table adjusts for the impact from investments in OpenAI and reconciles our financial results reported in accordance with GAAP to non-GAAP financial results. Additional information regarding our non-GAAP definition is provided below. All growth comparisons relate to the corresponding period in the last fiscal year.\n\nRevenue in Productivity and Business Processes was $37.8 billion and increased 14%, with the following business highlights:\n\nRevenue was $331.8 billion and increased 18% (up 16% in constant currency)\n\nXBOX content and services revenue decreased 10%\n\nLinkedIn revenue increased 12% (up 10% in constant currency)\n\nRevenue in Intelligent Cloud was $39.3 billion and increased 32% (up 31% in constant currency), with the following business highlights:",
+      "evidence_ids": [
+        "ev_fcfa2a91",
+        "ev_00a8b5fb",
+        "ev_044997d8",
+        "ev_127dbbbe",
+        "ev_1b070a42",
+        "ev_24b0fe00",
+        "ev_335ff22d",
+        "ev_37eedb0b",
+        "ev_4fc638ea"
+      ]
+    },
+    {
+      "chunk_id": "chk_9aaa05ce6ae2cb44",
+      "document_id": "msft_fy26_q4_earnings",
+      "file": "PressReleaseFY26Q4.pdf",
+      "page": 1,
+      "section": null,
+      "content": "Operating income was $40.6 billion and increased 18%\n\nThe following table adjusts for the impact from investments in OpenAI and reconciles our financial results reported in accordance with generally accepted accounting principles (GAAP) to non-GAAP financial results. Additional information regarding our non-GAAP definition is provided below. All growth comparisons relate to the corresponding period in the last fiscal year.\n\nRevenue was $90.0 billion and increased 18% (up 17% in constant currency)\n\nREDMOND, Wash. - July 29, 2026 - Microsoft Corp. today announced the following results for the quarter ended June 30, 2026, as compared to the corresponding period of last fiscal year:\n\n\"We delivered a strong quarter to close out the fiscal year, highlighted by Microsoft Cloud revenue of $59.3 billion, up 27% year-over-year,\" said Amy Hood, executive vice president and chief financial officer of Microsoft.\n\nThree Months Ended June 30,\n\nNon-GAAP results exclude the impact from investments in OpenAI, explained in the Non-GAAP Definition section below\n\n# Microsoft Cloud and AI Strength Fuels Fourth Quarter Results\n\n# Business Highlights\n\nSeveral discrete items impacted our financial results in the quarter when compared to our forwardlooking guidance provided on April 29, 2026, resulting in a benefit of $0.27 on diluted earnings per share. These include a $3.2 billion gain from our investment in Anthropic and lower-than-expected expenses related to the Voluntary Retirement Program which were partially offset by severance expense and impairment charges in XBOX. When adjusting for these items, we exceeded expectations across revenue, operating income, and diluted earnings per share.",
+      "evidence_ids": [
+        "ev_2d23db3e",
+        "ev_4b0cff89",
+        "ev_58f1efd0",
+        "ev_7036240b",
+        "ev_8650476d",
+        "ev_8efdaf6c",
+        "ev_938b55ae",
+        "ev_b72e28d8",
+        "ev_e9937e8d",
+        "ev_f2e69855"
+      ]
+    },
+    {
+      "chunk_id": "chk_a03a06cf277c8d6a",
+      "document_id": "msft_fy26_q4_earnings",
+      "file": "PressReleaseFY26Q4.pdf",
+      "page": 5,
+      "section": null,
+      "content": "|                                     | 2026               | 2025               | Percentage Change Y/Y   |                          | Percentage Change Y/Y   |\n|-------------------------------------|--------------------|--------------------|-------------------------|--------------------------|-------------------------|\n| ($ in millions)                     | As Reported (GAAP) | As Reported (GAAP) | GAAP                    | Constant Currency Impact | Constant Currency       |\n| Productivity and Business Processes | $37,847            | $33,112            | 14%                     | $244                     | 14%                     |\n| Intelligent Cloud                   | $39,306            | $29,878            | 32%                     | $80                      | 31%                     |\n| More Personal Computing             | $12,854            | $13,451            | (4)%                    | $67                      | (5)%                    |",
+      "evidence_ids": [
+        "ev_40b54bcf"
+      ]
+    },
+    {
+      "chunk_id": "chk_8364132394537e75",
+      "document_id": "msft_fy25_q4_earnings",
+      "file": "msft_fy25_q4_earnings.pdf",
+      "page": 1,
+      "section": null,
+      "content": "\"Cloud and AI is the driving force of business transformation across every industry and sector, \" said Satya Nadella, chairman and chief executive officer of Microsoft. \"We're innovating across the tech stack to help customers adapt and grow in this new era, and this year, Azure surpassed $75 billion in revenue, up 34 percent, driven by growth across all workloads. \"\n\nRevenue in More Personal Computing was $13.5 billion and increased 9%, with the following business highlights:\n\nMicrosoft Corp. today announced the following results for the fiscal year ended June 30, 2025, as compared to the corresponding period of last fiscal year:\n\nMicrosoft 365 Commercial products and cloud services revenue increased 16% (up 15% in constant currency) driven by Microsoft 365 Commercial cloud revenue growth of 18% (up 16% in constant currency)\n\n# Microsoft Cloud and AI Strength Fuels Fourth Quarter Results\n\nLinkedIn revenue increased 9% (up 8% in constant currency)\n\nOperating income was $128.5 billion and increased 17% (up 18% in constant currency)\n\n# Webcast Details\n\nNet income was $27.2 billion and increased 24% (up 22% in constant currency)\n\nNet income was $101.8 billion and increased 16% (up 15% in constant currency)",
+      "evidence_ids": [
+        "ev_9f75d13c",
+        "ev_9fab7ccb",
+        "ev_a0904a5f",
+        "ev_a398242c",
+        "ev_b7a8fae8",
+        "ev_bcfe41cd",
+        "ev_be7430c6",
+        "ev_c15fa919",
+        "ev_c54dd833",
+        "ev_d1761f10"
+      ]
+    }
+  ],
+  "calculation_plan": {
+    "operation": "none",
+    "inputs": {}
+  },
+  "generated_answer": "Based on the provided context, the latest period is the **quarter ended June 30, 2026** (Fiscal Year 2026, Q4).\n\nAccording to **Source 2** (Audited Report / Press Release) and **Source 3** (Primary Financial Table), the total **Revenue** for this period was **$90.0 billion**, which represents an **18% increase** year-over-year (up 17% in constant currency).\n\nAdditionally, specific segment growth rates for the same period are:\n*   **Intelligent Cloud:** Increased **32%** (up 31% in constant currency) to $39.3 billion.\n*   **Productivity and Business Processes:** Increased **14%** to $37.8 billion.\n*   **More Personal Computing:** Decreased **4%** (down 5% in constant currency) to $12.9 billion.\n\n**Answer:** The total revenue growth in the latest period (Q4 FY2026) was **18%**.",
+  "citations": [
+    {
+      "chunk_id": "chk_3356c308ff83b80e",
+      "document_id": "msft_fy26_q4_earnings",
+      "file": "PressReleaseFY26Q4.pdf",
+      "page": 1,
+      "section": null,
+      "content": "Net income was $35.8 billion and increased 31% on a GAAP basis, and was $35.3 billion and increased 22% on a non-GAAP basis\n\nNon-GAAP results exclude the impact from investments in OpenAI, explained in the Non-GAAP Definition section below\n\nRevenue in More Personal Computing was $12.9 billion and decreased 4% (down 5% in constant currency), with the following business highlights:\n\nThe following table adjusts for the impact from investments in OpenAI and reconciles our financial results reported in accordance with GAAP to non-GAAP financial results. Additional information regarding our non-GAAP definition is provided below. All growth comparisons relate to the corresponding period in the last fiscal year.\n\nRevenue in Productivity and Business Processes was $37.8 billion and increased 14%, with the following business highlights:\n\nRevenue was $331.8 billion and increased 18% (up 16% in constant currency)\n\nXBOX content and services revenue decreased 10%\n\nLinkedIn revenue increased 12% (up 10% in constant currency)\n\nRevenue in Intelligent Cloud was $39.3 billion and increased 32% (up 31% in constant currency), with the following business highlights:",
+      "evidence_ids": [
+        "ev_fcfa2a91",
+        "ev_00a8b5fb",
+        "ev_044997d8",
+        "ev_127dbbbe",
+        "ev_1b070a42",
+        "ev_24b0fe00",
+        "ev_335ff22d",
+        "ev_37eedb0b",
+        "ev_4fc638ea"
+      ]
+    },
+    {
+      "chunk_id": "chk_9aaa05ce6ae2cb44",
+      "document_id": "msft_fy26_q4_earnings",
+      "file": "PressReleaseFY26Q4.pdf",
+      "page": 1,
+      "section": null,
+      "content": "Operating income was $40.6 billion and increased 18%\n\nThe following table adjusts for the impact from investments in OpenAI and reconciles our financial results reported in accordance with generally accepted accounting principles (GAAP) to non-GAAP financial results. Additional information regarding our non-GAAP definition is provided below. All growth comparisons relate to the corresponding period in the last fiscal year.\n\nRevenue was $90.0 billion and increased 18% (up 17% in constant currency)\n\nREDMOND, Wash. - July 29, 2026 - Microsoft Corp. today announced the following results for the quarter ended June 30, 2026, as compared to the corresponding period of last fiscal year:\n\n\"We delivered a strong quarter to close out the fiscal year, highlighted by Microsoft Cloud revenue of $59.3 billion, up 27% year-over-year,\" said Amy Hood, executive vice president and chief financial officer of Microsoft.\n\nThree Months Ended June 30,\n\nNon-GAAP results exclude the impact from investments in OpenAI, explained in the Non-GAAP Definition section below\n\n# Microsoft Cloud and AI Strength Fuels Fourth Quarter Results\n\n# Business Highlights\n\nSeveral discrete items impacted our financial results in the quarter when compared to our forwardlooking guidance provided on April 29, 2026, resulting in a benefit of $0.27 on diluted earnings per share. These include a $3.2 billion gain from our investment in Anthropic and lower-than-expected expenses related to the Voluntary Retirement Program which were partially offset by severance expense and impairment charges in XBOX. When adjusting for these items, we exceeded expectations across revenue, operating income, and diluted earnings per share.",
+      "evidence_ids": [
+        "ev_2d23db3e",
+        "ev_4b0cff89",
+        "ev_58f1efd0",
+        "ev_7036240b",
+        "ev_8650476d",
+        "ev_8efdaf6c",
+        "ev_938b55ae",
+        "ev_b72e28d8",
+        "ev_e9937e8d",
+        "ev_f2e69855"
+      ]
+    },
+    {
+      "chunk_id": "chk_a03a06cf277c8d6a",
+      "document_id": "msft_fy26_q4_earnings",
+      "file": "PressReleaseFY26Q4.pdf",
+      "page": 5,
+      "section": null,
+      "content": "|                                     | 2026               | 2025               | Percentage Change Y/Y   |                          | Percentage Change Y/Y   |\n|-------------------------------------|--------------------|--------------------|-------------------------|--------------------------|-------------------------|\n| ($ in millions)                     | As Reported (GAAP) | As Reported (GAAP) | GAAP                    | Constant Currency Impact | Constant Currency       |\n| Productivity and Business Processes | $37,847            | $33,112            | 14%                     | $244                     | 14%                     |\n| Intelligent Cloud                   | $39,306            | $29,878            | 32%                     | $80                      | 31%                     |\n| More Personal Computing             | $12,854            | $13,451            | (4)%                    | $67                      | (5)%                    |",
+      "evidence_ids": [
+        "ev_40b54bcf"
+      ]
+    },
+    {
+      "chunk_id": "chk_8364132394537e75",
+      "document_id": "msft_fy25_q4_earnings",
+      "file": "msft_fy25_q4_earnings.pdf",
+      "page": 1,
+      "section": null,
+      "content": "\"Cloud and AI is the driving force of business transformation across every industry and sector, \" said Satya Nadella, chairman and chief executive officer of Microsoft. \"We're innovating across the tech stack to help customers adapt and grow in this new era, and this year, Azure surpassed $75 billion in revenue, up 34 percent, driven by growth across all workloads. \"\n\nRevenue in More Personal Computing was $13.5 billion and increased 9%, with the following business highlights:\n\nMicrosoft Corp. today announced the following results for the fiscal year ended June 30, 2025, as compared to the corresponding period of last fiscal year:\n\nMicrosoft 365 Commercial products and cloud services revenue increased 16% (up 15% in constant currency) driven by Microsoft 365 Commercial cloud revenue growth of 18% (up 16% in constant currency)\n\n# Microsoft Cloud and AI Strength Fuels Fourth Quarter Results\n\nLinkedIn revenue increased 9% (up 8% in constant currency)\n\nOperating income was $128.5 billion and increased 17% (up 18% in constant currency)\n\n# Webcast Details\n\nNet income was $27.2 billion and increased 24% (up 22% in constant currency)\n\nNet income was $101.8 billion and increased 16% (up 15% in constant currency)",
+      "evidence_ids": [
+        "ev_9f75d13c",
+        "ev_9fab7ccb",
+        "ev_a0904a5f",
+        "ev_a398242c",
+        "ev_b7a8fae8",
+        "ev_bcfe41cd",
+        "ev_be7430c6",
+        "ev_c15fa919",
+        "ev_c54dd833",
+        "ev_d1761f10"
+      ]
+    }
+  ],
+  "validation": {
+    "status": "PASS",
+    "question": "What was the growth in the latest period?",
+    "citation_results": [],
+    "numerical_validation": {
+      "status": "PASS",
+      "issues": []
+    },
+    "period_validation": {
+      "status": "PASS",
+      "issues": []
+    },
+    "evidence_grounding": "PASS",
+    "issues": [],
+    "validated_evidence_ids": [
+      "ev_f2e69855",
+      "ev_a0904a5f",
+      "ev_37eedb0b",
+      "ev_e9937e8d",
+      "ev_bcfe41cd",
+      "ev_127dbbbe",
+      "ev_1b070a42",
+      "ev_fcfa2a91",
+      "ev_c15fa919",
+      "ev_4fc638ea",
+      "ev_9f75d13c",
+      "ev_335ff22d",
+      "ev_d1761f10",
+      "ev_8650476d",
+      "ev_40b54bcf",
+      "ev_a398242c",
+      "ev_938b55ae",
+      "ev_4b0cff89",
+      "ev_b72e28d8",
+      "ev_7036240b",
+      "ev_24b0fe00",
+      "ev_00a8b5fb",
+      "ev_044997d8",
+      "ev_58f1efd0",
+      "ev_b7a8fae8",
+      "ev_8efdaf6c",
+      "ev_9fab7ccb",
+      "ev_2d23db3e",
+      "ev_be7430c6",
+      "ev_c54dd833"
+    ]
+  },
+  "retry_count": 0,
+  "abstention": {
+    "abstained": false,
+    "reason": "NONE",
+    "message": "",
+    "final_validation_status": "PASS",
+    "original_answer": "Based on the provided context, the latest period is the **quarter ended June 30, 2026** (Fiscal Year 2026, Q4).\n\nAccording to **Source 2** (Audited Report / Press Release) and **Source 3** (Primary Financial Table), the total **Revenue** for this period was **$90.0 billion**, which represents an **18% increase** year-over-year (up 17% in constant currency).\n\nAdditionally, specific segment growth rates for the same period are:\n*   **Intelligent Cloud:** Increased **32%** (up 31% in constant currency) to $39.3 billion.\n*   **Productivity and Business Processes:** Increased **14%** to $37.8 billion.\n*   **More Personal Computing:** Decreased **4%** (down 5% in constant currency) to $12.9 billion.\n\n**Answer:** The total revenue growth in the latest period (Q4 FY2026) was **18%**."
+  },
+  "is_abstained": false,
+  "latency": {
+    "retrieval": 2.4616477489471436,
+    "reranking": 0.0,
+    "expansion": 0.804445743560791,
+    "generation": 28.182132244110107,
+    "validation": 0.0020008087158203125,
+    "total": 31.452221870422363
+  },
+  "id": "Q19",
+  "answer": "Based on the provided context, the latest period is the **quarter ended June 30, 2026** (Fiscal Year 2026, Q4).\n\nAccording to **Source 2** (Audited Report / Press Release) and **Source 3** (Primary Financial Table), the total **Revenue** for this period was **$90.0 billion**, which represents an **18% increase** year-over-year (up 17% in constant currency).\n\nAdditionally, specific segment growth rates for the same period are:\n*   **Intelligent Cloud:** Increased **32%** (up 31% in constant currency) to $39.3 billion.\n*   **Productivity and Business Processes:** Increased **14%** to $37.8 billion.\n*   **More Personal Computing:** Decreased **4%** (down 5% in constant currency) to $12.9 billion.\n\n**Answer:** The total revenue growth in the latest period (Q4 FY2026) was **18%**.",
+  "full_context_unavailable": false,
+  "original_trace_sha256": "35297f71f9824d5f2514837073a87c634452d653052ffe01fff694775fe354b3",
+  "original_trace": "eval_artifacts\\raw\\v1_graph_fixed\\run_1\\Q19.json"
+}

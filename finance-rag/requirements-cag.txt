@@ -1,0 +1,3 @@
+# API-only CAG: no local model weights or inference runtime required.
+groq
+tiktoken

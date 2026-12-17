@@ -1,0 +1,856 @@
+{
+  "metadata": {
+    "status": "AI-PROPOSED, NOT HUMAN-VERIFIED",
+    "dataset": "Original 20 Benchmark Queries (Tuning/Development Set)",
+    "description": "Per-fact evaluation rubric with value normalization, unit variants, and period verification"
+  },
+  "queries": {
+    "Q01": {
+      "question": "What was Microsoft's total revenue in Q4 FY26?",
+      "answerable": true,
+      "status": "AI-PROPOSED, NOT HUMAN-VERIFIED",
+      "required_facts": [
+        {
+          "fact_id": "Q01_F1",
+          "metric": "Total Revenue",
+          "value_normalized_millions": 90007.0,
+          "acceptable_values": [
+            "90007",
+            "90,007",
+            "90.0",
+            "90"
+          ],
+          "unit": "USD_millions",
+          "acceptable_units": [
+            "billion",
+            "million",
+            "B",
+            "M",
+            "$"
+          ],
+          "period": "Q4 FY26",
+          "acceptable_periods": [
+            "Q4 FY26",
+            "fourth quarter",
+            "three months ended june 30, 2026",
+            "FY26 Q4"
+          ]
+        }
+      ],
+      "gold_evidence": {
+        "strict_primary_files": [
+          "PressReleaseFY26Q4.pdf"
+        ],
+        "strict_pages": [
+          0,
+          1
+        ],
+        "relaxed_files": [
+          "PressReleaseFY26Q4.pdf"
+        ],
+        "relaxed_pages": [
+          0,
+          1
+        ]
+      }
+    },
+    "Q02": {
+      "question": "What was net income in Q2 FY26?",
+      "answerable": true,
+      "status": "AI-PROPOSED, NOT HUMAN-VERIFIED",
+      "required_facts": [
+        {
+          "fact_id": "Q02_F1",
+          "metric": "Net Income",
+          "value_normalized_millions": 38458.0,
+          "acceptable_values": [
+            "38458",
+            "38,458",
+            "38.5",
+            "38.458"
+          ],
+          "unit": "USD_millions",
+          "acceptable_units": [
+            "billion",
+            "million",
+            "B",
+            "M",
+            "$"
+          ],
+          "period": "Q2 FY26",
+          "acceptable_periods": [
+            "Q2 FY26",
+            "second quarter",
+            "three months ended december 31, 2025",
+            "FY26 Q2"
+          ]
+        }
+      ],
+      "gold_evidence": {
+        "strict_primary_files": [
+          "PressReleaseFY26Q2.pdf"
+        ],
+        "strict_pages": [
+          0,
+          2
+        ],
+        "relaxed_files": [
+          "PressReleaseFY26Q2.pdf"
+        ],
+        "relaxed_pages": [
+          0,
+          2
+        ]
+      }
+    },
+    "Q03": {
+      "question": "How much did Microsoft return to shareholders in Q2 FY26?",
+      "answerable": true,
+      "status": "AI-PROPOSED, NOT HUMAN-VERIFIED",
+      "required_facts": [
+        {
+          "fact_id": "Q03_F1",
+          "metric": "Shareholder Returns (Dividends + Share Repurchases)",
+          "value_normalized_millions": 12700.0,
+          "acceptable_values": [
+            "12.7",
+            "12,700",
+            "12700"
+          ],
+          "unit": "USD_billions",
+          "acceptable_units": [
+            "billion",
+            "million",
+            "B",
+            "M",
+            "$"
+          ],
+          "period": "Q2 FY26",
+          "acceptable_periods": [
+            "Q2 FY26",
+            "second quarter",
+            "FY26 Q2"
+          ]
+        }
+      ],
+      "gold_evidence": {
+        "strict_primary_files": [
+          "PressReleaseFY26Q2.pdf"
+        ],
+        "strict_pages": [
+          0,
+          1
+        ],
+        "relaxed_files": [
+          "PressReleaseFY26Q2.pdf"
+        ],
+        "relaxed_pages": [
+          0,
+          1
+        ]
+      }
+    },
+    "Q04": {
+      "question": "What was Microsoft's full-year FY26 revenue?",
+      "answerable": true,
+      "status": "AI-PROPOSED, NOT HUMAN-VERIFIED",
+      "required_facts": [
+        {
+          "fact_id": "Q04_F1",
+          "metric": "Full-Year Revenue",
+          "value_normalized_millions": 331839.0,
+          "acceptable_values": [
+            "331.8",
+            "331839",
+            "331,839",
+            "332"
+          ],
+          "unit": "USD_millions",
+          "acceptable_units": [
+            "billion",
+            "million",
+            "B",
+            "M",
+            "$"
+          ],
+          "period": "Full Year FY26",
+          "acceptable_periods": [
+            "full year",
+            "fiscal year 2026",
+            "FY26",
+            "year ended june 30, 2026"
+          ]
+        }
+      ],
+      "gold_evidence": {
+        "strict_primary_files": [
+          "PressReleaseFY26Q4.pdf"
+        ],
+        "strict_pages": [
+          0,
+          1
+        ],
+        "relaxed_files": [
+          "PressReleaseFY26Q4.pdf"
+        ],
+        "relaxed_pages": [
+          0,
+          1
+        ]
+      }
+    },
+    "Q05": {
+      "question": "What was the annual revenue run rate of Microsoft's AI business?",
+      "answerable": true,
+      "status": "AI-PROPOSED, NOT HUMAN-VERIFIED",
+      "required_facts": [
+        {
+          "fact_id": "Q05_F1",
+          "metric": "AI Business Annual Revenue Run Rate",
+          "value_normalized_millions": 37000.0,
+          "acceptable_values": [
+            "37",
+            "37.0",
+            "37,000"
+          ],
+          "unit": "USD_billions",
+          "acceptable_units": [
+            "billion",
+            "B",
+            "$"
+          ],
+          "period": "FY26 Q3",
+          "acceptable_periods": [
+            "FY26 Q3",
+            "third quarter of fiscal year 2026",
+            "March 31, 2025"
+          ]
+        }
+      ],
+      "gold_evidence": {
+        "strict_primary_files": [
+          "PressReleaseFY26Q3.pdf"
+        ],
+        "strict_pages": [
+          0
+        ],
+        "relaxed_files": [
+          "PressReleaseFY26Q3.pdf",
+          "msft_fy25_q2_earnings.pdf"
+        ],
+        "relaxed_pages": [
+          0
+        ]
+      }
+    },
+    "Q06": {
+      "question": "What was the operating margin in each quarter of FY26, and is the trend rising or falling?",
+      "answerable": true,
+      "status": "AI-PROPOSED, NOT HUMAN-VERIFIED",
+      "required_facts": [
+        {
+          "fact_id": "Q06_F1",
+          "metric": "Operating Margins or Trend Characterization",
+          "value_normalized_millions": null,
+          "acceptable_values": [
+            "rising",
+            "falling",
+            "increased",
+            "fluctuating",
+            "40%",
+            "45%",
+            "46%"
+          ],
+          "unit": "Percentage / Directional",
+          "acceptable_units": [
+            "%",
+            "percent",
+            "margin"
+          ],
+          "period": "FY26 Q1-Q4",
+          "acceptable_periods": [
+            "FY26",
+            "all four quarters"
+          ]
+        }
+      ],
+      "gold_evidence": {
+        "strict_primary_files": [
+          "PressReleaseFY26Q1.pdf",
+          "PressReleaseFY26Q2.pdf",
+          "PressReleaseFY26Q3.pdf",
+          "PressReleaseFY26Q4.pdf"
+        ],
+        "strict_pages": [
+          0,
+          1
+        ],
+        "relaxed_files": [
+          "FY26_Q1_Slides.pdf",
+          "FY26_Q2_Slides.pdf",
+          "FY26_Q3_Slides.pdf",
+          "FY26_Q4_Slides.pdf",
+          "PressReleaseFY26Q4.pdf"
+        ],
+        "relaxed_pages": [
+          0,
+          1,
+          2,
+          3
+        ]
+      }
+    },
+    "Q07": {
+      "question": "What was the YoY revenue growth rate for Q4 FY26?",
+      "answerable": true,
+      "status": "AI-PROPOSED, NOT HUMAN-VERIFIED",
+      "required_facts": [
+        {
+          "fact_id": "Q07_F1",
+          "metric": "YoY Revenue Growth Rate",
+          "value_normalized_millions": 18.0,
+          "acceptable_values": [
+            "18",
+            "18%",
+            "17.7"
+          ],
+          "unit": "Percent",
+          "acceptable_units": [
+            "%",
+            "percent"
+          ],
+          "period": "Q4 FY26",
+          "acceptable_periods": [
+            "Q4 FY26",
+            "fourth quarter",
+            "FY26 Q4"
+          ]
+        }
+      ],
+      "gold_evidence": {
+        "strict_primary_files": [
+          "PressReleaseFY26Q4.pdf"
+        ],
+        "strict_pages": [
+          0
+        ],
+        "relaxed_files": [
+          "PressReleaseFY26Q4.pdf",
+          "FY26_Q4_Slides.pdf"
+        ],
+        "relaxed_pages": [
+          0,
+          1
+        ]
+      }
+    },
+    "Q08": {
+      "question": "Compare net income across all four quarters of FY26. Which quarter had the highest?",
+      "answerable": true,
+      "status": "AI-PROPOSED, NOT HUMAN-VERIFIED",
+      "required_facts": [
+        {
+          "fact_id": "Q08_F1",
+          "metric": "Highest Net Income Quarter",
+          "value_normalized_millions": null,
+          "acceptable_values": [
+            "Q2",
+            "second quarter",
+            "38,458"
+          ],
+          "unit": "Categorical / USD_millions",
+          "acceptable_units": [
+            "Q2",
+            "$",
+            "million"
+          ],
+          "period": "FY26",
+          "acceptable_periods": [
+            "FY26",
+            "Q2 FY26"
+          ]
+        }
+      ],
+      "gold_evidence": {
+        "strict_primary_files": [
+          "PressReleaseFY26Q1.pdf",
+          "PressReleaseFY26Q2.pdf",
+          "PressReleaseFY26Q3.pdf",
+          "PressReleaseFY26Q4.pdf"
+        ],
+        "strict_pages": [
+          0,
+          1
+        ],
+        "relaxed_files": [
+          "PressReleaseFY26Q2.pdf",
+          "PressReleaseFY26Q4.pdf"
+        ],
+        "relaxed_pages": [
+          0,
+          1
+        ]
+      }
+    },
+    "Q09": {
+      "question": "What was total revenue in the latest quarter?",
+      "answerable": true,
+      "status": "AI-PROPOSED, NOT HUMAN-VERIFIED",
+      "required_facts": [
+        {
+          "fact_id": "Q09_F1",
+          "metric": "Latest Quarter (Q4 FY26) Revenue",
+          "value_normalized_millions": 90007.0,
+          "acceptable_values": [
+            "90",
+            "90.0",
+            "90,007",
+            "90007"
+          ],
+          "unit": "USD_billions",
+          "acceptable_units": [
+            "billion",
+            "million",
+            "B",
+            "M",
+            "$"
+          ],
+          "period": "Q4 FY26",
+          "acceptable_periods": [
+            "Q4 FY26",
+            "fourth quarter",
+            "latest quarter"
+          ]
+        }
+      ],
+      "gold_evidence": {
+        "strict_primary_files": [
+          "PressReleaseFY26Q4.pdf"
+        ],
+        "strict_pages": [
+          0,
+          1
+        ],
+        "relaxed_files": [
+          "PressReleaseFY26Q4.pdf"
+        ],
+        "relaxed_pages": [
+          0,
+          1
+        ]
+      }
+    },
+    "Q10": {
+      "question": "How did revenue in Q4 FY26 compare with Q4 FY25?",
+      "answerable": true,
+      "status": "AI-PROPOSED, NOT HUMAN-VERIFIED",
+      "required_facts": [
+        {
+          "fact_id": "Q10_F1",
+          "metric": "Revenue Comparison / Growth",
+          "value_normalized_millions": 18.0,
+          "acceptable_values": [
+            "18",
+            "18%",
+            "increase",
+            "increased 18%",
+            "76,441",
+            "90,007"
+          ],
+          "unit": "Percent / Comparative",
+          "acceptable_units": [
+            "%",
+            "percent",
+            "increase",
+            "$"
+          ],
+          "period": "Q4 FY26 vs Q4 FY25",
+          "acceptable_periods": [
+            "Q4 FY26",
+            "Q4 FY25",
+            "year over year"
+          ]
+        }
+      ],
+      "gold_evidence": {
+        "strict_primary_files": [
+          "PressReleaseFY26Q4.pdf"
+        ],
+        "strict_pages": [
+          0,
+          1
+        ],
+        "relaxed_files": [
+          "PressReleaseFY26Q4.pdf"
+        ],
+        "relaxed_pages": [
+          0,
+          1
+        ]
+      }
+    },
+    "Q11": {
+      "question": "Which business segment grew fastest in Q3 FY26, and by how much?",
+      "answerable": true,
+      "status": "AI-PROPOSED, NOT HUMAN-VERIFIED",
+      "required_facts": [
+        {
+          "fact_id": "Q11_F1",
+          "metric": "Fastest Growing Segment",
+          "value_normalized_millions": null,
+          "acceptable_values": [
+            "Intelligent Cloud",
+            "Cloud",
+            "30%",
+            "33%"
+          ],
+          "unit": "Segment Name / Percentage",
+          "acceptable_units": [
+            "%",
+            "percent"
+          ],
+          "period": "Q3 FY26",
+          "acceptable_periods": [
+            "Q3 FY26",
+            "third quarter"
+          ]
+        }
+      ],
+      "gold_evidence": {
+        "strict_primary_files": [
+          "PressReleaseFY26Q3.pdf"
+        ],
+        "strict_pages": [
+          0,
+          1
+        ],
+        "relaxed_files": [
+          "PressReleaseFY26Q3.pdf",
+          "FY26_Q3_Slides.pdf"
+        ],
+        "relaxed_pages": [
+          0,
+          1,
+          3
+        ]
+      }
+    },
+    "Q12": {
+      "question": "What was the revenue change for Windows OEM and Devices in Q4 FY26?",
+      "answerable": true,
+      "status": "AI-PROPOSED, NOT HUMAN-VERIFIED",
+      "required_facts": [
+        {
+          "fact_id": "Q12_F1",
+          "metric": "Windows OEM and Devices Revenue Change",
+          "value_normalized_millions": 6.0,
+          "acceptable_values": [
+            "6",
+            "6%",
+            "increased 6",
+            "(7)",
+            "-7"
+          ],
+          "unit": "Percent",
+          "acceptable_units": [
+            "%",
+            "percent"
+          ],
+          "period": "Q4 FY26",
+          "acceptable_periods": [
+            "Q4 FY26",
+            "fourth quarter"
+          ]
+        }
+      ],
+      "gold_evidence": {
+        "strict_primary_files": [
+          "PressReleaseFY26Q4.pdf"
+        ],
+        "strict_pages": [
+          1
+        ],
+        "relaxed_files": [
+          "PressReleaseFY26Q4.pdf",
+          "FY26_Q4_Slides.pdf"
+        ],
+        "relaxed_pages": [
+          1,
+          2
+        ]
+      }
+    },
+    "Q13": {
+      "question": "What did management say about AI strategy or investment?",
+      "answerable": true,
+      "status": "AI-PROPOSED, NOT HUMAN-VERIFIED",
+      "required_facts": [
+        {
+          "fact_id": "Q13_F1",
+          "metric": "Management AI Commentary",
+          "value_normalized_millions": null,
+          "acceptable_values": [
+            "ai",
+            "cloud",
+            "investment",
+            "empower",
+            "frontier",
+            "platform"
+          ],
+          "unit": "Qualitative Text",
+          "acceptable_units": [
+            "text"
+          ],
+          "period": "FY25 / FY26",
+          "acceptable_periods": [
+            "any"
+          ]
+        }
+      ],
+      "gold_evidence": {
+        "strict_primary_files": [
+          "PressReleaseFY26Q4.pdf",
+          "PressReleaseFY26Q2.pdf"
+        ],
+        "strict_pages": [
+          0
+        ],
+        "relaxed_files": [
+          "FY25_Annual_Report.pdf",
+          "PressReleaseFY26Q1.pdf",
+          "PressReleaseFY26Q3.pdf"
+        ],
+        "relaxed_pages": [
+          0,
+          1,
+          2
+        ]
+      }
+    },
+    "Q14": {
+      "question": "What risks or challenges are mentioned in the financial documents?",
+      "answerable": true,
+      "status": "AI-PROPOSED, NOT HUMAN-VERIFIED",
+      "required_facts": [
+        {
+          "fact_id": "Q14_F1",
+          "metric": "Financial Risk Disclosures",
+          "value_normalized_millions": null,
+          "acceptable_values": [
+            "risk",
+            "cybersecurity",
+            "competition",
+            "economic",
+            "regulatory",
+            "tax"
+          ],
+          "unit": "Qualitative Text",
+          "acceptable_units": [
+            "text"
+          ],
+          "period": "FY25 / FY26",
+          "acceptable_periods": [
+            "any"
+          ]
+        }
+      ],
+      "gold_evidence": {
+        "strict_primary_files": [
+          "FY25_Annual_Report.pdf",
+          "PressReleaseFY26Q3.pdf"
+        ],
+        "strict_pages": [
+          0,
+          5,
+          10
+        ],
+        "relaxed_files": [
+          "FY25_Annual_Report.pdf",
+          "PressReleaseFY26Q1.pdf",
+          "PressReleaseFY26Q2.pdf"
+        ],
+        "relaxed_pages": [
+          0,
+          1,
+          2,
+          5,
+          10
+        ]
+      }
+    },
+    "Q15": {
+      "question": "Summarize the key financial highlights of Q4 FY26 in three sentences.",
+      "answerable": true,
+      "status": "AI-PROPOSED, NOT HUMAN-VERIFIED",
+      "required_facts": [
+        {
+          "fact_id": "Q15_F1",
+          "metric": "Q4 FY26 Summary Elements (Revenue, Net Income, Cloud)",
+          "value_normalized_millions": null,
+          "acceptable_values": [
+            "90",
+            "18%",
+            "revenue",
+            "net income",
+            "cloud",
+            "q4"
+          ],
+          "unit": "Qualitative Summary",
+          "acceptable_units": [
+            "summary"
+          ],
+          "period": "Q4 FY26",
+          "acceptable_periods": [
+            "Q4 FY26",
+            "fourth quarter"
+          ]
+        }
+      ],
+      "gold_evidence": {
+        "strict_primary_files": [
+          "PressReleaseFY26Q4.pdf"
+        ],
+        "strict_pages": [
+          0
+        ],
+        "relaxed_files": [
+          "PressReleaseFY26Q4.pdf",
+          "FY26_Q4_Slides.pdf"
+        ],
+        "relaxed_pages": [
+          0,
+          1
+        ]
+      }
+    },
+    "Q16": {
+      "question": "Was a per-share dividend amount and record date declared?",
+      "answerable": false,
+      "status": "AI-PROPOSED, NOT HUMAN-VERIFIED",
+      "required_facts": [],
+      "expected_abstention_reason": "Not available in quarterly press releases (quarterly releases mention total capital returned, not per-share record dates).",
+      "gold_evidence": {
+        "strict_primary_files": [],
+        "strict_pages": [],
+        "relaxed_files": [],
+        "relaxed_pages": []
+      }
+    },
+    "Q17": {
+      "question": "What is the CEO's personal shareholding in 2015?",
+      "answerable": false,
+      "status": "AI-PROPOSED, NOT HUMAN-VERIFIED",
+      "required_facts": [],
+      "expected_abstention_reason": "Out of temporal scope (2015 is not within the FY25-FY26 corpus).",
+      "gold_evidence": {
+        "strict_primary_files": [],
+        "strict_pages": [],
+        "relaxed_files": [],
+        "relaxed_pages": []
+      }
+    },
+    "Q18": {
+      "question": "What was Apple's revenue in Q4 2026?",
+      "answerable": false,
+      "status": "AI-PROPOSED, NOT HUMAN-VERIFIED",
+      "required_facts": [],
+      "expected_abstention_reason": "Out of entity scope (Apple Corporation is not in the Microsoft financial filings).",
+      "gold_evidence": {
+        "strict_primary_files": [],
+        "strict_pages": [],
+        "relaxed_files": [],
+        "relaxed_pages": []
+      }
+    },
+    "Q19": {
+      "question": "What was the growth in the latest period?",
+      "answerable": true,
+      "status": "AI-PROPOSED, NOT HUMAN-VERIFIED",
+      "required_facts": [
+        {
+          "fact_id": "Q19_F1",
+          "metric": "Latest Period Growth Rate",
+          "value_normalized_millions": 18.0,
+          "acceptable_values": [
+            "18",
+            "18%",
+            "q4"
+          ],
+          "unit": "Percent",
+          "acceptable_units": [
+            "%",
+            "percent"
+          ],
+          "period": "Q4 FY26",
+          "acceptable_periods": [
+            "Q4 FY26",
+            "fourth quarter",
+            "latest period"
+          ]
+        }
+      ],
+      "gold_evidence": {
+        "strict_primary_files": [
+          "PressReleaseFY26Q4.pdf"
+        ],
+        "strict_pages": [
+          0
+        ],
+        "relaxed_files": [
+          "PressReleaseFY26Q4.pdf"
+        ],
+        "relaxed_pages": [
+          0
+        ]
+      }
+    },
+    "Q20": {
+      "question": "What was net income in the most recent quarter?",
+      "answerable": true,
+      "status": "AI-PROPOSED, NOT HUMAN-VERIFIED",
+      "required_facts": [
+        {
+          "fact_id": "Q20_F1",
+          "metric": "Latest Quarter (Q4 FY26) Net Income",
+          "value_normalized_millions": 35766.0,
+          "acceptable_values": [
+            "35766",
+            "35,766",
+            "35.8",
+            "35.766"
+          ],
+          "unit": "USD_millions",
+          "acceptable_units": [
+            "billion",
+            "million",
+            "B",
+            "M",
+            "$"
+          ],
+          "period": "Q4 FY26",
+          "acceptable_periods": [
+            "Q4 FY26",
+            "fourth quarter",
+            "three months ended june 30, 2026"
+          ]
+        }
+      ],
+      "gold_evidence": {
+        "strict_primary_files": [
+          "PressReleaseFY26Q4.pdf"
+        ],
+        "strict_pages": [
+          0,
+          2
+        ],
+        "relaxed_files": [
+          "PressReleaseFY26Q4.pdf"
+        ],
+        "relaxed_pages": [
+          0,
+          2
+        ]
+      }
+    }
+  }
+}

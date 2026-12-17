@@ -1,0 +1,21 @@
+{
+  "source_repository": "https://github.com/patronus-ai/financebench",
+  "sources": {
+    "questions.jsonl": {
+      "url": "https://raw.githubusercontent.com/patronus-ai/financebench/main/data/financebench_open_source.jsonl",
+      "sha256": "a5a2aa673e573e55675fc3c0f9aa38c1cf59d2abc91edb077534f71f10a71877",
+      "etag": "\"e9a8ea1739e0501c32f66580bee02b6e61b7684575db29099e1edd27a55dbb7f\""
+    },
+    "documents.jsonl": {
+      "url": "https://raw.githubusercontent.com/patronus-ai/financebench/main/data/financebench_document_information.jsonl",
+      "sha256": "1c69127783879de8cdadb159d2181f39bc3123b8e0ebf74031c3969d69189575",
+      "etag": "\"204f4c7ad60cad0154871c46d5bc1207a340b8dfce26975c353500095da34ef0\""
+    }
+  },
+  "questions": 150,
+  "question_documents": 84,
+  "available_document_metadata": 361,
+  "full_corpus_downloaded": false,
+  "new_llm_results": false,
+  "note": "Reference documents alone form a reduced-corpus task; preserve distractor access when comparing published shared-corpus baselines."
+}

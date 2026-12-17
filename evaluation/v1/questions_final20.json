@@ -1,0 +1,230 @@
+[
+  {
+    "question_id": "q001",
+    "question": "What was the Microsoft 365 Commercial cloud revenue growth (y/y) in FY26 Q2?",
+    "question_type": "numerical",
+    "answerable": true,
+    "expected_answer": "17% (14% in constant currency)",
+    "expected_evidence_ids": [
+      "ev_2e44d744",
+      "ev_01513d57",
+      "ev_18620951",
+      "ev_1a97d15a"
+    ],
+    "keywords": ["17", "14", "17%"]
+  },
+  {
+    "question_id": "q002",
+    "question": "How much did operating expenses grow in FY26 Q2, and what drove the growth?",
+    "question_type": "factual",
+    "answerable": true,
+    "expected_answer": "Operating expenses grew 6% (up 5% CC) driven by R&D investments in compute capacity and AI talent as well as advertising spend.",
+    "expected_evidence_ids": [
+      "ev_2a231c41"
+    ],
+    "keywords": ["6", "6%", "5", "5%", "r&d", "advertising", "compute", "talent"]
+  },
+  {
+    "question_id": "q003",
+    "question": "What was Microsoft Cloud revenue in FY26 Q2 and how much did it grow?",
+    "question_type": "numerical",
+    "answerable": true,
+    "expected_answer": "$51.5 billion, up 26% (up 24% CC)",
+    "expected_evidence_ids": [
+      "ev_5eddc808",
+      "ev_66e07489",
+      "ev_866f7e0f",
+      "ev_8ed8e9e0",
+      "ev_9d4f6c8e",
+      "ev_9ebbab0e",
+      "ev_9efb0e31"
+    ],
+    "keywords": ["51.5", "26", "26%", "24", "24%"]
+  },
+  {
+    "question_id": "q004",
+    "question": "Compare the LinkedIn revenue growth between FY25 Q2 and FY26 Q2.",
+    "question_type": "comparison",
+    "answerable": true,
+    "expected_answer": "In FY25 Q2 it was 9%, and in FY26 Q2 it was 11% (10% CC).",
+    "expected_evidence_ids": [
+      "ev_2e44d744"
+    ],
+    "keywords": ["9", "9%", "11", "11%", "10", "10%"]
+  },
+  {
+    "question_id": "q005",
+    "question": "What is the name of Microsoft's next gaming console releasing in FY26?",
+    "question_type": "factual",
+    "answerable": false,
+    "expected_answer": "Insufficient evidence",
+    "expected_evidence_ids": [],
+    "keywords": ["insufficient", "not provided", "cannot determine", "no mention"]
+  },
+  {
+    "question_id": "q006",
+    "question": "What was the growth in LinkedIn revenue in FY26 Q2?",
+    "question_type": "numerical",
+    "answerable": true,
+    "expected_answer": "11% (up 10% CC) driven by growth in Marketing Solutions",
+    "expected_evidence_ids": [
+      "ev_01513d57"
+    ],
+    "keywords": ["11", "11%", "10", "10%", "marketing"]
+  },
+  {
+    "question_id": "q007",
+    "question": "How much did Azure and other cloud services revenue grow in FY26 Q2?",
+    "question_type": "numerical",
+    "answerable": true,
+    "expected_answer": "39% (up 38% CC)",
+    "expected_evidence_ids": [
+      "ev_2a3dfb47"
+    ],
+    "keywords": ["39", "39%", "38", "38%"]
+  },
+  {
+    "question_id": "q008",
+    "question": "What was the cash flow from operations in FY26 Q2 and what drove it?",
+    "question_type": "factual",
+    "answerable": true,
+    "expected_answer": "$35.8 billion, up 60% driven by strong cloud billings and collections",
+    "expected_evidence_ids": [
+      "ev_26892042"
+    ],
+    "keywords": ["35.8", "60", "60%", "cloud billings"]
+  },
+  {
+    "question_id": "q009",
+    "question": "Compare the LinkedIn revenue growth between FY26 Q1 and FY26 Q2.",
+    "question_type": "comparison",
+    "answerable": true,
+    "expected_answer": "In FY26 Q1 it was 10% (9% CC) and in FY26 Q2 it was 11% (10% CC).",
+    "expected_evidence_ids": [
+      "ev_06755b5b",
+      "ev_01513d57"
+    ],
+    "keywords": ["10", "10%", "9", "9%", "11", "11%"]
+  },
+  {
+    "question_id": "q010",
+    "question": "What was the diluted earnings per share in FY26 Q1?",
+    "question_type": "numerical",
+    "answerable": true,
+    "expected_answer": "$3.72, up 13% (up 11% CC)",
+    "expected_evidence_ids": [
+      "ev_03d273fa"
+    ],
+    "keywords": ["3.72", "13", "13%", "11", "11%"]
+  },
+  {
+    "question_id": "q011",
+    "question": "How much capital was returned to shareholders in FY26 Q1?",
+    "question_type": "factual",
+    "answerable": true,
+    "expected_answer": "$10.7 billion, with $6.8 billion in dividends and $4.0 billion in share repurchases",
+    "expected_evidence_ids": [
+      "ev_24222c23"
+    ],
+    "keywords": ["10.7", "6.8", "4.0", "dividends", "share repurchases"]
+  },
+  {
+    "question_id": "q012",
+    "question": "How did Xbox content and services revenue perform in FY26 Q1?",
+    "question_type": "factual",
+    "answerable": true,
+    "expected_answer": "Grew 1% (relatively unchanged CC)",
+    "expected_evidence_ids": [
+      "ev_4bbbc07b"
+    ],
+    "keywords": ["1", "1%", "relatively unchanged"]
+  },
+  {
+    "question_id": "q013",
+    "question": "What drove the 47% growth in cost of revenue in FY26 Q3?",
+    "question_type": "factual",
+    "answerable": true,
+    "expected_answer": "Investments in AI infrastructure and increased GitHub Copilot usage",
+    "expected_evidence_ids": [
+      "ev_15f4d42e"
+    ],
+    "keywords": ["ai infrastructure", "github copilot"]
+  },
+  {
+    "question_id": "q014",
+    "question": "In FY26 Q3, what was the Effective tax rate?",
+    "question_type": "numerical",
+    "answerable": true,
+    "expected_answer": "19%",
+    "expected_evidence_ids": [
+      "ev_2c449d4c"
+    ],
+    "keywords": ["19", "19%"]
+  },
+  {
+    "question_id": "q015",
+    "question": "Compare the operating income growth between FY26 Q1 and FY26 Q3.",
+    "question_type": "comparison",
+    "answerable": true,
+    "expected_answer": "In FY26 Q1 it grew 27%, and in FY26 Q3 it grew 4% (up 1% CC)",
+    "expected_evidence_ids": [
+      "ev_15dad676",
+      "ev_416eaf5e"
+    ],
+    "keywords": ["27", "27%", "4", "4%", "1", "1%"]
+  },
+  {
+    "question_id": "q016",
+    "question": "What drove the 4% decline in revenue in FY26 Q4?",
+    "question_type": "factual",
+    "answerable": true,
+    "expected_answer": "Driven by XBOX and Windows OEM and Devices, partially offset by growth in Search advertising",
+    "expected_evidence_ids": [
+      "ev_0303c694"
+    ],
+    "keywords": ["xbox", "windows oem", "search advertising"]
+  },
+  {
+    "question_id": "q017",
+    "question": "How much was returned to shareholders in FY26 Q4?",
+    "question_type": "factual",
+    "answerable": true,
+    "expected_answer": "$10.2 billion, with $6.8 billion in dividends and $3.4 billion in share repurchases",
+    "expected_evidence_ids": [
+      "ev_230513ea"
+    ],
+    "keywords": ["10.2", "6.8", "3.4", "dividends", "share repurchases"]
+  },
+  {
+    "question_id": "q018",
+    "question": "Compare the capital returned to shareholders in FY26 Q1 and FY26 Q4.",
+    "question_type": "temporal",
+    "answerable": true,
+    "expected_answer": "$10.7 billion in FY26 Q1 versus $10.2 billion in FY26 Q4.",
+    "expected_evidence_ids": [
+      "ev_24222c23",
+      "ev_230513ea"
+    ],
+    "keywords": ["10.7", "10.2"]
+  },
+  {
+    "question_id": "q019",
+    "question": "What specific security vulnerability led to a data breach in Microsoft Cloud in FY26 Q3?",
+    "question_type": "qualitative",
+    "answerable": false,
+    "expected_answer": "Insufficient evidence",
+    "expected_evidence_ids": [],
+    "keywords": ["insufficient", "not provided", "cannot determine", "no mention"]
+  },
+  {
+    "question_id": "q020",
+    "question": "According to the FY26 Q4 investor document, what drove the 11% growth in operating expenses?",
+    "question_type": "document-structure based",
+    "answerable": true,
+    "expected_answer": "Continued investments in R&D compute capacity, talent, and data to support product development.",
+    "expected_evidence_ids": [
+      "ev_32dbf88a"
+    ],
+    "keywords": ["r&d", "compute capacity", "talent", "data", "product development"]
+  }
+]

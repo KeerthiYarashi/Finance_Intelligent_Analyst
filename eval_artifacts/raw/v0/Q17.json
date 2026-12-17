@@ -1,0 +1,241 @@
+{
+  "question_id": "Q17",
+  "question": "What is the CEO's personal shareholding in 2015?",
+  "category": "trap",
+  "answerable": false,
+  "expected_answer": "Not available \u2014 outside the corpus scope entirely",
+  "generated_answer": "The information is not available in the uploaded documents.",
+  "citations": [
+    {
+      "file": "PressReleaseFY26Q2.pdf",
+      "page": 2,
+      "year": 2026,
+      "quarter": "Q2"
+    },
+    {
+      "file": "PressReleaseFY26Q1.pdf",
+      "page": 1,
+      "year": 2026,
+      "quarter": "Q1"
+    },
+    {
+      "file": "PressReleaseFY26Q1.pdf",
+      "page": 2,
+      "year": 2026,
+      "quarter": "Q1"
+    },
+    {
+      "file": "PressReleaseFY26Q3.pdf",
+      "page": 1,
+      "year": 2026,
+      "quarter": "Q3"
+    }
+  ],
+  "retrieved_top20": [
+    {
+      "rank": 1,
+      "source": "PressReleaseFY26Q4.pdf",
+      "page": 9,
+      "quarter": "Q4",
+      "score": 0.4897,
+      "snippet": "Accrued compensation 14,945  13,709  \n   Short-term income taxes 2,534  7,211  \n   Short-term unearned revenue 72,965  6"
+    },
+    {
+      "rank": 2,
+      "source": "PressReleaseFY26Q2.pdf",
+      "page": 8,
+      "quarter": "Q2",
+      "score": 0.4826,
+      "snippet": "Accrued compensation 10,103  13,709  \n   Short-term income taxes 2,050  7,211  \n   Short-term unearned revenue 51,376  6"
+    },
+    {
+      "rank": 3,
+      "source": "PressReleaseFY26Q3.pdf",
+      "page": 8,
+      "quarter": "Q3",
+      "score": 0.4815,
+      "snippet": "Accrued compensation 11,270  13,709  \n   Short-term income taxes 3,563  7,211  \n   Short-term unearned revenue 50,924  6"
+    },
+    {
+      "rank": 4,
+      "source": "PressReleaseFY26Q3.pdf",
+      "page": 0,
+      "quarter": "Q3",
+      "score": 0.4813,
+      "snippet": "officer of Microsoft. \u201cOur AI business surpassed an annual revenue run rate of $37 billion, up 123% year-\nover-year.\u201d \n "
+    },
+    {
+      "rank": 5,
+      "source": "PressReleaseFY26Q4.pdf",
+      "page": 10,
+      "quarter": "Q4",
+      "score": 0.4802,
+      "snippet": "Income taxes (307)  1,043   (1,875)  (38) \n      Other current liabilities 7,013   5,346   6,847   5,922  \n      Other l"
+    },
+    {
+      "rank": 6,
+      "source": "PressReleaseFY26Q1.pdf",
+      "page": 8,
+      "quarter": "Q1",
+      "score": 0.4797,
+      "snippet": "Accrued compensation 9,201  13,709  \n   Short-term income taxes 3,655  7,211  \n   Short-term unearned revenue 58,987  64"
+    },
+    {
+      "rank": 7,
+      "source": "PressReleaseFY26Q3.pdf",
+      "page": 9,
+      "quarter": "Q3",
+      "score": 0.4724,
+      "snippet": "Income taxes 2,296   1,298   (1,568)  (1,081) \n      Other current liabilities 2,539   2,839   (166)  576  \n      Other "
+    },
+    {
+      "rank": 8,
+      "source": "PressReleaseFY26Q2.pdf",
+      "page": 1,
+      "quarter": "Q2",
+      "score": 0.4641,
+      "snippet": "constant currency) \nMicrosoft returned $12.7 billion to shareholders in the form of dividends and share repurchases in t"
+    },
+    {
+      "rank": 9,
+      "source": "PressReleaseFY26Q1.pdf",
+      "page": 0,
+      "quarter": "Q1",
+      "score": 0.4612,
+      "snippet": "\u201cIt\u2019s why we continue to increase our investments in AI across both capital and talent to meet the massive \nopportunity "
+    },
+    {
+      "rank": 10,
+      "source": "PressReleaseFY26Q2.pdf",
+      "page": 9,
+      "quarter": "Q2",
+      "score": 0.4611,
+      "snippet": "Income taxes (920)  (3,395)  (3,864)  (2,379) \n      Other current liabilities 2,802   3,217   (2,705)  (2,262) \n      O"
+    },
+    {
+      "rank": 11,
+      "source": "PressReleaseFY26Q4.pdf",
+      "page": 1,
+      "quarter": "Q4",
+      "score": 0.4568,
+      "snippet": "currency), with the following business highlights: \n\u2022 Windows OEM and Devices revenue decreased 7%  \n\u2022 XBOX content and "
+    },
+    {
+      "rank": 12,
+      "source": "PressReleaseFY26Q1.pdf",
+      "page": 1,
+      "quarter": "Q1",
+      "score": 0.4552,
+      "snippet": "highlights: \n\u2022 Windows OEM and Devices revenue increased 6% \n\u2022 Xbox content and services revenue increased 1% (relativel"
+    },
+    {
+      "rank": 13,
+      "source": "PressReleaseFY26Q1.pdf",
+      "page": 5,
+      "quarter": "Q1",
+      "score": 0.4549,
+      "snippet": "Jonathan Neilson, Vice President, Investor Relations, (425) 706-4400 \nNote to editors: For more information, news and pe"
+    },
+    {
+      "rank": 14,
+      "source": "PressReleaseFY26Q2.pdf",
+      "page": 5,
+      "quarter": "Q2",
+      "score": 0.4549,
+      "snippet": "Jonathan Neilson, Vice President, Investor Relations, (425) 706-4400 \nNote to editors: For more information, news and pe"
+    },
+    {
+      "rank": 15,
+      "source": "PressReleaseFY26Q2.pdf",
+      "page": 0,
+      "quarter": "Q2",
+      "score": 0.4488,
+      "snippet": "Microsoft. \u201cWe are pushing the frontier across our entire AI stack to drive new value for our customers \nand partners.\u201d "
+    },
+    {
+      "rank": 16,
+      "source": "PressReleaseFY26Q4.pdf",
+      "page": 0,
+      "quarter": "Q4",
+      "score": 0.4439,
+      "snippet": "These include a $3.2 billion gain from our investment in Anthropic and lower-than-expected expenses \nrelated to the Volu"
+    },
+    {
+      "rank": 17,
+      "source": "PressReleaseFY26Q2.pdf",
+      "page": 6,
+      "quarter": "Q2",
+      "score": 0.4438,
+      "snippet": "Provision for income taxes 9,788    5,257    16,342    10,859  \nNet income $38,458    $24,108    $66,205    $48,775  \nEa"
+    },
+    {
+      "rank": 18,
+      "source": "PressReleaseFY26Q2.pdf",
+      "page": 1,
+      "quarter": "Q2",
+      "score": 0.4432,
+      "snippet": "Revenue in Productivity and Business Processes was $34.1 billion and increased 16% (up 14% in constant \ncurrency), with "
+    },
+    {
+      "rank": 19,
+      "source": "PressReleaseFY26Q2.pdf",
+      "page": 5,
+      "quarter": "Q2",
+      "score": 0.4397,
+      "snippet": "For more information about risks and uncertainties associated with Microsoft\u2019s business, please refer to \nthe \u201cManagemen"
+    },
+    {
+      "rank": 20,
+      "source": "PressReleaseFY26Q2.pdf",
+      "page": 10,
+      "quarter": "Q2",
+      "score": 0.4383,
+      "snippet": "SEGMENT RESULTS \n(In millions) (Unaudited) \n                \n  Three Months Ended \nDecember 31, \n  Six Months Ended \nDec"
+    }
+  ],
+  "reranked_top4": [
+    {
+      "source": "PressReleaseFY26Q2.pdf",
+      "page": 1,
+      "quarter": "Q2",
+      "snippet": "constant currency) \nMicrosoft returned $12.7 billion to shareholders in the form of dividends and share repurchases in t"
+    },
+    {
+      "source": "PressReleaseFY26Q1.pdf",
+      "page": 0,
+      "quarter": "Q1",
+      "snippet": "\u201cIt\u2019s why we continue to increase our investments in AI across both capital and talent to meet the massive \nopportunity "
+    },
+    {
+      "source": "PressReleaseFY26Q1.pdf",
+      "page": 1,
+      "quarter": "Q1",
+      "snippet": "highlights: \n\u2022 Windows OEM and Devices revenue increased 6% \n\u2022 Xbox content and services revenue increased 1% (relativel"
+    },
+    {
+      "source": "PressReleaseFY26Q3.pdf",
+      "page": 0,
+      "quarter": "Q3",
+      "snippet": "officer of Microsoft. \u201cOur AI business surpassed an annual revenue run rate of $37 billion, up 123% year-\nover-year.\u201d \n "
+    }
+  ],
+  "latency": {
+    "retrieval": 0.054537296295166016,
+    "reranking": 4.088455677032471,
+    "generation": 6.3325724601745605,
+    "total": 10.475565433502197
+  },
+  "answer_status": "Abstention-Correct",
+  "numerical_status": "N/A",
+  "temporal_status": "N/A",
+  "citation_status": "N/A",
+  "evidence_coverage": 1.0,
+  "retriever_found_gold": "N/A",
+  "reranker_kept_gold": "N/A",
+  "abstention_status": "Correct",
+  "error_types": [
+    "NO_ERROR"
+  ],
+  "git_commit_hash": "1891c9a7395451dc8c686f5b110f49be8fa81d6e",
+  "config": "v0_baseline"
+}

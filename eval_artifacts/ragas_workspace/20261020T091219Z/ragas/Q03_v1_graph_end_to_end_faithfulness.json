@@ -1,0 +1,32 @@
+{
+  "id": "Q03",
+  "system": "v1_graph_end_to_end",
+  "metric": "faithfulness",
+  "trace_sha256": "ee5d0be785ccd460ec687468528f1bdb659953f603cadc9185ef234db85be06d",
+  "score": 0.375,
+  "status": "scored",
+  "judge_calls": [
+    {
+      "status": "success",
+      "input_tokens": 598,
+      "output_tokens": 399,
+      "seconds": 1.7180000000007567,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "530be1fe2cc34c9d866e36ef84f5a47f50cbe134a00c1d58b181d9e09bb693a9",
+      "completion": "{\n  \"statements\": [\n    \"The provided context does not contain sufficient evidence to determine the amount Microsoft returned to shareholders in Q2 FY26.\",\n    \"Source 1 contains data regarding commercial bookings growth.\",\n    \"Source 2 contains data regarding commercial remaining performance obligation (RPO).\",\n    \"Source 3 contains data regarding Microsoft Cloud revenue and growth.\",\n    \"Source 3 contains data regarding Microsoft Cloud gross margin.\",\n    \"Source 3 contains data regarding specific product revenue growth for Microsoft 365, LinkedIn, and Dynamics 365.\",\n    \"No tables or text in the provided context include data on shareholder returns such as dividends paid, share repurchases (buybacks), or total capital returned to shareholders.\",\n    \"Answering the question is not possible using the verified facts provided.\"\n  ]\n}",
+      "finish_reason": "stop"
+    },
+    {
+      "status": "success",
+      "input_tokens": 2036,
+      "output_tokens": 771,
+      "seconds": 2.875,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "b8007335380f092ea51104d76fcc71baf1d30508166ee3e53c844fd372540694",
+      "completion": "{\n  \"statements\": [\n    {\n      \"statement\": \"The provided context does not contain sufficient evidence to determine the amount Microsoft returned to shareholders in Q2 FY26.\",\n      \"reason\": \"The context only includes financial metrics tables and does not mention any shareholder return data such as dividends or buybacks, so it lacks sufficient evidence.\",\n      \"verdict\": 1\n    },\n    {\n      \"statement\": \"Source 1 contains data regarding commercial bookings growth.\",\n      \"reason\": \"The context does not label any tables as \\\"Source 1\\\", so this cannot be directly inferred.\",\n      \"verdict\": 0\n    },\n    {\n      \"statement\": \"Source 2 contains data regarding commercial remaining performance obligation (RPO).\",\n      \"reason\": \"The context does not provide source identifiers, making this claim unverifiable.\",\n      \"verdict\": 0\n    },\n    {\n      \"statement\": \"Source 3 contains data regarding Microsoft Cloud revenue and growth.\",\n      \"reason\": \"No source numbering is present in the context, so the statement cannot be directly inferred.\",\n      \"verdict\": 0\n    },\n    {\n      \"statement\": \"Source 3 contains data regarding Microsoft Cloud gross margin.\",\n      \"reason\": \"The context lacks explicit source labels, so this cannot be confirmed.\",\n      \"verdict\": 0\n    },\n    {\n      \"statement\": \"Source 3 contains data regarding specific product revenue growth for Microsoft 365, LinkedIn, and Dynamics 365.\",\n      \"reason\": \"Without source identifiers in the context, this statement cannot be directly inferred.\",\n      \"verdict\": 0\n    },\n    {\n      \"statement\": \"No tables or text in the provided context include data on shareholder returns such as dividends paid, share repurchases (buybacks), or total capital returned to shareholders.\",\n      \"reason\": \"A review of all tables shows only revenue, growth, and margin metrics; there is no mention of shareholder return data.\",\n      \"verdict\": 1\n    },\n    {\n      \"statement\": \"Answering the question is not possible using the verified facts provided.\",\n      \"reason\": \"Since the context lacks any information on shareholder returns, the question cannot be answered with the given facts.\",\n      \"verdict\": 1\n    }\n  ]\n}",
+      "finish_reason": "stop"
+    }
+  ],
+  "human_review": false,
+  "wall_seconds": 28.561999999999898
+}

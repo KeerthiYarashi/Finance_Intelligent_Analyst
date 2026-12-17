@@ -1,0 +1,43 @@
+{
+  "id": "Q06",
+  "system": "latest_source_bound",
+  "metric": "faithfulness",
+  "trace_sha256": "e57b85399bee25bc6c6a0113348dbd1a90be71a9b1ba1f9b82796667262eb2e8",
+  "score": null,
+  "status": "error",
+  "judge_calls": [
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    },
+    {
+      "status": "success",
+      "input_tokens": 816,
+      "output_tokens": 227,
+      "seconds": 61.15599999999904,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "a6e275edeeaf1a6e0137870ecf774363c027628ff75033324255ec84a81ac93a",
+      "completion": "{\n  \"statements\": [\n    \"Operating margin for Q1 FY26 equals 37,961 divided by 77,673, which is approximately 48.9 percent.\",\n    \"Revenue for Q1 FY26 is 77,673 million dollars.\",\n    \"Operating income for Q1 FY26 is 37,961 million dollars.\",\n    \"Operating margin for Q2 FY26 equals 38,275 divided by 81,273, which is approximately 47.1 percent.\",\n    \"Revenue for Q2 FY26 is 81,273 million dollars.\",\n    \"Operating income for Q2 FY26 is 38,275 million dollars.\",\n    \"The provided context does not contain revenue or operating income figures for Q3 FY26, so the operating margin for Q3 FY26 cannot be calculated.\",\n    \"Revenue for Q4 FY26 is 90,000 million dollars.\",\n    \"Operating income for Q4 FY26 is 40,600 million dollars.\"\n  ]\n}",
+      "finish_reason": "stop"
+    },
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    },
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    },
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    }
+  ],
+  "human_review": false,
+  "error_class": "RateLimitError",
+  "wall_seconds": 193.5
+}

@@ -1,0 +1,12 @@
+{
+  "id": "Q06",
+  "system": "v0_full_13docs",
+  "metric": "faithfulness",
+  "trace_sha256": "706b34261935fcf8acc76b9d776bda6eddf4d654a63f0bba294b8bbaf4695f3d",
+  "score": null,
+  "status": "missing_context",
+  "judge_calls": [],
+  "human_review": false,
+  "reason": "Full generation context was not saved; snippets are insufficient",
+  "wall_seconds": 0.0
+}

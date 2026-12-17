@@ -1,0 +1,62 @@
+{
+  "accepted": [
+    {
+      "chunk_id": "chk_cbd0a776e199b1cb",
+      "metric": "revenue",
+      "metric_name": "Microsoft Cloud revenue",
+      "period": "FY25",
+      "value": "$168.9 billion",
+      "unit": "USD",
+      "quote": "Microsoft Cloud revenue increased 23% to $168.9 billion.",
+      "document_id": "msft_fy25_annual_annual",
+      "evidence_ids": [
+        "ev_d85b4c64",
+        "ev_16227deb",
+        "ev_1a2c9b17",
+        "ev_3f74cb5c",
+        "ev_45ff513b",
+        "ev_4eb0db7e",
+        "ev_84378e99",
+        "ev_97418bf1",
+        "ev_98fcb946"
+      ]
+    },
+    {
+      "chunk_id": "chk_04049a20d00483bb",
+      "metric": "revenue",
+      "metric_name": "Xbox content and services revenue",
+      "period": "FY25",
+      "value": "16%",
+      "unit": "percent",
+      "quote": "Xbox content and services revenue increased 16%.",
+      "document_id": "msft_fy25_annual_annual",
+      "evidence_ids": [
+        "ev_e27f61f8",
+        "ev_f970c192",
+        "ev_07a92775"
+      ]
+    },
+    {
+      "chunk_id": "chk_296c795d1cefeda8",
+      "metric": "revenue",
+      "metric_name": "Dynamics products and cloud services revenue",
+      "period": "FY25",
+      "value": "15%",
+      "unit": "percent",
+      "quote": "Dynamics products and cloud services revenue increased 15% driven by Dynamics 365 revenue growth of 19%.",
+      "document_id": "msft_fy25_annual_annual",
+      "evidence_ids": [
+        "ev_8adc46e5",
+        "ev_8e52fef7",
+        "ev_98bac0d1"
+      ]
+    }
+  ],
+  "rejected": [],
+  "raw_response": "{\n  \"facts\": [\n    {\n      \"chunk_id\": \"chk_cbd0a776e199b1cb\",\n      \"metric\": \"revenue\",\n      \"metric_name\": \"Microsoft Cloud revenue\",\n      \"period\": \"FY25\",\n      \"value\": \"$168.9 billion\",\n      \"unit\": \"USD\",\n      \"quote\": \"Microsoft Cloud revenue increased 23% to $168.9 billion.\"\n    },\n    {\n      \"chunk_id\": \"chk_04049a20d00483bb\",\n      \"metric\": \"revenue\",\n      \"metric_name\": \"Xbox content and services revenue\",\n      \"period\": \"FY25\",\n      \"value\": \"16%\",\n      \"unit\": \"percent\",\n      \"quote\": \"Xbox content and services revenue increased 16%.\"\n    },\n    {\n      \"chunk_id\": \"chk_296c795d1cefeda8\",\n      \"metric\": \"revenue\",\n      \"metric_name\": \"Dynamics products and cloud services revenue\",\n      \"period\": \"FY25\",\n      \"value\": \"15%\",\n      \"unit\": \"percent\",\n      \"quote\": \"Dynamics products and cloud services revenue increased 15% driven by Dynamics 365 revenue growth of 19%.\"\n    }\n  ]\n}",
+  "usage": {
+    "input_tokens": 3654,
+    "output_tokens": 327,
+    "total_tokens": 3981
+  }
+}

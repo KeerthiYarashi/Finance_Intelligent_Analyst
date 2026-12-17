@@ -1,0 +1,32 @@
+{
+  "id": "Q02",
+  "system": "hirec_adaptation",
+  "metric": "faithfulness",
+  "trace_sha256": "e23a540d9ac3d2886e6449f972523838e348762c335d9611710db1275c068895",
+  "score": 0.4444444444444444,
+  "status": "scored",
+  "judge_calls": [
+    {
+      "status": "success",
+      "input_tokens": 808,
+      "output_tokens": 279,
+      "seconds": 1.2659999999996217,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "9951eec33d04c6f00f7b9a84b8a2680eb27f047c4e2b193234942873f7fd1682",
+      "completion": "{\n    \"statements\": [\n        \"The net income for Q2 FY26 on a GAAP basis was $38,458 million.\",\n        \"The net income for Q2 FY26 on a GAAP basis was $38.458 billion.\",\n        \"Source 1 is a primary financial table that lists \\\"2025 As Reported (GAAP)\\\" net income as $38,458 million.\",\n        \"The document title for Source 1 is \\\"msft_fy26_q2_earnings\\\".\",\n        \"The table in Source 1 compares the current period labeled 2025 with the prior year.\",\n        \"In Microsoft\u2019s fiscal reporting, the quarter ending in September 2025 is Q2 of fiscal year 2026.\",\n        \"The table labels the current period as \\\"2025\\\" but the document title identifies the period as FY26 Q2 earnings.\",\n        \"Source 3 is an audited report or press release that confirms the second quarter of fiscal year 2026 net income was impacted by gains.\",\n        \"Source 3 shows the GAAP net income for the current period labeled 2025, corresponding to FY26 Q2, as $38,458 million.\"\n    ]\n}",
+      "finish_reason": "stop"
+    },
+    {
+      "status": "success",
+      "input_tokens": 1820,
+      "output_tokens": 1309,
+      "seconds": 3.32799999999952,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "5df5409b280f642f150719a63d83032eb02823ec08b36583398687c37790e9c4",
+      "completion": "{\n  \"statements\": [\n    {\n      \"statement\": \"The net income for Q2 FY26 on a GAAP basis was $38,458 million.\",\n      \"reason\": \"The table lists \\\"2025 As Reported (GAAP)\\\" net income as $38,458 million, which corresponds to the period described as Q2 FY26 in the narrative.\",\n      \"verdict\": 1\n    },\n    {\n      \"statement\": \"The net income for Q2 FY26 on a GAAP basis was $38.458 billion.\",\n      \"reason\": \"The same figure is given as $38,458 million in the table; converting millions to billions yields $38.458 billion, so the statement is directly supported.\",\n      \"verdict\": 1\n    },\n    {\n      \"statement\": \"Source 1 is a primary financial table that lists \\\"2025 As Reported (GAAP)\\\" net income as $38,458 million.\",\n      \"reason\": \"The provided table (Source 1) explicitly shows \\\"2025 As Reported (GAAP)\\\" net income of $38,458 million.\",\n      \"verdict\": 1\n    },\n    {\n      \"statement\": \"The document title for Source 1 is \\\"msft_fy26_q2_earnings\\\".\",\n      \"reason\": \"The context does not provide any document title for the table, so this cannot be inferred.\",\n      \"verdict\": 0\n    },\n    {\n      \"statement\": \"The table in Source 1 compares the current period labeled 2025 with the prior year.\",\n      \"reason\": \"The table includes rows for 2025 and 2024, indicating a comparison between the current period (2025) and the prior year (2024).\",\n      \"verdict\": 1\n    },\n    {\n      \"statement\": \"In Microsoft\u2019s fiscal reporting, the quarter ending in September 2025 is Q2 of fiscal year 2026.\",\n      \"reason\": \"The context does not state Microsoft\u2019s fiscal calendar, so this relationship cannot be directly inferred.\",\n      \"verdict\": 0\n    },\n    {\n      \"statement\": \"The table labels the current period as \\\"2025\\\" but the document title identifies the period as FY26 Q2 earnings.\",\n      \"reason\": \"No document title is provided in the context, so this cannot be verified.\",\n      \"verdict\": 0\n    },\n    {\n      \"statement\": \"Source 3 is an audited report or press release that confirms the second quarter of fiscal year 2026 net income was impacted by gains.\",\n      \"reason\": \"There is no information about a Source 3 in the given context.\",\n      \"verdict\": 0\n    },\n    {\n      \"statement\": \"Source 3 shows the GAAP net income for the current period labeled 2025, corresponding to FY26 Q2, as $38,458 million.\",\n      \"reason\": \"The context does not contain any details about a Source 3, so this cannot be inferred.\",\n      \"verdict\": 0\n    }\n  ]\n}",
+      "finish_reason": "stop"
+    }
+  ],
+  "human_review": false,
+  "wall_seconds": 28.57799999999952
+}

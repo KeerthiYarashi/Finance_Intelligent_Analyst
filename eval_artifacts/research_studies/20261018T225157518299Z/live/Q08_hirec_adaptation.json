@@ -1,0 +1,554 @@
+{
+  "id": "Q08",
+  "question": "Compare net income across all four quarters of FY26. Which quarter had the highest?",
+  "answer": "| Metric | Q1 FY26 | Q2 FY26 | Q3 FY26 | Q4 FY26 |\n| :--- | :--- | :--- | :--- | :--- |\n| Net Income | $27,747M | $38,458M | $31,778M | $27,233M |\n\n**Highest Quarter:** Q2 FY26 (Three Months Ended December 31, 2025) with $38,458M.\n\n**Sources:**\n*   Q1 FY26: Source 1 (msft_fy26_q1_earnings)\n*   Q2 FY26: Source 2 (msft_fy26_q2_earnings)\n*   Q3 FY26: Source 3 (msft_fy26_q3_earnings)\n*   Q4 FY26: Source 4 (msft_fy25_q4_earnings, labeled as Three Months Ended 2025 in context, corresponding to the final quarter of the fiscal year ending June 30, 2025, which is Q4 of FY25. *Correction*: The prompt asks for FY26. Microsoft's FY26 ends June 30, 2026. The provided sources cover:\n    *   Source 1: Q1 FY26 (Sep 30, 2025)\n    *   Source 2: Q2 FY26 (Dec 31, 2025)\n    *   Source 3: Q3 FY26 (Mar 31, 2026)\n    *   Source 4: Labeled \"msft_fy25_q4_earnings\" but shows",
+  "abstained": false,
+  "sources": [
+    {
+      "chunk_id": "chk_c95d8361e2462aec",
+      "document_id": "msft_fy26_q1_earnings",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "|                                                | Three Months Ended September 30,   | Three Months Ended September 30,   |\n|------------------------------------------------|------------------------------------|------------------------------------|\n|                                                | 2025                               | 2024                               |\n| Net income                                     | $27,747                            | $24,667                            |\n| Other comprehensive income (loss), net of tax: |                                    |                                    |\n| Net change related to derivatives              | (3)                                | (10)                               |\n| Net change related to investments              | 687                                | 1,114                              |\n| Translation adjustments and other              | (98)                               | 304                                |\n| Other comprehensive income                     | 586                                | 1,408                              |\n| Comprehensive income                           | $28,333                            | $26,075                            |",
+      "evidence_ids": [
+        "ev_01475939"
+      ],
+      "section": null,
+      "page_start": 8,
+      "page_end": 8,
+      "chunk_type": "table",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.776521146297455,
+      "dense_rank": 9,
+      "dense_score": 0.776521146297455,
+      "bm25_rank": 4,
+      "rrf_score": 0.03463541666666667,
+      "rank": 1
+    },
+    {
+      "chunk_id": "chk_222b0658eae7cab1",
+      "document_id": "msft_fy26_q2_earnings",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "|                                                | Three Months Ended December 31,   | Three Months Ended December 31,   | Six Months Ended December 31,   | Six Months Ended December 31,   |\n|------------------------------------------------|-----------------------------------|-----------------------------------|---------------------------------|---------------------------------|\n|                                                | 2025                              | 2024                              | 2025                            | 2024                            |\n| Net income                                     | $38,458                           | $24,108                           | $66,205                         | $48,775                         |\n| Other comprehensive income (loss), net of tax: |                                   |                                   |                                 |                                 |\n| Net change related to derivatives              | (3)                               | 34                                | (6)                             | 24                              |\n| Net change related to investments              | (161)                             | (434)                             | 526                             | 680                             |\n| Translation adjustments and other              | 223                               | (1,034)                           | 125                             | (730)                           |\n| Other comprehensive income (loss)              | 59                                | (1,434)                           | 645                             | (26)                            |\n| Comprehensive income                           | $38,517                           | $22,674                           | $66,850                         | $48,749                         |",
+      "evidence_ids": [
+        "ev_d7ffa040"
+      ],
+      "section": null,
+      "page_start": 8,
+      "page_end": 8,
+      "chunk_type": "table",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.772512018680573,
+      "dense_rank": 13,
+      "dense_score": 0.772512018680573,
+      "bm25_rank": 9,
+      "rrf_score": 0.032420091324200914,
+      "rank": 6
+    },
+    {
+      "chunk_id": "chk_f54a081acab0fc8c",
+      "document_id": "msft_fy26_q3_earnings",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "|                                                | Three Months Ended March 31,   | Three Months Ended March 31,   | Nine Months Ended   | Nine Months Ended   |\n|------------------------------------------------|--------------------------------|--------------------------------|---------------------|---------------------|\n|                                                | 2026                           | 2025                           | 2026                | March 31, 2025      |\n| Net income                                     | $31,778                        | $25,824                        | $97,983             | $74,599             |\n| Other comprehensive income (loss), net of tax: |                                |                                |                     |                     |\n| Net change related to derivatives              | 0                              | (20)                           | (6)                 | 4                   |\n| Net change related to investments              | (239)                          | 450                            | 287                 | 1,130               |\n| Translation adjustments and other              | (287)                          | 353                            | (162)               | (377)               |\n| Other comprehensive income (loss)              | (526)                          | 783                            | 119                 | 757                 |\n| Comprehensive income                           | $31,252                        | $26,607                        | $98,102             | $75,356             |",
+      "evidence_ids": [
+        "ev_60740d3f"
+      ],
+      "section": null,
+      "page_start": 8,
+      "page_end": 8,
+      "chunk_type": "table",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.764297783374786,
+      "dense_rank": 15,
+      "dense_score": 0.764297783374786,
+      "bm25_rank": 7,
+      "rrf_score": 0.032497512437810946,
+      "rank": 5
+    },
+    {
+      "chunk_id": "chk_f092faf41fb4b116",
+      "document_id": "msft_fy25_q4_earnings",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "|                                                | Three Months Ended   | Three Months Ended   | Twelve Months Ended   | Twelve Months Ended   |\n|------------------------------------------------|----------------------|----------------------|-----------------------|-----------------------|\n|                                                | 2025                 | June 30, 2024        | 2025                  | June 30, 2024         |\n| Net income                                     | $27,233              | $22,036              | $101,832              | $88,136               |\n| Other comprehensive income (loss), net of tax: |                      |                      |                       |                       |\n| Net change related to derivatives              | (9)                  | (4)                  | (5)                   | 24                    |\n| Net change related to investments              | 444                  | 88                   | 1,574                 | 957                   |\n| Translation adjustments and other              | 1,051                | (239)                | 674                   | (228)                 |\n| Other comprehensive income (loss)              | 1,486                | (155)                | 2,243                 | 753                   |\n| Comprehensive income                           | $28,719              | $21,881              | $104,075              | $88,889               |",
+      "evidence_ids": [
+        "ev_89d0ad01"
+      ],
+      "section": null,
+      "page_start": 5,
+      "page_end": 5,
+      "chunk_type": "table",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.779969715475134,
+      "dense_rank": 5,
+      "dense_score": 0.779969715475134,
+      "bm25_rank": 8,
+      "rrf_score": 0.03460407239819004,
+      "rank": 2
+    }
+  ],
+  "system": "hirec_adaptation",
+  "faithful_paper_reproduction": false,
+  "rounds": [
+    {
+      "iteration": 1,
+      "retrieval": {
+        "query": "net income FY26 Q1 Q2 Q3 Q4",
+        "selected_documents": [
+          "msft_fy26_q3_earnings",
+          "msft_fy26_q2_earnings",
+          "msft_fy26_q1_earnings",
+          "msft_fy25_q1_earnings",
+          "msft_fy25_q4_earnings"
+        ]
+      },
+      "candidate_chunk_ids": [
+        "chk_c95d8361e2462aec",
+        "chk_f092faf41fb4b116",
+        "chk_142ff9682cbfce5e",
+        "chk_3607e2378a1fb509",
+        "chk_f54a081acab0fc8c",
+        "chk_222b0658eae7cab1",
+        "chk_26a0615694e0d15a"
+      ],
+      "selected_chunk_ids": [
+        "chk_c95d8361e2462aec",
+        "chk_222b0658eae7cab1",
+        "chk_f54a081acab0fc8c",
+        "chk_f092faf41fb4b116"
+      ],
+      "decision": {
+        "selected_source_numbers": [
+          1,
+          6,
+          5,
+          2
+        ],
+        "is_answerable": true,
+        "missing_information": "",
+        "complementary_query": ""
+      }
+    }
+  ],
+  "retrieved_candidates": [
+    {
+      "chunk_id": "chk_c95d8361e2462aec",
+      "document_id": "msft_fy26_q1_earnings",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "|                                                | Three Months Ended September 30,   | Three Months Ended September 30,   |\n|------------------------------------------------|------------------------------------|------------------------------------|\n|                                                | 2025                               | 2024                               |\n| Net income                                     | $27,747                            | $24,667                            |\n| Other comprehensive income (loss), net of tax: |                                    |                                    |\n| Net change related to derivatives              | (3)                                | (10)                               |\n| Net change related to investments              | 687                                | 1,114                              |\n| Translation adjustments and other              | (98)                               | 304                                |\n| Other comprehensive income                     | 586                                | 1,408                              |\n| Comprehensive income                           | $28,333                            | $26,075                            |",
+      "evidence_ids": [
+        "ev_01475939"
+      ],
+      "section": null,
+      "page_start": 8,
+      "page_end": 8,
+      "chunk_type": "table",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.776521146297455,
+      "dense_rank": 9,
+      "dense_score": 0.776521146297455,
+      "bm25_rank": 4,
+      "rrf_score": 0.03463541666666667,
+      "rank": 1
+    },
+    {
+      "chunk_id": "chk_f092faf41fb4b116",
+      "document_id": "msft_fy25_q4_earnings",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "|                                                | Three Months Ended   | Three Months Ended   | Twelve Months Ended   | Twelve Months Ended   |\n|------------------------------------------------|----------------------|----------------------|-----------------------|-----------------------|\n|                                                | 2025                 | June 30, 2024        | 2025                  | June 30, 2024         |\n| Net income                                     | $27,233              | $22,036              | $101,832              | $88,136               |\n| Other comprehensive income (loss), net of tax: |                      |                      |                       |                       |\n| Net change related to derivatives              | (9)                  | (4)                  | (5)                   | 24                    |\n| Net change related to investments              | 444                  | 88                   | 1,574                 | 957                   |\n| Translation adjustments and other              | 1,051                | (239)                | 674                   | (228)                 |\n| Other comprehensive income (loss)              | 1,486                | (155)                | 2,243                 | 753                   |\n| Comprehensive income                           | $28,719              | $21,881              | $104,075              | $88,889               |",
+      "evidence_ids": [
+        "ev_89d0ad01"
+      ],
+      "section": null,
+      "page_start": 5,
+      "page_end": 5,
+      "chunk_type": "table",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.779969715475134,
+      "dense_rank": 5,
+      "dense_score": 0.779969715475134,
+      "bm25_rank": 8,
+      "rrf_score": 0.03460407239819004,
+      "rank": 2
+    },
+    {
+      "chunk_id": "chk_142ff9682cbfce5e",
+      "document_id": "msft_fy25_q1_earnings",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "|                                                | 2024    | September 30, 2023   |\n|------------------------------------------------|---------|----------------------|\n| Net income                                     | $24,667 | $22,291              |\n| Other comprehensive income (loss), net of tax: |         |                      |\n| Net change related to derivatives              | (10)    | 21                   |\n| Net change related to investments              | 1,114   | (260)                |\n| Translation adjustments and other              | 304     | (355)                |\n| Other comprehensive income (loss)              | 1,408   | (594)                |\n| Comprehensive income                           | $26,075 | $21,697              |",
+      "evidence_ids": [
+        "ev_e0fafee6"
+      ],
+      "section": null,
+      "page_start": 4,
+      "page_end": 4,
+      "chunk_type": "table",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.773288905620575,
+      "dense_rank": 12,
+      "dense_score": 0.773288905620575,
+      "bm25_rank": 3,
+      "rrf_score": 0.03422619047619047,
+      "rank": 3
+    },
+    {
+      "chunk_id": "chk_3607e2378a1fb509",
+      "document_id": "msft_fy25_q1_earnings",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "|                                      | 2024    | 2023    |\n|--------------------------------------|---------|---------|\n| Other income (expense), net          | (283)   | 389     |\n| Income before income taxes           | 30,269  | 27,284  |\n| Provision for income taxes           | 5,602   | 4,993   |\n| Net income                           | $24,667 | $22,291 |\n| Earnings per share:                  |         |         |\n| Basic                                | $3.32   | $3.00   |\n| Diluted                              | $3.30   | $2.99   |\n| Weighted average shares outstanding: |         |         |\n| Basic                                | 7,433   | 7,429   |\n| Diluted                              | 7,470   | 7,462   |",
+      "evidence_ids": [
+        "ev_161509ff"
+      ],
+      "section": null,
+      "page_start": 4,
+      "page_end": 4,
+      "chunk_type": "table",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.777925968170166,
+      "dense_rank": 7,
+      "dense_score": 0.777925968170166,
+      "bm25_rank": 10,
+      "rrf_score": 0.03359275053304904,
+      "rank": 4
+    },
+    {
+      "chunk_id": "chk_f54a081acab0fc8c",
+      "document_id": "msft_fy26_q3_earnings",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "|                                                | Three Months Ended March 31,   | Three Months Ended March 31,   | Nine Months Ended   | Nine Months Ended   |\n|------------------------------------------------|--------------------------------|--------------------------------|---------------------|---------------------|\n|                                                | 2026                           | 2025                           | 2026                | March 31, 2025      |\n| Net income                                     | $31,778                        | $25,824                        | $97,983             | $74,599             |\n| Other comprehensive income (loss), net of tax: |                                |                                |                     |                     |\n| Net change related to derivatives              | 0                              | (20)                           | (6)                 | 4                   |\n| Net change related to investments              | (239)                          | 450                            | 287                 | 1,130               |\n| Translation adjustments and other              | (287)                          | 353                            | (162)               | (377)               |\n| Other comprehensive income (loss)              | (526)                          | 783                            | 119                 | 757                 |\n| Comprehensive income                           | $31,252                        | $26,607                        | $98,102             | $75,356             |",
+      "evidence_ids": [
+        "ev_60740d3f"
+      ],
+      "section": null,
+      "page_start": 8,
+      "page_end": 8,
+      "chunk_type": "table",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.764297783374786,
+      "dense_rank": 15,
+      "dense_score": 0.764297783374786,
+      "bm25_rank": 7,
+      "rrf_score": 0.032497512437810946,
+      "rank": 5
+    },
+    {
+      "chunk_id": "chk_222b0658eae7cab1",
+      "document_id": "msft_fy26_q2_earnings",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "|                                                | Three Months Ended December 31,   | Three Months Ended December 31,   | Six Months Ended December 31,   | Six Months Ended December 31,   |\n|------------------------------------------------|-----------------------------------|-----------------------------------|---------------------------------|---------------------------------|\n|                                                | 2025                              | 2024                              | 2025                            | 2024                            |\n| Net income                                     | $38,458                           | $24,108                           | $66,205                         | $48,775                         |\n| Other comprehensive income (loss), net of tax: |                                   |                                   |                                 |                                 |\n| Net change related to derivatives              | (3)                               | 34                                | (6)                             | 24                              |\n| Net change related to investments              | (161)                             | (434)                             | 526                             | 680                             |\n| Translation adjustments and other              | 223                               | (1,034)                           | 125                             | (730)                           |\n| Other comprehensive income (loss)              | 59                                | (1,434)                           | 645                             | (26)                            |\n| Comprehensive income                           | $38,517                           | $22,674                           | $66,850                         | $48,749                         |",
+      "evidence_ids": [
+        "ev_d7ffa040"
+      ],
+      "section": null,
+      "page_start": 8,
+      "page_end": 8,
+      "chunk_type": "table",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.772512018680573,
+      "dense_rank": 13,
+      "dense_score": 0.772512018680573,
+      "bm25_rank": 9,
+      "rrf_score": 0.032420091324200914,
+      "rank": 6
+    },
+    {
+      "chunk_id": "chk_f3aca6cf9ed91195",
+      "document_id": "msft_fy26_q2_earnings",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "|                                                                                                               | Three Months Ended December 31,   | Three Months Ended December 31,   | Six Months Ended December 31,   | Six Months Ended December 31,   |\n|---------------------------------------------------------------------------------------------------------------|-----------------------------------|-----------------------------------|---------------------------------|---------------------------------|\n|                                                                                                               | 2025                              | 2024                              | 2025                            | 2024                            |\n| Operations                                                                                                    |                                   |                                   |                                 |                                 |\n| Net income                                                                                                    | $38,458                           | $24,108                           | $66,205                         | $48,775                         |\n| Adjustments to reconcile net income to net cash from operations:                                              |                                   |                                   |                                 |                                 |\n| Depreciation, amortization, and other                                                                         | 9,198                             | 5,667                             | 17,345                          | 12,383                          |\n| Stock-based compensation expense                                                                              | 3,219                             | 3,089                             | 6,202                           | 5,921                           |\n| Net recognized losses (gains) on investments and derivatives                                                  | (9,931)                           | 2,136                             | (6,024)                         | 2,678                           |\n| Deferred income taxes                                                                                         | 4,446                             | (1,158)                           | 6,937                           | (2,591)                         |\n| Changes in operating assets and liabilities:                                                                  |                                   |                                   |                                 |                                 |\n| Accounts receivable                                                                                           | (3,436)                           | (5,978)                           | 13,054                          | 8,059                           |\n| Inventories                                                                                                   | 70                                | 711                               | (122)                           | 338                             |\n| Other current assets                                                                                          | 619                               | (353)                             | (543)                           | (435)                           |\n| Other long-term assets                                                                                        | (1,288)                           | (1,089)                           | (1,682)                         | (2,850)                         |\n| Accounts payable                                                                                              | 1,197                             | 958                               | 583                             | 42                              |\n| Unearned revenue                                                                                              | (7,483)                           | (6,338)                           | (12,901)                        | (11,891)                        |\n| Income taxes                                                                                                  | (920)                             | (3,395)                           | (3,864)                         | (2,379)                         |\n| Other current liabilities                                                                                     | 2,802                             | 3,217                             | (2,705)                         | (2,262)                         |\n| Other long-term liabilities                                                                                   | (1,193)                           | 716                               | (1,670)                         | 683                             |\n| Net cash from operations                                                                                      | 35,758                            | 22,291                            | 80,815                          | 56,471                          |\n| Financing                                                                                                     |                                   |                                   |                                 |                                 |\n| Repayments of debt, maturities of 90 days or less                                                             | 0                                 | 0                                 | 0                               | (5,746)                         |\n| Repayments of debt                                                                                            | (3,000)                           | 0                                 | (3,000)                         | (966)                           |\n| Common stock issued                                                                                           | 259                               | 256                               | 948                             | 962                             |\n| Common stock repurchased                                                                                      | (7,415)                           | (4,986)                           | (13,065)                        | (9,093)                         |\n| Common stock cash dividends paid                                                                              | (6,762)                           | (6,170)                           | (12,931)                        | (11,744)                        |\n| Other, net                                                                                                    | (699)                             | (343)                             | (1,368)                         | (1,232)                         |\n| Net cash used in financing                                                                                    | (17,617)                          | (11,243)                          | (29,416)                        | (27,819)                        |\n| Investing                                                                                                     |                                   |                                   |                                 |                                 |\n| Additions to property and equipment                                                                           | (29,876)                          | (15,804)                          | (49,270)                        | (30,727)                        |\n| Acquisition of companies, net of cash acquired and divestitures, and purchases of intangible and other assets | (455)                             | (1,405)                           | (1,033)                         | (3,254)                         |\n| Purchases of investments                                                                                      | (9,845)                           | (2,050)                           | (27,516)                        | (3,670)                         |\n| Maturities of investments                                                                                     | 12,417                            | 2,604                             | 18,448                          | 4,740                           |\n| Sales of investments                                                                                          | 5,691                             | 2,559                             | 8,953                           | 4,527                           |\n| Other, net                                                                                                    | (637)                             | (16)                              | (6,846)                         | (929)                           |\n| Net cash used in investing                                                                                    | (22,705)                          | (14,112)                          | (57,264)                        | (29,313)                        |\n| Effect of foreign exchange rates on cash and cash equivalents                                                 | 11                                | (294)                             | (81)                            | (172)                           |\n| Net change in cash and cash equivalents                                                                       | (4,553)                           | (3,358)                           | (5,946)                         | (833)                           |\n| Cash and cash equivalents, beginning of period                                                                | 28,849                            | 20,840                            | 30,242                          | 18,315                          |\n| Cash and cash equivalents, end of period                                                                      | $24,296                           | $17,482                           | $24,296                         | $17,482                         |",
+      "evidence_ids": [
+        "ev_690f786f"
+      ],
+      "section": null,
+      "page_start": 10,
+      "page_end": 10,
+      "chunk_type": "table",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.774684190750122,
+      "dense_rank": 10,
+      "dense_score": 0.774684190750122,
+      "bm25_rank": 13,
+      "rrf_score": 0.03218199608610567,
+      "rank": 7
+    },
+    {
+      "chunk_id": "chk_1a0a8253a70424a3",
+      "document_id": "msft_fy26_q3_earnings",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "|                                                                                                               | Three Months Ended March 31,   | Three Months Ended March 31,   | Nine Months Ended March 31,   | Nine Months Ended March 31,   |\n|---------------------------------------------------------------------------------------------------------------|--------------------------------|--------------------------------|-------------------------------|-------------------------------|\n|                                                                                                               | 2026                           | 2025                           | 2026                          | 2025                          |\n| Operations                                                                                                    |                                |                                |                               |                               |\n| Net income                                                                                                    | $31,778                        | $25,824                        | $97,983                       | $74,599                       |\n| Adjustments to reconcile net income to net cash from operations:                                              |                                |                                |                               |                               |\n| Depreciation, amortization, and other                                                                         | 10,167                         | 7,734                          | 27,512                        | 20,116                        |\n| Stock-based compensation expense                                                                              | 3,081                          | 2,980                          | 9,283                         | 8,901                         |\n| Net recognized losses (gains) on investments and derivatives                                                  | (1,280)                        | 708                            | (7,304)                       | 3,387                         |\n| Deferred income taxes                                                                                         | 2,602                          | (2,244)                        | 9,539                         | (4,835)                       |\n| Changes in operating assets and liabilities:                                                                  |                                |                                |                               |                               |\n| Accounts receivable                                                                                           | (4,707)                        | (2,461)                        | 8,347                         | 5,598                         |\n| Inventories                                                                                                   | (161)                          | 52                             | (283)                         | 390                           |\n| Other current assets                                                                                          | 758                            | 1,076                          | 215                           | 642                           |\n| Other long-term assets                                                                                        | (932)                          | (518)                          | (2,614)                       | (3,368)                       |\n| Accounts payable                                                                                              | 2,320                          | 1,179                          | 2,903                         | 1,221                         |\n| Unearned revenue                                                                                              | (166)                          | (1,032)                        | (13,067)                      | (12,923)                      |\n| Income taxes                                                                                                  | 2,296                          | 1,298                          | (1,568)                       | (1,081)                       |\n| Other current liabilities                                                                                     | 2,539                          | 2,839                          | (166)                         | 576                           |\n| Other long-term liabilities                                                                                   | (1,616)                        | (391)                          | (3,286)                       | 292                           |\n| Net cash from operations                                                                                      | 46,679                         | 37,044                         | 127,494                       | 93,515                        |\n| Financing                                                                                                     |                                |                                |                               |                               |\n| Repayments of debt, maturities of 90 days or less                                                             | 0                              | 0                              | 0                             | (5,746)                       |\n| Repayments of debt                                                                                            | 0                              | (2,250)                        | (3,000)                       | (3,216)                       |\n| Common stock issued                                                                                           | 541                            | 546                            | 1,489                         | 1,508                         |\n| Common stock repurchased                                                                                      | (4,627)                        | (4,781)                        | (17,692)                      | (13,874)                      |\n| Common stock cash dividends paid                                                                              | (6,756)                        | (6,169)                        | (19,687)                      | (17,913)                      |\n| Other, net                                                                                                    | (509)                          | (382)                          | (1,877)                       | (1,614)                       |\n| Net cash used in financing                                                                                    | (11,351)                       | (13,036)                       | (40,767)                      | (40,855)                      |\n| Investing                                                                                                     |                                |                                |                               |                               |\n| Additions to property and equipment                                                                           | (30,876)                       | (16,745)                       | (80,146)                      | (47,472)                      |\n| Acquisition of companies, net of cash acquired and divestitures, and purchases of intangible and other assets | (258)                          | (981)                          | (1,291)                       | (4,235)                       |\n| Purchases of investments                                                                                      | (12,006)                       | (4,474)                        | (39,522)                      | (8,144)                       |\n| Maturities of investments                                                                                     | 11,976                         | 6,721                          | 30,424                        | 11,461                        |\n| Sales of investments                                                                                          | 6,358                          | 2,161                          | 15,311                        | 6,688                         |\n| Other, net                                                                                                    | (2,599)                        | 604                            | (9,445)                       | (325)                         |\n| Net cash used in investing                                                                                    | (27,405)                       | (12,714)                       | (84,669)                      | (42,027)                      |\n| Effect of foreign exchange rates on cash and cash equivalents                                                 | (114)                          | 52                             | (195)                         | (120)                         |\n| Net change in cash and cash equivalents                                                                       | 7,809                          | 11,346                         | 1,863                         | 10,513                        |\n| Cash and cash equivalents, beginning of period                                                                | 24,296                         | 17,482                         | 30,242                        | 18,315                        |\n| Cash and cash equivalents, end of period                                                                      | $32,105                        | $28,828                        | $32,105                       | $28,828                       |",
+      "evidence_ids": [
+        "ev_0a25a387"
+      ],
+      "section": null,
+      "page_start": 10,
+      "page_end": 10,
+      "chunk_type": "table",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.76677542924881,
+      "dense_rank": 14,
+      "dense_score": 0.76677542924881,
+      "bm25_rank": 14,
+      "rrf_score": 0.03108108108108108,
+      "rank": 8
+    },
+    {
+      "chunk_id": "chk_26a0615694e0d15a",
+      "document_id": "msft_fy25_q4_earnings",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "| ($ in millions, except per share amounts)   | Revenue   | Operating Income   | Net Income   | Diluted Earnings per Share   |\n|---------------------------------------------|-----------|--------------------|--------------|------------------------------|\n| 2024 As Reported (GAAP)                     | $64,727   | $27,925            | $22,036      | $2.95                        |\n| 2025 As Reported (GAAP)                     | $76,441   | $34,323            | $27,233      | $3.65                        |\n| Percentage Change Y/Y (GAAP)                | 18%       | 23%                | 24%          | 24%                          |\n| Constant Currency Impact                    | $619      | $326               | $356         | $0.05                        |\n| Percentage Change Y/Y Constant Currency     | 17%       | 22%                | 22%          | 22%                          |",
+      "evidence_ids": [
+        "ev_a5127c11"
+      ],
+      "section": null,
+      "page_start": 2,
+      "page_end": 2,
+      "chunk_type": "table",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.788878346815312,
+      "dense_rank": 1,
+      "dense_score": 0.788878346815312,
+      "rrf_score": 0.01885245901639344,
+      "rank": 9,
+      "bm25_rank": null
+    },
+    {
+      "chunk_id": "chk_56cb389453b2650e",
+      "document_id": "msft_fy25_q1_earnings",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "| ($ in millions, except per share amounts)   | Revenue   | Operating Income   | Net Income   | Diluted Earnings per Share   |\n|---------------------------------------------|-----------|--------------------|--------------|------------------------------|\n| 2023 As Reported (GAAP)                     | $56,517   | $26,895            | $22,291      | $2.99                        |\n| 2024 As Reported (GAAP)                     | $65,585   | $30,552            | $24,667      | $3.30                        |\n| Percentage Change Y/Y (GAAP)                | 16%       | 14%                | 11%          | 10%                          |\n| Constant Currency Impact                    | $(217)    | $(181)             | $78          | $0.01                        |\n| Percentage Change Y/Y Constant Currency     | 16%       | 14%                | 10%          | 10%                          |",
+      "evidence_ids": [
+        "ev_d8f26171"
+      ],
+      "section": null,
+      "page_start": 2,
+      "page_end": 2,
+      "chunk_type": "table",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.788389372133577,
+      "dense_rank": 2,
+      "dense_score": 0.788389372133577,
+      "rrf_score": 0.018548387096774192,
+      "rank": 10,
+      "bm25_rank": null
+    },
+    {
+      "chunk_id": "chk_2c641d21eba4826f",
+      "document_id": "msft_fy25_q4_earnings",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "| ($ in millions, except per share amounts)   | Revenue   | Operating Income   | Net Income   | Diluted Earnings per Share   |\n|---------------------------------------------|-----------|--------------------|--------------|------------------------------|\n| 2024 As Reported (GAAP)                     | $245,122  | $109,433           | $88,136      | $11.80                       |\n| 2025 As Reported (GAAP)                     | $281,724  | $128,528           | $101,832     | $13.64                       |\n| Percentage Change Y/Y (GAAP)                | 15%       | 17%                | 16%          | 16%                          |\n| Constant Currency Impact                    | $(485)    | $(351)             | $56          | $0.01                        |\n| Percentage Change Y/Y Constant Currency     | 15%       | 18%                | 15%          | 16%                          |",
+      "evidence_ids": [
+        "ev_e26dfc36"
+      ],
+      "section": null,
+      "page_start": 2,
+      "page_end": 2,
+      "chunk_type": "table",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.787826359272003,
+      "dense_rank": 3,
+      "dense_score": 0.787826359272003,
+      "rrf_score": 0.01825396825396825,
+      "rank": 11,
+      "bm25_rank": null
+    },
+    {
+      "chunk_id": "chk_e32681319ef39961",
+      "document_id": "msft_fy25_q1_earnings",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "GO\n\nDiluted earnings per share was $3.30 and increased 10%\n\nEvery quarter Microsoft delivers hundreds of products, either as new releases, services, or enhancements to current products and services. These releases are a result of significant research and development investments, made over multiple years, designed to help customers be more productive and secure and to deliver differentiated value across the cloud and the edge.\n\n\"Strong execution by our sales teams and partners delivered a solid start to our fiscal year with Microsoft Cloud revenue of $38.9 billion, up 22% year-over-year, \" said Amy Hood, executive vice president and chief financial officer of Microsoft.\n\nRevenue in Intelligent Cloud was $24.1 billion and increased 20% (up 21% in constant currency), with the following business highlights:\n\n# Microsoft Cloud Strength Drives First Quarter Results\n\nXbox content and services revenue increased 61% driven by 53 points of net impact from the Activision acquisition\n\nNet income was $24.7 billion and increased 11% (up 10% in constant currency)\n\nOperating income was $30.6 billion and increased 14%\n\n# Environmental, Social, and Governance (ESG)\n\n# Earnings Release FY25 Q1\n\nMicrosoft returned $9.0 billion to shareholders in the form of dividends and share repurchases in the first quarter of fiscal year 2025.",
+      "evidence_ids": [
+        "ev_a61a5406",
+        "ev_aa0ca6d5",
+        "ev_aa8120ce",
+        "ev_b3feab00",
+        "ev_b974aa92",
+        "ev_be1fda6d",
+        "ev_c3f7a642",
+        "ev_d4f52c83",
+        "ev_da0625d1",
+        "ev_dbcbefe3",
+        "ev_e4fbd70e",
+        "ev_e549992b"
+      ],
+      "page_start": 1,
+      "page_end": 1,
+      "section": null,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "bm25_score": 4.925279549424177,
+      "bm25_rank": 1,
+      "rrf_score": 0.018032786885245903,
+      "rank": 12,
+      "dense_rank": null
+    },
+    {
+      "chunk_id": "chk_fffc3ea242d3f33c",
+      "document_id": "msft_fy26_q2_earnings",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "| ($ in millions, except per share amounts)   | Revenue   | Operating Income   | Net Income   | Diluted Earnings per Share   |\n|---------------------------------------------|-----------|--------------------|--------------|------------------------------|\n| 2024 As Reported (GAAP)                     | $69,632   | $31,653            | $24,108      | $3.23                        |\n| 2024 As Adjusted (non-GAAP)                 | $69,632   | $31,653            | $25,047      | $3.35                        |\n| 2025 As Reported (GAAP)                     | $81,273   | $38,275            | $38,458      | $5.16                        |\n| 2025 As Adjusted (non-GAAP)                 | $81,273   | $38,275            | $30,875      | $4.14                        |\n| Percentage Change Y/Y (GAAP)                | 17%       | 21%                | 60%          | 60%                          |\n| Percentage Change Y/Y (non-GAAP)            | 17%       | 21%                | 23%          | 24%                          |\n| Constant Currency Impact                    | $972      | $596               | $558         | $0.07                        |\n| Percentage Change Y/Y Constant Currency     | 15%       | 19%                | 57%          | 58%                          |",
+      "evidence_ids": [
+        "ev_3b91b3a6"
+      ],
+      "section": null,
+      "page_start": 3,
+      "page_end": 3,
+      "chunk_type": "table",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.782070888157435,
+      "dense_rank": 4,
+      "dense_score": 0.782070888157435,
+      "rrf_score": 0.01796875,
+      "rank": 13,
+      "bm25_rank": null
+    },
+    {
+      "chunk_id": "chk_40bdc511abf71880",
+      "document_id": "msft_fy25_q4_earnings",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "# Fiscal Year 2025 Results\n\nDynamics products and cloud services revenue increased 18% (up 17% in constant currency) driven by Dynamics 365 revenue growth of 23% (up 21% in constant currency)\n\nRevenue in Intelligent Cloud was $29.9 billion and increased 26% (up 25% in constant currency), with the following business highlights:\n\nMicrosoft returned $9.4 billion to shareholders in the form of dividends and share repurchases in the fourth quarter of fiscal year 2025.\n\n# Earnings Release FY25 Q4\n\nRevenue was $76.4 billion and increased 18% (up 17% in constant currency)\n\nGO\n\n\"We closed out the fiscal year with a strong quarter, highlighted by Microsoft Cloud revenue reaching $46.7 billion, up 27% (up 25% in constant currency) year-over-year, \" said Amy Hood, executive vice president and chief financial officer of Microsoft.\n\nWindows OEM and Devices revenue increased 3%",
+      "evidence_ids": [
+        "ev_69a49a52",
+        "ev_6c4a12e2",
+        "ev_7466b2ba",
+        "ev_75d5b25f",
+        "ev_7af2efb7",
+        "ev_832245db",
+        "ev_8755cb02",
+        "ev_97c3708a",
+        "ev_9c522a98"
+      ],
+      "page_start": 1,
+      "page_end": 1,
+      "section": null,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "bm25_score": 3.9482931055928843,
+      "bm25_rank": 2,
+      "rrf_score": 0.017741935483870968,
+      "rank": 14,
+      "dense_rank": null
+    },
+    {
+      "chunk_id": "chk_25aafeca52ce2e62",
+      "document_id": "msft_fy26_q1_earnings",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "| ($ in millions, except per share amounts)   | Revenue   | Operating Income   | Net Income   | Diluted Earnings per Share   |\n|---------------------------------------------|-----------|--------------------|--------------|------------------------------|\n| 2024 As Reported (GAAP)                     | $65,585   | $30,552            | $24,667      | $3.30                        |\n| 2024 As Adjusted (non-GAAP)                 | $65,585   | $30,552            | $25,190      | $3.37                        |\n| 2025 As Reported (GAAP)                     | $77,673   | $37,961            | $27,747      | $3.72                        |\n| 2025 As Adjusted (non-GAAP)                 | $77,673   | $37,961            | $30,833      | $4.13                        |\n| Percentage Change Y/Y (GAAP)                | 18%       | 24%                | 12%          | 13%                          |\n| Percentage Change Y/Y (non-GAAP)            | 18%       | 24%                | 22%          | 23%                          |\n| Constant Currency Impact                    | $1,015    | $730               | $430         | $0.06                        |",
+      "evidence_ids": [
+        "ev_93238b69"
+      ],
+      "section": null,
+      "page_start": 3,
+      "page_end": 3,
+      "chunk_type": "table",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.778801679611206,
+      "dense_rank": 6,
+      "dense_score": 0.778801679611206,
+      "rrf_score": 0.017424242424242422,
+      "rank": 15,
+      "bm25_rank": null
+    }
+  ],
+  "usage": {
+    "calls": [
+      {
+        "stage": "hirec_retrieve",
+        "provider": "groq",
+        "model": "qwen/qwen3.8-27b",
+        "status": "success",
+        "seconds": 0.1827398000023095,
+        "input_tokens": 62,
+        "output_tokens": 14,
+        "cached_input_tokens": null
+      },
+      {
+        "stage": "hirec_curate",
+        "provider": "groq",
+        "model": "qwen/qwen3.8-27b",
+        "status": "success",
+        "seconds": 61.154193600003055,
+        "input_tokens": 2343,
+        "output_tokens": 58,
+        "cached_input_tokens": null
+      },
+      {
+        "stage": "generate",
+        "provider": "groq",
+        "model": "qwen/qwen3.8-27b",
+        "status": "success",
+        "seconds": 63.07256199999756,
+        "input_tokens": 1689,
+        "output_tokens": 400,
+        "cached_input_tokens": null
+      }
+    ],
+    "api_attempts": 3,
+    "token_usage_complete": true,
+    "input_tokens": 4094,
+    "output_tokens": 472,
+    "wall_seconds": 125.54129970000213,
+    "cost_usd": null,
+    "cost_status": "requires_versioned_price_schedule"
+  },
+  "latency_seconds": 125.54147789999843,
+  "quota_wait_seconds": 122.67199999999866,
+  "service_latency_excluding_quota_wait_seconds": 2.869477899999765,
+  "model_call_budget_used": 3,
+  "review_status": "pending_human_review",
+  "standard_list_price_estimate_usd": 0.0051632
+}

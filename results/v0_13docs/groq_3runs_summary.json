@@ -1,0 +1,41 @@
+[
+  {
+    "run": 1,
+    "answerable_queries": 17,
+    "answered_queries": 4,
+    "coverage": 0.23529411764705882,
+    "correct_strict": 1,
+    "partial": 3,
+    "incorrect": 0,
+    "false_abstentions": 13,
+    "correct_abstentions": 3,
+    "precision_strict": 0.25,
+    "precision_lenient": 1.0
+  },
+  {
+    "run": 2,
+    "answerable_queries": 17,
+    "answered_queries": 4,
+    "coverage": 0.23529411764705882,
+    "correct_strict": 1,
+    "partial": 3,
+    "incorrect": 0,
+    "false_abstentions": 13,
+    "correct_abstentions": 3,
+    "precision_strict": 0.25,
+    "precision_lenient": 1.0
+  },
+  {
+    "run": 3,
+    "answerable_queries": 17,
+    "answered_queries": 3,
+    "coverage": 0.17647058823529413,
+    "correct_strict": 1,
+    "partial": 2,
+    "incorrect": 0,
+    "false_abstentions": 14,
+    "correct_abstentions": 3,
+    "precision_strict": 0.3333333333333333,
+    "precision_lenient": 1.0
+  }
+]

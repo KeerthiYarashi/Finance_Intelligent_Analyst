@@ -1,0 +1,28 @@
+{
+  "id": "Q14",
+  "system": "v1_graph",
+  "metric": "faithfulness",
+  "trace_sha256": "53f919e49136edd73443fa625c56e56417bd367704d003711f460eebc7d37292",
+  "score": null,
+  "status": "error",
+  "judge_calls": [
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    },
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    },
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    }
+  ],
+  "human_review": false,
+  "error_class": "RateLimitError",
+  "wall_seconds": 120.28100000000086
+}

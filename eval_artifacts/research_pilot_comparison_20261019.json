@@ -1,0 +1,26 @@
+{
+  "kind": "single_question_live_routing_ablation",
+  "not_paper_superiority_evidence": true,
+  "sample_size": 1,
+  "same_question": true,
+  "same_answer": true,
+  "same_selected_evidence": true,
+  "provider_model": "qwen/qwen3.8-27b",
+  "before_trace": "eval_artifacts\\raw\\research_pilot\\20261018T190814436603Z\\pilot_revenue.json",
+  "after_trace": "eval_artifacts\\raw\\research_pilot\\20261018T191007273612Z\\pilot_revenue.json",
+  "before": {
+    "input_tokens": 3780,
+    "output_tokens": 112,
+    "model_calls": 2,
+    "latency_seconds": 8.67821990000084,
+    "standard_list_price_estimate_usd": 0.003472
+  },
+  "after": {
+    "input_tokens": 1744,
+    "output_tokens": 94,
+    "model_calls": 1,
+    "latency_seconds": 8.376743400000123,
+    "standard_list_price_estimate_usd": 0.0017712
+  },
+  "cost_reduction_fraction": 0.48986175115207375
+}

@@ -1,0 +1,32 @@
+{
+    "version": "V1",
+    "corpus": "Microsoft financial documents",
+    "chunking": {
+        "method": "RecursiveCharacterTextSplitter",
+        "chunk_size": 1200,
+        "chunk_overlap": 200
+    },
+    "embedding": {
+        "model": "BAAI/bge-small-en-v1.5",
+        "dimension": 384
+    },
+    "vector_store": {
+        "type": "ChromaDB"
+    },
+    "retrieval": {
+        "initial_k": 20
+    },
+    "reranking": {
+        "method": "FlashRank",
+        "top_k": 4
+    },
+    "generation": {
+        "provider": "Ollama",
+        "model": "qwen3:8b",
+        "temperature": 0
+    },
+    "orchestration": {
+        "framework": "LangGraph"
+    },
+    "closed_world": true
+}

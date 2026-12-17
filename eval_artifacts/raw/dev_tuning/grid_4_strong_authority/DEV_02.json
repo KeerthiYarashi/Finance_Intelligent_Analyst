@@ -1,0 +1,129 @@
+{
+  "question_id": "DEV_02",
+  "question": "What was diluted earnings per share (EPS) in Q2 FY26?",
+  "answerable": true,
+  "gold_answer": "$5.16 per share",
+  "generated_answer": "I can't provide a reliable answer because the generated answer could not be sufficiently validated against the retrieved evidence.",
+  "verdict": "False Abstention",
+  "is_valid": false,
+  "is_abstained": true,
+  "retrieved_candidates": [
+    {
+      "chunk_id": "chk_635e7054e432c559",
+      "document_id": "msft_fy26_q2_earnings",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "Impact from investments in OpenAI. In the second quarter of fiscal year 2026, net income and diluted earnings per share were impacted by net gains from investments in OpenAI, which resulted in an increase in net income and diluted earnings per share of $7.6 billion and $1.02, respectively. In the second quarter of fiscal year 2025, net income and diluted earnings per share were impacted by net losses from investments in OpenAI, which resulted in a decrease in net income and diluted earnings per share of $939 million and $0.12, respectively.",
+      "evidence_ids": [
+        "ev_f75106ca"
+      ],
+      "section": null,
+      "page_start": 3,
+      "page_end": 3,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.754782333685022,
+      "dense_rank": 10,
+      "dense_score": 0.754782333685022,
+      "bm25_rank": 3,
+      "rrf_score": 0.034682539682539676,
+      "rank": 1
+    },
+    {
+      "chunk_id": "chk_c41d3357de75cfd4",
+      "document_id": "msft_fy26_q2_investor",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "# Agenda\n\nOther income and expense was $10.0 billion driven by a gain as a result of the OpenAl recapitalization. On a nonGAAP basis, results were $(0.0) billion as interest income was offset by interest expense, losses on investments and derivatives, and foreign currency remeasurement.\n\n# Summary of Results\n\n# FY26 Q2 Financial Summary\n\nCost of revenue increased 19% (up 18% CC) driven by growth in Microsoft Cloud\n\nDiluted earnings per share was $5.16, up 60% (up 58% CC). On a non-GAAP basis, EPS was $4.14, up 24% (up 21% CC).\n\nOperating income grew 21% (up 19% CC)\n\nGross margin increased 16% (up 14% CC) with growth across all segments. Gross margin percentage decreased slightly driven by continued investments in Al infrastructure and growing Al product usage, partially offset by efficiency gains across the Microsoft Cloud and sales mix shift to higher margin businesses.\n\nRevenue increased 17% (up 15% CC) driven by Intelligent Cloud and Productivity and Business Processes, partially offset by More Personal Computing",
+      "evidence_ids": [
+        "ev_f7038bd2",
+        "ev_08808a4e",
+        "ev_262db1a6",
+        "ev_424dc3f9",
+        "ev_480a002c",
+        "ev_50f9463b",
+        "ev_602632f9",
+        "ev_62ea8c7f",
+        "ev_6435a909"
+      ],
+      "section": null,
+      "page_start": 3,
+      "page_end": 4,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.772903800010681,
+      "dense_rank": 3,
+      "dense_score": 0.772903800010681,
+      "bm25_rank": 2,
+      "rrf_score": 0.030401945724526366,
+      "rank": 2
+    },
+    {
+      "chunk_id": "chk_e093d5d8121f791c",
+      "document_id": "msft_fy25_q4_earnings",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "Investor Relations \ue70d\n\n# Quarterly Highlights, Product Releases, and Enhancements\n\nSearch and news advertising revenue excluding traffic acquisition costs increased 21% (up 20% in constant currency)\n\nMicrosoft will provide forward-looking guidance in connection with this quarterly earnings announcement on its earnings conference call and webcast.\n\n# Business Highlights\n\nDiluted earnings per share was $13.64 and increased 16%",
+      "evidence_ids": [
+        "ev_173c8877",
+        "ev_1b7e5b12",
+        "ev_1ff2bd72",
+        "ev_2701fcc8",
+        "ev_2a5f1bc3",
+        "ev_2cf8264c"
+      ],
+      "section": null,
+      "page_start": 1,
+      "page_end": 1,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.765100552731721,
+      "dense_rank": 7,
+      "dense_score": 0.765100552731721,
+      "bm25_rank": 5,
+      "rrf_score": 0.027885189437428244,
+      "rank": 3
+    },
+    {
+      "chunk_id": "chk_8b735041b6f5dab5",
+      "document_id": "msft_fy25_annual_annual",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "Income Statement - Disaggregation of Income Statement Expenses\n\nIn December 2023, the FASB issued a new standard to improve income tax disclosures. The guidance requires disclosure of disaggregated income taxes paid, prescribes standardized categories for the components of the effective tax rate reconciliation, and modifies other income tax-related disclosures. The standard will be effective for us beginning with our annual reporting for fiscal year 2026, with early adoption permitted. We are currently evaluating the impact of this standard on our income tax disclosures.\n\nBasic earnings per share (\"EPS\") is computed based on the weighted average number of shares of common stock outstanding during the period. Diluted EPS is computed based on the weighted average number of shares of common stock plus the effect of dilutive potential common shares outstanding during the period using the treasury stock method. Dilutive potential common shares include outstanding stock options and stock awards.\n\nIncome Taxes - Improvements to Income Tax Disclosures\n\nSegment Reporting - Improvements to Reportable Segment Disclosures\n\nRecently Adopted Accounting Guidance",
+      "evidence_ids": [
+        "ev_12f1feed",
+        "ev_2507533a",
+        "ev_4f3b6700",
+        "ev_6bd094f8",
+        "ev_83dd26a1",
+        "ev_8876e534"
+      ],
+      "section": null,
+      "page_start": 47,
+      "page_end": 47,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.745839677627077,
+      "dense_rank": 19,
+      "dense_score": 0.745839677627077,
+      "bm25_rank": 18,
+      "rrf_score": 0.025478740668614087,
+      "rank": 4
+    }
+  ],
+  "latency": {
+    "total": 24.067127227783203,
+    "retrieval": 2.1108522415161133,
+    "expansion": 0.8295540809631348,
+    "generation": 21.12472176551819,
+    "validation": 0.0019991397857666016
+  }
+}

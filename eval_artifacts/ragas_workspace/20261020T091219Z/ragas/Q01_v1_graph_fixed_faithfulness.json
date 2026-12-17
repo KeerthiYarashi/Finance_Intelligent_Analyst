@@ -1,0 +1,32 @@
+{
+  "id": "Q01",
+  "system": "v1_graph_fixed",
+  "metric": "faithfulness",
+  "trace_sha256": "0e7710be2013dbd8f48393534c3ce1f94ef55d486804f0ddb53065f06159811e",
+  "score": 0.875,
+  "status": "scored",
+  "judge_calls": [
+    {
+      "status": "success",
+      "input_tokens": 608,
+      "output_tokens": 538,
+      "seconds": 1.5150000000003274,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "17b9f86e32bd75f4f233e4d1843e562d944ad2a77418747fadd6c652e41c8ae0",
+      "completion": "{\n  \"statements\": [\n    \"The specific total revenue figure for Microsoft\u2019s fourth quarter of fiscal year 2026 (Q4 FY26) is not explicitly stated in the provided context.\",\n    \"The provided context includes verified financial data for Q4 FY26.\",\n    \"Microsoft Cloud revenue equals $59.3 billion.\",\n    \"Net income equals $133.7 billion.\",\n    \"Dividends and share repurchases equal $10.2 billion.\",\n    \"Commercial remaining performance obligation equals $678 billion.\",\n    \"The total consolidated revenue for the quarter is not included in the provided text or tables.\",\n    \"The evidence is insufficient to answer the question accurately.\"\n  ]\n}",
+      "finish_reason": "stop"
+    },
+    {
+      "status": "success",
+      "input_tokens": 2028,
+      "output_tokens": 827,
+      "seconds": 2.3909999999996217,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "602fb52eb11f62c5a0e4ed1675fa47747758b822a4395d447eca37e06e93fa03",
+      "completion": "{\n  \"statements\": [\n    {\n      \"statement\": \"The specific total revenue figure for Microsoft\u2019s fourth quarter of fiscal year 2026 (Q4 FY26) is not explicitly stated in the provided context.\",\n      \"reason\": \"The context provides many metrics but does not give an overall total revenue figure for Q4 FY26, so the statement is directly supported.\",\n      \"verdict\": 1\n    },\n    {\n      \"statement\": \"The provided context includes verified financial data for Q4 FY26.\",\n      \"reason\": \"The context contains numerous financial numbers (e.g., cloud revenue, net income, bookings) specifically labeled for FY26 Q4.\",\n      \"verdict\": 1\n    },\n    {\n      \"statement\": \"Microsoft Cloud revenue equals $59.3 billion.\",\n      \"reason\": \"The text explicitly states \\\"Microsoft Cloud revenue was $59.3 billion\\\".\",\n      \"verdict\": 1\n    },\n    {\n      \"statement\": \"Net income equals $133.7 billion.\",\n      \"reason\": \"The context says \\\"Net income was $133.7 billion\\\".\",\n      \"verdict\": 1\n    },\n    {\n      \"statement\": \"Dividends and share repurchases equal $10.2 billion.\",\n      \"reason\": \"The context notes \\\"Microsoft returned $10.2 billion to shareholders in the form of dividends and share repurchases\\\".\",\n      \"verdict\": 1\n    },\n    {\n      \"statement\": \"Commercial remaining performance obligation equals $678 billion.\",\n      \"reason\": \"The passage states \\\"commercial remaining performance obligation increased 84% to $678 billion\\\".\",\n      \"verdict\": 1\n    },\n    {\n      \"statement\": \"The total consolidated revenue for the quarter is not included in the provided text or tables.\",\n      \"reason\": \"No overall consolidated revenue figure is presented in either the narrative or the tables.\",\n      \"verdict\": 1\n    },\n    {\n      \"statement\": \"The evidence is insufficient to answer the question accurately.\",\n      \"reason\": \"The context provides sufficient specific financial figures for the statements asked; therefore the claim of insufficient evidence is not supported.\",\n      \"verdict\": 0\n    }\n  ]\n}",
+      "finish_reason": "stop"
+    }
+  ],
+  "human_review": false,
+  "wall_seconds": 27.89099999999962
+}

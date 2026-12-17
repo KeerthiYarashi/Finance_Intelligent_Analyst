@@ -1,0 +1,244 @@
+{
+  "question_id": "Q13",
+  "question": "What did management say about AI strategy or investment?",
+  "answerable": true,
+  "expected_answer": "CEO quotes about pushing AI frontier, AI business revenue run rate, investment in AI",
+  "acceptable_keywords": [
+    "AI",
+    "frontier",
+    "invest"
+  ],
+  "generated_answer": "",
+  "citations": [
+    {
+      "file": "FY25_Q3_PressRelease.pdf",
+      "page": 3,
+      "quarter": "Q3"
+    },
+    {
+      "file": "FY25_Annual_Report.pdf",
+      "page": 4,
+      "quarter": "Annual"
+    },
+    {
+      "file": "FY25_Annual_Report.pdf",
+      "page": 6,
+      "quarter": "Annual"
+    }
+  ],
+  "retrieved_top20": [
+    {
+      "rank": 1,
+      "source": "FY25_Q1_PressRelease.pdf",
+      "page": 1,
+      "quarter": "Q1",
+      "year": 2025,
+      "score": 0.5828,
+      "snippet": "company is committed to making AI available broadly and doing so responsibly, with a mission to empower every person and"
+    },
+    {
+      "rank": 2,
+      "source": "FY25_Annual_Report.pdf",
+      "page": 4,
+      "quarter": "Annual",
+      "year": 2025,
+      "score": 0.5786,
+      "snippet": "like our Planetary Computer and our AI for Good Lab are helping us find new ways to address the world\u2019s most pressing ch"
+    },
+    {
+      "rank": 3,
+      "source": "FY25_Q4_PressRelease.pdf",
+      "page": 2,
+      "quarter": "Q4",
+      "year": 2025,
+      "score": 0.5755,
+      "snippet": "company is committed to making AI available broadly and doing so responsibly, with a mission to empower every person and"
+    },
+    {
+      "rank": 4,
+      "source": "FY25_Q2_PressRelease.pdf",
+      "page": 2,
+      "quarter": "Q2",
+      "year": 2025,
+      "score": 0.55,
+      "snippet": "Microsoft (Nasdaq \u201cMSFT\u201d @microsoft) creates platforms and tools powered by AI to deliver innovative solutions that meet"
+    },
+    {
+      "rank": 5,
+      "source": "FY26_Q1_PressRelease.pdf",
+      "page": 0,
+      "quarter": "Q1",
+      "year": 2026,
+      "score": 0.5465,
+      "snippet": "\u201cIt\u2019s why we continue to increase our investments in AI across both capital and talent to meet the massive  opportunity "
+    },
+    {
+      "rank": 6,
+      "source": "FY26_Q3_PressRelease.pdf",
+      "page": 3,
+      "quarter": "Q3",
+      "year": 2026,
+      "score": 0.5396,
+      "snippet": "Microsoft (Nasdaq \u201cMSFT\u201d @microsoft) creates platforms and tools powered by AI to deliver innovative  solutions that mee"
+    },
+    {
+      "rank": 7,
+      "source": "FY25_Annual_Report.pdf",
+      "page": 5,
+      "quarter": "Annual",
+      "year": 2025,
+      "score": 0.5316,
+      "snippet": "journey, we had a bold vision, and we persisted through all the ups and downs. I asked our team: What are you working on"
+    },
+    {
+      "rank": 8,
+      "source": "FY25_Annual_Report.pdf",
+      "page": 1,
+      "quarter": "Annual",
+      "year": 2025,
+      "score": 0.5313,
+      "snippet": "Satya Nadella Chairman and Chief Executive Officer Dear shareholders, colleagues, customers, and partners: Fifty years a"
+    },
+    {
+      "rank": 9,
+      "source": "FY25_Q3_PressRelease.pdf",
+      "page": 2,
+      "quarter": "Q3",
+      "year": 2025,
+      "score": 0.518,
+      "snippet": "About Microsoft Microsoft (Nasdaq \u201cMSFT\u201d @microsoft) creates platforms and tools powered by AI to deliver innovative sol"
+    },
+    {
+      "rank": 10,
+      "source": "FY26_Q4_PressRelease.pdf",
+      "page": 4,
+      "quarter": "Q4",
+      "year": 2026,
+      "score": 0.5069,
+      "snippet": "developments, competitive dynamics, and regulatory condition;  \u2022 development, delivery, and maintenance of competitive c"
+    },
+    {
+      "rank": 11,
+      "source": "FY25_Annual_Report.pdf",
+      "page": 7,
+      "quarter": "Annual",
+      "year": 2025,
+      "score": 0.5032,
+      "snippet": "\u201cproject,\u201d \u201cexpect,\u201d \u201canticipate,\u201d \u201cestimate,\u201d \u201cintend,\u201d \u201cstrategy,\u201d \u201cfuture,\u201d \u201copportunity,\u201d \u201cplan,\u201d \u201cmay,\u201d \u201cshould,\u201d \u201c"
+    },
+    {
+      "rank": 12,
+      "source": "FY26_Q2_PressRelease.pdf",
+      "page": 0,
+      "quarter": "Q2",
+      "year": 2026,
+      "score": 0.5004,
+      "snippet": "Microsoft. \u201cWe are pushing the frontier across our entire AI stack to drive new value for our customers  and partners.\u201d "
+    },
+    {
+      "rank": 13,
+      "source": "FY26_Q4_PressRelease.pdf",
+      "page": 0,
+      "quarter": "Q4",
+      "year": 2026,
+      "score": 0.499,
+      "snippet": "These include a $3.2 billion gain from our investment in Anthropic and lower-than-expected expenses  related to the Volu"
+    },
+    {
+      "rank": 14,
+      "source": "FY26_Q2_PressRelease.pdf",
+      "page": 4,
+      "quarter": "Q2",
+      "year": 2026,
+      "score": 0.4967,
+      "snippet": "\u2022 focus on cloud-based and AI services presenting execution and competitive risks;  \u2022 significant investments in product"
+    },
+    {
+      "rank": 15,
+      "source": "FY26_Q4_PressRelease.pdf",
+      "page": 4,
+      "quarter": "Q4",
+      "year": 2026,
+      "score": 0.4939,
+      "snippet": "Windows OEM and Devices revenue (7)%  0%  (7)%   XBOX content and services revenue (10)%  0%  (10)%   Search advertising"
+    },
+    {
+      "rank": 16,
+      "source": "FY25_Annual_Report.pdf",
+      "page": 30,
+      "quarter": "Annual",
+      "year": 2025,
+      "score": 0.4932,
+      "snippet": "areas of technology, as well as acquisitions that align with our business strategy. Additions to property and equipment "
+    },
+    {
+      "rank": 17,
+      "source": "FY25_Annual_Report.pdf",
+      "page": 3,
+      "quarter": "Annual",
+      "year": 2025,
+      "score": 0.4895,
+      "snippet": "boost their resumes and open doors. Across all of this, one thing is clear: People want technology they can trust. That\u2019"
+    },
+    {
+      "rank": 18,
+      "source": "FY25_Annual_Report.pdf",
+      "page": 3,
+      "quarter": "Annual",
+      "year": 2025,
+      "score": 0.4869,
+      "snippet": "and cause. Over the next five years, we will invest $4 billion in cash and AI cloud technology to schools, community and"
+    },
+    {
+      "rank": 19,
+      "source": "FY26_Q3_PressRelease.pdf",
+      "page": 0,
+      "quarter": "Q3",
+      "year": 2026,
+      "score": 0.4868,
+      "snippet": "officer of Microsoft. \u201cOur AI business surpassed an annual revenue run rate of $37 billion, up 123% year- over-year.\u201d   "
+    },
+    {
+      "rank": 20,
+      "source": "FY25_Annual_Report.pdf",
+      "page": 3,
+      "quarter": "Annual",
+      "year": 2025,
+      "score": 0.486,
+      "snippet": "We also refreshed our Copilot consumer app this year as a more natural, conversational, and personal AI companion. One h"
+    }
+  ],
+  "reranked_top4": [
+    {
+      "source": "FY25_Q3_PressRelease.pdf",
+      "page": 2,
+      "quarter": "Q3",
+      "snippet": "About Microsoft Microsoft (Nasdaq \u201cMSFT\u201d @microsoft) creates platforms and tools powered by AI to deliver innovative sol"
+    },
+    {
+      "source": "FY25_Annual_Report.pdf",
+      "page": 3,
+      "quarter": "Annual",
+      "snippet": "and cause. Over the next five years, we will invest $4 billion in cash and AI cloud technology to schools, community and"
+    },
+    {
+      "source": "FY25_Annual_Report.pdf",
+      "page": 5,
+      "quarter": "Annual",
+      "snippet": "journey, we had a bold vision, and we persisted through all the ups and downs. I asked our team: What are you working on"
+    },
+    {
+      "source": "FY25_Annual_Report.pdf",
+      "page": 3,
+      "quarter": "Annual",
+      "snippet": "We also refreshed our Copilot consumer app this year as a more natural, conversational, and personal AI companion. One h"
+    }
+  ],
+  "latency": {
+    "retrieval": 0.015450477600097656,
+    "reranking": 2.439110040664673,
+    "generation": 150.45837259292603,
+    "total": 152.9129331111908
+  },
+  "llm_model": "qwen/qwen3.8-27b (Groq)"
+}

@@ -1,0 +1,48 @@
+{
+  "id": "Q16",
+  "system": "v1_hybrid",
+  "metric": "factual_correctness",
+  "trace_sha256": "6ecc5aa865eb2bad3a8d985d710bcc876334fd7d3a000eef8d4bf206c06b4096",
+  "score": null,
+  "status": "error",
+  "judge_calls": [
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    },
+    {
+      "status": "success",
+      "input_tokens": 417,
+      "output_tokens": 137,
+      "seconds": 0.8590000000003783,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "0589524b8b107061e162ae28db423792e5caa267722f50eb29507a0a58051a01",
+      "completion": "{\"claims\":[\"The FY25 annual report lists a dividend of $0.83 per share.\",\"The FY25 annual report lists November 21, 2024 as a record date.\"]}",
+      "finish_reason": "stop"
+    },
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    },
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    },
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    },
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    }
+  ],
+  "human_review": false,
+  "error_class": "RateLimitError",
+  "wall_seconds": 120.32800000000134
+}

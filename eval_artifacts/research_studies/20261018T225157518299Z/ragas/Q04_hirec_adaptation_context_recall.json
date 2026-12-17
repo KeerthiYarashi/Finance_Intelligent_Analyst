@@ -1,0 +1,22 @@
+{
+  "id": "Q04",
+  "system": "hirec_adaptation",
+  "metric": "context_recall",
+  "trace_sha256": "a7fd3eb2669f324cbeb99615621129c90aadf84c7e2793f4c7b9291861ee6331",
+  "score": 0.0,
+  "status": "scored",
+  "judge_calls": [
+    {
+      "status": "success",
+      "input_tokens": 2789,
+      "output_tokens": 169,
+      "seconds": 0.8589999999994689,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "0c7b08f0c2d5ddba8a0ed5a53867c56139ebb8440ba76fb048bdb5f8fa6dc40f",
+      "completion": "{\n  \"classifications\": [\n    {\n      \"statement\": \"$331.8 billion ($331,839 million)\",\n      \"reason\": \"The context does not contain any mention of a total full-year FY26 revenue of $331.8 billion, so the statement cannot be attributed to the given context.\",\n      \"attributed\": 0\n    }\n  ]\n}",
+      "finish_reason": "stop"
+    }
+  ],
+  "human_review": false,
+  "wall_seconds": 12.82799999999952
+}

@@ -1,0 +1,58 @@
+{
+  "id": "Q10",
+  "system": "v0_full_13docs",
+  "metric": "factual_correctness",
+  "trace_sha256": "c9da14b4b2c6ac68c8c446aa4e88dba0f4071415e5a1ae6a3528d6052aae61a7",
+  "score": null,
+  "status": "error",
+  "judge_calls": [
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    },
+    {
+      "status": "success",
+      "input_tokens": 399,
+      "output_tokens": 48,
+      "seconds": 0.5939999999973224,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "66e6c5fdc63978c511b1d72db474f4772541da9f362ebfc971ecbc319a952b57",
+      "completion": "{\"claims\":[]}",
+      "finish_reason": "stop"
+    },
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    },
+    {
+      "status": "success",
+      "input_tokens": 408,
+      "output_tokens": 163,
+      "seconds": 61.0,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "2a8ed73fa202e7bf91db656074f04027663b5c6311e7d2a805e3222ed38b54bd",
+      "completion": "{\n  \"claims\": [\n    \"There was an 18% year-over-year increase.\",\n    \"The amount grew from $76,441M to $90,007M.\"\n  ]\n}",
+      "finish_reason": "stop"
+    },
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    },
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    },
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    }
+  ],
+  "human_review": false,
+  "error_class": "RateLimitError",
+  "wall_seconds": 132.98399999999674
+}

@@ -1,0 +1,38 @@
+{
+  "id": "Q07",
+  "system": "latest_source_bound",
+  "metric": "faithfulness",
+  "trace_sha256": "60b5e6882f551b834e859dbf07eab0cbe93301dc1ce983edf7aece0c6af3fe1d",
+  "score": null,
+  "status": "error",
+  "judge_calls": [
+    {
+      "status": "success",
+      "input_tokens": 558,
+      "output_tokens": 223,
+      "seconds": 0.9220000000022992,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "daef380648b9d109c21bf807ca85b1045d6392bb6d443bed293bcf7599f298b7",
+      "completion": "{\"statements\":[\"The year-over-year revenue growth rate for Microsoft Q4 FY26 was 18%.\",\"Source 1, an audited report or press release, states that revenue was $90.0 billion and increased 18% (up 17% in constant currency).\",\"Source 6, a primary financial table, lists the revenue for FY26 Q4 as $90.0 billion with a growth of 18%.\"]}",
+      "finish_reason": "stop"
+    },
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    },
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    },
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    }
+  ],
+  "human_review": false,
+  "error_class": "RateLimitError",
+  "wall_seconds": 133.43800000000192
+}

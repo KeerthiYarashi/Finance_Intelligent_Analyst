@@ -1,0 +1,52 @@
+{
+  "id": "Q01",
+  "system": "latest_source_bound",
+  "metric": "factual_correctness",
+  "trace_sha256": "53ec2393a344f1e030c05ba72bbcc66ed2b6d378278a37e4633c5b9720b697f5",
+  "score": 0.0,
+  "status": "scored",
+  "judge_calls": [
+    {
+      "status": "success",
+      "input_tokens": 482,
+      "output_tokens": 132,
+      "seconds": 0.6719999999995707,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "3bfe538afd2bdad23ac89023e8ac0599573d3718f81034ca16b998704fad16f2",
+      "completion": "{\n  \"claims\": [\n    \"Microsoft's total revenue in Q4 FY26 was $90.0 billion.\",\n    \"Microsoft's Q4 FY26 revenue increased 18% (17% in constant currency).\"\n  ]\n}",
+      "finish_reason": "stop"
+    },
+    {
+      "status": "success",
+      "input_tokens": 399,
+      "output_tokens": 80,
+      "seconds": 0.75,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "29e8cd2a082401b79b9a08dc5a37774370ea8ee32b5a6dbe277adbadf30f6d10",
+      "completion": "{\n  \"claims\": [\n    \"$90.0 billion is equivalent to $90,007 million.\"\n  ]\n}",
+      "finish_reason": "stop"
+    },
+    {
+      "status": "success",
+      "input_tokens": 923,
+      "output_tokens": 204,
+      "seconds": 0.7809999999999491,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "dbbd1e948caa40fe4197479cbc9a492ef6b2b88117b9efc69de32b46867486ac",
+      "completion": "{\n  \"statements\": [\n    {\n      \"statement\": \"Microsoft's total revenue in Q4 FY26 was $90.0 billion.\",\n      \"reason\": \"The context only provides a monetary amount without specifying the company, quarter, or fiscal year, so the statement cannot be inferred.\",\n      \"verdict\": 0\n    },\n    {\n      \"statement\": \"Microsoft's Q4 FY26 revenue increased 18% (17% in constant currency).\",\n      \"reason\": \"The context does not contain any information about revenue growth percentages, Microsoft, or the specific quarter, thus the statement cannot be inferred.\",\n      \"verdict\": 0\n    }\n  ]\n}",
+      "finish_reason": "stop"
+    },
+    {
+      "status": "success",
+      "input_tokens": 982,
+      "output_tokens": 145,
+      "seconds": 0.8909999999996217,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "d440b24fc313182ce297579344515d55ef03cd5eed2889cf8a31300c20d125d6",
+      "completion": "{\n  \"statements\": [\n    {\n      \"statement\": \"$90.0 billion is equivalent to $90,007 million.\",\n      \"reason\": \"The context states the revenue is $90.0\u202fbillion, which equals $90,000\u202fmillion. There is no information supporting the specific figure $90,007\u202fmillion, so the statement cannot be inferred.\",\n      \"verdict\": 0\n    }\n  ]\n}",
+      "finish_reason": "stop"
+    }
+  ],
+  "human_review": false,
+  "wall_seconds": 25.60899999999947
+}

@@ -1,0 +1,10 @@
+{
+  "status": "executing",
+  "execution_records": 23,
+  "required_execution_records": 60,
+  "accepted_reference_reviews": 0,
+  "required_reference_reviews": 20,
+  "blinded_answer_reviews": 9,
+  "required_answer_reviews": 60,
+  "paper_superiority_established": false
+}

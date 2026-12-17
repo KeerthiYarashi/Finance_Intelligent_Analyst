@@ -1,0 +1,28 @@
+{
+  "id": "Q05",
+  "system": "v1_graph_end_to_end",
+  "metric": "context_recall",
+  "trace_sha256": "515dcf016dfb484c93aa518b1dfc4e47649b2ed93c53e3d91fd3e0ff3c66dde5",
+  "score": null,
+  "status": "error",
+  "judge_calls": [
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    },
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    },
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    }
+  ],
+  "human_review": false,
+  "error_class": "RateLimitError",
+  "wall_seconds": 120.26500000000124
+}

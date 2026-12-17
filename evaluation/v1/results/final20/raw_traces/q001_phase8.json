@@ -1,0 +1,391 @@
+{
+  "question_id": "q001",
+  "phase": "phase8",
+  "retrieval_mode": "dense_only",
+  "expected_evidence_ids": [
+    "ev_2e44d744",
+    "ev_01513d57",
+    "ev_18620951",
+    "ev_1a97d15a"
+  ],
+  "ranked_chunks": [
+    {
+      "rank": 1,
+      "chunk_id": "chk_82e3d285349e024d",
+      "document_id": "msft_fy26_q2_investor",
+      "evidence_ids": [
+        "ev_5eddc808",
+        "ev_66e07489",
+        "ev_866f7e0f",
+        "ev_8ed8e9e0",
+        "ev_9d4f6c8e",
+        "ev_9ebbab0e"
+      ],
+      "similarity": 0.880890383614262,
+      "dense_rank": 1,
+      "bm25_rank": null,
+      "rrf_score": null,
+      "cross_encoder_score": null,
+      "content_preview": "# Commercial Business\n\n# FY26 Q2 Commercial Highlights\n\nMicrosoft6\n\nMicrosoft Cloud revenue of $51.5 billion, up 26% (up 24% CC)\n\nGrowth rates include non-GAAP CC growth (GAAP % / CC %).\n\nCommercial b"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "chk_b9143d619961b5bd",
+      "document_id": "msft_fy26_q2_investor",
+      "evidence_ids": [
+        "ev_01513d57",
+        "ev_18620951",
+        "ev_1a97d15a"
+      ],
+      "similarity": 0.877323508262634,
+      "dense_rank": 2,
+      "bm25_rank": null,
+      "rrf_score": null,
+      "cross_encoder_score": null,
+      "content_preview": "Linkedln revenue grew 11% (up 10% CC) driven by growth in Marketing Solutions\n\n# FY26 Q2 Segment Highlights: Productivity and Business Processes\n\nMicrosoft 365 Commercial cloud revenue grew 17% (up 14"
+    },
+    {
+      "rank": 3,
+      "chunk_id": "chk_1f9d39e1a45b0dc5",
+      "document_id": "msft_fy26_q4_earnings",
+      "evidence_ids": [
+        "ev_74349d74",
+        "ev_7616eb66",
+        "ev_894937c3",
+        "ev_a3784530",
+        "ev_a8b74020",
+        "ev_aea79c68",
+        "ev_b98f940c",
+        "ev_c94b8652",
+        "ev_da02fa3f",
+        "ev_de43eecb"
+      ],
+      "similarity": 0.870707929134369,
+      "dense_rank": 3,
+      "bm25_rank": null,
+      "rrf_score": null,
+      "cross_encoder_score": null,
+      "content_preview": "Microsoft returned $10.2 billion to shareholders in the form of dividends and share repurchases in the fourth quarter of fiscal year 2026.\n\nMicrosoft 365 Consumer cloud revenue increased 24% (up 22% i"
+    },
+    {
+      "rank": 4,
+      "chunk_id": "chk_a6febcd472f23195",
+      "document_id": "msft_fy26_q1_investor",
+      "evidence_ids": [
+        "ev_65f738d0",
+        "ev_9f7627da",
+        "ev_a13936f7",
+        "ev_c2f1f5b8",
+        "ev_d2bfb12e",
+        "ev_d4f18f77",
+        "ev_daf9d3bd",
+        "ev_e77ec1e6"
+      ],
+      "similarity": 0.867017567157745,
+      "dense_rank": 4,
+      "bm25_rank": null,
+      "rrf_score": null,
+      "cross_encoder_score": null,
+      "content_preview": "# Dynamics\n\nMicrosoft 365 Commercial cloud revenue grew 17% (up 15% CC) with growth in revenue per user driven by E5 and M365 Copilot, as well as some benefit from in-period revenue recognition. Micro"
+    },
+    {
+      "rank": 5,
+      "chunk_id": "chk_2013fdd8ad971787",
+      "document_id": "msft_fy26_q2_investor",
+      "evidence_ids": [
+        "ev_48a997ab",
+        "ev_5d7d927d",
+        "ev_7155a370",
+        "ev_7fd41b34",
+        "ev_953453ee",
+        "ev_b87630fd"
+      ],
+      "similarity": 0.863919862275133,
+      "dense_rank": 5,
+      "bm25_rank": null,
+      "rrf_score": null,
+      "cross_encoder_score": null,
+      "content_preview": "# Results\n\nOperating income grew 22% (up 19% CC) and operating margins increased driven by operating leverage and higher gross margins\n\n# FY26 Q2 Segment Overview: Productivity and Business Processes\n"
+    },
+    {
+      "rank": 6,
+      "chunk_id": "chk_f150a2d64aa92e82",
+      "document_id": "msft_fy26_q1_investor",
+      "evidence_ids": [
+        "ev_f81d12e6",
+        "ev_15dad676"
+      ],
+      "similarity": 0.863415607010389,
+      "dense_rank": 6,
+      "bm25_rank": null,
+      "rrf_score": null,
+      "cross_encoder_score": null,
+      "content_preview": "Microsoft 365 Consumer cloud revenue grew 26% (up 25% CC) driven by growth in revenue per user and Microsoft 365 Consumer subscriber growth of 7%\n\nOperating income grew 27%"
+    },
+    {
+      "rank": 7,
+      "chunk_id": "chk_34ab1083a0669e4a",
+      "document_id": "msft_fy26_q3_investor",
+      "evidence_ids": [
+        "ev_3959b088",
+        "ev_4eb80b38",
+        "ev_54d275d3",
+        "ev_6abf844d",
+        "ev_88f8c6b1",
+        "ev_95892312",
+        "ev_9646c940"
+      ],
+      "similarity": 0.856629916630394,
+      "dense_rank": 7,
+      "bm25_rank": null,
+      "rrf_score": null,
+      "cross_encoder_score": null,
+      "content_preview": "Microsoft 365 Commercial cloud revenue grew 19% (up 15% CC) with growth in revenue per user driven by E5 and M365 Copilot, which now exceeds 20 million paid seats. Microsoft 365 Commercial seats grew "
+    },
+    {
+      "rank": 8,
+      "chunk_id": "chk_01a118d44b9e8c26",
+      "document_id": "msft_fy26_q3_investor",
+      "evidence_ids": [
+        "ev_52e90e69",
+        "ev_54c38172"
+      ],
+      "similarity": 0.854534855755262,
+      "dense_rank": 8,
+      "bm25_rank": null,
+      "rrf_score": null,
+      "cross_encoder_score": null,
+      "content_preview": "# Results\n\nRevenue grew 17% (up 13% CC) driven by Microsoft 365 Commercial cloud"
+    },
+    {
+      "rank": 9,
+      "chunk_id": "chk_846b1420fe38db0f",
+      "document_id": "msft_fy26_q2_investor",
+      "evidence_ids": [
+        "ev_2e44d744"
+      ],
+      "similarity": 0.853153944015503,
+      "dense_rank": 9,
+      "bm25_rank": null,
+      "rrf_score": null,
+      "cross_encoder_score": null,
+      "content_preview": "| Investor Metrics                                    | FY25 Q2   | FY25 Q3   | FY25 Q4   | FY26 Q1   | FY26 Q2   |\n|-----------------------------------------------------|-----------|-----------|-----"
+    },
+    {
+      "rank": 10,
+      "chunk_id": "chk_ab69ca99a7648710",
+      "document_id": "msft_fy26_q1_investor",
+      "evidence_ids": [
+        "ev_b4859ea7"
+      ],
+      "similarity": 0.851480603218079,
+      "dense_rank": 10,
+      "bm25_rank": null,
+      "rrf_score": null,
+      "cross_encoder_score": null,
+      "content_preview": "Revenue grew 17% (up 14% CC) driven by Microsoft 365 Commercial cloud"
+    },
+    {
+      "rank": 11,
+      "chunk_id": "chk_6162dbb1c80fff90",
+      "document_id": "msft_fy26_q4_investor",
+      "evidence_ids": [
+        "ev_537fc293"
+      ],
+      "similarity": 0.850684881210327,
+      "dense_rank": 11,
+      "bm25_rank": null,
+      "rrf_score": null,
+      "cross_encoder_score": null,
+      "content_preview": "| Investor Metrics                                    | FY25 Q4   | FY26 Q1   | FY26 Q2   | FY26 Q3   | FY26 Q4   |\n|-----------------------------------------------------|-----------|-----------|-----"
+    },
+    {
+      "rank": 12,
+      "chunk_id": "chk_c5a4f77b1db99cad",
+      "document_id": "msft_fy26_q4_investor",
+      "evidence_ids": [
+        "ev_eac9d7be",
+        "ev_ff1b3784",
+        "ev_0413fcf7",
+        "ev_06cbea20",
+        "ev_1106c6cb"
+      ],
+      "similarity": 0.84843008806885,
+      "dense_rank": 12,
+      "bm25_rank": null,
+      "rrf_score": null,
+      "cross_encoder_score": null,
+      "content_preview": "Operating income grew 15% (up 14% CC) and operating margins increased slightly driven by operating leverage\n\nGross margin dollars grew 14% (up 13% CC) and gross margin percentage decreased slightly wi"
+    },
+    {
+      "rank": 13,
+      "chunk_id": "chk_a0eb8f793666b169",
+      "document_id": "msft_fy26_q4_investor",
+      "evidence_ids": [
+        "ev_876a8fa7",
+        "ev_9ebb6612",
+        "ev_b1cdde0b",
+        "ev_cb56addf",
+        "ev_d4217a07",
+        "ev_ea07b819",
+        "ev_f9aa78dc"
+      ],
+      "similarity": 0.847960531711578,
+      "dense_rank": 13,
+      "bm25_rank": null,
+      "rrf_score": null,
+      "cross_encoder_score": null,
+      "content_preview": "Dynamics 365 revenue grew 13% (up 12% CC) against a strong prior-year comparable, with continued moderation in bookings\n\n# Microsoft 365 Commercial\n\nMicrosoft 365 Commercial cloud revenue grew 16% on "
+    },
+    {
+      "rank": 14,
+      "chunk_id": "chk_7a135a2eaeb4cd48",
+      "document_id": "msft_fy25_q2_earnings",
+      "evidence_ids": [
+        "ev_8fb74920",
+        "ev_9d6e3731",
+        "ev_a7c906c6",
+        "ev_ae1b11f7",
+        "ev_af01b45c",
+        "ev_af8a2658",
+        "ev_b396d152",
+        "ev_b4438c0c",
+        "ev_bcaffef6",
+        "ev_c663d0f7",
+        "ev_cb8f2f70",
+        "ev_d32d6cce",
+        "ev_e18ca8db",
+        "ev_ef2576c3",
+        "ev_fe8c90c9"
+      ],
+      "similarity": 0.847957372665405,
+      "dense_rank": 14,
+      "bm25_rank": null,
+      "rrf_score": null,
+      "cross_encoder_score": null,
+      "content_preview": "Microsoft 365 Consumer products and cloud services revenue increased 8% driven by Microsoft 365 Consumer cloud revenue growth of 8%\n\n# Earnings Release FY25 Q2\n\nDynamics products and cloud services re"
+    },
+    {
+      "rank": 15,
+      "chunk_id": "chk_2fa29b96c7eb3c41",
+      "document_id": "msft_fy26_q3_investor",
+      "evidence_ids": [
+        "ev_10f8a057"
+      ],
+      "similarity": 0.84570147446377,
+      "dense_rank": 15,
+      "bm25_rank": null,
+      "rrf_score": null,
+      "cross_encoder_score": null,
+      "content_preview": "| Investor Metrics                                    | FY25 Q3   | FY25 Q4   | FY26 Q1   | FY26 Q2   | FY26 Q3   |\n|-----------------------------------------------------|-----------|-----------|-----"
+    },
+    {
+      "rank": 16,
+      "chunk_id": "chk_2eed269032b79abf",
+      "document_id": "msft_fy25_q4_earnings",
+      "evidence_ids": [
+        "ev_d692c2aa",
+        "ev_e19a8fef",
+        "ev_e3a6db64",
+        "ev_f7af381e",
+        "ev_fad657db",
+        "ev_ffdcf76c",
+        "ev_09ed38af",
+        "ev_1484ccec",
+        "ev_3f363d0f"
+      ],
+      "similarity": 0.841098308563232,
+      "dense_rank": 16,
+      "bm25_rank": null,
+      "rrf_score": null,
+      "cross_encoder_score": null,
+      "content_preview": "# Press Release & Webcast\n\nMicrosoft 365 Consumer products and cloud services revenue increased 21% driven by Microsoft 365 Consumer cloud revenue growth of 20%\n\nXbox content and services revenue incr"
+    },
+    {
+      "rank": 17,
+      "chunk_id": "chk_132b9a70637713dc",
+      "document_id": "msft_fy26_q1_investor",
+      "evidence_ids": [
+        "ev_41338030"
+      ],
+      "similarity": 0.840869903564453,
+      "dense_rank": 17,
+      "bm25_rank": null,
+      "rrf_score": null,
+      "cross_encoder_score": null,
+      "content_preview": "| Investor Metrics                                    | FY25 Q1   | FY25 Q2   | FY25 Q3   | FY25 Q4   | FY26 Q1   |\n|-----------------------------------------------------|-----------|-----------|-----"
+    },
+    {
+      "rank": 18,
+      "chunk_id": "chk_7e61f37cc84f3e55",
+      "document_id": "msft_fy26_q2_investor",
+      "evidence_ids": [
+        "ev_3ceda137",
+        "ev_5819b919",
+        "ev_5def546b",
+        "ev_71842393",
+        "ev_7ccff03f",
+        "ev_80d64079",
+        "ev_981470a9"
+      ],
+      "similarity": 0.838989853858948,
+      "dense_rank": 18,
+      "bm25_rank": null,
+      "rrf_score": null,
+      "cross_encoder_score": null,
+      "content_preview": "Growth rates include non-GAAP CC growth (GAAP % / CC %).\n\nMicrosoft 365 Consumer cloud revenue grew 29% (up 27% CC) driven by growth in revenue per user and Microsoft 365 Consumer subscriber growth of"
+    },
+    {
+      "rank": 19,
+      "chunk_id": "chk_409a0dda422040c0",
+      "document_id": "msft_fy25_q2_earnings",
+      "evidence_ids": [
+        "ev_0b6e98d1",
+        "ev_0e367cf1",
+        "ev_0ff868b0",
+        "ev_1389e011",
+        "ev_1547a62f",
+        "ev_156ddd9a",
+        "ev_1a7a0990",
+        "ev_215591eb",
+        "ev_23b8397d",
+        "ev_292fa12b",
+        "ev_2f25ce03"
+      ],
+      "similarity": 0.835544655588589,
+      "dense_rank": 19,
+      "bm25_rank": null,
+      "rrf_score": null,
+      "cross_encoder_score": null,
+      "content_preview": "\"We are innovating across our tech stack and helping customers unlock the full ROI of AI to capture the massive opportunity ahead, \" said Satya Nadella, chairman and chief executive officer of Microso"
+    },
+    {
+      "rank": 20,
+      "chunk_id": "chk_1ccc2bf59ec5081d",
+      "document_id": "msft_fy26_q3_earnings",
+      "evidence_ids": [
+        "ev_07a89340",
+        "ev_14e4ee6f",
+        "ev_2582e149",
+        "ev_341f254c",
+        "ev_4229cac5",
+        "ev_42a3049d",
+        "ev_48b41467",
+        "ev_61ac3414",
+        "ev_9a361e4c"
+      ],
+      "similarity": 0.834767068468543,
+      "dense_rank": 20,
+      "bm25_rank": null,
+      "rrf_score": null,
+      "cross_encoder_score": null,
+      "content_preview": "Net income was $31.8 billion and increased 23% on a GAAP basis, and increased 20% (up 18% in constant currency) on a non-GAAP basis\n\n# Microsoft Cloud and AI Strength Fuels Third Quarter Results\n\n# Bu"
+    }
+  ],
+  "latency": 1.1672496795654297,
+  "recall_at_1": 0,
+  "recall_at_5": 1,
+  "recall_at_10": 1,
+  "mrr": 0.5,
+  "first_relevant_chunk_rank": 2
+}

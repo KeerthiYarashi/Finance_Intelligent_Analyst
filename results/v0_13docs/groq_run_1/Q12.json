@@ -1,0 +1,248 @@
+{
+  "question_id": "Q12",
+  "question": "What was the revenue change for Windows OEM and Devices in Q4 FY26?",
+  "answerable": true,
+  "expected_answer": "Increased 6%",
+  "acceptable_keywords": [
+    "6%",
+    "increased 6"
+  ],
+  "generated_answer": "The information is not available in the uploaded documents.\n\nThe provided context mentions that \"Windows OEM and Devices revenue increased 6%\" in **FY26_Q1_PressRelease.pdf** (Page 1), but it does not provide data for **Q4 FY26**. The other documents refer to FY25 quarters or annual reports, not FY26 Q4.",
+  "citations": [
+    {
+      "file": "FY26_Q1_PressRelease.pdf",
+      "page": 2,
+      "quarter": "Q1"
+    },
+    {
+      "file": "FY25_Q2_PressRelease.pdf",
+      "page": 1,
+      "quarter": "Q2"
+    },
+    {
+      "file": "FY25_Q4_PressRelease.pdf",
+      "page": 1,
+      "quarter": "Q4"
+    },
+    {
+      "file": "FY25_Annual_Report.pdf",
+      "page": 14,
+      "quarter": "Annual"
+    }
+  ],
+  "retrieved_top20": [
+    {
+      "rank": 1,
+      "source": "FY25_Annual_Report.pdf",
+      "page": 23,
+      "quarter": "Annual",
+      "year": 2025,
+      "score": 0.6718,
+      "snippet": "$ $ Windows OEM and Devices revenue growth Revenue from sales of Windows Pro and non-Pro licenses sold through the OEM c"
+    },
+    {
+      "rank": 2,
+      "source": "FY25_Annual_Report.pdf",
+      "page": 25,
+      "quarter": "Annual",
+      "year": 2025,
+      "score": 0.6634,
+      "snippet": "Support Services, offset in part by a decline in Industry Solutions. Operating income increased $6.8 billion or 18%. Cos"
+    },
+    {
+      "rank": 3,
+      "source": "FY26_Q4_PressRelease.pdf",
+      "page": 1,
+      "quarter": "Q4",
+      "year": 2026,
+      "score": 0.6581,
+      "snippet": "currency), with the following business highlights:  \u2022 Windows OEM and Devices revenue decreased 7%   \u2022 XBOX content and "
+    },
+    {
+      "rank": 4,
+      "source": "FY25_Q4_PressRelease.pdf",
+      "page": 1,
+      "quarter": "Q4",
+      "year": 2025,
+      "score": 0.6433,
+      "snippet": "Twelve Months Ended June 30, \u00a0 \u00a0($ in millions, except per share amounts) Revenue Operating Income Net Income Diluted Ea"
+    },
+    {
+      "rank": 5,
+      "source": "FY25_Q2_PressRelease.pdf",
+      "page": 0,
+      "quarter": "Q2",
+      "year": 2025,
+      "score": 0.6386,
+      "snippet": "Revenue in Intelligent Cloud was $25.5 billion and increased 19%, with the following business highlights: \u00b7         Serv"
+    },
+    {
+      "rank": 6,
+      "source": "FY25_Annual_Report.pdf",
+      "page": 13,
+      "quarter": "Annual",
+      "year": 2025,
+      "score": 0.6376,
+      "snippet": "Cloud Gaming, advertising, and other cloud services. Search and news advertising, comprising Bing and Copilot, Microsoft"
+    },
+    {
+      "rank": 7,
+      "source": "FY26_Q1_PressRelease.pdf",
+      "page": 1,
+      "quarter": "Q1",
+      "year": 2026,
+      "score": 0.6357,
+      "snippet": "highlights:  \u2022 Windows OEM and Devices revenue increased 6%  \u2022 Xbox content and services revenue increased 1% (relativel"
+    },
+    {
+      "rank": 8,
+      "source": "FY25_Annual_Report.pdf",
+      "page": 13,
+      "quarter": "Annual",
+      "year": 2025,
+      "score": 0.6316,
+      "snippet": "Pricing changes and promotions, pricing variation that occurs when the mix of devices manufactured shifts from local and"
+    },
+    {
+      "rank": 9,
+      "source": "FY26_Q4_PressRelease.pdf",
+      "page": 4,
+      "quarter": "Q4",
+      "year": 2026,
+      "score": 0.6224,
+      "snippet": "Windows OEM and Devices revenue (7)%  0%  (7)%   XBOX content and services revenue (10)%  0%  (10)%   Search advertising"
+    },
+    {
+      "rank": 10,
+      "source": "FY26_Q2_PressRelease.pdf",
+      "page": 1,
+      "quarter": "Q2",
+      "year": 2026,
+      "score": 0.6164,
+      "snippet": "Revenue in Productivity and Business Processes was $34.1 billion and increased 16% (up 14% in constant  currency), with "
+    },
+    {
+      "rank": 11,
+      "source": "FY25_Q2_PressRelease.pdf",
+      "page": 1,
+      "quarter": "Q2",
+      "year": 2025,
+      "score": 0.6163,
+      "snippet": "Three Months Ended December 31, 2024 Percentage Change Y/Y (GAAP) Constant Currency Impact Percentage Change Y/Y Constan"
+    },
+    {
+      "rank": 12,
+      "source": "FY25_Q3_PressRelease.pdf",
+      "page": 1,
+      "quarter": "Q3",
+      "year": 2025,
+      "score": 0.6156,
+      "snippet": "Three Months Ended March 31, \u00a0($ in millions, except per share amounts) Revenue Operating Income Net Income Diluted Earn"
+    },
+    {
+      "rank": 13,
+      "source": "FY25_Annual_Report.pdf",
+      "page": 17,
+      "quarter": "Annual",
+      "year": 2025,
+      "score": 0.6155,
+      "snippet": "We distribute our products and services through OEMs that pre-install our software on new devices and servers they sell."
+    },
+    {
+      "rank": 14,
+      "source": "FY26_Q3_PressRelease.pdf",
+      "page": 3,
+      "quarter": "Q3",
+      "year": 2026,
+      "score": 0.6153,
+      "snippet": "Productivity and Business Processes $35,013   $29,944   17% $1,325  13%  Intelligent Cloud $34,681   $26,751   30% $506 "
+    },
+    {
+      "rank": 15,
+      "source": "FY25_Annual_Report.pdf",
+      "page": 25,
+      "quarter": "Annual",
+      "year": 2025,
+      "score": 0.6138,
+      "snippet": "Operating income increased $10.1 billion or 17%. Cost of revenue increased $2.8 billion or 14% driven by growth in Micro"
+    },
+    {
+      "rank": 16,
+      "source": "FY25_Q1_PressRelease.pdf",
+      "page": 1,
+      "quarter": "Q1",
+      "year": 2025,
+      "score": 0.6122,
+      "snippet": "Three Months Ended September 30, 2024 Percentage Change Y/Y (GAAP) Constant Currency Impact Percentage Change Y/Y Consta"
+    },
+    {
+      "rank": 17,
+      "source": "FY25_Q4_PressRelease.pdf",
+      "page": 0,
+      "quarter": "Q4",
+      "year": 2025,
+      "score": 0.6115,
+      "snippet": "Microsoft returned $9.4 billion to shareholders in the form of dividends and share repurchases in the fourth quarter of "
+    },
+    {
+      "rank": 18,
+      "source": "FY25_Q1_PressRelease.pdf",
+      "page": 0,
+      "quarter": "Q1",
+      "year": 2025,
+      "score": 0.6101,
+      "snippet": "Revenue in Intelligent Cloud was $24.1\u00a0billion and increased 20% (up 21% in constant currency), with the following busin"
+    },
+    {
+      "rank": 19,
+      "source": "FY25_Q2_PressRelease.pdf",
+      "page": 1,
+      "quarter": "Q2",
+      "year": 2025,
+      "score": 0.6068,
+      "snippet": "Three Months Ended December 31, \u00a0($ in millions, except per share amounts) Revenue Operating Income Net Income Diluted E"
+    },
+    {
+      "rank": 20,
+      "source": "FY25_Q3_PressRelease.pdf",
+      "page": 1,
+      "quarter": "Q3",
+      "year": 2025,
+      "score": 0.6031,
+      "snippet": "Three Months Ended March 31, 2025 Percentage Change Y/Y (GAAP) Constant Currency Impact Percentage Change Y/Y Constant C"
+    }
+  ],
+  "reranked_top4": [
+    {
+      "source": "FY26_Q1_PressRelease.pdf",
+      "page": 1,
+      "quarter": "Q1",
+      "snippet": "highlights:  \u2022 Windows OEM and Devices revenue increased 6%  \u2022 Xbox content and services revenue increased 1% (relativel"
+    },
+    {
+      "source": "FY25_Q2_PressRelease.pdf",
+      "page": 0,
+      "quarter": "Q2",
+      "snippet": "Revenue in Intelligent Cloud was $25.5 billion and increased 19%, with the following business highlights: \u00b7         Serv"
+    },
+    {
+      "source": "FY25_Q4_PressRelease.pdf",
+      "page": 0,
+      "quarter": "Q4",
+      "snippet": "Microsoft returned $9.4 billion to shareholders in the form of dividends and share repurchases in the fourth quarter of "
+    },
+    {
+      "source": "FY25_Annual_Report.pdf",
+      "page": 13,
+      "quarter": "Annual",
+      "snippet": "Cloud Gaming, advertising, and other cloud services. Search and news advertising, comprising Bing and Copilot, Microsoft"
+    }
+  ],
+  "latency": {
+    "retrieval": 0.04152107238769531,
+    "reranking": 2.993666410446167,
+    "generation": 10.337409973144531,
+    "total": 13.372597455978394
+  },
+  "llm_model": "qwen/qwen3.8-27b (Groq)"
+}

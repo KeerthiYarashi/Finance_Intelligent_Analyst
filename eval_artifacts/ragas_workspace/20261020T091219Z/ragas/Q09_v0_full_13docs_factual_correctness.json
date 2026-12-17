@@ -1,0 +1,58 @@
+{
+  "id": "Q09",
+  "system": "v0_full_13docs",
+  "metric": "factual_correctness",
+  "trace_sha256": "4087cb201e9378433f1896fde3effb303d5b5b7fb17e364dd123b7ea00c38f95",
+  "score": null,
+  "status": "error",
+  "judge_calls": [
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    },
+    {
+      "status": "success",
+      "input_tokens": 453,
+      "output_tokens": 123,
+      "seconds": 0.7340000000003783,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "e7913ff6413f85b6f84bbb375c02a3b4455fe1e2b336b7ebb43c3ccf5391f061",
+      "completion": "{\n  \"claims\": [\n    \"The latest quarter is the fourth quarter of fiscal year 2025, which ended on June 30, 2025.\",\n    \"Total revenue in the latest quarter was $76.4 billion.\"\n  ]\n}",
+      "finish_reason": "stop"
+    },
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    },
+    {
+      "status": "success",
+      "input_tokens": 411,
+      "output_tokens": 119,
+      "seconds": 61.46799999999712,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "8d71e87957b3a0ee0919aca61cfc1a89d161318a774b813b9fecd5eb16fb8949",
+      "completion": "{\n  \"claims\": [\n    \"$90.0 billion was the amount reported for Q4 FY26 covering the three months ended June 30, 2026.\"\n  ]\n}",
+      "finish_reason": "stop"
+    },
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    },
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    },
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    }
+  ],
+  "human_review": false,
+  "error_class": "RateLimitError",
+  "wall_seconds": 133.46799999999712
+}

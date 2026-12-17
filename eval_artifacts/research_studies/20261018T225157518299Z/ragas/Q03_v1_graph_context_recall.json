@@ -1,0 +1,22 @@
+{
+  "id": "Q03",
+  "system": "v1_graph",
+  "metric": "context_recall",
+  "trace_sha256": "d52a0b4a2e1a4904ab583ae8d24229c9cbf463069482920147affdea331dfddb",
+  "score": 1.0,
+  "status": "scored",
+  "judge_calls": [
+    {
+      "status": "success",
+      "input_tokens": 2842,
+      "output_tokens": 147,
+      "seconds": 1.0,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "a8b02b92e6ef292fe954534939bca286078dbef117b7b439918a77809eb22247",
+      "completion": "{\n  \"classifications\": [\n    {\n      \"statement\": \"$12.7 billion in dividends and share repurchases\",\n      \"reason\": \"The context explicitly states that Microsoft returned $12.7\u202fbillion to shareholders in the form of dividends and share repurchases in Q2 FY26.\",\n      \"attributed\": 1\n    }\n  ]\n}",
+      "finish_reason": "stop"
+    }
+  ],
+  "human_review": false,
+  "wall_seconds": 12.984000000000378
+}

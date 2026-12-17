@@ -1,0 +1,32 @@
+{
+  "id": "Q01",
+  "system": "v1",
+  "metric": "faithfulness",
+  "trace_sha256": "313e2c5f791b7f6c3d71d3370549f1305e04d70f47b711ec87b8ae6fb29c0f71",
+  "score": 1.0,
+  "status": "scored",
+  "judge_calls": [
+    {
+      "status": "success",
+      "input_tokens": 686,
+      "output_tokens": 309,
+      "seconds": 1.0,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "4653605dab3711243b2473f4f9e9c96aa4d8f1a6b2a52faf55f4ca4fcf2c2a99",
+      "completion": "{\"statements\":[\"The provided context does not contain the total revenue figure for Microsoft in Q4 FY26.\",\"Source 1, Source 2, and Source 3 only provide specific investor metrics for FY26 Q4 and do not list total company revenue.\",\"Source 4 provides the total revenue for FY25 Q4, which is $76.4 billion, and that period is not the requested FY26 Q4.\",\"Substituting the FY25 Q4 figure would violate the temporal grounding guideline.\",\"Therefore, the evidence is insufficient to answer the question about Microsoft total revenue in Q4 FY26.\"]}",
+      "finish_reason": "stop"
+    },
+    {
+      "status": "success",
+      "input_tokens": 1973,
+      "output_tokens": 496,
+      "seconds": 1.6090000000003783,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "81c033d4693dc905fc480b87dc8f0b34c00f75116165644343976d0c51ad5a60",
+      "completion": "{\n  \"statements\": [\n    {\n      \"statement\": \"The provided context does not contain the total revenue figure for Microsoft in Q4 FY26.\",\n      \"reason\": \"The context includes detailed metrics and revenue figures for FY25 Q4 and various FY26 quarters, but no explicit total revenue number for Microsoft in Q4 FY26 is presented.\",\n      \"verdict\": 1\n    },\n    {\n      \"statement\": \"Source 1, Source 2, and Source 3 only provide specific investor metrics for FY26 Q4 and do not list total company revenue.\",\n      \"reason\": \"The tables labeled as investor metrics for FY26 Q4 contain growth percentages and segment revenues, but none of them give an overall total revenue figure for the company.\",\n      \"verdict\": 1\n    },\n    {\n      \"statement\": \"Source 4 provides the total revenue for FY25 Q4, which is $76.4 billion, and that period is not the requested FY26 Q4.\",\n      \"reason\": \"The earnings release excerpt states that revenue was $76.4\u202fbillion for FY25 Q4, confirming the figure and its fiscal period, which differs from FY26 Q4.\",\n      \"verdict\": 1\n    },\n    {\n      \"statement\": \"Substituting the FY25 Q4 figure would violate the temporal grounding guideline.\",\n      \"reason\": \"Using a revenue figure from FY25 Q4 to answer a question about FY26 Q4 would be temporally inaccurate, breaching the guideline that requires matching the time frame of the evidence to the query.\",\n      \"verdict\": 1\n    },\n    {\n      \"statement\": \"Therefore, the evidence is insufficient to answer the question about Microsoft total revenue in Q4 FY26.\",\n      \"reason\": \"Since the context lacks any explicit total revenue number for FY26 Q4 and only provides FY25 Q4 data, there is insufficient evidence to determine Microsoft\u2019s total revenue for that quarter.\",\n      \"verdict\": 1\n    }\n  ]\n}",
+      "finish_reason": "stop"
+    }
+  ],
+  "human_review": false,
+  "wall_seconds": 26.546000000000276
+}

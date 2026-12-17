@@ -1,0 +1,66 @@
+{
+  "baseline": [
+    {
+      "id": "vq001",
+      "valid": "PASS",
+      "abstained": false,
+      "latency": 1.040229320526123
+    },
+    {
+      "id": "vq002",
+      "valid": "PASS",
+      "abstained": true,
+      "latency": 10.48056173324585
+    },
+    {
+      "id": "vq003",
+      "valid": "PASS",
+      "abstained": false,
+      "latency": 1.0660290718078613
+    },
+    {
+      "id": "vq004",
+      "valid": "PASS",
+      "abstained": false,
+      "latency": 0.987661600112915
+    },
+    {
+      "id": "vq005",
+      "valid": "PASS",
+      "abstained": true,
+      "latency": 9.956295013427734
+    }
+  ],
+  "vlm": [
+    {
+      "id": "vq001",
+      "valid": "PASS",
+      "abstained": false,
+      "latency": 1.1006808280944824
+    },
+    {
+      "id": "vq002",
+      "valid": "UNCERTAIN",
+      "abstained": true,
+      "latency": 9.105863332748413
+    },
+    {
+      "id": "vq003",
+      "valid": "PASS",
+      "abstained": false,
+      "latency": 1.079486608505249
+    },
+    {
+      "id": "vq004",
+      "valid": "PASS",
+      "abstained": false,
+      "latency": 0.8590738773345947
+    },
+    {
+      "id": "vq005",
+      "valid": "UNCERTAIN",
+      "abstained": true,
+      "latency": 9.451794862747192
+    }
+  ]
+}

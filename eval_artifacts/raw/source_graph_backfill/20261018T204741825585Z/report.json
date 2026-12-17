@@ -1,0 +1,53 @@
+{
+  "policy": "source_quarterly_prose_v1",
+  "applied": true,
+  "raw_evidence_count": 2814,
+  "source_documents": [
+    "msft_fy25_annual_annual",
+    "msft_fy25_q1_earnings",
+    "msft_fy25_q2_earnings",
+    "msft_fy25_q3_earnings",
+    "msft_fy25_q4_earnings",
+    "msft_fy26_q1_earnings",
+    "msft_fy26_q1_investor",
+    "msft_fy26_q2_earnings",
+    "msft_fy26_q2_investor",
+    "msft_fy26_q3_earnings",
+    "msft_fy26_q3_investor",
+    "msft_fy26_q4_earnings",
+    "msft_fy26_q4_investor"
+  ],
+  "candidate_facts": 37,
+  "skipped": {
+    "no_unique_document_quarter": 1016,
+    "table_or_image_requires_structural_verification": 225,
+    "unverified_or_nonquarterly_section_scope": 343,
+    "not_a_direct_metric_statement": 946,
+    "ambiguous_basis_horizon_or_comparison": 174,
+    "no_single_unambiguous_explicit_amount": 27,
+    "multiple_or_missing_metric_amounts": 45,
+    "conflicting_or_multiple_periods": 1
+  },
+  "candidates_by_document": {
+    "msft_fy25_q1_earnings": 4,
+    "msft_fy25_q2_earnings": 4,
+    "msft_fy25_q3_earnings": 4,
+    "msft_fy25_q4_earnings": 4,
+    "msft_fy26_q1_earnings": 2,
+    "msft_fy26_q1_investor": 3,
+    "msft_fy26_q2_earnings": 3,
+    "msft_fy26_q2_investor": 3,
+    "msft_fy26_q3_earnings": 3,
+    "msft_fy26_q3_investor": 1,
+    "msft_fy26_q4_earnings": 3,
+    "msft_fy26_q4_investor": 3
+  },
+  "before_graph_sha256": "9459b195a6ab5712010f4d159fff488991c3d5e4a6cc2e050768b9df2e99b16c",
+  "no_llm_api_calls": true,
+  "matched_facts": 37,
+  "existing_graph_unchanged": true,
+  "added_nodes": 37,
+  "added_relationships": 111,
+  "idempotence_check_matched": 37,
+  "idempotent_replay_verified": true
+}

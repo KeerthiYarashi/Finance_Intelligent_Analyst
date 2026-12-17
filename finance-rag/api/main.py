@@ -61,7 +61,7 @@ def stats_route():
             "collection_name": db._collection.name,
             "total_chunks": count,
             "embedding_model": "FastEmbed",
-            "llm_model": "gemini-3.7-flash"
+            "llm_model": "qwen3:8b"
         }
     except Exception as e:
         return {"error": "DB not initialized yet"}

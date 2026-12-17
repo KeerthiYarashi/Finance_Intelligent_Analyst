@@ -1,0 +1,138 @@
+{
+  "request": {
+    "workspace_id": "workspace_default",
+    "company_id": "microsoft",
+    "conversation_id": "verification_cfe563ed22",
+    "message": "comapre  of \"FY26_Q4_PressRelease.pdf and fy25 Q4",
+    "generation_mode": "rag"
+  },
+  "final": {
+    "type": "done",
+    "status": "success",
+    "abstained": false,
+    "abstention_reason": "NONE",
+    "answer": "| Metric | FY25Q4 | FY26Q4 |\n|---|---:|---:|\n| Total revenue | $76,441 million | $90,007 million |\n| Operating income | $34,323 million | $40,603 million |\n| GAAP net income | $27,233 million | $35,766 million |\n\nSources:\n- FY25Q4: [SOURCE 1] [SOURCE 2]\n- FY26Q4: [SOURCE 3] [SOURCE 4]\n\nFigures use the three-month statement columns and their explicit source unit captions.",
+    "conversation_id": "verification_cfe563ed22",
+    "sources": [
+      {
+        "evidence_id": "ev_cfd01f05",
+        "document_id": "msft_fy25_q4_earnings",
+        "source_filename": "FY25_Q4_PressRelease.pdf",
+        "page": 4,
+        "section": "Financial Report",
+        "evidence_type": "table",
+        "excerpt": "|                                      | Three Months Ended   | Three Months Ended   | Twelve Months Ended   | Twelve Months Ended   |\n|--------------------------------------|----------------------|----------------------|-----------------------|-----------------------|\n|                                      | 2025                 | June 30, 2024        | 2025                  | June 30, 2024      ...",
+        "rank": 1
+      },
+      {
+        "evidence_id": "ev_c5e7a5b9",
+        "document_id": "msft_fy25_q4_earnings",
+        "source_filename": "FY25_Q4_PressRelease.pdf",
+        "page": 3,
+        "section": "Financial Report",
+        "evidence_type": "text",
+        "excerpt": "significant investments in products and services that may not achieve expected returns;\n\ncyberattacks and security vulnerabilities that could lead to reduced revenue, increased costs, liability claims, or harm to our reputation or competitive position;\n\nMicrosoft (Nasdaq \"MSFT\" @microsoft) creates platforms and tools powered by AI to deliver innovative solutions that meet the evolving needs of our...",
+        "rank": 2
+      },
+      {
+        "evidence_id": "ev_cae2a69a",
+        "document_id": "msft_fy26_q4_earnings",
+        "source_filename": "FY26_Q4_PressRelease.pdf",
+        "page": 8,
+        "section": "Financial Report",
+        "evidence_type": "table",
+        "excerpt": "|                                      | Three Months Ended June 30,   | Three Months Ended June 30,   | Twelve Months Ended June 30,   | Twelve Months Ended June 30,   |\n|--------------------------------------|-------------------------------|-------------------------------|--------------------------------|--------------------------------|\n|                                      | 2026             ...",
+        "rank": 3
+      },
+      {
+        "evidence_id": "ev_c8803be1",
+        "document_id": "msft_fy26_q4_earnings",
+        "source_filename": "FY26_Q4_PressRelease.pdf",
+        "page": 7,
+        "section": "Financial Report",
+        "evidence_type": "text",
+        "excerpt": "Note to editors: For more information, news and perspectives from Microsoft, please visit the Microsoft News Center at http://www.microsoft.com/news. Web links, telephone numbers, and titles were correct at time of publication, but may since have changed. Shareholder and financial information, as well as today's 2:30 p.m. Pacific time conference call with investors and analysts, is available at ht...",
+        "rank": 4
+      }
+    ],
+    "calculations": null,
+    "validation_status": "PASS",
+    "latency_ms": 16759.460599991144,
+    "cag": null,
+    "workflow": {
+      "engine": "langgraph",
+      "version": "v1-source-bound-3",
+      "request_id": "8d2a521075f14426be5486acb8b8ab90",
+      "route": "rag",
+      "nodes": [
+        "load_memory",
+        "analyze",
+        "cag",
+        "answer_cache",
+        "rewrite",
+        "hybrid_retrieve",
+        "knowledge_retrieve",
+        "select_context",
+        "prepare_context",
+        "calculate",
+        "generate",
+        "validate",
+        "finalize",
+        "persist_memory"
+      ],
+      "stage_seconds": {
+        "load_memory": 1.5517342999955872,
+        "analyze": 1.2727817999984836,
+        "cag": 6.459999713115394e-05,
+        "answer_cache": 0.9279808999999659,
+        "rewrite": 2.0799998310394585e-05,
+        "hybrid_retrieve": 1.5896481000090716,
+        "knowledge_retrieve": 3.4128485999972327,
+        "select_context": 2.385073099998408,
+        "prepare_context": 0.0002869000018108636,
+        "calculate": 0.7651073999877553,
+        "generate": 6.730000313837081e-05,
+        "validate": 0.0013565999979618937,
+        "finalize": 0.0005984000017633662
+      },
+      "knowledge_diagnostics": {
+        "company_memory": {
+          "evidence_ids": [],
+          "rehydrated_chunks": 0,
+          "new_candidates": 0
+        },
+        "graph": {
+          "evidence_ids": [],
+          "rehydrated_chunks": 0,
+          "new_candidates": 0
+        },
+        "selected_sources_with_graph_evidence": 0
+      }
+    },
+    "usage": {
+      "calls": [],
+      "api_attempts": 0,
+      "token_usage_complete": true,
+      "cached_input_tokens": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "wall_seconds": 13.111069199992926,
+      "cost_usd": null,
+      "cost_status": "requires_versioned_price_schedule"
+    }
+  },
+  "event_types": [
+    "status",
+    "status",
+    "status",
+    "status",
+    "status",
+    "status",
+    "status",
+    "metadata",
+    "status",
+    "token",
+    "status",
+    "done"
+  ]
+}

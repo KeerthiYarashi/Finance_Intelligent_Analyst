@@ -1,0 +1,48 @@
+{
+  "id": "Q08",
+  "system": "hirec_adaptation",
+  "metric": "factual_correctness",
+  "trace_sha256": "693c256f3455aee12ac65ea41086b2b923436e1a5a42c0b1271cb2b61da777f0",
+  "score": null,
+  "status": "error",
+  "judge_calls": [
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    },
+    {
+      "status": "success",
+      "input_tokens": 430,
+      "output_tokens": 126,
+      "seconds": 0.7349999999987631,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "918dc5ab5ec4659582fe4ca2035ab1339206761eb73c0f277ebb5b19404007cf",
+      "completion": "{\"claims\":[\"Q2 had the highest net income at $38,458M.\",\"Q1 net income was approximately $27,747M.\",\"Q3 net income was $31,778M.\",\"Q4 net income was $35,766M.\"]}",
+      "finish_reason": "stop"
+    },
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    },
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    },
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    },
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    }
+  ],
+  "human_review": false,
+  "error_class": "RateLimitError",
+  "wall_seconds": 120.25
+}

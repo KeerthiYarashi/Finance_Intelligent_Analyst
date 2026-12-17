@@ -1,0 +1,673 @@
+{
+  "question_id": "Q15",
+  "run_id": 1,
+  "config": "v1_hybrid_no_ce",
+  "git_commit_hash": "1891c9a7395451dc8c686f5b110f49be8fa81d6e",
+  "timestamp": "2026-10-14T18:35:39.320711",
+  "query": "Summarize the key financial highlights of Q4 FY26 in three sentences.",
+  "category": "summary",
+  "answerable": true,
+  "expected_answer": "Should mention Q4 revenue ($90B), growth (18%), and key segment performance",
+  "acceptable_keywords": [
+    "90",
+    "Q4",
+    "revenue"
+  ],
+  "relevant_sources": [
+    "PressReleaseFY26Q4.pdf"
+  ],
+  "required_quarters": [
+    "Q4"
+  ],
+  "pipeline_revision": "period_selection_v2",
+  "model_settings": {
+    "provider": "groq",
+    "model": "qwen/qwen3.8-27b",
+    "temperature": 0.0,
+    "max_tokens": 400
+  },
+  "analysis": {
+    "query": "Summarize the key financial highlights of Q4 FY26 in three sentences.",
+    "query_type": "NUMERICAL",
+    "fiscal_periods": [
+      "Q4 FY26"
+    ],
+    "fiscal_periods_inferred": false,
+    "target_metrics": [],
+    "document_preference": "earnings",
+    "requires_calculation": true,
+    "requires_visual_reasoning": false,
+    "requires_multi_document": false,
+    "is_conversational": false,
+    "is_conceptual": false
+  },
+  "rewritten_query": "Summarize the key financial highlights of Q4 FY26 in three sentences.",
+  "retrieved_candidates_count": 21,
+  "graph_enabled": true,
+  "graph_added_candidates": 1,
+  "graph_latency": 0.9270708560943604,
+  "graph_available": true,
+  "graph_error": null,
+  "retrieved_candidates": [
+    {
+      "rank": 1,
+      "chunk_id": "chk_9f380a7319bba345",
+      "document_id": "msft_fy26_q4_investor",
+      "source_file": "msft_fy26_q4_investor",
+      "page": 6,
+      "dense_rank": 2,
+      "bm25_rank": 2,
+      "rrf_score": 0.037096774193548385,
+      "content_preview": "| Trended Financial Highlights                       | FY25 Q4   | FY26 Q1   | FY26 Q2   | FY26 Q3   | FY26 Q4   |\n|----"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "chk_1ff055032ee6916b",
+      "document_id": "msft_fy26_q4_investor",
+      "source_file": "msft_fy26_q4_investor",
+      "page": 7,
+      "dense_rank": 9,
+      "bm25_rank": 6,
+      "rrf_score": 0.03409090909090909,
+      "content_preview": "| Investor Metrics                                          | FY25 Q4   | FY26 Q1   | FY26 Q2    | FY26 Q3     | FY26 Q4"
+    },
+    {
+      "rank": 3,
+      "chunk_id": "chk_af55eb0ea5ff2163",
+      "document_id": "msft_fy26_q4_investor",
+      "source_file": "msft_fy26_q4_investor",
+      "page": 13,
+      "dense_rank": 15,
+      "bm25_rank": 14,
+      "rrf_score": 0.030873873873873876,
+      "content_preview": "| Investor Metrics                                 | FY25 Q4   | FY26 Q1   | FY26 Q2     | FY26 Q3     | FY26 Q4   |\n|--"
+    },
+    {
+      "rank": 4,
+      "chunk_id": "chk_dc24a837076d61c1",
+      "document_id": "msft_fy26_q4_investor",
+      "source_file": "msft_fy26_q4_investor",
+      "page": 11,
+      "dense_rank": 17,
+      "bm25_rank": 15,
+      "rrf_score": 0.030268398268398267,
+      "content_preview": "| Investor Metrics                                     | FY25 Q4     | FY26 Q1   | FY26 Q2   | FY26 Q3   | FY26 Q4   |\n|"
+    },
+    {
+      "rank": 5,
+      "chunk_id": "chk_6b15d84ae6124dcc",
+      "document_id": "msft_fy26_q4_investor",
+      "source_file": "msft_fy26_q4_investor",
+      "page": 4,
+      "dense_rank": 1,
+      "bm25_rank": 5,
+      "rrf_score": 0.030189155107187896,
+      "content_preview": "# FY26 Q4 Financial Summary"
+    },
+    {
+      "rank": 6,
+      "chunk_id": "chk_f4a1a1629ff77f6f",
+      "document_id": "msft_fy26_q4_investor",
+      "source_file": "msft_fy26_q4_investor",
+      "page": 13,
+      "dense_rank": 7,
+      "bm25_rank": 1,
+      "rrf_score": 0.029752874969415217,
+      "content_preview": "# FY26 Q4 Segment Highlights: More Personal Computing\n\n# Windows OEM and Devices\n\n# Search\n\n# Appendix\n\nCash flow reconc"
+    },
+    {
+      "rank": 7,
+      "chunk_id": "chk_c10e5e5e3a1e62bb",
+      "document_id": "msft_fy26_q3_investor",
+      "source_file": "msft_fy26_q3_investor",
+      "page": 6,
+      "dense_rank": 12,
+      "bm25_rank": 18,
+      "rrf_score": 0.02610844017094017,
+      "content_preview": "| Investor Metrics                                          | FY25 Q3   | FY25 Q4   | FY26 Q1   | FY26 Q2   | FY26 Q3   "
+    },
+    {
+      "rank": 8,
+      "chunk_id": "chk_5e1ea560b98d87d5",
+      "document_id": "msft_fy26_q1_investor",
+      "source_file": "msft_fy26_q1_investor",
+      "page": 5,
+      "dense_rank": 14,
+      "bm25_rank": 19,
+      "rrf_score": 0.021133681149503935,
+      "content_preview": "# FY26 Q1 Financial Highlights\n\nCash flow from operations was $45.1 billion, up 32% driven by strong cloud billings and "
+    },
+    {
+      "rank": 9,
+      "chunk_id": "chk_ebc7739a89e3aefb",
+      "document_id": "msft_fy26_q4_investor",
+      "source_file": "msft_fy26_q4_investor",
+      "page": 4,
+      "dense_rank": 6,
+      "bm25_rank": null,
+      "rrf_score": 0.017424242424242422,
+      "content_preview": "| ($ in billions, except per share amounts)   | FY26 Q4   | Growth   | CC Growth*   |\n|---------------------------------"
+    },
+    {
+      "rank": 10,
+      "chunk_id": "chk_09711ee5e0a83735",
+      "document_id": "msft_fy25_q4_earnings",
+      "source_file": "msft_fy25_q4_earnings",
+      "page": 2,
+      "dense_rank": 11,
+      "bm25_rank": null,
+      "rrf_score": 0.01619718309859155,
+      "content_preview": "|                                         | Three Months Ended June 30,         | Three Months Ended June 30,   | Three "
+    },
+    {
+      "rank": 11,
+      "chunk_id": "chk_40bdc511abf71880",
+      "document_id": "msft_fy25_q4_earnings",
+      "source_file": "msft_fy25_q4_earnings",
+      "page": 1,
+      "dense_rank": null,
+      "bm25_rank": 9,
+      "rrf_score": 0.01594202898550725,
+      "content_preview": "# Fiscal Year 2025 Results\n\nDynamics products and cloud services revenue increased 18% (up 17% in constant currency) dri"
+    },
+    {
+      "rank": 12,
+      "chunk_id": "chk_737161f7c414d679",
+      "document_id": "msft_fy26_q4_investor",
+      "source_file": "msft_fy26_q4_investor",
+      "page": 5,
+      "dense_rank": null,
+      "bm25_rank": 3,
+      "rrf_score": 0.015079365079365078,
+      "content_preview": "The following table adjusts for the impact from investments in OpenAl and reconciles our financial results reported in a"
+    },
+    {
+      "rank": 13,
+      "chunk_id": "chk_83e315328f94690b",
+      "document_id": "msft_fy26_q4_investor",
+      "source_file": "msft_fy26_q4_investor",
+      "page": 5,
+      "dense_rank": null,
+      "bm25_rank": 4,
+      "rrf_score": 0.01484375,
+      "content_preview": "# Impact from Investmentsin OpenAl\n\n# Impact from Discrete Items\n\n# Capital Expenditures\n\nReturned $10.2 billion to shar"
+    },
+    {
+      "rank": 14,
+      "chunk_id": "chk_a1ac0c5c43998524",
+      "document_id": "msft_fy25_q4_earnings",
+      "source_file": "msft_fy25_q4_earnings",
+      "page": 7,
+      "dense_rank": 18,
+      "bm25_rank": null,
+      "rrf_score": 0.014743589743589742,
+      "content_preview": "|                                     | Three Months Ended   | Three Months Ended   | Twelve Months Ended   | Twelve Mon"
+    },
+    {
+      "rank": 15,
+      "chunk_id": "chk_9865af830f431078",
+      "document_id": "msft_fy25_annual_annual",
+      "source_file": "msft_fy25_annual_annual",
+      "page": 9,
+      "dense_rank": null,
+      "bm25_rank": 8,
+      "rrf_score": 0.014705882352941176,
+      "content_preview": "We prioritize security above all else and we offer our customers integrated AI-driven products addressing security, comp"
+    },
+    {
+      "rank": 16,
+      "chunk_id": "chk_5ac911e72b81f37b",
+      "document_id": "msft_fy26_q4_investor",
+      "source_file": "msft_fy26_q4_investor",
+      "page": 3,
+      "dense_rank": 5,
+      "bm25_rank": null,
+      "rrf_score": 0.014615384615384615,
+      "content_preview": "# Agenda\n\nFinancial Summary and Highlights Business Highlights Segment Overview and Highlights Appendix"
+    },
+    {
+      "rank": 17,
+      "chunk_id": "chk_bc76a6b8fcf35c50",
+      "document_id": "msft_fy26_q4_investor",
+      "source_file": "msft_fy26_q4_investor",
+      "page": 11,
+      "dense_rank": null,
+      "bm25_rank": 7,
+      "rrf_score": 0.01417910447761194,
+      "content_preview": "Enterprise and partner services revenue grew 6% (up 5% CC) driven by Enterprise Support Services\n\nServer products revenu"
+    },
+    {
+      "rank": 18,
+      "chunk_id": "chk_c95d8361e2462aec",
+      "document_id": "msft_fy26_q1_earnings",
+      "source_file": "PressReleaseFY26Q1.pdf",
+      "page": 8,
+      "dense_rank": 10,
+      "bm25_rank": null,
+      "rrf_score": 0.013964285714285712,
+      "content_preview": "|                                                | Three Months Ended September 30,   | Three Months Ended September 30,"
+    },
+    {
+      "rank": 19,
+      "chunk_id": "chk_dcb8833c62b2ac74",
+      "document_id": "msft_fy25_q1_earnings",
+      "source_file": "msft_fy25_q1_earnings",
+      "page": 5,
+      "dense_rank": 8,
+      "bm25_rank": null,
+      "rrf_score": 0.01375,
+      "content_preview": "# CASH FLOWS STATEMENTS (In millions) (Unaudited)\n\n# Three Months Ended\n\n# SEGMENT REVENUE AND OPERATING INCOME (In mill"
+    },
+    {
+      "rank": 20,
+      "chunk_id": "chk_a0eb8f793666b169",
+      "document_id": "msft_fy26_q4_investor",
+      "source_file": "msft_fy26_q4_investor",
+      "page": 9,
+      "dense_rank": null,
+      "bm25_rank": 10,
+      "rrf_score": 0.013571428571428571,
+      "content_preview": "Dynamics 365 revenue grew 13% (up 12% CC) against a strong prior-year comparable, with continued moderation in bookings\n"
+    },
+    {
+      "rank": 21,
+      "chunk_id": "chk_6162dbb1c80fff90",
+      "document_id": "msft_fy26_q4_investor",
+      "source_file": "msft_fy26_q4_investor",
+      "page": 9,
+      "dense_rank": null,
+      "bm25_rank": null,
+      "rrf_score": null,
+      "content_preview": "| Investor Metrics                                    | FY25 Q4   | FY26 Q1   | FY26 Q2   | FY26 Q3   | FY26 Q4   |\n|---"
+    }
+  ],
+  "reranked_chunks": [
+    {
+      "rank": 1,
+      "chunk_id": "chk_f4a1a1629ff77f6f",
+      "document_id": "msft_fy26_q4_investor",
+      "source_file": "msft_fy26_q4_investor",
+      "page": 13,
+      "cross_encoder_score": null,
+      "content_preview": "# FY26 Q4 Segment Highlights: More Personal Computing\n\n# Windows OEM and Devices\n\n# Search\n\n# Appendix\n\nCash flow reconc"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "chk_9f380a7319bba345",
+      "document_id": "msft_fy26_q4_investor",
+      "source_file": "msft_fy26_q4_investor",
+      "page": 6,
+      "cross_encoder_score": null,
+      "content_preview": "| Trended Financial Highlights                       | FY25 Q4   | FY26 Q1   | FY26 Q2   | FY26 Q3   | FY26 Q4   |\n|----"
+    },
+    {
+      "rank": 3,
+      "chunk_id": "chk_83e315328f94690b",
+      "document_id": "msft_fy26_q4_investor",
+      "source_file": "msft_fy26_q4_investor",
+      "page": 5,
+      "cross_encoder_score": null,
+      "content_preview": "# Impact from Investmentsin OpenAl\n\n# Impact from Discrete Items\n\n# Capital Expenditures\n\nReturned $10.2 billion to shar"
+    },
+    {
+      "rank": 4,
+      "chunk_id": "chk_5ac911e72b81f37b",
+      "document_id": "msft_fy26_q4_investor",
+      "source_file": "msft_fy26_q4_investor",
+      "page": 3,
+      "cross_encoder_score": null,
+      "content_preview": "# Agenda\n\nFinancial Summary and Highlights Business Highlights Segment Overview and Highlights Appendix"
+    },
+    {
+      "rank": 5,
+      "chunk_id": "chk_6b15d84ae6124dcc",
+      "document_id": "msft_fy26_q4_investor",
+      "source_file": "msft_fy26_q4_investor",
+      "page": 4,
+      "cross_encoder_score": null,
+      "content_preview": "# FY26 Q4 Financial Summary"
+    },
+    {
+      "rank": 6,
+      "chunk_id": "chk_737161f7c414d679",
+      "document_id": "msft_fy26_q4_investor",
+      "source_file": "msft_fy26_q4_investor",
+      "page": 5,
+      "cross_encoder_score": null,
+      "content_preview": "The following table adjusts for the impact from investments in OpenAl and reconciles our financial results reported in a"
+    },
+    {
+      "rank": 7,
+      "chunk_id": "chk_bc76a6b8fcf35c50",
+      "document_id": "msft_fy26_q4_investor",
+      "source_file": "msft_fy26_q4_investor",
+      "page": 11,
+      "cross_encoder_score": null,
+      "content_preview": "Enterprise and partner services revenue grew 6% (up 5% CC) driven by Enterprise Support Services\n\nServer products revenu"
+    },
+    {
+      "rank": 8,
+      "chunk_id": "chk_a0eb8f793666b169",
+      "document_id": "msft_fy26_q4_investor",
+      "source_file": "msft_fy26_q4_investor",
+      "page": 9,
+      "cross_encoder_score": null,
+      "content_preview": "Dynamics 365 revenue grew 13% (up 12% CC) against a strong prior-year comparable, with continued moderation in bookings\n"
+    }
+  ],
+  "expanded_context": "SOURCE 1 [Directly Retrieved | Type: Investor Presentation Slide]\nEvidence IDs: ev_d6a411cd, ev_dbb5ba91, ev_f951e7e7, ev_5545e11b, ev_38d0acc6, ev_51e4ba4b, ev_6e56b646, ev_813c6c08, ev_8a24188e, ev_41a60549, ev_b19f8633\nDocument: msft_fy26_q4_investor\nPage: 13\nSection: None\nContent:\n# FY26 Q4 Segment Highlights: More Personal Computing\n\n# Windows OEM and Devices\n\n# Search\n\n# Appendix\n\nCash flow reconciliation\n\nConstant currency reconciliations\n\nThe following slides provide reconciliations between the GAAP and non-GAAP financial measures presented:\n\nImpact from investments in OpenAl\n\nReconciliation of GAAP and Non-GAAP Financial Measures Our presentation of fourth-quarter performance includes non-GAAP financial measures.\n\n# Three Months Ended June 30,\n\n*Adjustment is the impact from investments in OpenAl\n\nSOURCE 2 [Directly Retrieved | Type: Primary Financial Table]\nEvidence IDs: ev_8eeefe96\nDocument: msft_fy26_q4_investor\nPage: 6\nSection: None\nContent:\n| Trended Financial Highlights                       | FY25 Q4   | FY26 Q1   | FY26 Q2   | FY26 Q3   | FY26 Q4   |\n|----------------------------------------------------|-----------|-----------|-----------|-----------|-----------|\n| Capital expenditures (in billions)                 | $24.2     | $34.9     | $37.5     | $31.9     | $41.0     |\n| Cash paid for property and equipment (in billions) | $17.1     | $19.4     | $29.9     | $30.9     | $35.8     |\n| Finance leases (in billions)                       | $6.5      | $11.1     | $6.7      | $4.7      | $5.6      |\n| Short-lived asset mix of capital expenditures      | <half     | ~half     | ~2/3's    | ~2/3's    | ~2/3's    |\n\nSOURCE 3 [Directly Retrieved | Type: Investor Presentation Slide]\nEvidence IDs: ev_8034e5ef, ev_fb5e06bc, ev_01bc9b5f, ev_230513ea, ev_58b08973, ev_7881f3f6\nDocument: msft_fy26_q4_investor\nPage: 5\nSection: None\nContent:\n# Impact from Investmentsin OpenAl\n\n# Impact from Discrete Items\n\n# Capital Expenditures\n\nReturned $10.2 billion to shareholders with $6.8 billion in dividends and $3.4 billion in share repurchases\n\na  spn o   sp t s   s -s  s f d   n 'i  s   rd   ent .\n\n# FY26 Q4 Financial Highlights\n\nSOURCE 4 [Directly Retrieved | Type: Investor Presentation Slide]\nEvidence IDs: ev_2ca130f7, ev_87c1e947\nDocument: msft_fy26_q4_investor\nPage: 3\nSection: None\nContent:\n# Agenda\n\nFinancial Summary and Highlights Business Highlights Segment Overview and Highlights Appendix\n\nSOURCE 5 [Directly Retrieved | Type: Investor Presentation Slide]\nEvidence IDs: ev_1f696bae\nDocument: msft_fy26_q4_investor\nPage: 4\nSection: None\nContent:\n# FY26 Q4 Financial Summary\n\nSOURCE 6 [Directly Retrieved | Type: Investor Presentation Slide]\nEvidence IDs: ev_34e2a024, ev_478285c7\nDocument: msft_fy26_q4_investor\nPage: 5\nSection: None\nContent:\nThe following table adjusts for the impact from investments in OpenAl and reconciles our financial results reported in accordance with generally accepted accounting principles (GAAP) to non-GAAP financial results FY26 Q4 FY25 Q4 Growth\n\n# FY26 Q4 Impact to Financial Results\n\nSOURCE 7 [Directly Retrieved | Type: Investor Presentation Slide]\nEvidence IDs: ev_0d4b1d61, ev_289a825a, ev_3e5a0516, ev_56b20d29, ev_5c79c9ee, ev_7edecb39, ev_af4b8981\nDocument: msft_fy26_q4_investor\nPage: 11\nSection: None\nContent:\nEnterprise and partner services revenue grew 6% (up 5% CC) driven by Enterprise Support Services\n\nServer products revenue was relatively unchanged (down 1% CC) driven by continued customer shift to cloud, partially offset by higher purchasing of licenses running in multi-cloud environments\n\n# Server Products and Cloud Services\n\n# FY26 Q4 Segment Highlights: Intelligent Cloud\n\nGrowth rates include non-GAAP CC growth (GAAP % / CC %).\n\n# Enterprise and Partner Services\n\nAzure and other cloud services revenue grew 43% driven by strong demand for services across the platform with continued growth across all workloads\n\nSOURCE 8 [Directly Retrieved | Type: Investor Presentation Slide]\nEvidence IDs: ev_876a8fa7, ev_9ebb6612, ev_b1cdde0b, ev_cb56addf, ev_d4217a07, ev_ea07b819, ev_f9aa78dc\nDocument: msft_fy26_q4_investor\nPage: 9\nSection: None\nContent:\nDynamics 365 revenue grew 13% (up 12% CC) against a strong prior-year comparable, with continued moderation in bookings\n\n# Microsoft 365 Commercial\n\nMicrosoft 365 Commercial cloud revenue grew 16% on an adjusted basis, normalized for the prior year comparable that benefited from 2 points of in-period revenue recognition, and grew 14% on a reported basis. Results were driven by growth in revenue per user from premium offerings, including M365 Copilot, which surpassed 30 million paid seats. Microsoft 365 Commercial seats grew 6% driven by small and medium business and frontline worker offerings.\n\nGrowth rates include non-GAAP CC growth (GAAP % / CC %).\n\n# Microsoft 365 Consumer\n\n# FY26 Q4 Segment Highlights: Productivity and Business Processes\n\n# Dynamics\n",
+  "sources": [
+    {
+      "chunk_id": "chk_f4a1a1629ff77f6f",
+      "document_id": "msft_fy26_q4_investor",
+      "file": "msft_fy26_q4_investor.pdf",
+      "page": 13,
+      "section": null,
+      "content": "# FY26 Q4 Segment Highlights: More Personal Computing\n\n# Windows OEM and Devices\n\n# Search\n\n# Appendix\n\nCash flow reconciliation\n\nConstant currency reconciliations\n\nThe following slides provide reconciliations between the GAAP and non-GAAP financial measures presented:\n\nImpact from investments in OpenAl\n\nReconciliation of GAAP and Non-GAAP Financial Measures Our presentation of fourth-quarter performance includes non-GAAP financial measures.\n\n# Three Months Ended June 30,\n\n*Adjustment is the impact from investments in OpenAl",
+      "evidence_ids": [
+        "ev_d6a411cd",
+        "ev_dbb5ba91",
+        "ev_f951e7e7",
+        "ev_5545e11b",
+        "ev_38d0acc6",
+        "ev_51e4ba4b",
+        "ev_6e56b646",
+        "ev_813c6c08",
+        "ev_8a24188e",
+        "ev_41a60549",
+        "ev_b19f8633"
+      ]
+    },
+    {
+      "chunk_id": "chk_9f380a7319bba345",
+      "document_id": "msft_fy26_q4_investor",
+      "file": "msft_fy26_q4_investor.pdf",
+      "page": 6,
+      "section": null,
+      "content": "| Trended Financial Highlights                       | FY25 Q4   | FY26 Q1   | FY26 Q2   | FY26 Q3   | FY26 Q4   |\n|----------------------------------------------------|-----------|-----------|-----------|-----------|-----------|\n| Capital expenditures (in billions)                 | $24.2     | $34.9     | $37.5     | $31.9     | $41.0     |\n| Cash paid for property and equipment (in billions) | $17.1     | $19.4     | $29.9     | $30.9     | $35.8     |\n| Finance leases (in billions)                       | $6.5      | $11.1     | $6.7      | $4.7      | $5.6      |\n| Short-lived asset mix of capital expenditures      | <half     | ~half     | ~2/3's    | ~2/3's    | ~2/3's    |",
+      "evidence_ids": [
+        "ev_8eeefe96"
+      ]
+    },
+    {
+      "chunk_id": "chk_83e315328f94690b",
+      "document_id": "msft_fy26_q4_investor",
+      "file": "msft_fy26_q4_investor.pdf",
+      "page": 5,
+      "section": null,
+      "content": "# Impact from Investmentsin OpenAl\n\n# Impact from Discrete Items\n\n# Capital Expenditures\n\nReturned $10.2 billion to shareholders with $6.8 billion in dividends and $3.4 billion in share repurchases\n\na  spn o   sp t s   s -s  s f d   n 'i  s   rd   ent .\n\n# FY26 Q4 Financial Highlights",
+      "evidence_ids": [
+        "ev_8034e5ef",
+        "ev_fb5e06bc",
+        "ev_01bc9b5f",
+        "ev_230513ea",
+        "ev_58b08973",
+        "ev_7881f3f6"
+      ]
+    },
+    {
+      "chunk_id": "chk_5ac911e72b81f37b",
+      "document_id": "msft_fy26_q4_investor",
+      "file": "msft_fy26_q4_investor.pdf",
+      "page": 3,
+      "section": null,
+      "content": "# Agenda\n\nFinancial Summary and Highlights Business Highlights Segment Overview and Highlights Appendix",
+      "evidence_ids": [
+        "ev_2ca130f7",
+        "ev_87c1e947"
+      ]
+    },
+    {
+      "chunk_id": "chk_6b15d84ae6124dcc",
+      "document_id": "msft_fy26_q4_investor",
+      "file": "msft_fy26_q4_investor.pdf",
+      "page": 4,
+      "section": null,
+      "content": "# FY26 Q4 Financial Summary",
+      "evidence_ids": [
+        "ev_1f696bae"
+      ]
+    },
+    {
+      "chunk_id": "chk_737161f7c414d679",
+      "document_id": "msft_fy26_q4_investor",
+      "file": "msft_fy26_q4_investor.pdf",
+      "page": 5,
+      "section": null,
+      "content": "The following table adjusts for the impact from investments in OpenAl and reconciles our financial results reported in accordance with generally accepted accounting principles (GAAP) to non-GAAP financial results FY26 Q4 FY25 Q4 Growth\n\n# FY26 Q4 Impact to Financial Results",
+      "evidence_ids": [
+        "ev_34e2a024",
+        "ev_478285c7"
+      ]
+    },
+    {
+      "chunk_id": "chk_bc76a6b8fcf35c50",
+      "document_id": "msft_fy26_q4_investor",
+      "file": "msft_fy26_q4_investor.pdf",
+      "page": 11,
+      "section": null,
+      "content": "Enterprise and partner services revenue grew 6% (up 5% CC) driven by Enterprise Support Services\n\nServer products revenue was relatively unchanged (down 1% CC) driven by continued customer shift to cloud, partially offset by higher purchasing of licenses running in multi-cloud environments\n\n# Server Products and Cloud Services\n\n# FY26 Q4 Segment Highlights: Intelligent Cloud\n\nGrowth rates include non-GAAP CC growth (GAAP % / CC %).\n\n# Enterprise and Partner Services\n\nAzure and other cloud services revenue grew 43% driven by strong demand for services across the platform with continued growth across all workloads",
+      "evidence_ids": [
+        "ev_0d4b1d61",
+        "ev_289a825a",
+        "ev_3e5a0516",
+        "ev_56b20d29",
+        "ev_5c79c9ee",
+        "ev_7edecb39",
+        "ev_af4b8981"
+      ]
+    },
+    {
+      "chunk_id": "chk_a0eb8f793666b169",
+      "document_id": "msft_fy26_q4_investor",
+      "file": "msft_fy26_q4_investor.pdf",
+      "page": 9,
+      "section": null,
+      "content": "Dynamics 365 revenue grew 13% (up 12% CC) against a strong prior-year comparable, with continued moderation in bookings\n\n# Microsoft 365 Commercial\n\nMicrosoft 365 Commercial cloud revenue grew 16% on an adjusted basis, normalized for the prior year comparable that benefited from 2 points of in-period revenue recognition, and grew 14% on a reported basis. Results were driven by growth in revenue per user from premium offerings, including M365 Copilot, which surpassed 30 million paid seats. Microsoft 365 Commercial seats grew 6% driven by small and medium business and frontline worker offerings.\n\nGrowth rates include non-GAAP CC growth (GAAP % / CC %).\n\n# Microsoft 365 Consumer\n\n# FY26 Q4 Segment Highlights: Productivity and Business Processes\n\n# Dynamics",
+      "evidence_ids": [
+        "ev_876a8fa7",
+        "ev_9ebb6612",
+        "ev_b1cdde0b",
+        "ev_cb56addf",
+        "ev_d4217a07",
+        "ev_ea07b819",
+        "ev_f9aa78dc"
+      ]
+    }
+  ],
+  "calculation_plan": {
+    "operation": "none",
+    "inputs": {}
+  },
+  "generated_answer": "Based on the provided context, here are the key financial highlights for Q4 FY26:\n\n1. Capital expenditures reached $41.0 billion in Q4 FY26, representing a significant increase from $24.2 billion in the same quarter of the prior fiscal year (FY25 Q4).\n2. The company returned $10.2 billion to shareholders during the quarter, comprising $6.8 billion in dividends and $3.4 billion in share repurchases.\n3. Azure and other cloud services revenue grew 43%, driven by strong demand across the platform, while Microsoft 365 Commercial cloud revenue grew 16% on an adjusted basis.",
+  "citations": [
+    {
+      "chunk_id": "chk_f4a1a1629ff77f6f",
+      "document_id": "msft_fy26_q4_investor",
+      "file": "msft_fy26_q4_investor.pdf",
+      "page": 13,
+      "section": null,
+      "content": "# FY26 Q4 Segment Highlights: More Personal Computing\n\n# Windows OEM and Devices\n\n# Search\n\n# Appendix\n\nCash flow reconciliation\n\nConstant currency reconciliations\n\nThe following slides provide reconciliations between the GAAP and non-GAAP financial measures presented:\n\nImpact from investments in OpenAl\n\nReconciliation of GAAP and Non-GAAP Financial Measures Our presentation of fourth-quarter performance includes non-GAAP financial measures.\n\n# Three Months Ended June 30,\n\n*Adjustment is the impact from investments in OpenAl",
+      "evidence_ids": [
+        "ev_d6a411cd",
+        "ev_dbb5ba91",
+        "ev_f951e7e7",
+        "ev_5545e11b",
+        "ev_38d0acc6",
+        "ev_51e4ba4b",
+        "ev_6e56b646",
+        "ev_813c6c08",
+        "ev_8a24188e",
+        "ev_41a60549",
+        "ev_b19f8633"
+      ]
+    },
+    {
+      "chunk_id": "chk_9f380a7319bba345",
+      "document_id": "msft_fy26_q4_investor",
+      "file": "msft_fy26_q4_investor.pdf",
+      "page": 6,
+      "section": null,
+      "content": "| Trended Financial Highlights                       | FY25 Q4   | FY26 Q1   | FY26 Q2   | FY26 Q3   | FY26 Q4   |\n|----------------------------------------------------|-----------|-----------|-----------|-----------|-----------|\n| Capital expenditures (in billions)                 | $24.2     | $34.9     | $37.5     | $31.9     | $41.0     |\n| Cash paid for property and equipment (in billions) | $17.1     | $19.4     | $29.9     | $30.9     | $35.8     |\n| Finance leases (in billions)                       | $6.5      | $11.1     | $6.7      | $4.7      | $5.6      |\n| Short-lived asset mix of capital expenditures      | <half     | ~half     | ~2/3's    | ~2/3's    | ~2/3's    |",
+      "evidence_ids": [
+        "ev_8eeefe96"
+      ]
+    },
+    {
+      "chunk_id": "chk_83e315328f94690b",
+      "document_id": "msft_fy26_q4_investor",
+      "file": "msft_fy26_q4_investor.pdf",
+      "page": 5,
+      "section": null,
+      "content": "# Impact from Investmentsin OpenAl\n\n# Impact from Discrete Items\n\n# Capital Expenditures\n\nReturned $10.2 billion to shareholders with $6.8 billion in dividends and $3.4 billion in share repurchases\n\na  spn o   sp t s   s -s  s f d   n 'i  s   rd   ent .\n\n# FY26 Q4 Financial Highlights",
+      "evidence_ids": [
+        "ev_8034e5ef",
+        "ev_fb5e06bc",
+        "ev_01bc9b5f",
+        "ev_230513ea",
+        "ev_58b08973",
+        "ev_7881f3f6"
+      ]
+    },
+    {
+      "chunk_id": "chk_5ac911e72b81f37b",
+      "document_id": "msft_fy26_q4_investor",
+      "file": "msft_fy26_q4_investor.pdf",
+      "page": 3,
+      "section": null,
+      "content": "# Agenda\n\nFinancial Summary and Highlights Business Highlights Segment Overview and Highlights Appendix",
+      "evidence_ids": [
+        "ev_2ca130f7",
+        "ev_87c1e947"
+      ]
+    },
+    {
+      "chunk_id": "chk_6b15d84ae6124dcc",
+      "document_id": "msft_fy26_q4_investor",
+      "file": "msft_fy26_q4_investor.pdf",
+      "page": 4,
+      "section": null,
+      "content": "# FY26 Q4 Financial Summary",
+      "evidence_ids": [
+        "ev_1f696bae"
+      ]
+    },
+    {
+      "chunk_id": "chk_737161f7c414d679",
+      "document_id": "msft_fy26_q4_investor",
+      "file": "msft_fy26_q4_investor.pdf",
+      "page": 5,
+      "section": null,
+      "content": "The following table adjusts for the impact from investments in OpenAl and reconciles our financial results reported in accordance with generally accepted accounting principles (GAAP) to non-GAAP financial results FY26 Q4 FY25 Q4 Growth\n\n# FY26 Q4 Impact to Financial Results",
+      "evidence_ids": [
+        "ev_34e2a024",
+        "ev_478285c7"
+      ]
+    },
+    {
+      "chunk_id": "chk_bc76a6b8fcf35c50",
+      "document_id": "msft_fy26_q4_investor",
+      "file": "msft_fy26_q4_investor.pdf",
+      "page": 11,
+      "section": null,
+      "content": "Enterprise and partner services revenue grew 6% (up 5% CC) driven by Enterprise Support Services\n\nServer products revenue was relatively unchanged (down 1% CC) driven by continued customer shift to cloud, partially offset by higher purchasing of licenses running in multi-cloud environments\n\n# Server Products and Cloud Services\n\n# FY26 Q4 Segment Highlights: Intelligent Cloud\n\nGrowth rates include non-GAAP CC growth (GAAP % / CC %).\n\n# Enterprise and Partner Services\n\nAzure and other cloud services revenue grew 43% driven by strong demand for services across the platform with continued growth across all workloads",
+      "evidence_ids": [
+        "ev_0d4b1d61",
+        "ev_289a825a",
+        "ev_3e5a0516",
+        "ev_56b20d29",
+        "ev_5c79c9ee",
+        "ev_7edecb39",
+        "ev_af4b8981"
+      ]
+    },
+    {
+      "chunk_id": "chk_a0eb8f793666b169",
+      "document_id": "msft_fy26_q4_investor",
+      "file": "msft_fy26_q4_investor.pdf",
+      "page": 9,
+      "section": null,
+      "content": "Dynamics 365 revenue grew 13% (up 12% CC) against a strong prior-year comparable, with continued moderation in bookings\n\n# Microsoft 365 Commercial\n\nMicrosoft 365 Commercial cloud revenue grew 16% on an adjusted basis, normalized for the prior year comparable that benefited from 2 points of in-period revenue recognition, and grew 14% on a reported basis. Results were driven by growth in revenue per user from premium offerings, including M365 Copilot, which surpassed 30 million paid seats. Microsoft 365 Commercial seats grew 6% driven by small and medium business and frontline worker offerings.\n\nGrowth rates include non-GAAP CC growth (GAAP % / CC %).\n\n# Microsoft 365 Consumer\n\n# FY26 Q4 Segment Highlights: Productivity and Business Processes\n\n# Dynamics",
+      "evidence_ids": [
+        "ev_876a8fa7",
+        "ev_9ebb6612",
+        "ev_b1cdde0b",
+        "ev_cb56addf",
+        "ev_d4217a07",
+        "ev_ea07b819",
+        "ev_f9aa78dc"
+      ]
+    }
+  ],
+  "validation": {
+    "status": "PASS",
+    "question": "Summarize the key financial highlights of Q4 FY26 in three sentences.",
+    "citation_results": [],
+    "numerical_validation": {
+      "status": "PASS",
+      "issues": []
+    },
+    "period_validation": {
+      "status": "PASS",
+      "issues": []
+    },
+    "evidence_grounding": "PASS",
+    "issues": [],
+    "validated_evidence_ids": [
+      "ev_cb56addf",
+      "ev_8eeefe96",
+      "ev_289a825a",
+      "ev_7edecb39",
+      "ev_3e5a0516",
+      "ev_af4b8981",
+      "ev_813c6c08",
+      "ev_d4217a07",
+      "ev_56b20d29",
+      "ev_87c1e947",
+      "ev_38d0acc6",
+      "ev_b1cdde0b",
+      "ev_34e2a024",
+      "ev_01bc9b5f",
+      "ev_f9aa78dc",
+      "ev_51e4ba4b",
+      "ev_41a60549",
+      "ev_8034e5ef",
+      "ev_5545e11b",
+      "ev_8a24188e",
+      "ev_2ca130f7",
+      "ev_b19f8633",
+      "ev_fb5e06bc",
+      "ev_1f696bae",
+      "ev_58b08973",
+      "ev_876a8fa7",
+      "ev_5c79c9ee",
+      "ev_dbb5ba91",
+      "ev_7881f3f6",
+      "ev_6e56b646",
+      "ev_f951e7e7",
+      "ev_0d4b1d61",
+      "ev_ea07b819",
+      "ev_d6a411cd",
+      "ev_9ebb6612",
+      "ev_478285c7",
+      "ev_230513ea"
+    ]
+  },
+  "retry_count": 0,
+  "abstention": {
+    "abstained": false,
+    "reason": "NONE",
+    "message": "",
+    "final_validation_status": "PASS",
+    "original_answer": "Based on the provided context, here are the key financial highlights for Q4 FY26:\n\n1. Capital expenditures reached $41.0 billion in Q4 FY26, representing a significant increase from $24.2 billion in the same quarter of the prior fiscal year (FY25 Q4).\n2. The company returned $10.2 billion to shareholders during the quarter, comprising $6.8 billion in dividends and $3.4 billion in share repurchases.\n3. Azure and other cloud services revenue grew 43%, driven by strong demand across the platform, while Microsoft 365 Commercial cloud revenue grew 16% on an adjusted basis."
+  },
+  "is_abstained": false,
+  "latency": {
+    "retrieval": 3.2212839126586914,
+    "reranking": 0.0,
+    "expansion": 0.9280428886413574,
+    "generation": 25.021116495132446,
+    "validation": 0.0020093917846679688,
+    "total": 29.174443244934082
+  }
+}

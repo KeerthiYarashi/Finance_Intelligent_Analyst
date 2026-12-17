@@ -4,6 +4,8 @@ streamlit
 langchain
 langchain-google-genai
 langchain-community
+langgraph==1.2.12
+langgraph-checkpoint-postgres==3.2.0
 pypdf
 chromadb
 python-dotenv

@@ -1,0 +1,81 @@
+{
+  "kind": "identical_prompt_cache_probe",
+  "model": "openai/gpt-oss-20b",
+  "question_id": "Q01",
+  "source_trace": "eval_artifacts\\raw\\latest_source_bound\\20261019T175515Z\\Q01.json",
+  "prompt_sha256": "7ec5b0e8b2a0aad9916041411a1b335a44b09929ae46d37880e8d923d44557d4",
+  "input_usd_per_million": 0.075,
+  "cached_input_usd_per_million": 0.0375,
+  "output_usd_per_million": 0.3,
+  "pricing_basis": "Groq standard rate and documented 50% cache discount; estimate, not invoice",
+  "pricing_sources": [
+    "https://console.groq.com/docs/model/openai/gpt-oss-20b",
+    "https://console.groq.com/docs/prompt-caching"
+  ],
+  "limitations": [
+    "One question, repeated twice; not a quality benchmark.",
+    "First request is not guaranteed cold: provider cache cannot be flushed.",
+    "No retrieval, validation, recovery or memory costs included.",
+    "Automated fact score is provisional, not a human citation review."
+  ],
+  "calls": [
+    {
+      "attempt": 1,
+      "latency_seconds": 1.0105498999982956,
+      "usage": {
+        "completion_tokens": 276,
+        "prompt_tokens": 2746,
+        "total_tokens": 3022,
+        "completion_time": 0.319184099,
+        "completion_tokens_details": {
+          "reasoning_tokens": 222
+        },
+        "prompt_time": 0.259772234,
+        "prompt_tokens_details": null,
+        "queue_time": 0.212740977,
+        "total_time": 0.578956333
+      },
+      "input_tokens": 2746,
+      "output_tokens": 276,
+      "cached_input_tokens": null,
+      "answer": "Microsoft\u2019s total revenue for the fourth quarter of fiscal year\u202f2026 (quarter ended\u202fJune\u202f30,\u202f2026) was **$90.0\u202fbillion**\u30102\u2020L1-L3\u3011.",
+      "finish_reason": "stop",
+      "standard_cost_usd": 0.00028875,
+      "cache_adjusted_cost_usd": null,
+      "cache_savings_usd": null,
+      "provisional_fact_score": [
+        "Correct",
+        "All required facts verified"
+      ]
+    },
+    {
+      "attempt": 2,
+      "latency_seconds": 0.9940667999981088,
+      "usage": {
+        "completion_tokens": 366,
+        "prompt_tokens": 2746,
+        "total_tokens": 3112,
+        "completion_time": 0.402464214,
+        "completion_tokens_details": {
+          "reasoning_tokens": 222
+        },
+        "prompt_time": 0.141342741,
+        "prompt_tokens_details": null,
+        "queue_time": 0.394372722,
+        "total_time": 0.543806955
+      },
+      "input_tokens": 2746,
+      "output_tokens": 366,
+      "cached_input_tokens": null,
+      "answer": "Microsoft\u2019s total revenue for the fourth quarter of fiscal year\u202f2026 (quarter ended\u202fJune\u202f30,\u202f2026) was **$90.0\u202fbillion**\u30102\u2020ev_2d23db3e\u3011\u30102\u2020ev_4b0cff89\u3011\u30102\u2020ev_58f1efd0\u3011\u30102\u2020ev_7036240b\u3011\u30102\u2020ev_8650476d\u3011\u30102\u2020ev_8efdaf6c\u3011\u30102\u2020ev_938b55ae\u3011\u30102\u2020ev_b72e28d8\u3011\u30102\u2020ev_e9937e8d\u3011\u30102\u2020ev_f2e69855\u3011.",
+      "finish_reason": "stop",
+      "standard_cost_usd": 0.00031575,
+      "cache_adjusted_cost_usd": null,
+      "cache_savings_usd": null,
+      "provisional_fact_score": [
+        "Correct",
+        "All required facts verified"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "kind": "ragas_reference_completeness_audit",
+  "status": "unresolved_do_not_publish_factual_correctness_as_answer_accuracy",
+  "example": "Q03",
+  "observed": "Correct 12.7-billion Q2 FY26 answer received 0.0: reference lacked company/period and extras such as 32% growth.",
+  "evidence_files": [
+    "ragas\\Q03_hirec_adaptation_factual_correctness.json",
+    "ragas\\Q03_v1_graph_factual_correctness.json",
+    "ragas\\Q03_v1_hybrid_factual_correctness.json"
+  ],
+  "explanation": "RAGAS FactualCorrectness compares claims against the reference, not the source PDFs. Terse references can penalize true additional context. This is different from source faithfulness and human answer correctness.",
+  "required_followup": "Version complete reviewed reference statements, freeze revised protocol, calibrate on correct and corrupted answers, then run a separately versioned evaluation. Preserve current scores; never tune references to force wins."
+}

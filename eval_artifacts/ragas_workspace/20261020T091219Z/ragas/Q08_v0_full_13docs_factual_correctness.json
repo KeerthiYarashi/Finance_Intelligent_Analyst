@@ -1,0 +1,48 @@
+{
+  "id": "Q08",
+  "system": "v0_full_13docs",
+  "metric": "factual_correctness",
+  "trace_sha256": "4c6cc864cf5d514d7c9a4fcd218d0133e54551645b7034bafe3ef3f1a86d03d8",
+  "score": null,
+  "status": "error",
+  "judge_calls": [
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    },
+    {
+      "status": "success",
+      "input_tokens": 658,
+      "output_tokens": 307,
+      "seconds": 1.0780000000013388,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "a8de82c2b0d7620f3d57a9c84d93014659fda3870d7ded2c4439f4fca84ccb42",
+      "completion": "{\n  \"claims\": [\n    \"The provided context does not contain net income figures for all four quarters of FY26.\",\n    \"FY26 Q4 net income is $35,766 million.\",\n    \"FY26 Full Year net income is $133,749 million.\",\n    \"FY26 Q2 net income is not explicitly stated in the provided segment results table.\",\n    \"FY26 Q1 net income figures are not present in any of the provided documents.\",\n    \"FY26 Q3 net income figures are not present in any of the provided documents.\",\n    \"It is not possible to compare net income across all four quarters of FY26 based solely on the provided context.\",\n    \"Information is not available in the uploaded documents.\"\n  ]\n}",
+      "finish_reason": "stop"
+    },
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    },
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    },
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    },
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    }
+  ],
+  "human_review": false,
+  "error_class": "RateLimitError",
+  "wall_seconds": 120.38999999999942
+}

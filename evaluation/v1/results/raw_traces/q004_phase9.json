@@ -1,0 +1,335 @@
+{
+  "question_id": "q004",
+  "phase": "Phase 9",
+  "question": "Compare the LinkedIn revenue growth between FY25 Q2 and FY26 Q2.",
+  "rewritten_query": "Compare the LinkedIn revenue growth between FY25 Q2 and FY26 Q2.",
+  "retrieval_mode": "hybrid",
+  "dense_used": true,
+  "bm25_used": true,
+  "rrf_used": true,
+  "cross_encoder_used": false,
+  "cache_hit": false,
+  "memory_used": false,
+  "ground_truth_evidence_ids": [
+    "ev_2e44d744"
+  ],
+  "rrf_results": [
+    {
+      "rank": 0,
+      "chunk_id": "chk_846b1420fe38db0f",
+      "document_id": "msft_fy26_q2_investor",
+      "evidence_ids": [
+        "ev_2e44d744"
+      ],
+      "similarity": 0.791167127559611,
+      "dense_rank": 2,
+      "bm25_rank": 3,
+      "rrf_score": 0.03200204813108039,
+      "cross_encoder_score": null,
+      "reranked_rank": null,
+      "content_preview": "| Investor Metrics                                    | FY25 Q2   | FY25 Q3   | FY25 Q4   | FY26 Q1   | FY26 Q2   |\n|-----------------------------------------------------|-----------|-----------|-----"
+    },
+    {
+      "rank": 1,
+      "chunk_id": "chk_101eb15ade7a4f5d",
+      "document_id": "msft_fy26_q2_investor",
+      "evidence_ids": [
+        "ev_78c01124"
+      ],
+      "similarity": 0.785182178020483,
+      "dense_rank": 4,
+      "bm25_rank": 2,
+      "rrf_score": 0.031754032258064516,
+      "cross_encoder_score": null,
+      "reranked_rank": null,
+      "content_preview": "| Investor Metrics                                     | FY25 Q2   | FY25 Q3     | FY25 Q4     | FY26 Q1   | FY26 Q2   |\n|------------------------------------------------------|-----------|-----------"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "chk_a0ecee93cde37276",
+      "document_id": "msft_fy26_q2_investor",
+      "evidence_ids": [
+        "ev_3526e18f"
+      ],
+      "similarity": 0.784769843647168,
+      "dense_rank": 6,
+      "bm25_rank": 1,
+      "rrf_score": 0.031544957774465976,
+      "cross_encoder_score": null,
+      "reranked_rank": null,
+      "content_preview": "| Investor Metrics                                          | FY25 Q2   | FY25 Q3   | FY25 Q4   | FY26 Q1   | FY26 Q2     |\n|-----------------------------------------------------------|-----------|---"
+    },
+    {
+      "rank": 3,
+      "chunk_id": "chk_77e3603e2a4f8e1d",
+      "document_id": "msft_fy26_q1_investor",
+      "evidence_ids": [
+        "ev_63e1ec71"
+      ],
+      "similarity": 0.784887622435775,
+      "dense_rank": 5,
+      "bm25_rank": 4,
+      "rrf_score": 0.031009615384615385,
+      "cross_encoder_score": null,
+      "reranked_rank": null,
+      "content_preview": "| Investor Metrics                                          | FY25 Q1   | FY25 Q2   | FY25 Q3   | FY25 Q4   | FY26 Q1   |\n|-----------------------------------------------------------|-----------|-----"
+    },
+    {
+      "rank": 4,
+      "chunk_id": "chk_132b9a70637713dc",
+      "document_id": "msft_fy26_q1_investor",
+      "evidence_ids": [
+        "ev_41338030"
+      ],
+      "similarity": 0.78709618968345,
+      "dense_rank": 3,
+      "bm25_rank": 12,
+      "rrf_score": 0.02976190476190476,
+      "cross_encoder_score": null,
+      "reranked_rank": null,
+      "content_preview": "| Investor Metrics                                    | FY25 Q1   | FY25 Q2   | FY25 Q3   | FY25 Q4   | FY26 Q1   |\n|-----------------------------------------------------|-----------|-----------|-----"
+    },
+    {
+      "rank": 5,
+      "chunk_id": "chk_a3d231209ee75576",
+      "document_id": "msft_fy26_q1_investor",
+      "evidence_ids": [
+        "ev_f84d481a"
+      ],
+      "similarity": 0.781282352285527,
+      "dense_rank": 8,
+      "bm25_rank": 7,
+      "rrf_score": 0.029631255487269532,
+      "cross_encoder_score": null,
+      "reranked_rank": null,
+      "content_preview": "| Investor Metrics                                     | FY25 Q1   | FY25 Q2   | FY25 Q3     | FY25 Q4     | FY26 Q1   |\n|------------------------------------------------------|-----------|-----------"
+    },
+    {
+      "rank": 6,
+      "chunk_id": "chk_8f55ed5481c4e38b",
+      "document_id": "msft_fy26_q3_investor",
+      "evidence_ids": [
+        "ev_052003bf"
+      ],
+      "similarity": 0.775389657937865,
+      "dense_rank": 12,
+      "bm25_rank": 6,
+      "rrf_score": 0.02904040404040404,
+      "cross_encoder_score": null,
+      "reranked_rank": null,
+      "content_preview": "| Investor Metrics                                     | FY25 Q3     | FY25 Q4     | FY26 Q1   | FY26 Q2   | FY26 Q3   |\n|------------------------------------------------------|-------------|---------"
+    },
+    {
+      "rank": 7,
+      "chunk_id": "chk_7131a2c0d8da7550",
+      "document_id": "msft_fy26_q2_investor",
+      "evidence_ids": [
+        "ev_9efb0e31"
+      ],
+      "similarity": 0.776078330044648,
+      "dense_rank": 11,
+      "bm25_rank": 8,
+      "rrf_score": 0.028790389395194696,
+      "cross_encoder_score": null,
+      "reranked_rank": null,
+      "content_preview": "| Investor Metrics                                          | FY25 Q2   | FY25 Q3   | FY25 Q4   | FY26 Q1    | FY26 Q2    |\n|-----------------------------------------------------------|-----------|---"
+    },
+    {
+      "rank": 8,
+      "chunk_id": "chk_2fa29b96c7eb3c41",
+      "document_id": "msft_fy26_q3_investor",
+      "evidence_ids": [
+        "ev_10f8a057"
+      ],
+      "similarity": 0.780720306591982,
+      "dense_rank": 9,
+      "bm25_rank": 10,
+      "rrf_score": 0.02877846790890269,
+      "cross_encoder_score": null,
+      "reranked_rank": null,
+      "content_preview": "| Investor Metrics                                    | FY25 Q3   | FY25 Q4   | FY26 Q1   | FY26 Q2   | FY26 Q3   |\n|-----------------------------------------------------|-----------|-----------|-----"
+    },
+    {
+      "rank": 9,
+      "chunk_id": "chk_6162dbb1c80fff90",
+      "document_id": "msft_fy26_q4_investor",
+      "evidence_ids": [
+        "ev_537fc293"
+      ],
+      "similarity": 0.784191297542532,
+      "dense_rank": 7,
+      "bm25_rank": 13,
+      "rrf_score": 0.02862400327131466,
+      "cross_encoder_score": null,
+      "reranked_rank": null,
+      "content_preview": "| Investor Metrics                                    | FY25 Q4   | FY26 Q1   | FY26 Q2   | FY26 Q3   | FY26 Q4   |\n|-----------------------------------------------------|-----------|-----------|-----"
+    }
+  ],
+  "cross_encoder_results": "NOT_USED",
+  "latency_retrieval": 2.676332950592041,
+  "ground_truth_in_candidate_pool": true,
+  "final_results": [
+    {
+      "rank": 0,
+      "chunk_id": "chk_846b1420fe38db0f",
+      "document_id": "msft_fy26_q2_investor",
+      "evidence_ids": [
+        "ev_2e44d744"
+      ],
+      "similarity": 0.791167127559611,
+      "dense_rank": 2,
+      "bm25_rank": 3,
+      "rrf_score": 0.03200204813108039,
+      "cross_encoder_score": null,
+      "reranked_rank": null,
+      "content_preview": "| Investor Metrics                                    | FY25 Q2   | FY25 Q3   | FY25 Q4   | FY26 Q1   | FY26 Q2   |\n|-----------------------------------------------------|-----------|-----------|-----"
+    },
+    {
+      "rank": 1,
+      "chunk_id": "chk_101eb15ade7a4f5d",
+      "document_id": "msft_fy26_q2_investor",
+      "evidence_ids": [
+        "ev_78c01124"
+      ],
+      "similarity": 0.785182178020483,
+      "dense_rank": 4,
+      "bm25_rank": 2,
+      "rrf_score": 0.031754032258064516,
+      "cross_encoder_score": null,
+      "reranked_rank": null,
+      "content_preview": "| Investor Metrics                                     | FY25 Q2   | FY25 Q3     | FY25 Q4     | FY26 Q1   | FY26 Q2   |\n|------------------------------------------------------|-----------|-----------"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "chk_a0ecee93cde37276",
+      "document_id": "msft_fy26_q2_investor",
+      "evidence_ids": [
+        "ev_3526e18f"
+      ],
+      "similarity": 0.784769843647168,
+      "dense_rank": 6,
+      "bm25_rank": 1,
+      "rrf_score": 0.031544957774465976,
+      "cross_encoder_score": null,
+      "reranked_rank": null,
+      "content_preview": "| Investor Metrics                                          | FY25 Q2   | FY25 Q3   | FY25 Q4   | FY26 Q1   | FY26 Q2     |\n|-----------------------------------------------------------|-----------|---"
+    },
+    {
+      "rank": 3,
+      "chunk_id": "chk_77e3603e2a4f8e1d",
+      "document_id": "msft_fy26_q1_investor",
+      "evidence_ids": [
+        "ev_63e1ec71"
+      ],
+      "similarity": 0.784887622435775,
+      "dense_rank": 5,
+      "bm25_rank": 4,
+      "rrf_score": 0.031009615384615385,
+      "cross_encoder_score": null,
+      "reranked_rank": null,
+      "content_preview": "| Investor Metrics                                          | FY25 Q1   | FY25 Q2   | FY25 Q3   | FY25 Q4   | FY26 Q1   |\n|-----------------------------------------------------------|-----------|-----"
+    },
+    {
+      "rank": 4,
+      "chunk_id": "chk_132b9a70637713dc",
+      "document_id": "msft_fy26_q1_investor",
+      "evidence_ids": [
+        "ev_41338030"
+      ],
+      "similarity": 0.78709618968345,
+      "dense_rank": 3,
+      "bm25_rank": 12,
+      "rrf_score": 0.02976190476190476,
+      "cross_encoder_score": null,
+      "reranked_rank": null,
+      "content_preview": "| Investor Metrics                                    | FY25 Q1   | FY25 Q2   | FY25 Q3   | FY25 Q4   | FY26 Q1   |\n|-----------------------------------------------------|-----------|-----------|-----"
+    },
+    {
+      "rank": 5,
+      "chunk_id": "chk_a3d231209ee75576",
+      "document_id": "msft_fy26_q1_investor",
+      "evidence_ids": [
+        "ev_f84d481a"
+      ],
+      "similarity": 0.781282352285527,
+      "dense_rank": 8,
+      "bm25_rank": 7,
+      "rrf_score": 0.029631255487269532,
+      "cross_encoder_score": null,
+      "reranked_rank": null,
+      "content_preview": "| Investor Metrics                                     | FY25 Q1   | FY25 Q2   | FY25 Q3     | FY25 Q4     | FY26 Q1   |\n|------------------------------------------------------|-----------|-----------"
+    },
+    {
+      "rank": 6,
+      "chunk_id": "chk_8f55ed5481c4e38b",
+      "document_id": "msft_fy26_q3_investor",
+      "evidence_ids": [
+        "ev_052003bf"
+      ],
+      "similarity": 0.775389657937865,
+      "dense_rank": 12,
+      "bm25_rank": 6,
+      "rrf_score": 0.02904040404040404,
+      "cross_encoder_score": null,
+      "reranked_rank": null,
+      "content_preview": "| Investor Metrics                                     | FY25 Q3     | FY25 Q4     | FY26 Q1   | FY26 Q2   | FY26 Q3   |\n|------------------------------------------------------|-------------|---------"
+    },
+    {
+      "rank": 7,
+      "chunk_id": "chk_7131a2c0d8da7550",
+      "document_id": "msft_fy26_q2_investor",
+      "evidence_ids": [
+        "ev_9efb0e31"
+      ],
+      "similarity": 0.776078330044648,
+      "dense_rank": 11,
+      "bm25_rank": 8,
+      "rrf_score": 0.028790389395194696,
+      "cross_encoder_score": null,
+      "reranked_rank": null,
+      "content_preview": "| Investor Metrics                                          | FY25 Q2   | FY25 Q3   | FY25 Q4   | FY26 Q1    | FY26 Q2    |\n|-----------------------------------------------------------|-----------|---"
+    },
+    {
+      "rank": 8,
+      "chunk_id": "chk_2fa29b96c7eb3c41",
+      "document_id": "msft_fy26_q3_investor",
+      "evidence_ids": [
+        "ev_10f8a057"
+      ],
+      "similarity": 0.780720306591982,
+      "dense_rank": 9,
+      "bm25_rank": 10,
+      "rrf_score": 0.02877846790890269,
+      "cross_encoder_score": null,
+      "reranked_rank": null,
+      "content_preview": "| Investor Metrics                                    | FY25 Q3   | FY25 Q4   | FY26 Q1   | FY26 Q2   | FY26 Q3   |\n|-----------------------------------------------------|-----------|-----------|-----"
+    },
+    {
+      "rank": 9,
+      "chunk_id": "chk_6162dbb1c80fff90",
+      "document_id": "msft_fy26_q4_investor",
+      "evidence_ids": [
+        "ev_537fc293"
+      ],
+      "similarity": 0.784191297542532,
+      "dense_rank": 7,
+      "bm25_rank": 13,
+      "rrf_score": 0.02862400327131466,
+      "cross_encoder_score": null,
+      "reranked_rank": null,
+      "content_preview": "| Investor Metrics                                    | FY25 Q4   | FY26 Q1   | FY26 Q2   | FY26 Q3   | FY26 Q4   |\n|-----------------------------------------------------|-----------|-----------|-----"
+    }
+  ],
+  "execution_status": "SUCCESS",
+  "latency_llm": 0.6401686668395996,
+  "latency_total": 3.3165016174316406,
+  "generated_answer": "Based on the provided context, the LinkedIn revenue growth (year-over-year) for the specified periods is as follows:\n\n*   **FY25 Q2:** 9% (Source 1, Page 8; Source 5, Page 8)\n*   **FY26 Q2:** 11%/10% (Source 1, Page 8; Source 9, Page 8; Source 10, Page 9)\n\n**Comparison:**\nLinkedIn revenue growth increased from **9%** in FY25 Q2 to **11%/10%** in FY26 Q2.",
+  "r1": 1,
+  "r5": 1,
+  "r10": 1,
+  "mrr": 1.0,
+  "first_relevant_rank": 1,
+  "correctness": "CORRECT",
+  "expected_answer": "In FY25 Q2 it was 9%, and in FY26 Q2 it was 11% (10% CC).",
+  "ce_effect": "BASELINE"
+}

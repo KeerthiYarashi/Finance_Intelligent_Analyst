@@ -1,0 +1,21 @@
+{
+  "question": "What disclosures are presented in Screenshot_14-4-2025_11821__v1762003571838.jpg?",
+  "scope": {
+    "filenames": [
+      "screenshot_14-4-2025_11821__v1762003571838.jpg"
+    ],
+    "document_ids": [
+      "doc_5738f5d4"
+    ],
+    "missing": []
+  },
+  "query_type": "SUMMARY",
+  "selected_document_ids": [
+    "doc_5738f5d4"
+  ],
+  "selected_chunks": 1,
+  "context_characters": 1825,
+  "has_bajaj": true,
+  "has_ownership": true,
+  "external_llm_called": false
+}

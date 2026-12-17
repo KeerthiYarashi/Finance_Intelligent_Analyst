@@ -1,0 +1,32 @@
+{
+  "id": "Q03",
+  "system": "v1_graph_fixed",
+  "metric": "faithfulness",
+  "trace_sha256": "98a5515de7cb304705df7a476d14f5cd465653733fc9704c312923c35704ae2b",
+  "score": 0.75,
+  "status": "scored",
+  "judge_calls": [
+    {
+      "status": "success",
+      "input_tokens": 627,
+      "output_tokens": 440,
+      "seconds": 1.389999999999418,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "a61e7360d9469e6cd8883c3ab5c4d1dc502602a28a90ae586d68f9607b41a57e",
+      "completion": "{\n  \"statements\": [\n    \"Microsoft returned $12.7 billion to shareholders in the second quarter of fiscal year 2026.\",\n    \"The $12.7 billion was distributed as dividends and share repurchases.\",\n    \"The $12.7 billion figure represents a 32% increase compared with the second quarter of fiscal year 2025.\",\n    \"The information is documented in msft_fy26_q2_earnings (Source 1) with evidence ID ev_6550fd6b.\"\n  ]\n}",
+      "finish_reason": "stop"
+    },
+    {
+      "status": "success",
+      "input_tokens": 1842,
+      "output_tokens": 401,
+      "seconds": 1.4530000000013388,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "bdaf0ce3a88f474671517831992a43f508338af9293d2fd3ad5f09356d473f87",
+      "completion": "{\n  \"statements\": [\n    {\n      \"statement\": \"Microsoft returned $12.7 billion to shareholders in the second quarter of fiscal year 2026.\",\n      \"reason\": \"The context explicitly states that Microsoft returned $12.7 billion to shareholders in the second quarter of fiscal year 2026.\",\n      \"verdict\": 1\n    },\n    {\n      \"statement\": \"The $12.7 billion was distributed as dividends and share repurchases.\",\n      \"reason\": \"The context specifies that the $12.7 billion was returned \\\"in the form of dividends and share repurchases\\\".\",\n      \"verdict\": 1\n    },\n    {\n      \"statement\": \"The $12.7 billion figure represents a 32% increase compared with the second quarter of fiscal year 2025.\",\n      \"reason\": \"The context notes that the $12.7 billion return was \\\"an increase of 32% compared to the second quarter of fiscal year 2025\\\".\",\n      \"verdict\": 1\n    },\n    {\n      \"statement\": \"The information is documented in msft_fy26_q2_earnings (Source 1) with evidence ID ev_6550fd6b.\",\n      \"reason\": \"The context does not mention any source name or evidence ID, so this cannot be inferred from the given information.\",\n      \"verdict\": 0\n    }\n  ]\n}",
+      "finish_reason": "stop"
+    }
+  ],
+  "human_review": false,
+  "wall_seconds": 26.811999999999898
+}

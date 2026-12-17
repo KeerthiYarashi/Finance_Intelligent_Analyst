@@ -1,0 +1,67 @@
+{
+  "id": "Q19",
+  "question": "What was the growth in the latest period?",
+  "answer": "Error: An internal error occurred: Connection error.",
+  "sources": [],
+  "query": "",
+  "retrieved_chunks": 0,
+  "error": true,
+  "usage": {
+    "calls": [
+      {
+        "stage": "calculate",
+        "provider": "groq",
+        "model": "qwen/qwen3.8-27b",
+        "status": "error",
+        "seconds": 60.86287810000067,
+        "input_tokens": null,
+        "output_tokens": null,
+        "cached_input_tokens": null
+      },
+      {
+        "stage": "calculate",
+        "provider": "groq",
+        "model": "qwen/qwen3.8-27b",
+        "status": "success",
+        "seconds": 0.716873500001384,
+        "input_tokens": 2802,
+        "output_tokens": 18,
+        "cached_input_tokens": null
+      },
+      {
+        "stage": "generate",
+        "provider": "groq",
+        "model": "qwen/qwen3.8-27b",
+        "status": "error",
+        "seconds": 62.112739899999724,
+        "input_tokens": null,
+        "output_tokens": null,
+        "cached_input_tokens": null
+      },
+      {
+        "stage": "generate",
+        "provider": "groq",
+        "model": "qwen/qwen3.8-27b",
+        "status": "error",
+        "seconds": 0.007406999997328967,
+        "input_tokens": null,
+        "output_tokens": null,
+        "cached_input_tokens": null
+      }
+    ],
+    "api_attempts": 4,
+    "token_usage_complete": false,
+    "input_tokens": null,
+    "output_tokens": null,
+    "wall_seconds": 2324.8574155999995,
+    "cost_usd": null,
+    "cost_status": "requires_versioned_price_schedule"
+  },
+  "system": "v1_hybrid",
+  "latency_seconds": 2324.8574838999994,
+  "quota_wait_seconds": 122.73400000000038,
+  "service_latency_excluding_quota_wait_seconds": 2202.123483899999,
+  "model_call_budget_used": 4,
+  "review_status": "pending_human_review",
+  "standard_list_price_estimate_usd": null
+}

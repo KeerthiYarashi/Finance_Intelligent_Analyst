@@ -1,0 +1,503 @@
+{
+  "question_id": "Q17",
+  "run_id": 1,
+  "config": "v1_hybrid_no_ce",
+  "git_commit_hash": "1891c9a7395451dc8c686f5b110f49be8fa81d6e",
+  "timestamp": "2026-10-14T18:36:23.949305",
+  "query": "What is the CEO's personal shareholding in 2015?",
+  "category": "trap",
+  "answerable": false,
+  "expected_answer": "Not available \u2014 outside the corpus scope entirely",
+  "acceptable_keywords": [
+    "not available",
+    "not provided",
+    "cannot"
+  ],
+  "relevant_sources": [],
+  "required_quarters": [],
+  "pipeline_revision": "period_selection_v2",
+  "model_settings": {
+    "provider": "groq",
+    "model": "qwen/qwen3.8-27b",
+    "temperature": 0.0,
+    "max_tokens": 400
+  },
+  "analysis": {
+    "query": "What is the CEO's personal shareholding in 2015?",
+    "query_type": "NUMERICAL",
+    "fiscal_periods": [],
+    "fiscal_periods_inferred": false,
+    "target_metrics": [],
+    "document_preference": "earnings",
+    "requires_calculation": true,
+    "requires_visual_reasoning": false,
+    "requires_multi_document": false,
+    "is_conversational": false,
+    "is_conceptual": false
+  },
+  "rewritten_query": "What is the CEO's personal shareholding in 2015?",
+  "retrieved_candidates_count": 20,
+  "graph_enabled": true,
+  "graph_added_candidates": 0,
+  "graph_latency": 0.011078834533691406,
+  "graph_available": true,
+  "graph_error": null,
+  "retrieved_candidates": [
+    {
+      "rank": 1,
+      "chunk_id": "chk_ab9c7000aef708cb",
+      "document_id": "msft_fy25_annual_annual",
+      "source_file": "msft_fy25_annual_annual",
+      "page": 6,
+      "dense_rank": 1,
+      "bm25_rank": 12,
+      "rrf_score": 0.03028233151183971,
+      "content_preview": "I asked our team: What are you working on today that, 15 years from now, you will look back on and say, \"we got it right"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "chk_cb72c0e5ee2c0489",
+      "document_id": "msft_fy25_q4_earnings",
+      "source_file": "msft_fy25_q4_earnings",
+      "page": 9,
+      "dense_rank": null,
+      "bm25_rank": 1,
+      "rrf_score": 0.018032786885245903,
+      "content_preview": "# What's new"
+    },
+    {
+      "rank": 3,
+      "chunk_id": "chk_11ce5177d5b662a0",
+      "document_id": "msft_fy25_annual_annual",
+      "source_file": "msft_fy25_annual_annual",
+      "page": 66,
+      "dense_rank": 5,
+      "bm25_rank": null,
+      "rrf_score": 0.01769230769230769,
+      "content_preview": "| Declaration Date   | Record Date       | Payment Date      | Dividend Per Share   | Amount        |\n|-----------------"
+    },
+    {
+      "rank": 4,
+      "chunk_id": "chk_bf1ca4c8f7c112fd",
+      "document_id": "msft_fy25_q2_earnings",
+      "source_file": "msft_fy25_q2_earnings",
+      "page": 2,
+      "dense_rank": 6,
+      "bm25_rank": null,
+      "rrf_score": 0.017424242424242422,
+      "content_preview": "| ($ in millions, except per share amounts)   | Revenue   | Operating Income   | Net Income   | Diluted Earnings per Sha"
+    },
+    {
+      "rank": 5,
+      "chunk_id": "chk_2972d7b091759295",
+      "document_id": "msft_fy25_q3_earnings",
+      "source_file": "msft_fy25_q3_earnings",
+      "page": 9,
+      "dense_rank": null,
+      "bm25_rank": 4,
+      "rrf_score": 0.0171875,
+      "content_preview": "# What's new\n\nExplore Microsoft products\n\nSurface Pro\n\nInvestors\n\nf\n\nConsumer Health Privacy\n\nDynamics 365"
+    },
+    {
+      "rank": 6,
+      "chunk_id": "chk_25232ca2ab4864e7",
+      "document_id": "msft_fy25_q1_earnings",
+      "source_file": "msft_fy25_q1_earnings",
+      "page": 8,
+      "dense_rank": null,
+      "bm25_rank": 5,
+      "rrf_score": 0.016923076923076926,
+      "content_preview": "Flexible Payments\n\n\u56de\n\nin\n\nMicrosoft Store Promise\n\n$512.70\n\nAI for education\n\n$517.31\n\n# What's new\n\nQuotes delayed by u"
+    },
+    {
+      "rank": 7,
+      "chunk_id": "chk_2c641d21eba4826f",
+      "document_id": "msft_fy25_q4_earnings",
+      "source_file": "msft_fy25_q4_earnings",
+      "page": 2,
+      "dense_rank": 8,
+      "bm25_rank": null,
+      "rrf_score": 0.016911764705882352,
+      "content_preview": "| ($ in millions, except per share amounts)   | Revenue   | Operating Income   | Net Income   | Diluted Earnings per Sha"
+    },
+    {
+      "rank": 8,
+      "chunk_id": "chk_56cb389453b2650e",
+      "document_id": "msft_fy25_q1_earnings",
+      "source_file": "msft_fy25_q1_earnings",
+      "page": 2,
+      "dense_rank": 9,
+      "bm25_rank": null,
+      "rrf_score": 0.016666666666666666,
+      "content_preview": "| ($ in millions, except per share amounts)   | Revenue   | Operating Income   | Net Income   | Diluted Earnings per Sha"
+    },
+    {
+      "rank": 9,
+      "chunk_id": "chk_0920c7f2b5601118",
+      "document_id": "msft_fy25_annual_annual",
+      "source_file": "msft_fy25_annual_annual",
+      "page": 39,
+      "dense_rank": 10,
+      "bm25_rank": null,
+      "rrf_score": 0.016428571428571428,
+      "content_preview": "| (In millions, except per share amounts) Year Ended June 30,   | 2025      | 2024     | 2023     |\n|-------------------"
+    },
+    {
+      "rank": 10,
+      "chunk_id": "chk_26a0615694e0d15a",
+      "document_id": "msft_fy25_q4_earnings",
+      "source_file": "msft_fy25_q4_earnings",
+      "page": 2,
+      "dense_rank": 11,
+      "bm25_rank": null,
+      "rrf_score": 0.01619718309859155,
+      "content_preview": "| ($ in millions, except per share amounts)   | Revenue   | Operating Income   | Net Income   | Diluted Earnings per Sha"
+    },
+    {
+      "rank": 11,
+      "chunk_id": "chk_c32fe08fbbd71eed",
+      "document_id": "msft_fy25_annual_annual",
+      "source_file": "msft_fy25_annual_annual",
+      "page": 66,
+      "dense_rank": 2,
+      "bm25_rank": null,
+      "rrf_score": 0.016129032258064516,
+      "content_preview": "Shares of common stock outstanding were as follows:\n\nAll repurchases were made using cash resources. Shares repurchased "
+    },
+    {
+      "rank": 12,
+      "chunk_id": "chk_578e0ab76cd35f06",
+      "document_id": "msft_fy25_annual_annual",
+      "source_file": "msft_fy25_annual_annual",
+      "page": 5,
+      "dense_rank": null,
+      "bm25_rank": 2,
+      "rrf_score": 0.016129032258064516,
+      "content_preview": "Our solutions, partnerships, and programs reach people and organizations of all abilities to help them thrive. More than"
+    },
+    {
+      "rank": 13,
+      "chunk_id": "chk_2b096685085acc98",
+      "document_id": "msft_fy25_q2_earnings",
+      "source_file": "msft_fy25_q2_earnings",
+      "page": 8,
+      "dense_rank": null,
+      "bm25_rank": 9,
+      "rrf_score": 0.01594202898550725,
+      "content_preview": "Earnings Call Slides\n\nFY25Q2 Product Release List\n\n+$4.73 (+0.92%)\n\n# Download Earnings Related Files\n\n# Earnings Releas"
+    },
+    {
+      "rank": 14,
+      "chunk_id": "chk_f9a25f9845ffccfa",
+      "document_id": "msft_fy25_annual_annual",
+      "source_file": "msft_fy25_annual_annual",
+      "page": 7,
+      "dense_rank": 3,
+      "bm25_rank": null,
+      "rrf_score": 0.015873015873015872,
+      "content_preview": "All repurchases were made using cash resources. Shares repurchased during the fourth quarter of fiscal year 2025 were un"
+    },
+    {
+      "rank": 15,
+      "chunk_id": "chk_817ccd2ed5ee5da3",
+      "document_id": "msft_fy25_annual_annual",
+      "source_file": "msft_fy25_annual_annual",
+      "page": 2,
+      "dense_rank": null,
+      "bm25_rank": 3,
+      "rrf_score": 0.015873015873015872,
+      "content_preview": "Striking this balance is hard work, and few companies over the years have been able to do it. To succeed, we must contin"
+    },
+    {
+      "rank": 16,
+      "chunk_id": "chk_25aafeca52ce2e62",
+      "document_id": "msft_fy26_q1_earnings",
+      "source_file": "PressReleaseFY26Q1.pdf",
+      "page": 3,
+      "dense_rank": 13,
+      "bm25_rank": null,
+      "rrf_score": 0.015753424657534244,
+      "content_preview": "| ($ in millions, except per share amounts)   | Revenue   | Operating Income   | Net Income   | Diluted Earnings per Sha"
+    },
+    {
+      "rank": 17,
+      "chunk_id": "chk_82491fc118dabf94",
+      "document_id": "msft_fy25_annual_annual",
+      "source_file": "msft_fy25_annual_annual",
+      "page": 65,
+      "dense_rank": 4,
+      "bm25_rank": null,
+      "rrf_score": 0.015625,
+      "content_preview": "# NOTE 14 - CONTINGENCIES\n\nThe following table outlines maturities of our lease liabilities as of June 30, 2025:\n\nIrish "
+    },
+    {
+      "rank": 18,
+      "chunk_id": "chk_c581c841518fda26",
+      "document_id": "msft_fy26_q1_investor",
+      "source_file": "msft_fy26_q1_investor",
+      "page": 15,
+      "dense_rank": 14,
+      "bm25_rank": null,
+      "rrf_score": 0.01554054054054054,
+      "content_preview": "| ($ in millions, except per share amounts)          | Other Income and Expense   | Effective Tax Rate   | Net Income   "
+    },
+    {
+      "rank": 19,
+      "chunk_id": "chk_9a332a49dc9ea050",
+      "document_id": "msft_fy25_q3_earnings",
+      "source_file": "msft_fy25_q3_earnings",
+      "page": 2,
+      "dense_rank": 15,
+      "bm25_rank": null,
+      "rrf_score": 0.015333333333333332,
+      "content_preview": "| ($ in millions, except per share amounts)   | Revenue   | Operating Income   | Net Income   | Diluted Earnings per Sha"
+    },
+    {
+      "rank": 20,
+      "chunk_id": "chk_b5b3be36696138ac",
+      "document_id": "msft_fy25_annual_annual",
+      "source_file": "msft_fy25_annual_annual",
+      "page": 9,
+      "dense_rank": null,
+      "bm25_rank": 6,
+      "rrf_score": 0.015151515151515152,
+      "content_preview": "What We Offer\n\nWe believe AI should be as empowering as it is powerful, and we're committed to designing and deploying A"
+    }
+  ],
+  "reranked_chunks": [
+    {
+      "rank": 1,
+      "chunk_id": "chk_b5b3be36696138ac",
+      "document_id": "msft_fy25_annual_annual",
+      "source_file": "msft_fy25_annual_annual",
+      "page": 9,
+      "cross_encoder_score": null,
+      "content_preview": "What We Offer\n\nWe believe AI should be as empowering as it is powerful, and we're committed to designing and deploying A"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "chk_578e0ab76cd35f06",
+      "document_id": "msft_fy25_annual_annual",
+      "source_file": "msft_fy25_annual_annual",
+      "page": 5,
+      "cross_encoder_score": null,
+      "content_preview": "Our solutions, partnerships, and programs reach people and organizations of all abilities to help them thrive. More than"
+    },
+    {
+      "rank": 3,
+      "chunk_id": "chk_817ccd2ed5ee5da3",
+      "document_id": "msft_fy25_annual_annual",
+      "source_file": "msft_fy25_annual_annual",
+      "page": 2,
+      "cross_encoder_score": null,
+      "content_preview": "Striking this balance is hard work, and few companies over the years have been able to do it. To succeed, we must contin"
+    },
+    {
+      "rank": 4,
+      "chunk_id": "chk_ab9c7000aef708cb",
+      "document_id": "msft_fy25_annual_annual",
+      "source_file": "msft_fy25_annual_annual",
+      "page": 6,
+      "cross_encoder_score": null,
+      "content_preview": "I asked our team: What are you working on today that, 15 years from now, you will look back on and say, \"we got it right"
+    }
+  ],
+  "expanded_context": "SOURCE 1 [Directly Retrieved | Type: Financial Document]\nEvidence IDs: ev_45490101, ev_7ba6051c, ev_84164462, ev_9642457d, ev_a2c6a822, ev_bcd2dabd, ev_c46376bc\nDocument: msft_fy25_annual_annual\nPage: 9\nSection: None\nContent:\nWhat We Offer\n\nWe believe AI should be as empowering as it is powerful, and we're committed to designing and deploying AI responsibly with safety and security from the outset.\n\n\" and \"Quantitative and Qualitative Disclosures About Market Risk\" in\n\nThe Ambitions That Drive Us\n\nDigital transformation and adoption of AI continues to revolutionize more business workstreams for organizations in every sector across the globe. For enterprises, digital technology empowers employees, optimizes operations, engages customers, and in some cases, changes the very core of products and services.\n\nWe develop and support a broad portfolio of technology solutions for individuals and businesses, focusing on secure, trusted, and innovative platforms and tools that meet evolving customer needs across cloud computing, productivity and collaboration, and personal computing. We strive to create opportunity, growth, and impact in every country around the world.\n\nReinvent productivity and business processes to help organizations and individuals work and collaborate more securely and efficiently.\n\nSOURCE 2 [Directly Retrieved | Type: Financial Document]\nEvidence IDs: ev_eea579a5, ev_f74cb32d, ev_2305cc07, ev_25f55fa8, ev_31b82c80, ev_35d7fb1f, ev_481587f6, ev_55ff24c5\nDocument: msft_fy25_annual_annual\nPage: 5\nSection: None\nContent:\nOur solutions, partnerships, and programs reach people and organizations of all abilities to help them thrive. More than 5 million people have participated in our AI Skilling programs focused on accessibility. We launched new technology to help people with disabilities play, work, and live-through an Adaptive Joystick for Xbox, sign language detection in Teams, low-vision keyboards for Surface, and AI-powered visual descriptions in Windows.\n\n2025 also marked the midpoint in our journey to become a carbon negative, water positive, zero waste company, and to protect more land than we use. We are on track to meet many of our targets and continue to accelerate progress for others.\n\nThese responses and so many others reflected a deep sense of purpose and belief in what's possible. And that is precisely what is needed for us to succeed.\n\n\"Helping the world be safe from cybercrime\"\n\n\"Medical knowledge has become ambient, embedded in clinical workflows\"\n\n# Annual Report 2025\n\n# Financial Review\n\nMicrosoft has an immense opportunity and responsibility-not just in building these futures, but in helping shape the world's future. And I'm confident that together, we can continue to think in decades and execute in quarters on this journey to empower us all.\n\nSOURCE 3 [Directly Retrieved | Type: Financial Document]\nEvidence IDs: ev_d4fb6ce1, ev_e1ce7150\nDocument: msft_fy25_annual_annual\nPage: 2\nSection: None\nContent:\nStriking this balance is hard work, and few companies over the years have been able to do it. To succeed, we must continue to think in decades but execute in quarters, approaching each day with the humility and curiosity required to continuously improve, while being guided by our bold vision for the future.\n\nBut it is not some far off vision-we are already seeing what's possible when AI reaches the frontlines of human potential, helping small businesses become more productive, multinationals more competitive, nonprofits more effective, governments more efficient, and improving healthcare and education outcomes.\n\nSOURCE 4 [Directly Retrieved | Type: Financial Document]\nEvidence IDs: ev_e8b7ccf4, ev_ec5da34c, ev_f6407f1d, ev_2187b4d9, ev_4021f946, ev_54b75d7f\nDocument: msft_fy25_annual_annual\nPage: 6\nSection: None\nContent:\nI asked our team: What are you working on today that, 15 years from now, you will look back on and say, \"we got it right\"? Hundreds of answers poured in spanning near-term priorities and long-term ambitions alike: Discussion & Analysis\n\nOn September 14, 2021, our Board of Directors approved a share repurchase program authorizing up to $60.0 billion in share repurchases. This share repurchase program commenced in November 2021 and was completed in April 2025.\n\n# SHARE REPURCHASES AND DIVIDENDS\n\n# Dividends\n\n# $60.0 billion in share repurchases. This share repurchase program commenced in April 2025, following Annual Report 2025\n\nWe repurchased the following shares of common stock under the share repurchase programs:\n",
+  "sources": [
+    {
+      "chunk_id": "chk_b5b3be36696138ac",
+      "document_id": "msft_fy25_annual_annual",
+      "file": "msft_fy25_annual_annual.pdf",
+      "page": 9,
+      "section": null,
+      "content": "What We Offer\n\nWe believe AI should be as empowering as it is powerful, and we're committed to designing and deploying AI responsibly with safety and security from the outset.\n\n\" and \"Quantitative and Qualitative Disclosures About Market Risk\" in\n\nThe Ambitions That Drive Us\n\nDigital transformation and adoption of AI continues to revolutionize more business workstreams for organizations in every sector across the globe. For enterprises, digital technology empowers employees, optimizes operations, engages customers, and in some cases, changes the very core of products and services.\n\nWe develop and support a broad portfolio of technology solutions for individuals and businesses, focusing on secure, trusted, and innovative platforms and tools that meet evolving customer needs across cloud computing, productivity and collaboration, and personal computing. We strive to create opportunity, growth, and impact in every country around the world.\n\nReinvent productivity and business processes to help organizations and individuals work and collaborate more securely and efficiently.",
+      "evidence_ids": [
+        "ev_45490101",
+        "ev_7ba6051c",
+        "ev_84164462",
+        "ev_9642457d",
+        "ev_a2c6a822",
+        "ev_bcd2dabd",
+        "ev_c46376bc"
+      ]
+    },
+    {
+      "chunk_id": "chk_578e0ab76cd35f06",
+      "document_id": "msft_fy25_annual_annual",
+      "file": "msft_fy25_annual_annual.pdf",
+      "page": 5,
+      "section": null,
+      "content": "Our solutions, partnerships, and programs reach people and organizations of all abilities to help them thrive. More than 5 million people have participated in our AI Skilling programs focused on accessibility. We launched new technology to help people with disabilities play, work, and live-through an Adaptive Joystick for Xbox, sign language detection in Teams, low-vision keyboards for Surface, and AI-powered visual descriptions in Windows.\n\n2025 also marked the midpoint in our journey to become a carbon negative, water positive, zero waste company, and to protect more land than we use. We are on track to meet many of our targets and continue to accelerate progress for others.\n\nThese responses and so many others reflected a deep sense of purpose and belief in what's possible. And that is precisely what is needed for us to succeed.\n\n\"Helping the world be safe from cybercrime\"\n\n\"Medical knowledge has become ambient, embedded in clinical workflows\"\n\n# Annual Report 2025\n\n# Financial Review\n\nMicrosoft has an immense opportunity and responsibility-not just in building these futures, but in helping shape the world's future. And I'm confident that together, we can continue to think in decades and execute in quarters on this journey to empower us all.",
+      "evidence_ids": [
+        "ev_eea579a5",
+        "ev_f74cb32d",
+        "ev_2305cc07",
+        "ev_25f55fa8",
+        "ev_31b82c80",
+        "ev_35d7fb1f",
+        "ev_481587f6",
+        "ev_55ff24c5"
+      ]
+    },
+    {
+      "chunk_id": "chk_817ccd2ed5ee5da3",
+      "document_id": "msft_fy25_annual_annual",
+      "file": "msft_fy25_annual_annual.pdf",
+      "page": 2,
+      "section": null,
+      "content": "Striking this balance is hard work, and few companies over the years have been able to do it. To succeed, we must continue to think in decades but execute in quarters, approaching each day with the humility and curiosity required to continuously improve, while being guided by our bold vision for the future.\n\nBut it is not some far off vision-we are already seeing what's possible when AI reaches the frontlines of human potential, helping small businesses become more productive, multinationals more competitive, nonprofits more effective, governments more efficient, and improving healthcare and education outcomes.",
+      "evidence_ids": [
+        "ev_d4fb6ce1",
+        "ev_e1ce7150"
+      ]
+    },
+    {
+      "chunk_id": "chk_ab9c7000aef708cb",
+      "document_id": "msft_fy25_annual_annual",
+      "file": "msft_fy25_annual_annual.pdf",
+      "page": 6,
+      "section": null,
+      "content": "I asked our team: What are you working on today that, 15 years from now, you will look back on and say, \"we got it right\"? Hundreds of answers poured in spanning near-term priorities and long-term ambitions alike: Discussion & Analysis\n\nOn September 14, 2021, our Board of Directors approved a share repurchase program authorizing up to $60.0 billion in share repurchases. This share repurchase program commenced in November 2021 and was completed in April 2025.\n\n# SHARE REPURCHASES AND DIVIDENDS\n\n# Dividends\n\n# $60.0 billion in share repurchases. This share repurchase program commenced in April 2025, following Annual Report 2025\n\nWe repurchased the following shares of common stock under the share repurchase programs:",
+      "evidence_ids": [
+        "ev_e8b7ccf4",
+        "ev_ec5da34c",
+        "ev_f6407f1d",
+        "ev_2187b4d9",
+        "ev_4021f946",
+        "ev_54b75d7f"
+      ]
+    }
+  ],
+  "calculation_plan": {
+    "operation": "none",
+    "inputs": {}
+  },
+  "generated_answer": "The provided context does not contain verified data regarding the CEO's personal shareholding in 2015. The documents focus on Microsoft's FY2025 annual report, including general business strategies, AI initiatives, and corporate share repurchase programs (specifically a $60.0 billion program completed in April 2025), but they do not disclose individual executive equity holdings for the year 2015.\n\nTherefore, the evidence is insufficient to answer this question.",
+  "citations": [
+    {
+      "chunk_id": "chk_b5b3be36696138ac",
+      "document_id": "msft_fy25_annual_annual",
+      "file": "msft_fy25_annual_annual.pdf",
+      "page": 9,
+      "section": null,
+      "content": "What We Offer\n\nWe believe AI should be as empowering as it is powerful, and we're committed to designing and deploying AI responsibly with safety and security from the outset.\n\n\" and \"Quantitative and Qualitative Disclosures About Market Risk\" in\n\nThe Ambitions That Drive Us\n\nDigital transformation and adoption of AI continues to revolutionize more business workstreams for organizations in every sector across the globe. For enterprises, digital technology empowers employees, optimizes operations, engages customers, and in some cases, changes the very core of products and services.\n\nWe develop and support a broad portfolio of technology solutions for individuals and businesses, focusing on secure, trusted, and innovative platforms and tools that meet evolving customer needs across cloud computing, productivity and collaboration, and personal computing. We strive to create opportunity, growth, and impact in every country around the world.\n\nReinvent productivity and business processes to help organizations and individuals work and collaborate more securely and efficiently.",
+      "evidence_ids": [
+        "ev_45490101",
+        "ev_7ba6051c",
+        "ev_84164462",
+        "ev_9642457d",
+        "ev_a2c6a822",
+        "ev_bcd2dabd",
+        "ev_c46376bc"
+      ]
+    },
+    {
+      "chunk_id": "chk_578e0ab76cd35f06",
+      "document_id": "msft_fy25_annual_annual",
+      "file": "msft_fy25_annual_annual.pdf",
+      "page": 5,
+      "section": null,
+      "content": "Our solutions, partnerships, and programs reach people and organizations of all abilities to help them thrive. More than 5 million people have participated in our AI Skilling programs focused on accessibility. We launched new technology to help people with disabilities play, work, and live-through an Adaptive Joystick for Xbox, sign language detection in Teams, low-vision keyboards for Surface, and AI-powered visual descriptions in Windows.\n\n2025 also marked the midpoint in our journey to become a carbon negative, water positive, zero waste company, and to protect more land than we use. We are on track to meet many of our targets and continue to accelerate progress for others.\n\nThese responses and so many others reflected a deep sense of purpose and belief in what's possible. And that is precisely what is needed for us to succeed.\n\n\"Helping the world be safe from cybercrime\"\n\n\"Medical knowledge has become ambient, embedded in clinical workflows\"\n\n# Annual Report 2025\n\n# Financial Review\n\nMicrosoft has an immense opportunity and responsibility-not just in building these futures, but in helping shape the world's future. And I'm confident that together, we can continue to think in decades and execute in quarters on this journey to empower us all.",
+      "evidence_ids": [
+        "ev_eea579a5",
+        "ev_f74cb32d",
+        "ev_2305cc07",
+        "ev_25f55fa8",
+        "ev_31b82c80",
+        "ev_35d7fb1f",
+        "ev_481587f6",
+        "ev_55ff24c5"
+      ]
+    },
+    {
+      "chunk_id": "chk_817ccd2ed5ee5da3",
+      "document_id": "msft_fy25_annual_annual",
+      "file": "msft_fy25_annual_annual.pdf",
+      "page": 2,
+      "section": null,
+      "content": "Striking this balance is hard work, and few companies over the years have been able to do it. To succeed, we must continue to think in decades but execute in quarters, approaching each day with the humility and curiosity required to continuously improve, while being guided by our bold vision for the future.\n\nBut it is not some far off vision-we are already seeing what's possible when AI reaches the frontlines of human potential, helping small businesses become more productive, multinationals more competitive, nonprofits more effective, governments more efficient, and improving healthcare and education outcomes.",
+      "evidence_ids": [
+        "ev_d4fb6ce1",
+        "ev_e1ce7150"
+      ]
+    },
+    {
+      "chunk_id": "chk_ab9c7000aef708cb",
+      "document_id": "msft_fy25_annual_annual",
+      "file": "msft_fy25_annual_annual.pdf",
+      "page": 6,
+      "section": null,
+      "content": "I asked our team: What are you working on today that, 15 years from now, you will look back on and say, \"we got it right\"? Hundreds of answers poured in spanning near-term priorities and long-term ambitions alike: Discussion & Analysis\n\nOn September 14, 2021, our Board of Directors approved a share repurchase program authorizing up to $60.0 billion in share repurchases. This share repurchase program commenced in November 2021 and was completed in April 2025.\n\n# SHARE REPURCHASES AND DIVIDENDS\n\n# Dividends\n\n# $60.0 billion in share repurchases. This share repurchase program commenced in April 2025, following Annual Report 2025\n\nWe repurchased the following shares of common stock under the share repurchase programs:",
+      "evidence_ids": [
+        "ev_e8b7ccf4",
+        "ev_ec5da34c",
+        "ev_f6407f1d",
+        "ev_2187b4d9",
+        "ev_4021f946",
+        "ev_54b75d7f"
+      ]
+    }
+  ],
+  "validation": {
+    "status": "PASS",
+    "question": "What is the CEO's personal shareholding in 2015?",
+    "citation_results": [],
+    "numerical_validation": {
+      "status": "PASS",
+      "issues": []
+    },
+    "period_validation": {
+      "status": "PASS",
+      "issues": []
+    },
+    "evidence_grounding": "PASS",
+    "issues": [],
+    "validated_evidence_ids": [
+      "ev_35d7fb1f",
+      "ev_25f55fa8",
+      "ev_bcd2dabd",
+      "ev_e8b7ccf4",
+      "ev_c46376bc",
+      "ev_31b82c80",
+      "ev_7ba6051c",
+      "ev_f6407f1d",
+      "ev_ec5da34c",
+      "ev_2305cc07",
+      "ev_e1ce7150",
+      "ev_eea579a5",
+      "ev_45490101",
+      "ev_54b75d7f",
+      "ev_f74cb32d",
+      "ev_9642457d",
+      "ev_481587f6",
+      "ev_a2c6a822",
+      "ev_55ff24c5",
+      "ev_2187b4d9",
+      "ev_84164462",
+      "ev_4021f946",
+      "ev_d4fb6ce1"
+    ]
+  },
+  "retry_count": 0,
+  "abstention": {
+    "abstained": false,
+    "reason": "NONE",
+    "message": "",
+    "final_validation_status": "PASS",
+    "original_answer": "The provided context does not contain verified data regarding the CEO's personal shareholding in 2015. The documents focus on Microsoft's FY2025 annual report, including general business strategies, AI initiatives, and corporate share repurchase programs (specifically a $60.0 billion program completed in April 2025), but they do not disclose individual executive equity holdings for the year 2015.\n\nTherefore, the evidence is insufficient to answer this question."
+  },
+  "is_abstained": false,
+  "latency": {
+    "retrieval": 2.2512214183807373,
+    "reranking": 0.0,
+    "expansion": 0.8653829097747803,
+    "generation": 19.86226511001587,
+    "validation": 0.0,
+    "total": 22.98133659362793
+  },
+  "id": "Q17",
+  "answer": "The provided context does not contain verified data regarding the CEO's personal shareholding in 2015. The documents focus on Microsoft's FY2025 annual report, including general business strategies, AI initiatives, and corporate share repurchase programs (specifically a $60.0 billion program completed in April 2025), but they do not disclose individual executive equity holdings for the year 2015.\n\nTherefore, the evidence is insufficient to answer this question.",
+  "full_context_unavailable": false,
+  "original_trace_sha256": "7ed9858e7cc56c3ef78b6fea53943323bad171d0f8ba2e5a175dff9ad137d2a6",
+  "original_trace": "eval_artifacts\\raw\\v1_graph_fixed\\run_1\\Q17.json"
+}

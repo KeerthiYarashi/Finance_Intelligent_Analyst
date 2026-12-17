@@ -1,0 +1,249 @@
+{
+  "question_id": "Q14",
+  "question": "What risks or challenges are mentioned in the financial documents?",
+  "answerable": true,
+  "expected_answer": "Cybersecurity, IP, competition, AI risks, macro conditions, regulatory, etc.",
+  "acceptable_keywords": [
+    "risk",
+    "competition",
+    "cyber"
+  ],
+  "generated_answer": "Based on the provided context, the following risks and challenges are mentioned:\n\n*   **Risk of material misstatement:** The documents mention assessing the risks of material misstatement of the financial statements, whether due to error or fraud [Source: FY25_Annual_Report.pdf, Page: 72].\n*   **International operations:** The documents note that international operations provide a significant portion of total revenue and expenses, implying associated risks or challenges related to these operations [Source: FY25_Annual_Report.pdf, Page: 21].\n*   **Intellectual property infringement:** There are claims that Microsoft has infringed the intellectual property rights of others [Source: FY25_Q1_PressRelease.pdf, Page: 2].\n*   **Reputational damage:** The documents mention damage to reputation as a risk [Source: FY25_Q1_PressRelease.pdf, Page: 2].\n*   **GDPR violations:** The documents mention a final decision by the IDPC alleging GDPR violations and assessing a fine against LinkedIn [Source: FY25_Annual_Report.pdf, Page: 64].",
+  "citations": [
+    {
+      "file": "FY25_Annual_Report.pdf",
+      "page": 73,
+      "quarter": "Annual"
+    },
+    {
+      "file": "FY25_Annual_Report.pdf",
+      "page": 22,
+      "quarter": "Annual"
+    },
+    {
+      "file": "FY25_Q1_PressRelease.pdf",
+      "page": 3,
+      "quarter": "Q1"
+    },
+    {
+      "file": "FY25_Annual_Report.pdf",
+      "page": 65,
+      "quarter": "Annual"
+    }
+  ],
+  "retrieved_top20": [
+    {
+      "rank": 1,
+      "source": "FY26_Q4_PressRelease.pdf",
+      "page": 5,
+      "quarter": "Q4",
+      "year": 2026,
+      "score": 0.6769,
+      "snippet": "including the effects of foreign currency exchange; and  \u2022 the dependence of our business on our ability to attract and "
+    },
+    {
+      "rank": 2,
+      "source": "FY26_Q3_PressRelease.pdf",
+      "page": 4,
+      "quarter": "Q3",
+      "year": 2026,
+      "score": 0.6522,
+      "snippet": "\u2022 an inability to protect and utilize our intellectual property may harm our business and operating  results;  \u2022 claims "
+    },
+    {
+      "rank": 3,
+      "source": "FY25_Q4_PressRelease.pdf",
+      "page": 2,
+      "quarter": "Q4",
+      "year": 2025,
+      "score": 0.6463,
+      "snippet": "\u00b7        claims against us that could result in adverse outcomes in legal disputes; \u00b7        uncertainties relating to o"
+    },
+    {
+      "rank": 4,
+      "source": "FY25_Q1_PressRelease.pdf",
+      "page": 2,
+      "quarter": "Q1",
+      "year": 2025,
+      "score": 0.6448,
+      "snippet": "\u00b7        claims that Microsoft has infringed the intellectual property rights of others; \u00b7        damage to our reputati"
+    },
+    {
+      "rank": 5,
+      "source": "FY25_Q2_PressRelease.pdf",
+      "page": 2,
+      "quarter": "Q2",
+      "year": 2025,
+      "score": 0.6405,
+      "snippet": "\u00b7         claims that Microsoft has infringed the intellectual property rights of others; \u00b7         damage to our reputa"
+    },
+    {
+      "rank": 6,
+      "source": "FY25_Q3_PressRelease.pdf",
+      "page": 2,
+      "quarter": "Q3",
+      "year": 2025,
+      "score": 0.6405,
+      "snippet": "\u00b7        claims that Microsoft has infringed the intellectual property rights of others; \u00b7        damage to our reputati"
+    },
+    {
+      "rank": 7,
+      "source": "FY25_Annual_Report.pdf",
+      "page": 33,
+      "quarter": "Annual",
+      "year": 2025,
+      "score": 0.6297,
+      "snippet": "QUANTITATIVE AND QUALITATIVE DISCLOSURES ABOUT MARKET RISK RISKS We are exposed to economic risk from foreign exchange r"
+    },
+    {
+      "rank": 8,
+      "source": "FY25_Q4_PressRelease.pdf",
+      "page": 2,
+      "quarter": "Q4",
+      "year": 2025,
+      "score": 0.6271,
+      "snippet": "For more information about risks and uncertainties associated with Microsoft\u2019s business, please refer to the \u201cManagement"
+    },
+    {
+      "rank": 9,
+      "source": "FY26_Q4_PressRelease.pdf",
+      "page": 5,
+      "quarter": "Q4",
+      "year": 2026,
+      "score": 0.6204,
+      "snippet": "\u2022 excessive outages, disruptions, or capacity constraints of our services if we fail to maintain an  adequate operations"
+    },
+    {
+      "rank": 10,
+      "source": "FY25_Annual_Report.pdf",
+      "page": 73,
+      "quarter": "Annual",
+      "year": 2025,
+      "score": 0.6191,
+      "snippet": "remaining matters could have a material impact on the Company\u2019s financial statements. Conclusions on recognizing and mea"
+    },
+    {
+      "rank": 11,
+      "source": "FY26_Q2_PressRelease.pdf",
+      "page": 4,
+      "quarter": "Q2",
+      "year": 2026,
+      "score": 0.6152,
+      "snippet": "liability;   \u2022 excessive outages, data losses, and disruptions of our online services if we fail to maintain an  adequat"
+    },
+    {
+      "rank": 12,
+      "source": "FY26_Q1_PressRelease.pdf",
+      "page": 4,
+      "quarter": "Q1",
+      "year": 2026,
+      "score": 0.6027,
+      "snippet": "\u2022 adverse economic or market conditions that could harm our business;   \u2022 catastrophic events or geopolitical conditions"
+    },
+    {
+      "rank": 13,
+      "source": "FY25_Annual_Report.pdf",
+      "page": 72,
+      "quarter": "Annual",
+      "year": 2025,
+      "score": 0.5935,
+      "snippet": "assess the risks of material misstatement of the financial statements, whether due to error or fraud, and performing pro"
+    },
+    {
+      "rank": 14,
+      "source": "FY25_Annual_Report.pdf",
+      "page": 64,
+      "quarter": "Annual",
+      "year": 2025,
+      "score": 0.5896,
+      "snippet": "the possibility of a material adverse impact in our consolidated financial statements for the period in which the effect"
+    },
+    {
+      "rank": 15,
+      "source": "FY25_Q3_PressRelease.pdf",
+      "page": 6,
+      "quarter": "Q3",
+      "year": 2025,
+      "score": 0.5815,
+      "snippet": "subject to risks and uncertainties described in our\u00a0 Forms 10-Q and 10-K. Top of Page 05/10/2026, 01:23 FY25 Q3 - Press "
+    },
+    {
+      "rank": 16,
+      "source": "FY25_Annual_Report.pdf",
+      "page": 21,
+      "quarter": "Annual",
+      "year": 2025,
+      "score": 0.5782,
+      "snippet": "Our international operations provide a significant portion of our total revenue and expenses. Many of these revenue and "
+    },
+    {
+      "rank": 17,
+      "source": "FY25_Annual_Report.pdf",
+      "page": 33,
+      "quarter": "Annual",
+      "year": 2025,
+      "score": 0.576,
+      "snippet": "have been recognized in an entity\u2019s financial statements or tax returns. We recognize the tax benefit from an uncertain "
+    },
+    {
+      "rank": 18,
+      "source": "FY25_Annual_Report.pdf",
+      "page": 64,
+      "quarter": "Annual",
+      "year": 2025,
+      "score": 0.5729,
+      "snippet": "October 2024, the IDPC provided LinkedIn with a final decision alleging GDPR violations and assessing a fine. In Novembe"
+    },
+    {
+      "rank": 19,
+      "source": "FY25_Annual_Report.pdf",
+      "page": 7,
+      "quarter": "Annual",
+      "year": 2025,
+      "score": 0.569,
+      "snippet": "\u201cproject,\u201d \u201cexpect,\u201d \u201canticipate,\u201d \u201cestimate,\u201d \u201cintend,\u201d \u201cstrategy,\u201d \u201cfuture,\u201d \u201copportunity,\u201d \u201cplan,\u201d \u201cmay,\u201d \u201cshould,\u201d \u201c"
+    },
+    {
+      "rank": 20,
+      "source": "FY26_Q1_PressRelease.pdf",
+      "page": 4,
+      "quarter": "Q1",
+      "year": 2026,
+      "score": 0.563,
+      "snippet": "services interact with them, presenting security, privacy, and execution risks;  \u2022 issues about the use of AI in our off"
+    }
+  ],
+  "reranked_top4": [
+    {
+      "source": "FY25_Annual_Report.pdf",
+      "page": 72,
+      "quarter": "Annual",
+      "snippet": "assess the risks of material misstatement of the financial statements, whether due to error or fraud, and performing pro"
+    },
+    {
+      "source": "FY25_Annual_Report.pdf",
+      "page": 21,
+      "quarter": "Annual",
+      "snippet": "Our international operations provide a significant portion of our total revenue and expenses. Many of these revenue and "
+    },
+    {
+      "source": "FY25_Q1_PressRelease.pdf",
+      "page": 2,
+      "quarter": "Q1",
+      "snippet": "\u00b7        claims that Microsoft has infringed the intellectual property rights of others; \u00b7        damage to our reputati"
+    },
+    {
+      "source": "FY25_Annual_Report.pdf",
+      "page": 64,
+      "quarter": "Annual",
+      "snippet": "October 2024, the IDPC provided LinkedIn with a final decision alleging GDPR violations and assessing a fine. In Novembe"
+    }
+  ],
+  "latency": {
+    "retrieval": 0.013999700546264648,
+    "reranking": 2.0508310794830322,
+    "generation": 0.54705810546875,
+    "total": 2.611888885498047
+  },
+  "llm_model": "qwen/qwen3.8-27b (Groq)"
+}

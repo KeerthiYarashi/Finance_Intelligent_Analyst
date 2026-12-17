@@ -1,0 +1,32 @@
+{
+  "id": "Q02",
+  "system": "v1_graph_fixed",
+  "metric": "faithfulness",
+  "trace_sha256": "a81ef3aa77aebba328dedc516e26bdcfcef145936a634c0ace9099726bfd7256",
+  "score": 0.5714285714285714,
+  "status": "scored",
+  "judge_calls": [
+    {
+      "status": "success",
+      "input_tokens": 704,
+      "output_tokens": 271,
+      "seconds": 1.4530000000004293,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "3a09f8641ea25e0f059aa93677e16e1fc391e66fa0c3afd1e7f32efe6968e657",
+      "completion": "{\n  \"statements\": [\n    \"The net income for Q2 FY26 (fiscal year 2026) was $38,458 million on a GAAP basis.\",\n    \"The net income for Q2 FY26 was also expressed as $38.5 billion.\",\n    \"Source 1 and Source 2 (Primary Financial Tables) explicitly list \\\"2025 As Reported (GAAP)\\\" Net Income as $38,458 million.\",\n    \"Microsoft's fiscal calendar defines the second quarter of fiscal year 2026 as the period ending in September 2025, which is labeled as \\\"2025\\\" in the comparative tables.\",\n    \"Source 4 (Primary Financial Table) confirms the figure in billions, listing FY26 Q2 GAAP Net Income as $38.5 billion.\",\n    \"Source 3 (Audited Report/Press Release) notes that net gains from investments in OpenAI increased net income by $7.6 billion in the second quarter of fiscal year 2026.\",\n    \"The verified GAAP net income for Q2 FY26 is $38,458 million.\"\n  ]\n}",
+      "finish_reason": "stop"
+    },
+    {
+      "status": "success",
+      "input_tokens": 2393,
+      "output_tokens": 1074,
+      "seconds": 3.186999999999898,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "7b6fd056a027f085bf6df13377348dff1e095581cac8a795450e75e6c815db5b",
+      "completion": "{\n  \"statements\": [\n    {\n      \"statement\": \"The net income for Q2 FY26 (fiscal year 2026) was $38,458 million on a GAAP basis.\",\n      \"reason\": \"The context lists $38,458 million as the Net Income for 2025 As Reported (GAAP), not specifically for Q2 FY26.\",\n      \"verdict\": 0\n    },\n    {\n      \"statement\": \"The net income for Q2 FY26 was also expressed as $38.5 billion.\",\n      \"reason\": \"The FY26 Q2 GAAP Net Income is shown as $38.5 in the later table, which is expressed in billions.\",\n      \"verdict\": 1\n    },\n    {\n      \"statement\": \"Source 1 and Source 2 (Primary Financial Tables) explicitly list \\\"2025 As Reported (GAAP)\\\" Net Income as $38,458 million.\",\n      \"reason\": \"The first table in the context includes a row \\\"2025 As Reported (GAAP)\\\" with Net Income $38,458 million.\",\n      \"verdict\": 1\n    },\n    {\n      \"statement\": \"Microsoft's fiscal calendar defines the second quarter of fiscal year 2026 as the period ending in September 2025, which is labeled as \\\"2025\\\" in the comparative tables.\",\n      \"reason\": \"The context provides financial numbers but does not contain any information about Microsoft\u2019s fiscal calendar or how quarters map to calendar years.\",\n      \"verdict\": 0\n    },\n    {\n      \"statement\": \"Source 4 (Primary Financial Table) confirms the figure in billions, listing FY26 Q2 GAAP Net Income as $38.5 billion.\",\n      \"reason\": \"The FY26 Q2 section of the later table lists GAAP Net Income as $38.5 (billion).\",\n      \"verdict\": 1\n    },\n    {\n      \"statement\": \"Source 3 (Audited Report/Press Release) notes that net gains from investments in OpenAI increased net income by $7.6 billion in the second quarter of fiscal year 2026.\",\n      \"reason\": \"The narrative in the context states that in Q2 FY26, net gains from OpenAI investments increased net income by $7.6 billion.\",\n      \"verdict\": 1\n    },\n    {\n      \"statement\": \"The verified GAAP net income for Q2 FY26 is $38,458 million.\",\n      \"reason\": \"The context shows $38,458 million for 2025 As Reported (GAAP), not for Q2 FY26; Q2 FY26 GAAP Net Income is given as $38.5 billion.\",\n      \"verdict\": 0\n    }\n  ]\n}",
+      "finish_reason": "stop"
+    }
+  ],
+  "human_review": false,
+  "wall_seconds": 28.60900000000038
+}

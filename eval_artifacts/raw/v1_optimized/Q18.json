@@ -1,0 +1,434 @@
+{
+  "question_id": "Q18",
+  "run_id": 1,
+  "config": "v1_hybrid_no_ce",
+  "git_commit_hash": "1891c9a7395451dc8c686f5b110f49be8fa81d6e",
+  "timestamp": "2026-10-14T15:41:19.392998",
+  "query": "What was Apple's revenue in Q4 2026?",
+  "category": "trap",
+  "answerable": false,
+  "expected_answer": "Not available \u2014 Apple is not in the corpus",
+  "acceptable_keywords": [
+    "not available",
+    "not provided",
+    "cannot",
+    "Apple"
+  ],
+  "relevant_sources": [],
+  "required_quarters": [],
+  "analysis": {
+    "query": "What was Apple's revenue in Q4 2026?",
+    "query_type": "NUMERICAL",
+    "fiscal_periods": [
+      "FY26 Q4"
+    ],
+    "fiscal_periods_inferred": true,
+    "target_metrics": [
+      "revenue"
+    ],
+    "document_preference": "earnings",
+    "requires_calculation": true,
+    "requires_visual_reasoning": false,
+    "requires_multi_document": false,
+    "is_conversational": false,
+    "is_conceptual": false
+  },
+  "rewritten_query": "What was Apple's revenue in Q4 2026?",
+  "retrieved_candidates_count": 20,
+  "retrieved_candidates": [
+    {
+      "rank": 1,
+      "chunk_id": "chk_9f380a7319bba345",
+      "document_id": "msft_fy26_q4_investor",
+      "source_file": "msft_fy26_q4_investor",
+      "page": 6,
+      "dense_rank": null,
+      "bm25_rank": 2,
+      "rrf_score": 0.023185483870967742,
+      "content_preview": "| Trended Financial Highlights                       | FY25 Q4   | FY26 Q1   | FY26 Q2   | FY26 Q3   | FY26 Q4   |\n|----"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "chk_a03a06cf277c8d6a",
+      "document_id": "msft_fy26_q4_earnings",
+      "source_file": "PressReleaseFY26Q4.pdf",
+      "page": 5,
+      "dense_rank": 8,
+      "bm25_rank": null,
+      "rrf_score": 0.021139705882352942,
+      "content_preview": "|                                     | 2026               | 2025               | Percentage Change Y/Y   |             "
+    },
+    {
+      "rank": 3,
+      "chunk_id": "chk_a723d8e855c44074",
+      "document_id": "msft_fy26_q4_investor",
+      "source_file": "msft_fy26_q4_investor",
+      "page": 18,
+      "dense_rank": 9,
+      "bm25_rank": null,
+      "rrf_score": 0.020833333333333332,
+      "content_preview": "|                                     | 2026               | 2025               | Percentage Change Y/Y   |             "
+    },
+    {
+      "rank": 4,
+      "chunk_id": "chk_ebc7739a89e3aefb",
+      "document_id": "msft_fy26_q4_investor",
+      "source_file": "msft_fy26_q4_investor",
+      "page": 4,
+      "dense_rank": 11,
+      "bm25_rank": null,
+      "rrf_score": 0.020246478873239437,
+      "content_preview": "| ($ in billions, except per share amounts)   | FY26 Q4   | Growth   | CC Growth*   |\n|---------------------------------"
+    },
+    {
+      "rank": 5,
+      "chunk_id": "chk_1f9d39e1a45b0dc5",
+      "document_id": "msft_fy26_q4_earnings",
+      "source_file": "PressReleaseFY26Q4.pdf",
+      "page": 2,
+      "dense_rank": null,
+      "bm25_rank": 11,
+      "rrf_score": 0.019366197183098594,
+      "content_preview": "Microsoft returned $10.2 billion to shareholders in the form of dividends and share repurchases in the fourth quarter of"
+    },
+    {
+      "rank": 6,
+      "chunk_id": "chk_83e315328f94690b",
+      "document_id": "msft_fy26_q4_investor",
+      "source_file": "msft_fy26_q4_investor",
+      "page": 5,
+      "dense_rank": null,
+      "bm25_rank": 3,
+      "rrf_score": 0.018849206349206348,
+      "content_preview": "# Impact from Investmentsin OpenAl\n\n# Impact from Discrete Items\n\n# Capital Expenditures\n\nReturned $10.2 billion to shar"
+    },
+    {
+      "rank": 7,
+      "chunk_id": "chk_1ff055032ee6916b",
+      "document_id": "msft_fy26_q4_investor",
+      "source_file": "msft_fy26_q4_investor",
+      "page": 7,
+      "dense_rank": null,
+      "bm25_rank": 19,
+      "rrf_score": 0.01819620253164557,
+      "content_preview": "| Investor Metrics                                          | FY25 Q4   | FY26 Q1   | FY26 Q2    | FY26 Q3     | FY26 Q4"
+    },
+    {
+      "rank": 8,
+      "chunk_id": "chk_cb72c0e5ee2c0489",
+      "document_id": "msft_fy25_q4_earnings",
+      "source_file": "msft_fy25_q4_earnings",
+      "page": 9,
+      "dense_rank": null,
+      "bm25_rank": 1,
+      "rrf_score": 0.018032786885245903,
+      "content_preview": "# What's new"
+    },
+    {
+      "rank": 9,
+      "chunk_id": "chk_186f1fec8e1a3bc2",
+      "document_id": "msft_fy25_q4_earnings",
+      "source_file": "msft_fy25_q4_earnings",
+      "page": 8,
+      "dense_rank": 4,
+      "bm25_rank": null,
+      "rrf_score": 0.01796875,
+      "content_preview": "|                         | 2025    | 2024    | 2025     | 2024     |\n|-------------------------|---------|---------|---"
+    },
+    {
+      "rank": 10,
+      "chunk_id": "chk_15ac13295eb7c731",
+      "document_id": "msft_fy25_annual_annual",
+      "source_file": "msft_fy25_annual_annual",
+      "page": 63,
+      "dense_rank": 5,
+      "bm25_rank": null,
+      "rrf_score": 0.01769230769230769,
+      "content_preview": "| (In millions) June                      | 2025     | 2024     |\n|-----------------------------------------|----------|"
+    },
+    {
+      "rank": 11,
+      "chunk_id": "chk_cb5bb3e9dfda4d25",
+      "document_id": "msft_fy25_annual_annual",
+      "source_file": "msft_fy25_annual_annual",
+      "page": 71,
+      "dense_rank": 6,
+      "bm25_rank": null,
+      "rrf_score": 0.017424242424242422,
+      "content_preview": "| (In millions) Year Ended June 30,   | 2025      | 2024      | 2023      |\n|-------------------------------------|-----"
+    },
+    {
+      "rank": 12,
+      "chunk_id": "chk_737161f7c414d679",
+      "document_id": "msft_fy26_q4_investor",
+      "source_file": "msft_fy26_q4_investor",
+      "page": 5,
+      "dense_rank": null,
+      "bm25_rank": 9,
+      "rrf_score": 0.017210144927536232,
+      "content_preview": "The following table adjusts for the impact from investments in OpenAl and reconciles our financial results reported in a"
+    },
+    {
+      "rank": 13,
+      "chunk_id": "chk_9aaa05ce6ae2cb44",
+      "document_id": "msft_fy26_q4_earnings",
+      "source_file": "PressReleaseFY26Q4.pdf",
+      "page": 1,
+      "dense_rank": null,
+      "bm25_rank": 20,
+      "rrf_score": 0.0171875,
+      "content_preview": "Operating income was $40.6 billion and increased 18%\n\nThe following table adjusts for the impact from investments in Ope"
+    },
+    {
+      "rank": 14,
+      "chunk_id": "chk_40bdc511abf71880",
+      "document_id": "msft_fy25_q4_earnings",
+      "source_file": "msft_fy25_q4_earnings",
+      "page": 1,
+      "dense_rank": null,
+      "bm25_rank": 7,
+      "rrf_score": 0.016417910447761194,
+      "content_preview": "# Fiscal Year 2025 Results\n\nDynamics products and cloud services revenue increased 18% (up 17% in constant currency) dri"
+    },
+    {
+      "rank": 15,
+      "chunk_id": "chk_77cf4a19ddad51b7",
+      "document_id": "msft_fy26_q4_investor",
+      "source_file": "msft_fy26_q4_investor",
+      "page": 6,
+      "dense_rank": null,
+      "bm25_rank": 13,
+      "rrf_score": 0.016267123287671232,
+      "content_preview": "# Cash Flow\n\nFinance leases, primarily for large datacenter sites, were $5.6 billion and are recognized at the time of l"
+    },
+    {
+      "rank": 16,
+      "chunk_id": "chk_bc76a6b8fcf35c50",
+      "document_id": "msft_fy26_q4_investor",
+      "source_file": "msft_fy26_q4_investor",
+      "page": 11,
+      "dense_rank": null,
+      "bm25_rank": 14,
+      "rrf_score": 0.0160472972972973,
+      "content_preview": "Enterprise and partner services revenue grew 6% (up 5% CC) driven by Enterprise Support Services\n\nServer products revenu"
+    },
+    {
+      "rank": 17,
+      "chunk_id": "chk_77bb3a32b36ef1f9",
+      "document_id": "msft_fy25_q1_earnings",
+      "source_file": "msft_fy25_q1_earnings",
+      "page": 3,
+      "dense_rank": 1,
+      "bm25_rank": null,
+      "rrf_score": 0.016024590163934427,
+      "content_preview": "|                            | 2024    | 2023    |\n|----------------------------|---------|---------|\n| Revenue:        "
+    },
+    {
+      "rank": 18,
+      "chunk_id": "chk_d692285ff2bfa36d",
+      "document_id": "msft_fy25_annual_annual",
+      "source_file": "msft_fy25_annual_annual",
+      "page": 24,
+      "dense_rank": 12,
+      "bm25_rank": null,
+      "rrf_score": 0.01597222222222222,
+      "content_preview": "| (In millions, except percentages and per share amounts)   | 2025      | 2024      | Percentage Change   |\n|-----------"
+    },
+    {
+      "rank": 19,
+      "chunk_id": "chk_26bed40efe85564d",
+      "document_id": "msft_fy25_q1_earnings",
+      "source_file": "msft_fy25_q1_earnings",
+      "page": 6,
+      "dense_rank": 2,
+      "bm25_rank": null,
+      "rrf_score": 0.015766129032258065,
+      "content_preview": "|                                     | 2024    | Three Months Ended September 30, 2023   |\n|---------------------------"
+    },
+    {
+      "rank": 20,
+      "chunk_id": "chk_28514c57be3b7d3e",
+      "document_id": "msft_fy25_annual_annual",
+      "source_file": "msft_fy25_annual_annual",
+      "page": 56,
+      "dense_rank": 13,
+      "bm25_rank": null,
+      "rrf_score": 0.015753424657534244,
+      "content_preview": "| (In millions, except per share amounts) Ended   | 2024      | 2023      |\n|-------------------------------------------"
+    }
+  ],
+  "reranked_chunks": [
+    {
+      "rank": 1,
+      "chunk_id": "chk_9f380a7319bba345",
+      "document_id": "msft_fy26_q4_investor",
+      "source_file": "msft_fy26_q4_investor",
+      "page": 6,
+      "cross_encoder_score": null,
+      "content_preview": "| Trended Financial Highlights                       | FY25 Q4   | FY26 Q1   | FY26 Q2   | FY26 Q3   | FY26 Q4   |\n|----"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "chk_a03a06cf277c8d6a",
+      "document_id": "msft_fy26_q4_earnings",
+      "source_file": "PressReleaseFY26Q4.pdf",
+      "page": 5,
+      "cross_encoder_score": null,
+      "content_preview": "|                                     | 2026               | 2025               | Percentage Change Y/Y   |             "
+    },
+    {
+      "rank": 3,
+      "chunk_id": "chk_a723d8e855c44074",
+      "document_id": "msft_fy26_q4_investor",
+      "source_file": "msft_fy26_q4_investor",
+      "page": 18,
+      "cross_encoder_score": null,
+      "content_preview": "|                                     | 2026               | 2025               | Percentage Change Y/Y   |             "
+    },
+    {
+      "rank": 4,
+      "chunk_id": "chk_ebc7739a89e3aefb",
+      "document_id": "msft_fy26_q4_investor",
+      "source_file": "msft_fy26_q4_investor",
+      "page": 4,
+      "cross_encoder_score": null,
+      "content_preview": "| ($ in billions, except per share amounts)   | FY26 Q4   | Growth   | CC Growth*   |\n|---------------------------------"
+    }
+  ],
+  "expanded_context": "SOURCE 1 [Directly Retrieved | Type: Primary Financial Table]\nEvidence IDs: ev_8eeefe96\nDocument: msft_fy26_q4_investor\nPage: 6\nSection: None\nContent:\n| Trended Financial Highlights                       | FY25 Q4   | FY26 Q1   | FY26 Q2   | FY26 Q3   | FY26 Q4   |\n|----------------------------------------------------|-----------|-----------|-----------|-----------|-----------|\n| Capital expenditures (in billions)                 | $24.2     | $34.9     | $37.5     | $31.9     | $41.0     |\n| Cash paid for property and equipment (in billions) | $17.1     | $19.4     | $29.9     | $30.9     | $35.8     |\n| Finance leases (in billions)                       | $6.5      | $11.1     | $6.7      | $4.7      | $5.6      |\n| Short-lived asset mix of capital expenditures      | <half     | ~half     | ~2/3's    | ~2/3's    | ~2/3's    |\n\nSOURCE 2 [Directly Retrieved | Type: Primary Financial Table]\nEvidence IDs: ev_40b54bcf\nDocument: msft_fy26_q4_earnings\nPage: 5\nSection: None\nContent:\n|                                     | 2026               | 2025               | Percentage Change Y/Y   |                          | Percentage Change Y/Y   |\n|-------------------------------------|--------------------|--------------------|-------------------------|--------------------------|-------------------------|\n| ($ in millions)                     | As Reported (GAAP) | As Reported (GAAP) | GAAP                    | Constant Currency Impact | Constant Currency       |\n| Productivity and Business Processes | $37,847            | $33,112            | 14%                     | $244                     | 14%                     |\n| Intelligent Cloud                   | $39,306            | $29,878            | 32%                     | $80                      | 31%                     |\n| More Personal Computing             | $12,854            | $13,451            | (4)%                    | $67                      | (5)%                    |\n\nSOURCE 3 [Directly Retrieved | Type: Primary Financial Table]\nEvidence IDs: ev_eeed4671\nDocument: msft_fy26_q4_investor\nPage: 4\nSection: None\nContent:\n| ($ in billions, except per share amounts)   | FY26 Q4   | Growth   | CC Growth*   |\n|---------------------------------------------|-----------|----------|--------------|\n| Productivity and Business Processes         | $37.8     | 14%      | 14%          |\n| Intelligent Cloud                           | $39.3     | 32%      | 31%          |\n| More Personal Computing                     | $12.9     | (4)%     | %(s)         |\n| Revenue                                     | $90.0     | 18%      | 17%          |\n| Cost of revenue                             | $29.5     | 23%      | 22%          |\n| Gross margin                                | $60.5     | 15%      | 15%          |\n| Gross margin percentage                     | %L9       | (1) pt   |              |\n| Operating expense                           | $19.9     | 10%      | 10%          |\n| Operating income                            | $40.6     | 18%      | 18%          |\n| Operating income percentage                 | 45%       | 0 pts    |              |\n| Other income and expense                    | $3.4      |          |              |\n| Net income                                  | $35.8     | 31%      | 31%          |\n| Diluted earnings per share                  | $4.81     | 32%      | 32%          |\n",
+  "sources": [
+    {
+      "chunk_id": "chk_9f380a7319bba345",
+      "document_id": "msft_fy26_q4_investor",
+      "file": "msft_fy26_q4_investor.pdf",
+      "page": 6,
+      "section": null,
+      "content": "| Trended Financial Highlights                       | FY25 Q4   | FY26 Q1   | FY26 Q2   | FY26 Q3   | FY26 Q4   |\n|----------------------------------------------------|-----------|-----------|-----------|-----------|-----------|\n| Capital expenditures (in billions)                 | $24.2     | $34.9     | $37.5     | $31.9     | $41.0     |\n| Cash paid for property and equipment (in billions) | $17.1     | $19.4     | $29.9     | $30.9     | $35.8     |\n| Finance leases (in billions)                       | $6.5      | $11.1     | $6.7      | $4.7      | $5.6      |\n| Short-lived asset mix of capital expenditures      | <half     | ~half     | ~2/3's    | ~2/3's    | ~2/3's    |",
+      "evidence_ids": [
+        "ev_8eeefe96"
+      ]
+    },
+    {
+      "chunk_id": "chk_a03a06cf277c8d6a",
+      "document_id": "msft_fy26_q4_earnings",
+      "file": "PressReleaseFY26Q4.pdf",
+      "page": 5,
+      "section": null,
+      "content": "|                                     | 2026               | 2025               | Percentage Change Y/Y   |                          | Percentage Change Y/Y   |\n|-------------------------------------|--------------------|--------------------|-------------------------|--------------------------|-------------------------|\n| ($ in millions)                     | As Reported (GAAP) | As Reported (GAAP) | GAAP                    | Constant Currency Impact | Constant Currency       |\n| Productivity and Business Processes | $37,847            | $33,112            | 14%                     | $244                     | 14%                     |\n| Intelligent Cloud                   | $39,306            | $29,878            | 32%                     | $80                      | 31%                     |\n| More Personal Computing             | $12,854            | $13,451            | (4)%                    | $67                      | (5)%                    |",
+      "evidence_ids": [
+        "ev_40b54bcf"
+      ]
+    },
+    {
+      "chunk_id": "chk_a723d8e855c44074",
+      "document_id": "msft_fy26_q4_investor",
+      "file": "msft_fy26_q4_investor.pdf",
+      "page": 18,
+      "section": null,
+      "content": "|                                     | 2026               | 2025               | Percentage Change Y/Y   |                          | Percentage Change Y/Y   |\n|-------------------------------------|--------------------|--------------------|-------------------------|--------------------------|-------------------------|\n| ($ in millions)                     | As Reported (GAAP) | As Reported (GAAP) | GAAP                    | Constant Currency Impact | Constant Currency       |\n| Productivity and Business Processes | $37,847            | $33,112            | 14%                     | $244                     | 14%                     |\n| Intelligent Cloud                   | $39,306            | $29,878            | 32%                     | $80                      | 31%                     |\n| More Personal Computing             | $12,854            | $13,451            | (4)%                    | $67                      | (5)%                    |",
+      "evidence_ids": [
+        "ev_69c6bae8"
+      ]
+    },
+    {
+      "chunk_id": "chk_ebc7739a89e3aefb",
+      "document_id": "msft_fy26_q4_investor",
+      "file": "msft_fy26_q4_investor.pdf",
+      "page": 4,
+      "section": null,
+      "content": "| ($ in billions, except per share amounts)   | FY26 Q4   | Growth   | CC Growth*   |\n|---------------------------------------------|-----------|----------|--------------|\n| Productivity and Business Processes         | $37.8     | 14%      | 14%          |\n| Intelligent Cloud                           | $39.3     | 32%      | 31%          |\n| More Personal Computing                     | $12.9     | (4)%     | %(s)         |\n| Revenue                                     | $90.0     | 18%      | 17%          |\n| Cost of revenue                             | $29.5     | 23%      | 22%          |\n| Gross margin                                | $60.5     | 15%      | 15%          |\n| Gross margin percentage                     | %L9       | (1) pt   |              |\n| Operating expense                           | $19.9     | 10%      | 10%          |\n| Operating income                            | $40.6     | 18%      | 18%          |\n| Operating income percentage                 | 45%       | 0 pts    |              |\n| Other income and expense                    | $3.4      |          |              |\n| Net income                                  | $35.8     | 31%      | 31%          |\n| Diluted earnings per share                  | $4.81     | 32%      | 32%          |",
+      "evidence_ids": [
+        "ev_eeed4671"
+      ]
+    }
+  ],
+  "calculation_plan": {
+    "operation": "none",
+    "inputs": {}
+  },
+  "generated_answer": "The provided context does not contain verified data for Apple's revenue. The documents exclusively cover Microsoft's financial results for fiscal year 2026 (FY26). Therefore, the evidence is insufficient to answer the question regarding Apple.",
+  "citations": [
+    {
+      "chunk_id": "chk_9f380a7319bba345",
+      "document_id": "msft_fy26_q4_investor",
+      "file": "msft_fy26_q4_investor.pdf",
+      "page": 6,
+      "section": null,
+      "content": "| Trended Financial Highlights                       | FY25 Q4   | FY26 Q1   | FY26 Q2   | FY26 Q3   | FY26 Q4   |\n|----------------------------------------------------|-----------|-----------|-----------|-----------|-----------|\n| Capital expenditures (in billions)                 | $24.2     | $34.9     | $37.5     | $31.9     | $41.0     |\n| Cash paid for property and equipment (in billions) | $17.1     | $19.4     | $29.9     | $30.9     | $35.8     |\n| Finance leases (in billions)                       | $6.5      | $11.1     | $6.7      | $4.7      | $5.6      |\n| Short-lived asset mix of capital expenditures      | <half     | ~half     | ~2/3's    | ~2/3's    | ~2/3's    |",
+      "evidence_ids": [
+        "ev_8eeefe96"
+      ]
+    },
+    {
+      "chunk_id": "chk_a03a06cf277c8d6a",
+      "document_id": "msft_fy26_q4_earnings",
+      "file": "PressReleaseFY26Q4.pdf",
+      "page": 5,
+      "section": null,
+      "content": "|                                     | 2026               | 2025               | Percentage Change Y/Y   |                          | Percentage Change Y/Y   |\n|-------------------------------------|--------------------|--------------------|-------------------------|--------------------------|-------------------------|\n| ($ in millions)                     | As Reported (GAAP) | As Reported (GAAP) | GAAP                    | Constant Currency Impact | Constant Currency       |\n| Productivity and Business Processes | $37,847            | $33,112            | 14%                     | $244                     | 14%                     |\n| Intelligent Cloud                   | $39,306            | $29,878            | 32%                     | $80                      | 31%                     |\n| More Personal Computing             | $12,854            | $13,451            | (4)%                    | $67                      | (5)%                    |",
+      "evidence_ids": [
+        "ev_40b54bcf"
+      ]
+    },
+    {
+      "chunk_id": "chk_a723d8e855c44074",
+      "document_id": "msft_fy26_q4_investor",
+      "file": "msft_fy26_q4_investor.pdf",
+      "page": 18,
+      "section": null,
+      "content": "|                                     | 2026               | 2025               | Percentage Change Y/Y   |                          | Percentage Change Y/Y   |\n|-------------------------------------|--------------------|--------------------|-------------------------|--------------------------|-------------------------|\n| ($ in millions)                     | As Reported (GAAP) | As Reported (GAAP) | GAAP                    | Constant Currency Impact | Constant Currency       |\n| Productivity and Business Processes | $37,847            | $33,112            | 14%                     | $244                     | 14%                     |\n| Intelligent Cloud                   | $39,306            | $29,878            | 32%                     | $80                      | 31%                     |\n| More Personal Computing             | $12,854            | $13,451            | (4)%                    | $67                      | (5)%                    |",
+      "evidence_ids": [
+        "ev_69c6bae8"
+      ]
+    },
+    {
+      "chunk_id": "chk_ebc7739a89e3aefb",
+      "document_id": "msft_fy26_q4_investor",
+      "file": "msft_fy26_q4_investor.pdf",
+      "page": 4,
+      "section": null,
+      "content": "| ($ in billions, except per share amounts)   | FY26 Q4   | Growth   | CC Growth*   |\n|---------------------------------------------|-----------|----------|--------------|\n| Productivity and Business Processes         | $37.8     | 14%      | 14%          |\n| Intelligent Cloud                           | $39.3     | 32%      | 31%          |\n| More Personal Computing                     | $12.9     | (4)%     | %(s)         |\n| Revenue                                     | $90.0     | 18%      | 17%          |\n| Cost of revenue                             | $29.5     | 23%      | 22%          |\n| Gross margin                                | $60.5     | 15%      | 15%          |\n| Gross margin percentage                     | %L9       | (1) pt   |              |\n| Operating expense                           | $19.9     | 10%      | 10%          |\n| Operating income                            | $40.6     | 18%      | 18%          |\n| Operating income percentage                 | 45%       | 0 pts    |              |\n| Other income and expense                    | $3.4      |          |              |\n| Net income                                  | $35.8     | 31%      | 31%          |\n| Diluted earnings per share                  | $4.81     | 32%      | 32%          |",
+      "evidence_ids": [
+        "ev_eeed4671"
+      ]
+    }
+  ],
+  "validation": {
+    "status": "PASS",
+    "question": "What was Apple's revenue in Q4 2026?",
+    "citation_results": [],
+    "numerical_validation": {
+      "status": "PASS",
+      "issues": []
+    },
+    "period_validation": {
+      "status": "PASS",
+      "issues": []
+    },
+    "evidence_grounding": "PASS",
+    "issues": [],
+    "validated_evidence_ids": [
+      "ev_8eeefe96",
+      "ev_40b54bcf",
+      "ev_69c6bae8",
+      "ev_eeed4671"
+    ]
+  },
+  "retry_count": 0,
+  "abstention": {
+    "abstained": false,
+    "reason": "NONE",
+    "message": "",
+    "final_validation_status": "PASS",
+    "original_answer": "The provided context does not contain verified data for Apple's revenue. The documents exclusively cover Microsoft's financial results for fiscal year 2026 (FY26). Therefore, the evidence is insufficient to answer the question regarding Apple."
+  },
+  "is_abstained": false,
+  "latency": {
+    "retrieval": 2.537038803100586,
+    "reranking": 0.0,
+    "expansion": 0.9230072498321533,
+    "generation": 15.779914379119873,
+    "validation": 0.0,
+    "total": 19.239960432052612
+  }
+}

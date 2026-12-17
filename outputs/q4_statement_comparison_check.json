@@ -1,0 +1,108 @@
+{
+  "answer": "| Metric | FY25Q4 | FY26Q4 |\n|---|---:|---:|\n| Total revenue | $76,441 million | $90,007 million |\n| Operating income | $34,323 million | $40,603 million |\n| GAAP net income | $27,233 million | $35,766 million |\n\nSources:\n- FY25Q4: [SOURCE 1] [SOURCE 2]\n- FY26Q4: [SOURCE 1] [SOURCE 2]\n\nFigures use the three-month statement columns and their explicit source unit captions.",
+  "receipt": {
+    "policy": "explicit_statement_columns_v1",
+    "question": "comapre of \"FY26_Q4_PressRelease.pdf and fy25 Q4",
+    "rows": [
+      {
+        "period": "FY25Q4",
+        "metrics": {
+          "revenue": {
+            "metric": "revenue",
+            "period": "FY25Q4",
+            "value": "76441",
+            "scale": "million",
+            "currency": "USD",
+            "raw_cell": "76,441"
+          },
+          "operating income": {
+            "metric": "operating income",
+            "period": "FY25Q4",
+            "value": "34323",
+            "scale": "million",
+            "currency": "USD",
+            "raw_cell": "34,323"
+          },
+          "net income": {
+            "metric": "net income",
+            "period": "FY25Q4",
+            "value": "27233",
+            "scale": "million",
+            "currency": "USD",
+            "raw_cell": "$27,233"
+          }
+        }
+      },
+      {
+        "period": "FY26Q4",
+        "metrics": {
+          "revenue": {
+            "metric": "revenue",
+            "period": "FY26Q4",
+            "value": "90007",
+            "scale": "million",
+            "currency": "USD",
+            "raw_cell": "90,007"
+          },
+          "operating income": {
+            "metric": "operating income",
+            "period": "FY26Q4",
+            "value": "40603",
+            "scale": "million",
+            "currency": "USD",
+            "raw_cell": "40,603"
+          },
+          "net income": {
+            "metric": "net income",
+            "period": "FY26Q4",
+            "value": "35766",
+            "scale": "million",
+            "currency": "USD",
+            "raw_cell": "$35,766"
+          }
+        }
+      }
+    ],
+    "source_hashes": {
+      "chk_e24ffed545613ca1": "b11c1d2ab827a93098245a539eb54deeb2fdddb309d13dc5b9dd364264556c93",
+      "chk_2256cff63a7d12a9": "a501149ffd69a9d08599ebdbbfe23aca66e77f15770dfaaa7e6a20dbad795605"
+    },
+    "tool_evidence_chars": 4957
+  },
+  "sources": [
+    {
+      "chunk_id": "chk_e24ffed545613ca1",
+      "document_id": "msft_fy26_q4_earnings",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "|                                      | Three Months Ended June 30,   | Three Months Ended June 30,   | Twelve Months Ended June 30,   | Twelve Months Ended June 30,   |\n|--------------------------------------|-------------------------------|-------------------------------|--------------------------------|--------------------------------|\n|                                      | 2026                          | 2025                          | 2026                           | 2025                           |\n| Revenue:                             |                               |                               |                                |                                |\n| Product                              | $17,234                       | $17,136                       | $64,696                        | $63,946                        |\n| Service and other                    | 72,773                        | 59,305                        | 267,143                        | 217,778                        |\n| Total revenue                        | 90,007                        | 76,441                        | 331,839                        | 281,724                        |\n| Cost of revenue:                     |                               |                               |                                |                                |\n| Product                              | 2,938                         | 3,314                         | 12,098                         | 13,501                         |\n| Service and other                    | 26,587                        | 20,700                        | 94,276                         | 74,330                         |\n| Total cost of revenue                | 29,525                        | 24,014                        | 106,374                        | 87,831                         |\n| Gross margin                         | 60,482                        | 52,427                        | 225,465                        | 193,893                        |\n| Research and development             | 9,997                         | 8,829                         | 35,562                         | 32,488                         |\n| Sales and marketing                  | 7,595                         | 7,285                         | 26,710                         | 25,654                         |\n| General and administrative           | 2,287                         | 1,990                         | 7,956                          | 7,223                          |\n| Operating income                     | 40,603                        | 34,323                        | 155,237                        | 128,528                        |\n| Other income (expense), net          | 3,444                         | (1,707)                       | 10,697                         | (4,901)                        |\n| Income before income taxes           | 44,047                        | 32,616                        | 165,934                        | 123,627                        |\n| Provision for income taxes           | 8,281                         | 5,383                         | 32,185                         | 21,795                         |\n| Net income                           | $35,766                       | $27,233                       | $133,749                       | $101,832                       |\n| Earnings per share:                  |                               |                               |                                |                                |\n| Basic                                | $4.82                         | $3.66                         | $18.00                         | $13.70                         |\n| Diluted                              | $4.81                         | $3.65                         | $17.95                         | $13.64                         |\n| Weighted average shares outstanding: |                               |                               |                                |                                |\n| Basic                                | 7,427                         | 7,432                         | 7,429                          | 7,433                          |\n| Diluted                              | 7,443                         | 7,461                         | 7,453                          | 7,465                          |",
+      "evidence_ids": [
+        "ev_cae2a69a"
+      ],
+      "page_start": 8,
+      "page_end": 8,
+      "section": null,
+      "chunk_type": "table",
+      "previous_chunk_id": "chk_2256cff63a7d12a9",
+      "next_chunk_id": "chk_30752801cdddebeb"
+    },
+    {
+      "chunk_id": "chk_2256cff63a7d12a9",
+      "document_id": "msft_fy26_q4_earnings",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "Note to editors: For more information, news and perspectives from Microsoft, please visit the Microsoft News Center at http://www.microsoft.com/news. Web links, telephone numbers, and titles were correct at time of publication, but may since have changed. Shareholder and financial information, as well as today's 2:30 p.m. Pacific time conference call with investors and analysts, is available at http://www.microsoft.com/en-us/investor.\n\n(In millions, except per share amounts) (Unaudited)\n\n# INCOME STATEMENTS",
+      "evidence_ids": [
+        "ev_c8803be1",
+        "ev_4f850ab5",
+        "ev_bd8e0767"
+      ],
+      "page_start": 7,
+      "page_end": 8,
+      "section": null,
+      "chunk_type": "text",
+      "previous_chunk_id": "chk_1b525489e12d099e",
+      "next_chunk_id": "chk_e24ffed545613ca1"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "Q08",
+  "system": "latest_source_bound",
+  "metric": "factual_correctness",
+  "trace_sha256": "2084e7fe58277118413008d381aa0ce301b761c5a752271153da220cbad80fb9",
+  "score": null,
+  "status": "error",
+  "judge_calls": [
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    },
+    {
+      "status": "success",
+      "input_tokens": 407,
+      "output_tokens": 104,
+      "seconds": 0.9840000000003783,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "79828701f52d706beea702340f10fd8a34285063c62f92195006c4f0d7a352d6",
+      "completion": "{\n  \"claims\": [\n    \"The speaker cannot provide a reliable answer.\",\n    \"The available evidence does not sufficiently support the requested claim.\"\n  ]\n}",
+      "finish_reason": "stop"
+    },
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    },
+    {
+      "status": "success",
+      "input_tokens": 430,
+      "output_tokens": 129,
+      "seconds": 62.1720000000023,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "918dc5ab5ec4659582fe4ca2035ab1339206761eb73c0f277ebb5b19404007cf",
+      "completion": "{\"claims\":[\"Q2 had the highest net income at $38,458M.\",\"Q1 had net income of approximately $27,747M.\",\"Q3 had net income of $31,778M.\",\"Q4 had net income of $35,766M.\"]}",
+      "finish_reason": "stop"
+    },
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    },
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    },
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    }
+  ],
+  "human_review": false,
+  "error_class": "RateLimitError",
+  "wall_seconds": 133.4220000000023
+}

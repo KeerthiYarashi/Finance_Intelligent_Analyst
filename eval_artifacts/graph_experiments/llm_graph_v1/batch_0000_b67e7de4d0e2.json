@@ -1,0 +1,153 @@
+{
+  "accepted": [
+    {
+      "chunk_id": "chk_81d1192896605f67",
+      "metric": "revenue",
+      "metric_name": "Total Revenue",
+      "period": "FY25",
+      "value": "$281.7 billion",
+      "unit": "USD",
+      "quote": "Revenue was $281.7 billion, up 15 percent.",
+      "document_id": "msft_fy25_annual_annual",
+      "evidence_ids": [
+        "ev_abaa246b",
+        "ev_c12a0cc2",
+        "ev_cab37a8c",
+        "ev_cf0b21ba",
+        "ev_d1e2cddd"
+      ]
+    },
+    {
+      "chunk_id": "chk_81d1192896605f67",
+      "metric": "income",
+      "metric_name": "Operating Income",
+      "period": "FY25",
+      "value": "$128.5 billion",
+      "unit": "USD",
+      "quote": "Operating income grew 17 percent to $128.5 billion.",
+      "document_id": "msft_fy25_annual_annual",
+      "evidence_ids": [
+        "ev_abaa246b",
+        "ev_c12a0cc2",
+        "ev_cab37a8c",
+        "ev_cf0b21ba",
+        "ev_d1e2cddd"
+      ]
+    },
+    {
+      "chunk_id": "chk_81d1192896605f67",
+      "metric": "revenue",
+      "metric_name": "Azure Revenue",
+      "period": "FY25",
+      "value": "$75 billion",
+      "unit": "USD",
+      "quote": "Azure surpassed $75 billion in revenue for the first time, up 34 percent.",
+      "document_id": "msft_fy25_annual_annual",
+      "evidence_ids": [
+        "ev_abaa246b",
+        "ev_c12a0cc2",
+        "ev_cab37a8c",
+        "ev_cf0b21ba",
+        "ev_d1e2cddd"
+      ]
+    },
+    {
+      "chunk_id": "chunk_vev_vev_4e6084c4",
+      "metric": "income",
+      "metric_name": "Net Income",
+      "period": "FY25",
+      "value": "88.1",
+      "unit": "Billions",
+      "quote": "End: 88.1",
+      "document_id": "msft_fy25_annual_annual",
+      "evidence_ids": [
+        "ev_03cec970"
+      ]
+    },
+    {
+      "chunk_id": "chunk_vev_vev_4e6084c4",
+      "metric": "income",
+      "metric_name": "Net Income",
+      "period": "FY24",
+      "value": "72.4",
+      "unit": "Billions",
+      "quote": "Start: 72.4",
+      "document_id": "msft_fy25_annual_annual",
+      "evidence_ids": [
+        "ev_03cec970"
+      ]
+    },
+    {
+      "chunk_id": "chunk_vev_vev_75f87990",
+      "metric": "expenses",
+      "metric_name": "Operating Expenses",
+      "period": "FY25",
+      "value": "18500",
+      "unit": "Millions",
+      "quote": "FY25: 18500",
+      "document_id": "msft_fy25_annual_annual",
+      "evidence_ids": [
+        "ev_e45e5be9"
+      ]
+    },
+    {
+      "chunk_id": "chunk_vev_vev_75f87990",
+      "metric": "expenses",
+      "metric_name": "Operating Expenses",
+      "period": "FY24",
+      "value": "15000",
+      "unit": "Millions",
+      "quote": "FY24: 15000",
+      "document_id": "msft_fy25_annual_annual",
+      "evidence_ids": [
+        "ev_e45e5be9"
+      ]
+    },
+    {
+      "chunk_id": "chunk_vev_vev_120ec720",
+      "metric": "revenue",
+      "metric_name": "Intelligent Cloud Revenue Share",
+      "period": "FY25",
+      "value": "43%",
+      "unit": "Percentage",
+      "quote": "Intelligent Cloud: 43%",
+      "document_id": "msft_fy25_annual_annual",
+      "evidence_ids": [
+        "ev_e935f478"
+      ]
+    },
+    {
+      "chunk_id": "chunk_vev_vev_120ec720",
+      "metric": "revenue",
+      "metric_name": "Productivity and Business Processes Revenue Share",
+      "period": "FY25",
+      "value": "32%",
+      "unit": "Percentage",
+      "quote": "Productivity and Business Processes: 32%",
+      "document_id": "msft_fy25_annual_annual",
+      "evidence_ids": [
+        "ev_e935f478"
+      ]
+    },
+    {
+      "chunk_id": "chunk_vev_vev_120ec720",
+      "metric": "revenue",
+      "metric_name": "More Personal Computing Revenue Share",
+      "period": "FY25",
+      "value": "25%",
+      "unit": "Percentage",
+      "quote": "More Personal Computing: 25%",
+      "document_id": "msft_fy25_annual_annual",
+      "evidence_ids": [
+        "ev_e935f478"
+      ]
+    }
+  ],
+  "rejected": [],
+  "raw_response": "{\n  \"facts\": [\n    {\n      \"chunk_id\": \"chk_81d1192896605f67\",\n      \"metric\": \"revenue\",\n      \"metric_name\": \"Total Revenue\",\n      \"period\": \"FY25\",\n      \"value\": \"$281.7 billion\",\n      \"unit\": \"USD\",\n      \"quote\": \"Revenue was $281.7 billion, up 15 percent.\"\n    },\n    {\n      \"chunk_id\": \"chk_81d1192896605f67\",\n      \"metric\": \"income\",\n      \"metric_name\": \"Operating Income\",\n      \"period\": \"FY25\",\n      \"value\": \"$128.5 billion\",\n      \"unit\": \"USD\",\n      \"quote\": \"Operating income grew 17 percent to $128.5 billion.\"\n    },\n    {\n      \"chunk_id\": \"chk_81d1192896605f67\",\n      \"metric\": \"revenue\",\n      \"metric_name\": \"Azure Revenue\",\n      \"period\": \"FY25\",\n      \"value\": \"$75 billion\",\n      \"unit\": \"USD\",\n      \"quote\": \"Azure surpassed $75 billion in revenue for the first time, up 34 percent.\"\n    },\n    {\n      \"chunk_id\": \"chunk_vev_vev_4e6084c4\",\n      \"metric\": \"income\",\n      \"metric_name\": \"Net Income\",\n      \"period\": \"FY25\",\n      \"value\": \"88.1\",\n      \"unit\": \"Billions\",\n      \"quote\": \"End: 88.1\"\n    },\n    {\n      \"chunk_id\": \"chunk_vev_vev_4e6084c4\",\n      \"metric\": \"income\",\n      \"metric_name\": \"Net Income\",\n      \"period\": \"FY24\",\n      \"value\": \"72.4\",\n      \"unit\": \"Billions\",\n      \"quote\": \"Start: 72.4\"\n    },\n    {\n      \"chunk_id\": \"chunk_vev_vev_75f87990\",\n      \"metric\": \"expenses\",\n      \"metric_name\": \"Operating Expenses\",\n      \"period\": \"FY25\",\n      \"value\": \"18500\",\n      \"unit\": \"Millions\",\n      \"quote\": \"FY25: 18500\"\n    },\n    {\n      \"chunk_id\": \"chunk_vev_vev_75f87990\",\n      \"metric\": \"expenses\",\n      \"metric_name\": \"Operating Expenses\",\n      \"period\": \"FY24\",\n      \"value\": \"15000\",\n      \"unit\": \"Millions\",\n      \"quote\": \"FY24: 15000\"\n    },\n    {\n      \"chunk_id\": \"chunk_vev_vev_120ec720\",\n      \"metric\": \"revenue\",\n      \"metric_name\": \"Intelligent Cloud Revenue Share\",\n      \"period\": \"FY25\",\n      \"value\": \"43%\",\n      \"unit\": \"Percentage\",\n      \"quote\": \"Intelligent Cloud: 43%\"\n    },\n    {\n      \"chunk_id\": \"chunk_vev_vev_120ec720\",\n      \"metric\": \"revenue\",\n      \"metric_name\": \"Productivity and Business Processes Revenue Share\",\n      \"period\": \"FY25\",\n      \"value\": \"32%\",\n      \"unit\": \"Percentage\",\n      \"quote\": \"Productivity and Business Processes: 32%\"\n    },\n    {\n      \"chunk_id\": \"chunk_vev_vev_120ec720\",\n      \"metric\": \"revenue\",\n      \"metric_name\": \"More Personal Computing Revenue Share\",\n      \"period\": \"FY25\",\n      \"value\": \"25%\",\n      \"unit\": \"Percentage\",\n      \"quote\": \"More Personal Computing: 25%\"\n    }\n  ]\n}",
+  "usage": {
+    "input_tokens": 4716,
+    "output_tokens": 966,
+    "total_tokens": 5682
+  }
+}

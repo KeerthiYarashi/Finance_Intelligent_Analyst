@@ -1,0 +1,10 @@
+{
+  "complete": false,
+  "completed_batches": 8,
+  "total_batches": 52,
+  "accepted_facts": 15,
+  "production_unchanged": true,
+  "error": "Connection error.",
+  "snapshot": "D:\\HACK\\college\\RM-IPR\\Finance-Intelligent-Analyst\\eval_artifacts\\graph_experiments\\llm_graph_compact_v1\\production_snapshot_20261015T035059481768.json",
+  "namespace": "llm_graph_compact_v1"
+}

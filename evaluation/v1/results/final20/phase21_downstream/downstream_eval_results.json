@@ -1,0 +1,272 @@
+[
+  {
+    "question_id": "q001",
+    "baseline": {
+      "answer": "I can't provide a reliable answer because the generated answer could not be sufficiently validated against the retrieved evidence.",
+      "abstained": true,
+      "validation_status": "FAIL",
+      "latency": 66.4947714805603
+    },
+    "mmr_0.50": {
+      "answer": "I can't provide a reliable answer because the generated answer could not be sufficiently validated against the retrieved evidence.",
+      "abstained": true,
+      "validation_status": "FAIL",
+      "latency": 94.17124032974243
+    }
+  },
+  {
+    "question_id": "q002",
+    "baseline": {
+      "answer": "I can't provide a reliable answer because the available evidence does not sufficiently support the requested claim.",
+      "abstained": true,
+      "validation_status": "PASS",
+      "latency": 46.074039697647095
+    },
+    "mmr_0.50": {
+      "answer": "I can't provide a reliable answer because the available evidence does not sufficiently support the requested claim.",
+      "abstained": true,
+      "validation_status": "PASS",
+      "latency": 45.418962240219116
+    }
+  },
+  {
+    "question_id": "q003",
+    "baseline": {
+      "answer": "I can't provide a reliable answer because the generated answer could not be sufficiently validated against the retrieved evidence.",
+      "abstained": true,
+      "validation_status": "FAIL",
+      "latency": 117.14159607887268
+    },
+    "mmr_0.50": {
+      "answer": "I can't provide a reliable answer because the generated answer could not be sufficiently validated against the retrieved evidence.",
+      "abstained": true,
+      "validation_status": "FAIL",
+      "latency": 105.42043423652649
+    }
+  },
+  {
+    "question_id": "q004",
+    "baseline": {
+      "answer": "Based on the provided context, the LinkedIn revenue growth (year-over-year) for the specified quarters is as follows:\n\n*   **FY25 Q2:** 9% (Source 1, Source 4)\n*   **FY26 Q2:** 11% (reported) / 10% (constant currency) (Source 1, Source 2, Source 3, Source 4, Source 5)\n\n**Comparison:**\nLinkedIn revenue growth increased by **2 percentage points** from FY25 Q2 to FY26 Q2 when comparing reported figures (9% to 11%). When comparing constant currency figures, the growth increased by **1 percentage point** (from 9% in FY25 Q2 to 10% in FY26 Q2).\n\nSource 5 notes that the FY26 Q2 growth was \"driven by growth in Marketing Solutions.\"",
+      "abstained": false,
+      "validation_status": "PASS",
+      "latency": 28.316262006759644
+    },
+    "mmr_0.50": {
+      "answer": "Based on the provided context, the LinkedIn revenue growth (year-over-year) for the specified quarters is as follows:\n\n*   **FY25 Q2:** 9% (Source 1, Source 4)\n*   **FY26 Q2:** 11% (reported) / 10% (constant currency) (Source 1, Source 2, Source 3, Source 4, Source 5)\n\n**Comparison:**\nLinkedIn revenue growth increased by **2 percentage points** from FY25 Q2 to FY26 Q2 when comparing reported figures (9% to 11%). When comparing constant currency figures, the growth increased by **1 percentage point** (from 9% in FY25 Q2 to 10% in FY26 Q2).\n\nSource 5 notes that the FY26 Q2 growth was \"driven by growth in Marketing Solutions.\"",
+      "abstained": false,
+      "validation_status": "PASS",
+      "latency": 2.155144214630127
+    }
+  },
+  {
+    "question_id": "q006",
+    "baseline": {
+      "answer": "I can't provide a reliable answer because the generated answer could not be sufficiently validated against the retrieved evidence.",
+      "abstained": true,
+      "validation_status": "FAIL",
+      "latency": 114.38309836387634
+    },
+    "mmr_0.50": {
+      "answer": "I can't provide a reliable answer because the generated answer could not be sufficiently validated against the retrieved evidence.",
+      "abstained": true,
+      "validation_status": "FAIL",
+      "latency": 112.0893406867981
+    }
+  },
+  {
+    "question_id": "q007",
+    "baseline": {
+      "answer": "I can't provide a reliable answer because the generated answer could not be sufficiently validated against the retrieved evidence.",
+      "abstained": true,
+      "validation_status": "FAIL",
+      "latency": 92.6609034538269
+    },
+    "mmr_0.50": {
+      "answer": "Error: An internal error occurred: Error code: 429 - {'error': {'message': 'Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m43e403beatbc902dnm5a18k` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 197833, Requested 3291. Please try again in 8m5.568s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+      "abstained": null,
+      "validation_status": null,
+      "latency": 7.92631983757019
+    }
+  },
+  {
+    "question_id": "q008",
+    "baseline": {
+      "answer": "Error: An internal error occurred: Error code: 429 - {'error': {'message': 'Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m43e403beatbc902dnm5a18k` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 197812, Requested 3350. Please try again in 8m21.984s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+      "abstained": null,
+      "validation_status": null,
+      "latency": 6.7631330490112305
+    },
+    "mmr_0.50": {
+      "answer": "Error: An internal error occurred: Error code: 429 - {'error': {'message': 'Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m43e403beatbc902dnm5a18k` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 197790, Requested 3217. Please try again in 7m15.024s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+      "abstained": null,
+      "validation_status": null,
+      "latency": 7.742161989212036
+    }
+  },
+  {
+    "question_id": "q009",
+    "baseline": {
+      "answer": "Based on the provided context, the LinkedIn revenue growth (year-over-year) for the specified quarters is as follows:\n\n*   **FY25 Q2:** 9% (Source 1, Source 4)\n*   **FY26 Q2:** 11% (reported) / 10% (constant currency) (Source 1, Source 2, Source 3, Source 4, Source 5)\n\n**Comparison:**\nLinkedIn revenue growth increased by **2 percentage points** from FY25 Q2 to FY26 Q2 when comparing reported figures (9% to 11%). When comparing constant currency figures, the growth increased by **1 percentage point** (from 9% in FY25 Q2 to 10% in FY26 Q2).\n\nSource 5 notes that the FY26 Q2 growth was \"driven by growth in Marketing Solutions.\"",
+      "abstained": false,
+      "validation_status": "PASS",
+      "latency": 1.8548030853271484
+    },
+    "mmr_0.50": {
+      "answer": "Based on the provided context, the LinkedIn revenue growth (year-over-year) for the specified quarters is as follows:\n\n*   **FY25 Q2:** 9% (Source 1, Source 4)\n*   **FY26 Q2:** 11% (reported) / 10% (constant currency) (Source 1, Source 2, Source 3, Source 4, Source 5)\n\n**Comparison:**\nLinkedIn revenue growth increased by **2 percentage points** from FY25 Q2 to FY26 Q2 when comparing reported figures (9% to 11%). When comparing constant currency figures, the growth increased by **1 percentage point** (from 9% in FY25 Q2 to 10% in FY26 Q2).\n\nSource 5 notes that the FY26 Q2 growth was \"driven by growth in Marketing Solutions.\"",
+      "abstained": false,
+      "validation_status": "PASS",
+      "latency": 1.7680983543395996
+    }
+  },
+  {
+    "question_id": "q010",
+    "baseline": {
+      "answer": "Error: An internal error occurred: Error code: 429 - {'error': {'message': 'Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m43e403beatbc902dnm5a18k` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 197752, Requested 3139. Please try again in 6m24.912s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+      "abstained": null,
+      "validation_status": null,
+      "latency": 6.766254663467407
+    },
+    "mmr_0.50": {
+      "answer": "Error: An internal error occurred: Error code: 429 - {'error': {'message': 'Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m43e403beatbc902dnm5a18k` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 197729, Requested 3139. Please try again in 6m14.976s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+      "abstained": null,
+      "validation_status": null,
+      "latency": 7.6901044845581055
+    }
+  },
+  {
+    "question_id": "q011",
+    "baseline": {
+      "answer": "Error: An internal error occurred: Error code: 429 - {'error': {'message': 'Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m43e403beatbc902dnm5a18k` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 197710, Requested 3624. Please try again in 9m36.288s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+      "abstained": null,
+      "validation_status": null,
+      "latency": 6.512256860733032
+    },
+    "mmr_0.50": {
+      "answer": "Error: An internal error occurred: Error code: 429 - {'error': {'message': 'Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m43e403beatbc902dnm5a18k` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 197687, Requested 3622. Please try again in 9m25.488s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+      "abstained": null,
+      "validation_status": null,
+      "latency": 7.650515794754028
+    }
+  },
+  {
+    "question_id": "q012",
+    "baseline": {
+      "answer": "Error: An internal error occurred: Error code: 429 - {'error': {'message': 'Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m43e403beatbc902dnm5a18k` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 197669, Requested 3451. Please try again in 8m3.84s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+      "abstained": null,
+      "validation_status": null,
+      "latency": 5.8284454345703125
+    },
+    "mmr_0.50": {
+      "answer": "Error: An internal error occurred: Error code: 429 - {'error': {'message': 'Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m43e403beatbc902dnm5a18k` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 197646, Requested 3363. Please try again in 7m15.888s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+      "abstained": null,
+      "validation_status": null,
+      "latency": 7.878821134567261
+    }
+  },
+  {
+    "question_id": "q013",
+    "baseline": {
+      "answer": "Error: An internal error occurred: Error code: 429 - {'error': {'message': 'Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m43e403beatbc902dnm5a18k` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 197621, Requested 3756. Please try again in 9m54.863999999s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+      "abstained": null,
+      "validation_status": null,
+      "latency": 8.698167324066162
+    },
+    "mmr_0.50": {
+      "answer": "Error: An internal error occurred: Error code: 429 - {'error': {'message': 'Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m43e403beatbc902dnm5a18k` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 197588, Requested 3756. Please try again in 9m40.608s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+      "abstained": null,
+      "validation_status": null,
+      "latency": 12.30686330795288
+    }
+  },
+  {
+    "question_id": "q014",
+    "baseline": {
+      "answer": "Error: An internal error occurred: Error code: 429 - {'error': {'message': 'Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m43e403beatbc902dnm5a18k` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 197569, Requested 2941. Please try again in 3m40.32s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+      "abstained": null,
+      "validation_status": null,
+      "latency": 6.322043180465698
+    },
+    "mmr_0.50": {
+      "answer": "Error: An internal error occurred: Error code: 429 - {'error': {'message': 'Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m43e403beatbc902dnm5a18k` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 197546, Requested 3072. Please try again in 4m26.976s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+      "abstained": null,
+      "validation_status": null,
+      "latency": 7.931980848312378
+    }
+  },
+  {
+    "question_id": "q015",
+    "baseline": {
+      "answer": "Error: An internal error occurred: Error code: 429 - {'error': {'message': 'Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m43e403beatbc902dnm5a18k` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 197515, Requested 3295. Please try again in 5m49.919999999s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+      "abstained": null,
+      "validation_status": null,
+      "latency": 11.267704963684082
+    },
+    "mmr_0.50": {
+      "answer": "Error: An internal error occurred: Error code: 429 - {'error': {'message': 'Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m43e403beatbc902dnm5a18k` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 197489, Requested 3446. Please try again in 6m43.92s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+      "abstained": null,
+      "validation_status": null,
+      "latency": 9.39029860496521
+    }
+  },
+  {
+    "question_id": "q016",
+    "baseline": {
+      "answer": "Error: An internal error occurred: Error code: 429 - {'error': {'message': 'Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m43e403beatbc902dnm5a18k` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 197470, Requested 2892. Please try again in 2m36.384s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+      "abstained": null,
+      "validation_status": null,
+      "latency": 6.308051109313965
+    },
+    "mmr_0.50": {
+      "answer": "Error: An internal error occurred: Error code: 429 - {'error': {'message': 'Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m43e403beatbc902dnm5a18k` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 197447, Requested 3032. Please try again in 3m26.928s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+      "abstained": null,
+      "validation_status": null,
+      "latency": 7.653985023498535
+    }
+  },
+  {
+    "question_id": "q017",
+    "baseline": {
+      "answer": "Error: An internal error occurred: Error code: 429 - {'error': {'message': 'Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m43e403beatbc902dnm5a18k` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 197428, Requested 3951. Please try again in 9m55.728s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+      "abstained": null,
+      "validation_status": null,
+      "latency": 6.255978584289551
+    },
+    "mmr_0.50": {
+      "answer": "Error: An internal error occurred: Error code: 429 - {'error': {'message': 'Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m43e403beatbc902dnm5a18k` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 197405, Requested 3964. Please try again in 9m51.408s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+      "abstained": null,
+      "validation_status": null,
+      "latency": 7.84407114982605
+    }
+  },
+  {
+    "question_id": "q018",
+    "baseline": {
+      "answer": "Error: An internal error occurred: Error code: 429 - {'error': {'message': 'Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m43e403beatbc902dnm5a18k` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 197386, Requested 3268. Please try again in 4m42.528s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+      "abstained": null,
+      "validation_status": null,
+      "latency": 6.34119725227356
+    },
+    "mmr_0.50": {
+      "answer": "Error: An internal error occurred: Error code: 429 - {'error': {'message': 'Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m43e403beatbc902dnm5a18k` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 197366, Requested 3140. Please try again in 3m38.592s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+      "abstained": null,
+      "validation_status": null,
+      "latency": 6.9134674072265625
+    }
+  },
+  {
+    "question_id": "q020",
+    "baseline": {
+      "answer": "Error: An internal error occurred: Error code: 429 - {'error': {'message': 'Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m43e403beatbc902dnm5a18k` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 197347, Requested 3815. Please try again in 8m21.984s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+      "abstained": null,
+      "validation_status": null,
+      "latency": 6.209537744522095
+    },
+    "mmr_0.50": {
+      "answer": "Error: An internal error occurred: Error code: 429 - {'error': {'message': 'Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m43e403beatbc902dnm5a18k` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 197323, Requested 3498. Please try again in 5m54.672s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+      "abstained": null,
+      "validation_status": null,
+      "latency": 8.380966663360596
+    }
+  }
+]

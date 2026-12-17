@@ -1,0 +1,90 @@
+[
+  {
+    "grid_name": "grid_1_unweighted",
+    "weights": {
+      "period_match": 1.0,
+      "primary_table": 1.0,
+      "press_release": 1.0,
+      "slide_summary": 1.0,
+      "conflicting_period": 1.0
+    },
+    "flags": {
+      "enable_period_boost": false,
+      "enable_source_ranking": false,
+      "enable_temporal_validator": false,
+      "enable_calculator": true
+    },
+    "total_dev_queries": 10,
+    "correct": 5,
+    "correct_abstention": 0,
+    "false_abstention": 2,
+    "incorrect": 3,
+    "mean_latency": 24.211494493484498
+  },
+  {
+    "grid_name": "grid_2_period_only",
+    "weights": {
+      "period_match": 1.25,
+      "primary_table": 1.0,
+      "press_release": 1.0,
+      "slide_summary": 1.0,
+      "conflicting_period": 0.85
+    },
+    "flags": {
+      "enable_period_boost": true,
+      "enable_source_ranking": false,
+      "enable_temporal_validator": true,
+      "enable_calculator": true
+    },
+    "total_dev_queries": 10,
+    "correct": 1,
+    "correct_abstention": 2,
+    "false_abstention": 6,
+    "incorrect": 1,
+    "mean_latency": 27.74076087474823
+  },
+  {
+    "grid_name": "grid_3_standard_v1",
+    "weights": {
+      "period_match": 1.25,
+      "primary_table": 1.15,
+      "press_release": 1.1,
+      "slide_summary": 0.95,
+      "conflicting_period": 0.85
+    },
+    "flags": {
+      "enable_period_boost": true,
+      "enable_source_ranking": true,
+      "enable_temporal_validator": true,
+      "enable_calculator": true
+    },
+    "total_dev_queries": 10,
+    "correct": 2,
+    "correct_abstention": 2,
+    "false_abstention": 6,
+    "incorrect": 0,
+    "mean_latency": 29.327728843688966
+  },
+  {
+    "grid_name": "grid_4_strong_authority",
+    "weights": {
+      "period_match": 1.35,
+      "primary_table": 1.25,
+      "press_release": 1.15,
+      "slide_summary": 0.9,
+      "conflicting_period": 0.8
+    },
+    "flags": {
+      "enable_period_boost": true,
+      "enable_source_ranking": true,
+      "enable_temporal_validator": true,
+      "enable_calculator": true
+    },
+    "total_dev_queries": 10,
+    "correct": 2,
+    "correct_abstention": 2,
+    "false_abstention": 6,
+    "incorrect": 0,
+    "mean_latency": 29.444651508331297
+  }
+]

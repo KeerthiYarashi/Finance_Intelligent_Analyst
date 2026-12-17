@@ -1,0 +1,32 @@
+{
+  "id": "Q02",
+  "system": "v1",
+  "metric": "faithfulness",
+  "trace_sha256": "5b119a8eec2d59a17edf96a071036490ddc083d364c3acf0fb6d9c739d75ed0f",
+  "score": 0.0,
+  "status": "scored",
+  "judge_calls": [
+    {
+      "status": "success",
+      "input_tokens": 460,
+      "output_tokens": 143,
+      "seconds": 0.8280000000004293,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "d981787e3732774904f2aa679185024bfa324d5d3cd8467bb1dd373e9743ffa0",
+      "completion": "{\n  \"statements\": [\n    \"The responder cannot provide a reliable answer.\",\n    \"The available evidence does not sufficiently support the requested claim.\"\n  ]\n}",
+      "finish_reason": "stop"
+    },
+    {
+      "status": "success",
+      "input_tokens": 1825,
+      "output_tokens": 185,
+      "seconds": 0.75,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "67b41d3a6dfa6be31b1e416600bd000047dbd2153282fac68c5a728b5a470b5c",
+      "completion": "{\n    \"statements\": [\n        {\n            \"statement\": \"The responder cannot provide a reliable answer.\",\n            \"reason\": \"The context provides financial data and summaries; it does not contain any information about the responder's ability to provide reliable answers, so this cannot be inferred.\",\n            \"verdict\": 0\n        },\n        {\n            \"statement\": \"The available evidence does not sufficiently support the requested claim.\",\n            \"reason\": \"The context consists of numerical metrics and summary statements; it does not address the sufficiency of evidence for any external claim, thus this statement cannot be inferred.\",\n            \"verdict\": 0\n        }\n    ]\n}",
+      "finish_reason": "stop"
+    }
+  ],
+  "human_review": false,
+  "wall_seconds": 25.51600000000053
+}

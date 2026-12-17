@@ -1,0 +1,312 @@
+{
+  "question_id": "q010",
+  "phase": "phase8",
+  "retrieval_mode": "dense_only",
+  "expected_evidence_ids": [
+    "ev_03d273fa"
+  ],
+  "ranked_chunks": [
+    {
+      "rank": 1,
+      "chunk_id": "chk_6b15d84ae6124dcc",
+      "document_id": "msft_fy26_q4_investor",
+      "evidence_ids": [
+        "ev_1f696bae"
+      ],
+      "similarity": 0.81627082824707,
+      "dense_rank": 1,
+      "bm25_rank": null,
+      "rrf_score": null,
+      "cross_encoder_score": null,
+      "content_preview": "# FY26 Q4 Financial Summary"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "chk_f149a206ec081ffe",
+      "document_id": "msft_fy26_q1_investor",
+      "evidence_ids": [
+        "ev_57b6d290",
+        "ev_d314d59a",
+        "ev_03d273fa",
+        "ev_4cd61560",
+        "ev_51e085d7"
+      ],
+      "similarity": 0.799317789118423,
+      "dense_rank": 2,
+      "bm25_rank": null,
+      "rrf_score": null,
+      "cross_encoder_score": null,
+      "content_preview": "Financial Summary and Highlights Commercial Highlights Segment Overview and Highlights Appendix\n\n# Agenda\n\nDiluted earnings per share was $3.72, up 13% (up 11% CC). On a non-G\u00c1AP basis, results were $"
+    },
+    {
+      "rank": 3,
+      "chunk_id": "chk_26a0615694e0d15a",
+      "document_id": "msft_fy25_q4_earnings",
+      "evidence_ids": [
+        "ev_a5127c11"
+      ],
+      "similarity": 0.797173941472305,
+      "dense_rank": 3,
+      "bm25_rank": null,
+      "rrf_score": null,
+      "cross_encoder_score": null,
+      "content_preview": "| ($ in millions, except per share amounts)   | Revenue   | Operating Income   | Net Income   | Diluted Earnings per Share   |\n|---------------------------------------------|-----------|--------------"
+    },
+    {
+      "rank": 4,
+      "chunk_id": "chk_2c641d21eba4826f",
+      "document_id": "msft_fy25_q4_earnings",
+      "evidence_ids": [
+        "ev_e26dfc36"
+      ],
+      "similarity": 0.795345723628998,
+      "dense_rank": 4,
+      "bm25_rank": null,
+      "rrf_score": null,
+      "cross_encoder_score": null,
+      "content_preview": "| ($ in millions, except per share amounts)   | Revenue   | Operating Income   | Net Income   | Diluted Earnings per Share   |\n|---------------------------------------------|-----------|--------------"
+    },
+    {
+      "rank": 5,
+      "chunk_id": "chk_641b25bb841c21be",
+      "document_id": "msft_fy26_q2_earnings",
+      "evidence_ids": [
+        "ev_380301cd"
+      ],
+      "similarity": 0.79355614146925,
+      "dense_rank": 5,
+      "bm25_rank": null,
+      "rrf_score": null,
+      "cross_encoder_score": null,
+      "content_preview": "| ($ in millions, except per share amounts)          | Net Income   | Diluted Earnings per Share   |\n|----------------------------------------------------|--------------|------------------------------"
+    },
+    {
+      "rank": 6,
+      "chunk_id": "chk_5b69c5b5ae66fe3f",
+      "document_id": "msft_fy26_q1_earnings",
+      "evidence_ids": [
+        "ev_a32ba394"
+      ],
+      "similarity": 0.790714502334595,
+      "dense_rank": 6,
+      "bm25_rank": null,
+      "rrf_score": null,
+      "cross_encoder_score": null,
+      "content_preview": "| ($ in millions, except per share amounts)          | Net Income   | Diluted Earnings per Share   |\n|----------------------------------------------------|--------------|------------------------------"
+    },
+    {
+      "rank": 7,
+      "chunk_id": "chk_9a332a49dc9ea050",
+      "document_id": "msft_fy25_q3_earnings",
+      "evidence_ids": [
+        "ev_bcecdf3a"
+      ],
+      "similarity": 0.789433526362988,
+      "dense_rank": 7,
+      "bm25_rank": null,
+      "rrf_score": null,
+      "cross_encoder_score": null,
+      "content_preview": "| ($ in millions, except per share amounts)   | Revenue   | Operating Income   | Net Income   | Diluted Earnings per Share   |\n|---------------------------------------------|-----------|--------------"
+    },
+    {
+      "rank": 8,
+      "chunk_id": "chk_25aafeca52ce2e62",
+      "document_id": "msft_fy26_q1_earnings",
+      "evidence_ids": [
+        "ev_93238b69"
+      ],
+      "similarity": 0.788939714431763,
+      "dense_rank": 8,
+      "bm25_rank": null,
+      "rrf_score": null,
+      "cross_encoder_score": null,
+      "content_preview": "| ($ in millions, except per share amounts)   | Revenue   | Operating Income   | Net Income   | Diluted Earnings per Share   |\n|---------------------------------------------|-----------|--------------"
+    },
+    {
+      "rank": 9,
+      "chunk_id": "chk_fffc3ea242d3f33c",
+      "document_id": "msft_fy26_q2_earnings",
+      "evidence_ids": [
+        "ev_3b91b3a6"
+      ],
+      "similarity": 0.787760926022476,
+      "dense_rank": 9,
+      "bm25_rank": null,
+      "rrf_score": null,
+      "cross_encoder_score": null,
+      "content_preview": "| ($ in millions, except per share amounts)   | Revenue   | Operating Income   | Net Income   | Diluted Earnings per Share   |\n|---------------------------------------------|-----------|--------------"
+    },
+    {
+      "rank": 10,
+      "chunk_id": "chk_bf1ca4c8f7c112fd",
+      "document_id": "msft_fy25_q2_earnings",
+      "evidence_ids": [
+        "ev_4921b226"
+      ],
+      "similarity": 0.78574150800705,
+      "dense_rank": 10,
+      "bm25_rank": null,
+      "rrf_score": null,
+      "cross_encoder_score": null,
+      "content_preview": "| ($ in millions, except per share amounts)   | Revenue   | Operating Income   | Net Income   | Diluted Earnings per Share   |\n|---------------------------------------------|-----------|--------------"
+    },
+    {
+      "rank": 11,
+      "chunk_id": "chk_56cb389453b2650e",
+      "document_id": "msft_fy25_q1_earnings",
+      "evidence_ids": [
+        "ev_d8f26171"
+      ],
+      "similarity": 0.785366641602913,
+      "dense_rank": 11,
+      "bm25_rank": null,
+      "rrf_score": null,
+      "cross_encoder_score": null,
+      "content_preview": "| ($ in millions, except per share amounts)   | Revenue   | Operating Income   | Net Income   | Diluted Earnings per Share   |\n|---------------------------------------------|-----------|--------------"
+    },
+    {
+      "rank": 12,
+      "chunk_id": "chk_ebc7739a89e3aefb",
+      "document_id": "msft_fy26_q4_investor",
+      "evidence_ids": [
+        "ev_eeed4671"
+      ],
+      "similarity": 0.781223131345325,
+      "dense_rank": 12,
+      "bm25_rank": null,
+      "rrf_score": null,
+      "cross_encoder_score": null,
+      "content_preview": "| ($ in billions, except per share amounts)   | FY26 Q4   | Growth   | CC Growth*   |\n|---------------------------------------------|-----------|----------|--------------|\n| Productivity and Business "
+    },
+    {
+      "rank": 13,
+      "chunk_id": "chk_c581c841518fda26",
+      "document_id": "msft_fy26_q1_investor",
+      "evidence_ids": [
+        "ev_e1603402"
+      ],
+      "similarity": 0.780519031897755,
+      "dense_rank": 13,
+      "bm25_rank": null,
+      "rrf_score": null,
+      "cross_encoder_score": null,
+      "content_preview": "| ($ in millions, except per share amounts)          | Other Income and Expense   | Effective Tax Rate   | Net Income   | Diluted Earnings per Share   |\n|----------------------------------------------"
+    },
+    {
+      "rank": 14,
+      "chunk_id": "chk_a2c5883b6e15cff0",
+      "document_id": "msft_fy26_q1_investor",
+      "evidence_ids": [
+        "ev_6ce5ef2f"
+      ],
+      "similarity": 0.775546087292071,
+      "dense_rank": 14,
+      "bm25_rank": null,
+      "rrf_score": null,
+      "cross_encoder_score": null,
+      "content_preview": "| ($ in millions, except per share amounts)          | Revenue   | Cost of Revenue   | Gross Margin   | Operating Expenses   | Operating Income   | Net Income   | Diluted Earnings per Share   |\n|-----"
+    },
+    {
+      "rank": 15,
+      "chunk_id": "chk_1222f5c904b3a2c6",
+      "document_id": "msft_fy26_q2_investor",
+      "evidence_ids": [
+        "ev_e9ca5b22"
+      ],
+      "similarity": 0.770974411310292,
+      "dense_rank": 15,
+      "bm25_rank": null,
+      "rrf_score": null,
+      "cross_encoder_score": null,
+      "content_preview": "| ($ in millions, except per share amounts)          | Other Income and Expense   | Effective Tax Rate   | Net Income   | Diluted Earnings per Share   |\n|----------------------------------------------"
+    },
+    {
+      "rank": 16,
+      "chunk_id": "chk_db4ac76f7ca65217",
+      "document_id": "msft_fy26_q4_investor",
+      "evidence_ids": [
+        "ev_4e23c87a"
+      ],
+      "similarity": 0.76983118057251,
+      "dense_rank": 16,
+      "bm25_rank": null,
+      "rrf_score": null,
+      "cross_encoder_score": null,
+      "content_preview": "| ($ in billions, except per share amounts)   | As Reported (GAAP)   | Impact from OpenAl*   | As Adjusted (non-GAAP)   | As Reported (GAAP)   | Impact from OpenAl*   | As Adjusted (non-GAAP)   | % Y/"
+    },
+    {
+      "rank": 17,
+      "chunk_id": "chk_02498e701787fff7",
+      "document_id": "msft_fy26_q2_investor",
+      "evidence_ids": [
+        "ev_e87ea3f2"
+      ],
+      "similarity": 0.768629372119904,
+      "dense_rank": 17,
+      "bm25_rank": null,
+      "rrf_score": null,
+      "cross_encoder_score": null,
+      "content_preview": "| ($ in millions, except per share amounts)          | Revenue   | Cost of Revenue   | Gross Margin   | Operating Expenses   | Operating Income   | Net Income   | Diluted Earnings per Share   |\n|-----"
+    },
+    {
+      "rank": 18,
+      "chunk_id": "chk_5e1ea560b98d87d5",
+      "document_id": "msft_fy26_q1_investor",
+      "evidence_ids": [
+        "ev_43f165f0",
+        "ev_6d0f598f",
+        "ev_79ab6e83",
+        "ev_981352dc",
+        "ev_9e6c8f04"
+      ],
+      "similarity": 0.759520709514618,
+      "dense_rank": 18,
+      "bm25_rank": null,
+      "rrf_score": null,
+      "cross_encoder_score": null,
+      "content_preview": "# FY26 Q1 Financial Highlights\n\nCash flow from operations was $45.1 billion, up 32% driven by strong cloud billings and collections, partially offset by higher supplier payments\n\nFree cash flow was $2"
+    },
+    {
+      "rank": 19,
+      "chunk_id": "chk_c41d3357de75cfd4",
+      "document_id": "msft_fy26_q2_investor",
+      "evidence_ids": [
+        "ev_f7038bd2",
+        "ev_08808a4e",
+        "ev_262db1a6",
+        "ev_424dc3f9",
+        "ev_480a002c",
+        "ev_50f9463b",
+        "ev_602632f9",
+        "ev_62ea8c7f",
+        "ev_6435a909"
+      ],
+      "similarity": 0.759417951107025,
+      "dense_rank": 19,
+      "bm25_rank": null,
+      "rrf_score": null,
+      "cross_encoder_score": null,
+      "content_preview": "# Agenda\n\nOther income and expense was $10.0 billion driven by a gain as a result of the OpenAl recapitalization. On a nonGAAP basis, results were $(0.0) billion as interest income was offset by inter"
+    },
+    {
+      "rank": 20,
+      "chunk_id": "chk_dcc3591bafb0e5d9",
+      "document_id": "msft_fy25_annual_annual",
+      "evidence_ids": [
+        "ev_04724410"
+      ],
+      "similarity": 0.758062683286151,
+      "dense_rank": 20,
+      "bm25_rank": null,
+      "rrf_score": null,
+      "cross_encoder_score": null,
+      "content_preview": "| Year Ended June 30,                                     | 2025      | 2024     | 2023     |\n|---------------------------------------------------------|-----------|----------|----------|\n| Discussion"
+    }
+  ],
+  "latency": 0.9112889766693115,
+  "recall_at_1": 0,
+  "recall_at_5": 1,
+  "recall_at_10": 1,
+  "mrr": 0.5,
+  "first_relevant_chunk_rank": 2
+}

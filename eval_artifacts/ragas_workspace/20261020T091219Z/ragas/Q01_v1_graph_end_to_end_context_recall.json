@@ -1,0 +1,22 @@
+{
+  "id": "Q01",
+  "system": "v1_graph_end_to_end",
+  "metric": "context_recall",
+  "trace_sha256": "bfd0d6d97c1ef78fbeb394d2dab4e6061daa8e7c97c67f8def4e2c82c73cde98",
+  "score": 0.0,
+  "status": "scored",
+  "judge_calls": [
+    {
+      "status": "success",
+      "input_tokens": 1908,
+      "output_tokens": 182,
+      "seconds": 0.8130000000001019,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "22295541f9c1e0223bf741e4b5da17784b35024219aac364c131e8b8248e02c6",
+      "completion": "{\n  \"classifications\": [\n    {\n      \"statement\": \"$90.0 billion ($90,007 million)\",\n      \"reason\": \"The context provides revenue figures for FY25 Q4 ($76.4\u202fbillion) and cloud revenue, but does not contain any information about Microsoft's total revenue for Q4 FY26, so the statement cannot be attributed to the given context.\",\n      \"attributed\": 0\n    }\n  ]\n}",
+      "finish_reason": "stop"
+    }
+  ],
+  "human_review": false,
+  "wall_seconds": 12.782000000000153
+}

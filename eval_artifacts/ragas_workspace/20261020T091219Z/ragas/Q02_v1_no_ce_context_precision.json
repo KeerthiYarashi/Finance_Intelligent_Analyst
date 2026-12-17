@@ -1,0 +1,52 @@
+{
+  "id": "Q02",
+  "system": "v1_no_ce",
+  "metric": "context_precision",
+  "trace_sha256": "0f94e299fc6711576f37362c73dd7d1c23dd808e5f652d42ecb403a373dc8c01",
+  "score": 0.0,
+  "status": "scored",
+  "judge_calls": [
+    {
+      "status": "success",
+      "input_tokens": 1232,
+      "output_tokens": 109,
+      "seconds": 0.9679999999998472,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "6cf91008519092f6b974e3f2d0ae2e3e810531c704d3d33e532022bf72275bbd",
+      "completion": "{\n    \"reason\": \"The provided context lists various investor metrics such as commercial bookings growth, remaining performance obligation, Microsoft Cloud revenue and margins, but it does not contain any information about net income for FY26 Q2. Therefore, it is not useful for deriving the given answer.\",\n    \"verdict\": 0\n}",
+      "finish_reason": "stop"
+    },
+    {
+      "status": "success",
+      "input_tokens": 1179,
+      "output_tokens": 103,
+      "seconds": 0.7190000000000509,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "6a1dab1393588811429d1d98759208f7839f57403e7522626b8560a96ed8593f",
+      "completion": "{\"reason\":\"The provided context only contains revenue growth metrics for various segments and quarters, and does not include any information about net income for Q2 FY26. Therefore it is not useful for deriving the given answer.\",\"verdict\":0}",
+      "finish_reason": "stop"
+    },
+    {
+      "status": "success",
+      "input_tokens": 1195,
+      "output_tokens": 111,
+      "seconds": 1.0780000000004293,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "e4decb738dde27e6ea203e5d1b6842ff13c4450a5c73b88c2b273eeaea8a8c5b",
+      "completion": "{\n  \"reason\": \"The provided context contains only revenue growth metrics for various segments and quarters, and does not include any net income figure for FY26 Q2. Therefore it is not useful for deriving the given answer.\",\n  \"verdict\": 0\n}",
+      "finish_reason": "stop"
+    },
+    {
+      "status": "success",
+      "input_tokens": 1231,
+      "output_tokens": 119,
+      "seconds": 0.7969999999995707,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "44f8b533281a21c090a628e8e9f4da1615f5838cace045fd842128473f86289d",
+      "completion": "{\n    \"reason\": \"The context provides information on revenue, operating income, EPS, and other financial metrics for FY26 Q2, but it does not mention the net income figure. Therefore, it does not help derive the answer of $38.458 billion.\",\n    \"verdict\": 0\n}",
+      "finish_reason": "stop"
+    }
+  ],
+  "human_review": false,
+  "wall_seconds": 51.53099999999995
+}

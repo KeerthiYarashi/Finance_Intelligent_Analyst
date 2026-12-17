@@ -1,0 +1,52 @@
+{
+  "id": "Q03",
+  "system": "hirec_adaptation",
+  "metric": "factual_correctness",
+  "trace_sha256": "cf0119b2d57786272d8fd7a84adfe1062eea2f125ca35d4c3d209d05233d9c57",
+  "score": 0.0,
+  "status": "scored",
+  "judge_calls": [
+    {
+      "status": "success",
+      "input_tokens": 400,
+      "output_tokens": 78,
+      "seconds": 0.35900000000037835,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "7247d97ff4d9effd94ada0564c0f07760245544f9c83a535e2742482d2a22b82",
+      "completion": "{\n  \"claims\": [\n    \"$12.7 billion was allocated for dividends and share repurchases.\"\n  ]\n}",
+      "finish_reason": "stop"
+    },
+    {
+      "status": "success",
+      "input_tokens": 472,
+      "output_tokens": 95,
+      "seconds": 0.5780000000004293,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "266345ce298e6862a95b46763e9542f7ab662c9f65dd06dac4a3f98fba475fd3",
+      "completion": "{\"claims\":[\"Microsoft returned $12.7 billion to shareholders in the second quarter of fiscal year 2026 (Q2 FY26) through dividends and share repurchases.\"]}",
+      "finish_reason": "stop"
+    },
+    {
+      "status": "success",
+      "input_tokens": 972,
+      "output_tokens": 140,
+      "seconds": 0.8130000000001019,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "a8639ef2bab66fc6cf3d0492c043c590cc313594b27a114577ed85043657226f",
+      "completion": "{\n  \"statements\": [\n    {\n      \"statement\": \"$12.7 billion was allocated for dividends and share repurchases.\",\n      \"reason\": \"The context explicitly states that Microsoft returned $12.7 billion to shareholders in the form of dividends and share repurchases, which directly supports the statement.\",\n      \"verdict\": 1\n    }\n  ]\n}",
+      "finish_reason": "stop"
+    },
+    {
+      "status": "success",
+      "input_tokens": 919,
+      "output_tokens": 180,
+      "seconds": 1.0159999999996217,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "f1b7a78bc113b9872a522f31bab82ed062db798258ac481c3d9b775a87f01ad8",
+      "completion": "{\n  \"statements\": [\n    {\n      \"statement\": \"Microsoft returned $12.7 billion to shareholders in the second quarter of fiscal year 2026 (Q2 FY26) through dividends and share repurchases.\",\n      \"reason\": \"The context only provides the amount $12.7\u202fbillion in dividends and share repurchases without specifying the company or time period, so the statement cannot be directly inferred.\",\n      \"verdict\": 0\n    }\n  ]\n}",
+      "finish_reason": "stop"
+    }
+  ],
+  "human_review": false,
+  "wall_seconds": 25.563000000000102
+}

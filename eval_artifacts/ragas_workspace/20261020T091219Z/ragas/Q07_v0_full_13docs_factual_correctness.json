@@ -1,0 +1,58 @@
+{
+  "id": "Q07",
+  "system": "v0_full_13docs",
+  "metric": "factual_correctness",
+  "trace_sha256": "8d37e284bfedb03ccb2bdc5025ae11c5b850aa25bf3e1dc7e352c4fe7003a1d2",
+  "score": null,
+  "status": "error",
+  "judge_calls": [
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    },
+    {
+      "status": "success",
+      "input_tokens": 423,
+      "output_tokens": 87,
+      "seconds": 0.6100000000005821,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "16f47234d6961ac4342dd8574386a3887e0dcc301a3234f80901aa9f63210ecc",
+      "completion": "{\n  \"claims\": [\n    \"The year-over-year revenue growth rate for Q4 FY26 was 18%.\"\n  ]\n}",
+      "finish_reason": "stop"
+    },
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    },
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    },
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    },
+    {
+      "status": "success",
+      "input_tokens": 403,
+      "output_tokens": 117,
+      "seconds": 122.01599999999962,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "9388a0d068206e0fa9e855edf1c1ba9abab94b60926dd5c4e303506fa2f8ea56",
+      "completion": "{\n  \"claims\": [\n    \"The figure is 18% representing $90,007M versus $76,441M.\"\n  ]\n}",
+      "finish_reason": "stop"
+    },
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    }
+  ],
+  "human_review": false,
+  "error_class": "RateLimitError",
+  "wall_seconds": 132.93799999999828
+}

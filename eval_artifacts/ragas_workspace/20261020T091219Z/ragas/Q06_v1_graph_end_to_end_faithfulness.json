@@ -1,0 +1,48 @@
+{
+  "id": "Q06",
+  "system": "v1_graph_end_to_end",
+  "metric": "faithfulness",
+  "trace_sha256": "a6010e3142f59dd66379829ae1b89fb91cd4b08a0e3bea262f023283911ae73f",
+  "score": null,
+  "status": "error",
+  "judge_calls": [
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    },
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    },
+    {
+      "status": "success",
+      "input_tokens": 693,
+      "output_tokens": 208,
+      "seconds": 121.0,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "fa0ace25af4411f3815be6c1f4506902555ad6c187cf05cea23e50c5e65e8a7a",
+      "completion": "{\"statements\":[\"The provided context does not explicitly state the operating margin percentages for any quarter of FY26.\",\"The provided context gives growth rates for operating income and qualitative descriptions of margin trends but does not include absolute margin figures.\",\"The provided context indicates that operating margins increased in FY26 Q2 according to Source 2.\",\"The provided context indicates that operating margins increased in FY26 Q3 according to Source 1.\",\"The provided context lacks specific operating margin percentages for FY26 Q1, Q2, Q3, and Q4.\",\"The provided context does not provide data for FY26 Q4 regarding margin direction.\",\"The evidence is insufficient to state the exact operating margin for each quarter of FY26.\",\"The evidence is insufficient to definitively characterize the overall trend across the entire fiscal year FY26.\"]}",
+      "finish_reason": "stop"
+    },
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    },
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    },
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    }
+  ],
+  "human_review": false,
+  "error_class": "RateLimitError",
+  "wall_seconds": 253.29600000000028
+}

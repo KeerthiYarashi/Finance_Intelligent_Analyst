@@ -1,0 +1,485 @@
+{
+  "question_id": "q010",
+  "phase": "phase10",
+  "retrieval_mode": "hybrid_ce",
+  "expected_evidence_ids": [
+    "ev_03d273fa"
+  ],
+  "rrf_candidates": [
+    {
+      "rank": 1,
+      "chunk_id": "chk_f149a206ec081ffe",
+      "document_id": "msft_fy26_q1_investor",
+      "evidence_ids": [
+        "ev_57b6d290",
+        "ev_d314d59a",
+        "ev_03d273fa",
+        "ev_4cd61560",
+        "ev_51e085d7"
+      ],
+      "similarity": 0.799317789118423,
+      "dense_rank": 2,
+      "bm25_rank": 3,
+      "rrf_score": 0.03200204813108039,
+      "cross_encoder_score": 8.425169944763184,
+      "content_preview": "Financial Summary and Highlights Commercial Highlights Segment Overview and Highlights Appendix\n\n# Agenda\n\nDiluted earnings per share was $3.72, up 13% (up 11% CC). On a non-G\u00c1AP basis, results were $"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "chk_ebc7739a89e3aefb",
+      "document_id": "msft_fy26_q4_investor",
+      "evidence_ids": [
+        "ev_eeed4671"
+      ],
+      "similarity": 0.781223131345325,
+      "dense_rank": 12,
+      "bm25_rank": 16,
+      "rrf_score": 0.027046783625730993,
+      "cross_encoder_score": 4.035730361938477,
+      "content_preview": "| ($ in billions, except per share amounts)   | FY26 Q4   | Growth   | CC Growth*   |\n|---------------------------------------------|-----------|----------|--------------|\n| Productivity and Business "
+    },
+    {
+      "rank": 3,
+      "chunk_id": "chk_56cb389453b2650e",
+      "document_id": "msft_fy25_q1_earnings",
+      "evidence_ids": [
+        "ev_d8f26171"
+      ],
+      "similarity": 0.785366641602913,
+      "dense_rank": 11,
+      "bm25_rank": 20,
+      "rrf_score": 0.02658450704225352,
+      "cross_encoder_score": -0.07053607702255249,
+      "content_preview": "| ($ in millions, except per share amounts)   | Revenue   | Operating Income   | Net Income   | Diluted Earnings per Share   |\n|---------------------------------------------|-----------|--------------"
+    },
+    {
+      "rank": 4,
+      "chunk_id": "chk_c41d3357de75cfd4",
+      "document_id": "msft_fy26_q2_investor",
+      "evidence_ids": [
+        "ev_f7038bd2",
+        "ev_08808a4e",
+        "ev_262db1a6",
+        "ev_424dc3f9",
+        "ev_480a002c",
+        "ev_50f9463b",
+        "ev_602632f9",
+        "ev_62ea8c7f",
+        "ev_6435a909"
+      ],
+      "similarity": 0.759417951107025,
+      "dense_rank": 19,
+      "bm25_rank": 17,
+      "rrf_score": 0.025645240835114255,
+      "cross_encoder_score": 5.095425605773926,
+      "content_preview": "# Agenda\n\nOther income and expense was $10.0 billion driven by a gain as a result of the OpenAl recapitalization. On a nonGAAP basis, results were $(0.0) billion as interest income was offset by inter"
+    },
+    {
+      "rank": 5,
+      "chunk_id": "chk_6b15d84ae6124dcc",
+      "document_id": "msft_fy26_q4_investor",
+      "evidence_ids": [
+        "ev_1f696bae"
+      ],
+      "similarity": 0.81627082824707,
+      "dense_rank": 1,
+      "bm25_rank": null,
+      "rrf_score": 0.01639344262295082,
+      "cross_encoder_score": -2.623121738433838,
+      "content_preview": "# FY26 Q4 Financial Summary"
+    },
+    {
+      "rank": 6,
+      "chunk_id": "chk_635e7054e432c559",
+      "document_id": "msft_fy26_q2_earnings",
+      "evidence_ids": [
+        "ev_f75106ca"
+      ],
+      "similarity": null,
+      "dense_rank": null,
+      "bm25_rank": 1,
+      "rrf_score": 0.01639344262295082,
+      "cross_encoder_score": 2.518181324005127,
+      "content_preview": "Impact from investments in OpenAI. In the second quarter of fiscal year 2026, net income and diluted earnings per share were impacted by net gains from investments in OpenAI, which resulted in an incr"
+    },
+    {
+      "rank": 7,
+      "chunk_id": "chk_c4a47fc17b9fdaed",
+      "document_id": "msft_fy26_q4_earnings",
+      "evidence_ids": [
+        "ev_86027a8b"
+      ],
+      "similarity": null,
+      "dense_rank": null,
+      "bm25_rank": 2,
+      "rrf_score": 0.016129032258064516,
+      "cross_encoder_score": 2.089052438735962,
+      "content_preview": "Impact from investments in OpenAI. In fiscal year 2026, net income and diluted earnings per share were impacted by net gains from investments in OpenAI, which resulted in an increase in net income and"
+    },
+    {
+      "rank": 8,
+      "chunk_id": "chk_26a0615694e0d15a",
+      "document_id": "msft_fy25_q4_earnings",
+      "evidence_ids": [
+        "ev_a5127c11"
+      ],
+      "similarity": 0.797173941472305,
+      "dense_rank": 3,
+      "bm25_rank": null,
+      "rrf_score": 0.015873015873015872,
+      "cross_encoder_score": -0.37326478958129883,
+      "content_preview": "| ($ in millions, except per share amounts)   | Revenue   | Operating Income   | Net Income   | Diluted Earnings per Share   |\n|---------------------------------------------|-----------|--------------"
+    },
+    {
+      "rank": 9,
+      "chunk_id": "chk_2c641d21eba4826f",
+      "document_id": "msft_fy25_q4_earnings",
+      "evidence_ids": [
+        "ev_e26dfc36"
+      ],
+      "similarity": 0.795345723628998,
+      "dense_rank": 4,
+      "bm25_rank": null,
+      "rrf_score": 0.015625,
+      "cross_encoder_score": -0.3971344828605652,
+      "content_preview": "| ($ in millions, except per share amounts)   | Revenue   | Operating Income   | Net Income   | Diluted Earnings per Share   |\n|---------------------------------------------|-----------|--------------"
+    },
+    {
+      "rank": 10,
+      "chunk_id": "chk_41cfb8aa8330f99a",
+      "document_id": "msft_fy26_q4_investor",
+      "evidence_ids": [
+        "ev_53d3f19f"
+      ],
+      "similarity": null,
+      "dense_rank": null,
+      "bm25_rank": 4,
+      "rrf_score": 0.015625,
+      "cross_encoder_score": -0.559840202331543,
+      "content_preview": "| OperatingIncome          | \u2022 Severance expense and impairment charges in XBOX, partially offset by lower-than-expected expenses related to the Voluntary Retirement Program, negatively impacted opera"
+    },
+    {
+      "rank": 11,
+      "chunk_id": "chk_641b25bb841c21be",
+      "document_id": "msft_fy26_q2_earnings",
+      "evidence_ids": [
+        "ev_380301cd"
+      ],
+      "similarity": 0.79355614146925,
+      "dense_rank": 5,
+      "bm25_rank": null,
+      "rrf_score": 0.015384615384615385,
+      "cross_encoder_score": -0.45030367374420166,
+      "content_preview": "| ($ in millions, except per share amounts)          | Net Income   | Diluted Earnings per Share   |\n|----------------------------------------------------|--------------|------------------------------"
+    },
+    {
+      "rank": 12,
+      "chunk_id": "chk_e093d5d8121f791c",
+      "document_id": "msft_fy25_q4_earnings",
+      "evidence_ids": [
+        "ev_173c8877",
+        "ev_1b7e5b12",
+        "ev_1ff2bd72",
+        "ev_2701fcc8",
+        "ev_2a5f1bc3",
+        "ev_2cf8264c"
+      ],
+      "similarity": null,
+      "dense_rank": null,
+      "bm25_rank": 5,
+      "rrf_score": 0.015384615384615385,
+      "cross_encoder_score": 1.4100391864776611,
+      "content_preview": "Investor Relations \ue70d\n\n# Quarterly Highlights, Product Releases, and Enhancements\n\nSearch and news advertising revenue excluding traffic acquisition costs increased 21% (up 20% in constant currency)\n\nM"
+    },
+    {
+      "rank": 13,
+      "chunk_id": "chk_5b69c5b5ae66fe3f",
+      "document_id": "msft_fy26_q1_earnings",
+      "evidence_ids": [
+        "ev_a32ba394"
+      ],
+      "similarity": 0.790714502334595,
+      "dense_rank": 6,
+      "bm25_rank": null,
+      "rrf_score": 0.015151515151515152,
+      "cross_encoder_score": -0.12132216989994049,
+      "content_preview": "| ($ in millions, except per share amounts)          | Net Income   | Diluted Earnings per Share   |\n|----------------------------------------------------|--------------|------------------------------"
+    },
+    {
+      "rank": 14,
+      "chunk_id": "chk_134a18c0dd06da7a",
+      "document_id": "msft_fy26_q3_investor",
+      "evidence_ids": [
+        "ev_68fff937",
+        "ev_83537aac"
+      ],
+      "similarity": null,
+      "dense_rank": null,
+      "bm25_rank": 6,
+      "rrf_score": 0.015151515151515152,
+      "cross_encoder_score": 5.394525527954102,
+      "content_preview": "Diluted earnings per share was $4.27, up 23% on a GAAP basis, and up 21% (up 18% CC) on a non-GAAP basis\n\nTotal company headcount declined year-over-year"
+    },
+    {
+      "rank": 15,
+      "chunk_id": "chk_9a332a49dc9ea050",
+      "document_id": "msft_fy25_q3_earnings",
+      "evidence_ids": [
+        "ev_bcecdf3a"
+      ],
+      "similarity": 0.789433526362988,
+      "dense_rank": 7,
+      "bm25_rank": null,
+      "rrf_score": 0.014925373134328358,
+      "cross_encoder_score": -0.27645841240882874,
+      "content_preview": "| ($ in millions, except per share amounts)   | Revenue   | Operating Income   | Net Income   | Diluted Earnings per Share   |\n|---------------------------------------------|-----------|--------------"
+    },
+    {
+      "rank": 16,
+      "chunk_id": "chk_28514c57be3b7d3e",
+      "document_id": "msft_fy25_annual_annual",
+      "evidence_ids": [
+        "ev_a9083d13"
+      ],
+      "similarity": null,
+      "dense_rank": null,
+      "bm25_rank": 7,
+      "rrf_score": 0.014925373134328358,
+      "cross_encoder_score": 0.2708204984664917,
+      "content_preview": "| (In millions, except per share amounts) Ended   | 2024      | 2023      |\n|-------------------------------------------------|-----------|-----------|\n| Year June 30, Revenue                         "
+    },
+    {
+      "rank": 17,
+      "chunk_id": "chk_25aafeca52ce2e62",
+      "document_id": "msft_fy26_q1_earnings",
+      "evidence_ids": [
+        "ev_93238b69"
+      ],
+      "similarity": 0.788939714431763,
+      "dense_rank": 8,
+      "bm25_rank": null,
+      "rrf_score": 0.014705882352941176,
+      "cross_encoder_score": -0.4708823561668396,
+      "content_preview": "| ($ in millions, except per share amounts)   | Revenue   | Operating Income   | Net Income   | Diluted Earnings per Share   |\n|---------------------------------------------|-----------|--------------"
+    },
+    {
+      "rank": 18,
+      "chunk_id": "chk_74989eb1b1918b9d",
+      "document_id": "msft_fy26_q1_earnings",
+      "evidence_ids": [
+        "ev_a4191a25",
+        "ev_f9d9393b",
+        "ev_fd309eba"
+      ],
+      "similarity": null,
+      "dense_rank": null,
+      "bm25_rank": 8,
+      "rrf_score": 0.014705882352941176,
+      "cross_encoder_score": -1.755623698234558,
+      "content_preview": "Microsoft presents constant currency information to provide a framework for assessing how our underlying businesses performed excluding the effect of foreign currency rate fluctuations. To present thi"
+    },
+    {
+      "rank": 19,
+      "chunk_id": "chk_fffc3ea242d3f33c",
+      "document_id": "msft_fy26_q2_earnings",
+      "evidence_ids": [
+        "ev_3b91b3a6"
+      ],
+      "similarity": 0.787760926022476,
+      "dense_rank": 9,
+      "bm25_rank": null,
+      "rrf_score": 0.014492753623188406,
+      "cross_encoder_score": -0.6915340423583984,
+      "content_preview": "| ($ in millions, except per share amounts)   | Revenue   | Operating Income   | Net Income   | Diluted Earnings per Share   |\n|---------------------------------------------|-----------|--------------"
+    },
+    {
+      "rank": 20,
+      "chunk_id": "chk_3bb638e036e321e0",
+      "document_id": "msft_fy26_q1_earnings",
+      "evidence_ids": [
+        "ev_0e8beb96",
+        "ev_10d5a23c",
+        "ev_3231a68f",
+        "ev_3aaa83f9",
+        "ev_64dc9c43",
+        "ev_82139aa4",
+        "ev_884ecf93",
+        "ev_8a4778f2"
+      ],
+      "similarity": null,
+      "dense_rank": null,
+      "bm25_rank": 9,
+      "rrf_score": 0.014492753623188406,
+      "cross_encoder_score": -5.850240707397461,
+      "content_preview": "\"We delivered a strong start to the fiscal year, exceeding expectations across revenue, operating income, and earnings per share,\" said Amy Hood, executive vice president and chief financial officer o"
+    }
+  ],
+  "ranked_chunks": [
+    {
+      "rank": 1,
+      "chunk_id": "chk_f149a206ec081ffe",
+      "document_id": "msft_fy26_q1_investor",
+      "evidence_ids": [
+        "ev_57b6d290",
+        "ev_d314d59a",
+        "ev_03d273fa",
+        "ev_4cd61560",
+        "ev_51e085d7"
+      ],
+      "similarity": 0.799317789118423,
+      "dense_rank": 2,
+      "bm25_rank": 3,
+      "rrf_score": 0.03200204813108039,
+      "cross_encoder_score": 8.425169944763184,
+      "content_preview": "Financial Summary and Highlights Commercial Highlights Segment Overview and Highlights Appendix\n\n# Agenda\n\nDiluted earnings per share was $3.72, up 13% (up 11% CC). On a non-G\u00c1AP basis, results were $"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "chk_134a18c0dd06da7a",
+      "document_id": "msft_fy26_q3_investor",
+      "evidence_ids": [
+        "ev_68fff937",
+        "ev_83537aac"
+      ],
+      "similarity": null,
+      "dense_rank": null,
+      "bm25_rank": 6,
+      "rrf_score": 0.015151515151515152,
+      "cross_encoder_score": 5.394525527954102,
+      "content_preview": "Diluted earnings per share was $4.27, up 23% on a GAAP basis, and up 21% (up 18% CC) on a non-GAAP basis\n\nTotal company headcount declined year-over-year"
+    },
+    {
+      "rank": 3,
+      "chunk_id": "chk_c41d3357de75cfd4",
+      "document_id": "msft_fy26_q2_investor",
+      "evidence_ids": [
+        "ev_f7038bd2",
+        "ev_08808a4e",
+        "ev_262db1a6",
+        "ev_424dc3f9",
+        "ev_480a002c",
+        "ev_50f9463b",
+        "ev_602632f9",
+        "ev_62ea8c7f",
+        "ev_6435a909"
+      ],
+      "similarity": 0.759417951107025,
+      "dense_rank": 19,
+      "bm25_rank": 17,
+      "rrf_score": 0.025645240835114255,
+      "cross_encoder_score": 5.095425605773926,
+      "content_preview": "# Agenda\n\nOther income and expense was $10.0 billion driven by a gain as a result of the OpenAl recapitalization. On a nonGAAP basis, results were $(0.0) billion as interest income was offset by inter"
+    },
+    {
+      "rank": 4,
+      "chunk_id": "chk_ebc7739a89e3aefb",
+      "document_id": "msft_fy26_q4_investor",
+      "evidence_ids": [
+        "ev_eeed4671"
+      ],
+      "similarity": 0.781223131345325,
+      "dense_rank": 12,
+      "bm25_rank": 16,
+      "rrf_score": 0.027046783625730993,
+      "cross_encoder_score": 4.035730361938477,
+      "content_preview": "| ($ in billions, except per share amounts)   | FY26 Q4   | Growth   | CC Growth*   |\n|---------------------------------------------|-----------|----------|--------------|\n| Productivity and Business "
+    },
+    {
+      "rank": 5,
+      "chunk_id": "chk_635e7054e432c559",
+      "document_id": "msft_fy26_q2_earnings",
+      "evidence_ids": [
+        "ev_f75106ca"
+      ],
+      "similarity": null,
+      "dense_rank": null,
+      "bm25_rank": 1,
+      "rrf_score": 0.01639344262295082,
+      "cross_encoder_score": 2.518181324005127,
+      "content_preview": "Impact from investments in OpenAI. In the second quarter of fiscal year 2026, net income and diluted earnings per share were impacted by net gains from investments in OpenAI, which resulted in an incr"
+    },
+    {
+      "rank": 6,
+      "chunk_id": "chk_c4a47fc17b9fdaed",
+      "document_id": "msft_fy26_q4_earnings",
+      "evidence_ids": [
+        "ev_86027a8b"
+      ],
+      "similarity": null,
+      "dense_rank": null,
+      "bm25_rank": 2,
+      "rrf_score": 0.016129032258064516,
+      "cross_encoder_score": 2.089052438735962,
+      "content_preview": "Impact from investments in OpenAI. In fiscal year 2026, net income and diluted earnings per share were impacted by net gains from investments in OpenAI, which resulted in an increase in net income and"
+    },
+    {
+      "rank": 7,
+      "chunk_id": "chk_e093d5d8121f791c",
+      "document_id": "msft_fy25_q4_earnings",
+      "evidence_ids": [
+        "ev_173c8877",
+        "ev_1b7e5b12",
+        "ev_1ff2bd72",
+        "ev_2701fcc8",
+        "ev_2a5f1bc3",
+        "ev_2cf8264c"
+      ],
+      "similarity": null,
+      "dense_rank": null,
+      "bm25_rank": 5,
+      "rrf_score": 0.015384615384615385,
+      "cross_encoder_score": 1.4100391864776611,
+      "content_preview": "Investor Relations \ue70d\n\n# Quarterly Highlights, Product Releases, and Enhancements\n\nSearch and news advertising revenue excluding traffic acquisition costs increased 21% (up 20% in constant currency)\n\nM"
+    },
+    {
+      "rank": 8,
+      "chunk_id": "chk_28514c57be3b7d3e",
+      "document_id": "msft_fy25_annual_annual",
+      "evidence_ids": [
+        "ev_a9083d13"
+      ],
+      "similarity": null,
+      "dense_rank": null,
+      "bm25_rank": 7,
+      "rrf_score": 0.014925373134328358,
+      "cross_encoder_score": 0.2708204984664917,
+      "content_preview": "| (In millions, except per share amounts) Ended   | 2024      | 2023      |\n|-------------------------------------------------|-----------|-----------|\n| Year June 30, Revenue                         "
+    },
+    {
+      "rank": 9,
+      "chunk_id": "chk_56cb389453b2650e",
+      "document_id": "msft_fy25_q1_earnings",
+      "evidence_ids": [
+        "ev_d8f26171"
+      ],
+      "similarity": 0.785366641602913,
+      "dense_rank": 11,
+      "bm25_rank": 20,
+      "rrf_score": 0.02658450704225352,
+      "cross_encoder_score": -0.07053607702255249,
+      "content_preview": "| ($ in millions, except per share amounts)   | Revenue   | Operating Income   | Net Income   | Diluted Earnings per Share   |\n|---------------------------------------------|-----------|--------------"
+    },
+    {
+      "rank": 10,
+      "chunk_id": "chk_5b69c5b5ae66fe3f",
+      "document_id": "msft_fy26_q1_earnings",
+      "evidence_ids": [
+        "ev_a32ba394"
+      ],
+      "similarity": 0.790714502334595,
+      "dense_rank": 6,
+      "bm25_rank": null,
+      "rrf_score": 0.015151515151515152,
+      "cross_encoder_score": -0.12132216989994049,
+      "content_preview": "| ($ in millions, except per share amounts)          | Net Income   | Diluted Earnings per Share   |\n|----------------------------------------------------|--------------|------------------------------"
+    }
+  ],
+  "ground_truth_in_rrf_pool": true,
+  "ce_effect": "CE_MAINTAINED",
+  "latency": 1.1309199333190918,
+  "recall_at_1": 1,
+  "recall_at_5": 1,
+  "recall_at_10": 1,
+  "mrr": 1.0,
+  "first_relevant_chunk_rank": 1
+}

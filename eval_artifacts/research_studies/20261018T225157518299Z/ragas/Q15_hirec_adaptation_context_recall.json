@@ -1,0 +1,12 @@
+{
+  "id": "Q15",
+  "system": "hirec_adaptation",
+  "metric": "context_recall",
+  "trace_sha256": "e1f1a642eef7c3256a074aa5feff0f193acc1279560acd49477e419a24045e58",
+  "score": null,
+  "status": "execution_error",
+  "judge_calls": [],
+  "human_review": false,
+  "reason": "Generator execution failed",
+  "wall_seconds": 0.0
+}

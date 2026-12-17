@@ -1,0 +1,27 @@
+{
+  "id": "Q01",
+  "system": "hirec_adaptation",
+  "metric": "context_recall",
+  "trace_sha256": "a2a1e98ed0e3375c738cfd02fe2409749e4537ec179ced5efd07f5460e92a55e",
+  "score": 0.0,
+  "status": "scored",
+  "judge_calls": [
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    },
+    {
+      "status": "success",
+      "input_tokens": 2475,
+      "output_tokens": 194,
+      "seconds": 61.25,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "5bc875a1ba261f3723f0bc3fa315514f452b81c1a0abe36fe379d00366b8fa94",
+      "completion": "{\n  \"classifications\": [\n    {\n      \"statement\": \"$90.0 billion ($90,007 million)\",\n      \"reason\": \"The context provides revenue figures for fiscal year 2025 and partial 2026 periods, but none mention a total revenue of $90.0\u202fbillion for Q4 FY26, so the statement is not supported.\",\n      \"attributed\": 0\n    }\n  ]\n}",
+      "finish_reason": "stop"
+    }
+  ],
+  "human_review": false,
+  "wall_seconds": 73.21900000000005
+}

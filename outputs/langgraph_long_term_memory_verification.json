@@ -1,0 +1,21 @@
+{
+  "backend": "langgraph.store.postgres.PostgresStore",
+  "documents_backfilled": 14,
+  "facts_admitted": 2,
+  "facts_rejected": [
+    "UNVERIFIED_LEGACY_MEMORY",
+    "UNVERIFIED_LEGACY_MEMORY",
+    "UNVERIFIED_LEGACY_MEMORY",
+    "UNVERIFIED_LEGACY_MEMORY",
+    "UNVERIFIED_LEGACY_MEMORY",
+    "UNVERIFIED_LEGACY_MEMORY"
+  ],
+  "reopened_connection_persistence": true,
+  "cross_chat_comparison_document_ids": [
+    "msft_fy26_q4_investor",
+    "msft_fy25_q4_earnings",
+    "msft_fy26_q4_earnings"
+  ],
+  "namespace_isolation": true,
+  "llm_calls": 0
+}

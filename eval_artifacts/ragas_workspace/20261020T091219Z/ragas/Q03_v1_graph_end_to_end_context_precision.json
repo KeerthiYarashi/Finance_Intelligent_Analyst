@@ -1,0 +1,52 @@
+{
+  "id": "Q03",
+  "system": "v1_graph_end_to_end",
+  "metric": "context_precision",
+  "trace_sha256": "ee5d0be785ccd460ec687468528f1bdb659953f603cadc9185ef234db85be06d",
+  "score": 0.0,
+  "status": "scored",
+  "judge_calls": [
+    {
+      "status": "success",
+      "input_tokens": 1236,
+      "output_tokens": 104,
+      "seconds": 0.9369999999998981,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "f0abe34c8018c5bad0578662415ba7b2a23ac7ea3705200754cdbb82ee543929",
+      "completion": "{\n    \"reason\": \"The provided context contains only financial metrics related to bookings, revenue, and margins, and does not mention any information about shareholder returns, dividends, or share repurchases, so it is not useful for answering the question.\",\n    \"verdict\": 0\n}",
+      "finish_reason": "stop"
+    },
+    {
+      "status": "success",
+      "input_tokens": 1277,
+      "output_tokens": 110,
+      "seconds": 1.25,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "930e9742b48faa3cc76d5c0fc3895e1b55a9773ed526e4f7bdf3f8bfe91a4064",
+      "completion": "{\n  \"reason\": \"The provided context only contains a table of various revenue and growth metrics for Microsoft and does not mention any figures related to shareholder returns, dividends, or share repurchases, so it does not support the answer about $12.7 billion returned to shareholders.\",\n  \"verdict\": 0\n}",
+      "finish_reason": "stop"
+    },
+    {
+      "status": "success",
+      "input_tokens": 1183,
+      "output_tokens": 125,
+      "seconds": 0.8600000000005821,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "5f7e4193e6deef25b48c79babad55d4cbcf99838d84f9fdf529dc7e4915a6025",
+      "completion": "{\"reason\":\"The provided context contains only a table of revenue growth metrics for various segments and periods, and does not mention any figures related to shareholder returns, dividends, or share repurchases. Therefore it is not useful for deriving the answer that Microsoft returned $12.7\u202fbillion to shareholders in Q2 FY26.\",\"verdict\":0}",
+      "finish_reason": "stop"
+    },
+    {
+      "status": "success",
+      "input_tokens": 1237,
+      "output_tokens": 131,
+      "seconds": 0.8279999999995198,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "dde3959c75255080b9f52e001abbb35aa2cfefc6dd5fad88fc2882da2e320e36",
+      "completion": "{\n  \"reason\": \"The provided context contains a table of investor metrics focusing on bookings, performance obligations, cloud revenue, and margins, but it does not mention any figures related to dividends, share repurchases, or total shareholder returns for Q2 FY26. Therefore, it does not support the answer stating $12.7 billion in dividends and share repurchases.\",\n  \"verdict\": 0\n}",
+      "finish_reason": "stop"
+    }
+  ],
+  "human_review": false,
+  "wall_seconds": 51.82799999999952
+}

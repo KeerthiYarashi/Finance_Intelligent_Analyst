@@ -1,0 +1,63 @@
+{
+  "id": "Q08",
+  "system": "v1_graph",
+  "metric": "factual_correctness",
+  "trace_sha256": "d9d915e51ea84dacccc7ba1fd44bf31bd75774676a01278785a413a223d97c46",
+  "score": null,
+  "status": "error",
+  "judge_calls": [
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    },
+    {
+      "status": "success",
+      "input_tokens": 638,
+      "output_tokens": 331,
+      "seconds": 1.8439999999991414,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "a249816be87030d36637e666b6f0366aa57410c4b239079f4e4fbafb37ec74ca",
+      "completion": "{\n  \"claims\": [\n    \"The context for FY26 Q1 only provides the impact of OpenAI investments, a decrease of $3.1 billion, and does not state the total net income for the quarter.\",\n    \"The context for FY26 Q2 only provides the impact of OpenAI investments, an increase of $7.6 billion, and does not state the total net income for the quarter.\",\n    \"The context for FY26 Q3 only provides the impact of OpenAI investments, a decrease of $14 million, and does not state the total net income for the quarter.\",\n    \"The context for FY26 Q4 explicitly reports the total net income as $35.8 billion.\",\n    \"Because the total net income figures for Q1, Q2, and Q3 are not provided in the evidence, a complete comparison cannot be made to determine which quarter had the highest net income.\",\n    \"There is insufficient evidence to answer the question.\"\n  ]\n}",
+      "finish_reason": "stop"
+    },
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    },
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    },
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    },
+    {
+      "status": "success",
+      "input_tokens": 430,
+      "output_tokens": 200,
+      "seconds": 121.4380000000001,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "918dc5ab5ec4659582fe4ca2035ab1339206761eb73c0f277ebb5b19404007cf",
+      "completion": "{\"claims\":[\"Q2 had the highest net income at $38,458M.\",\"Q1 net income was approximately $27,747M.\",\"Q3 net income was $31,778M.\",\"Q4 net income was $35,766M.\"]}",
+      "finish_reason": "stop"
+    },
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    },
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    }
+  ],
+  "human_review": false,
+  "error_class": "RateLimitError",
+  "wall_seconds": 134.125
+}

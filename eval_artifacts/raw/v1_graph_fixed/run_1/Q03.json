@@ -1,0 +1,517 @@
+{
+  "question_id": "Q03",
+  "run_id": 1,
+  "config": "v1_hybrid_no_ce",
+  "git_commit_hash": "1891c9a7395451dc8c686f5b110f49be8fa81d6e",
+  "timestamp": "2026-10-14T18:28:48.691951",
+  "query": "How much did Microsoft return to shareholders in Q2 FY26?",
+  "category": "direct_factual",
+  "answerable": true,
+  "expected_answer": "$12.7 billion in dividends and share repurchases",
+  "acceptable_keywords": [
+    "12.7"
+  ],
+  "relevant_sources": [
+    "PressReleaseFY26Q2.pdf"
+  ],
+  "required_quarters": [
+    "Q2"
+  ],
+  "pipeline_revision": "period_selection_v2",
+  "model_settings": {
+    "provider": "groq",
+    "model": "qwen/qwen3.8-27b",
+    "temperature": 0.0,
+    "max_tokens": 400
+  },
+  "analysis": {
+    "query": "How much did Microsoft return to shareholders in Q2 FY26?",
+    "query_type": "NUMERICAL",
+    "fiscal_periods": [
+      "Q2 FY26"
+    ],
+    "fiscal_periods_inferred": false,
+    "target_metrics": [],
+    "document_preference": "earnings",
+    "requires_calculation": true,
+    "requires_visual_reasoning": false,
+    "requires_multi_document": false,
+    "is_conversational": false,
+    "is_conceptual": false
+  },
+  "rewritten_query": "How much did Microsoft return to shareholders in Q2 FY26?",
+  "retrieved_candidates_count": 20,
+  "graph_enabled": true,
+  "graph_added_candidates": 0,
+  "graph_latency": 0.005578756332397461,
+  "graph_available": true,
+  "graph_error": null,
+  "retrieved_candidates": [
+    {
+      "rank": 1,
+      "chunk_id": "chk_7131a2c0d8da7550",
+      "document_id": "msft_fy26_q2_investor",
+      "source_file": "msft_fy26_q2_investor",
+      "page": 6,
+      "dense_rank": 2,
+      "bm25_rank": 1,
+      "rrf_score": 0.037400846113167636,
+      "content_preview": "| Investor Metrics                                          | FY25 Q2   | FY25 Q3   | FY25 Q4   | FY26 Q1    | FY26 Q2  "
+    },
+    {
+      "rank": 2,
+      "chunk_id": "chk_846b1420fe38db0f",
+      "document_id": "msft_fy26_q2_investor",
+      "source_file": "msft_fy26_q2_investor",
+      "page": 8,
+      "dense_rank": 10,
+      "bm25_rank": 7,
+      "rrf_score": 0.03359275053304904,
+      "content_preview": "| Investor Metrics                                    | FY25 Q2   | FY25 Q3   | FY25 Q4   | FY26 Q1   | FY26 Q2   |\n|---"
+    },
+    {
+      "rank": 3,
+      "chunk_id": "chk_a0ecee93cde37276",
+      "document_id": "msft_fy26_q2_investor",
+      "source_file": "msft_fy26_q2_investor",
+      "page": 12,
+      "dense_rank": 7,
+      "bm25_rank": 11,
+      "rrf_score": 0.03336136220306916,
+      "content_preview": "| Investor Metrics                                          | FY25 Q2   | FY25 Q3   | FY25 Q4   | FY26 Q1   | FY26 Q2   "
+    },
+    {
+      "rank": 4,
+      "chunk_id": "chk_1ff055032ee6916b",
+      "document_id": "msft_fy26_q4_investor",
+      "source_file": "msft_fy26_q4_investor",
+      "page": 7,
+      "dense_rank": 6,
+      "bm25_rank": 2,
+      "rrf_score": 0.030576735092864123,
+      "content_preview": "| Investor Metrics                                          | FY25 Q4   | FY26 Q1   | FY26 Q2    | FY26 Q3     | FY26 Q4"
+    },
+    {
+      "rank": 5,
+      "chunk_id": "chk_990f72efc8d0772a",
+      "document_id": "msft_fy25_annual_annual",
+      "source_file": "msft_fy25_annual_annual",
+      "page": 31,
+      "dense_rank": 4,
+      "bm25_rank": 8,
+      "rrf_score": 0.030330882352941176,
+      "content_preview": "During fiscal years 2025 and 2024, our Board of Directors declared dividends totaling $24.7 billion and $22.3 billion, r"
+    },
+    {
+      "rank": 6,
+      "chunk_id": "chk_c10e5e5e3a1e62bb",
+      "document_id": "msft_fy26_q3_investor",
+      "source_file": "msft_fy26_q3_investor",
+      "page": 6,
+      "dense_rank": 12,
+      "bm25_rank": 3,
+      "rrf_score": 0.029092261904761902,
+      "content_preview": "| Investor Metrics                                          | FY25 Q3   | FY25 Q4   | FY26 Q1   | FY26 Q2   | FY26 Q3   "
+    },
+    {
+      "rank": 7,
+      "chunk_id": "chk_7a8dcc291e4bb1e1",
+      "document_id": "msft_fy26_q1_investor",
+      "source_file": "msft_fy26_q1_investor",
+      "page": 6,
+      "dense_rank": 13,
+      "bm25_rank": 9,
+      "rrf_score": 0.027557077625570775,
+      "content_preview": "| Investor Metrics                                          | FY25 Q1   | FY25 Q2   | FY25 Q3   | FY25 Q4   | FY26 Q1   "
+    },
+    {
+      "rank": 8,
+      "chunk_id": "chk_6162dbb1c80fff90",
+      "document_id": "msft_fy26_q4_investor",
+      "source_file": "msft_fy26_q4_investor",
+      "page": 9,
+      "dense_rank": 14,
+      "bm25_rank": 10,
+      "rrf_score": 0.02717374517374517,
+      "content_preview": "| Investor Metrics                                    | FY25 Q4   | FY26 Q1   | FY26 Q2   | FY26 Q3   | FY26 Q4   |\n|---"
+    },
+    {
+      "rank": 9,
+      "chunk_id": "chk_af55eb0ea5ff2163",
+      "document_id": "msft_fy26_q4_investor",
+      "source_file": "msft_fy26_q4_investor",
+      "page": 13,
+      "dense_rank": 8,
+      "bm25_rank": 19,
+      "rrf_score": 0.026748417721518987,
+      "content_preview": "| Investor Metrics                                 | FY25 Q4   | FY26 Q1   | FY26 Q2     | FY26 Q3     | FY26 Q4   |\n|--"
+    },
+    {
+      "rank": 10,
+      "chunk_id": "chk_2fa29b96c7eb3c41",
+      "document_id": "msft_fy26_q3_investor",
+      "source_file": "msft_fy26_q3_investor",
+      "page": 8,
+      "dense_rank": 20,
+      "bm25_rank": 16,
+      "rrf_score": 0.025080592105263155,
+      "content_preview": "| Investor Metrics                                    | FY25 Q3   | FY25 Q4   | FY26 Q1   | FY26 Q2   | FY26 Q3   |\n|---"
+    },
+    {
+      "rank": 11,
+      "chunk_id": "chk_2013fdd8ad971787",
+      "document_id": "msft_fy26_q2_investor",
+      "source_file": "msft_fy26_q2_investor",
+      "page": 7,
+      "dense_rank": 19,
+      "bm25_rank": 14,
+      "rrf_score": 0.02486315429353404,
+      "content_preview": "# Results\n\nOperating income grew 22% (up 19% CC) and operating margins increased driven by operating leverage and higher"
+    },
+    {
+      "rank": 12,
+      "chunk_id": "chk_0475650e2f285da5",
+      "document_id": "msft_fy26_q3_investor",
+      "source_file": "msft_fy26_q3_investor",
+      "page": 4,
+      "dense_rank": 3,
+      "bm25_rank": 15,
+      "rrf_score": 0.023584126984126985,
+      "content_preview": "Other income and expense was $0.9 billion. On a nonGAAP basis, results were $1.0 billion as gains from investments and i"
+    },
+    {
+      "rank": 13,
+      "chunk_id": "chk_101eb15ade7a4f5d",
+      "document_id": "msft_fy26_q2_investor",
+      "source_file": "msft_fy26_q2_investor",
+      "page": 10,
+      "dense_rank": null,
+      "bm25_rank": 13,
+      "rrf_score": 0.015753424657534244,
+      "content_preview": "| Investor Metrics                                     | FY25 Q2   | FY25 Q3     | FY25 Q4     | FY26 Q1   | FY26 Q2   |"
+    },
+    {
+      "rank": 14,
+      "chunk_id": "chk_c41d3357de75cfd4",
+      "document_id": "msft_fy26_q2_investor",
+      "source_file": "msft_fy26_q2_investor",
+      "page": 3,
+      "dense_rank": 1,
+      "bm25_rank": null,
+      "rrf_score": 0.01557377049180328,
+      "content_preview": "# Agenda\n\nOther income and expense was $10.0 billion driven by a gain as a result of the OpenAl recapitalization. On a n"
+    },
+    {
+      "rank": 15,
+      "chunk_id": "chk_cadf5075da1747ce",
+      "document_id": "msft_fy26_q2_earnings",
+      "source_file": "PressReleaseFY26Q2.pdf",
+      "page": 2,
+      "dense_rank": 11,
+      "bm25_rank": null,
+      "rrf_score": 0.015492957746478875,
+      "content_preview": "Revenue in More Personal Computing was $14.3 billion and decreased 3%, with the following business highlights:\n\nRevenue "
+    },
+    {
+      "rank": 16,
+      "chunk_id": "chk_9f380a7319bba345",
+      "document_id": "msft_fy26_q4_investor",
+      "source_file": "msft_fy26_q4_investor",
+      "page": 6,
+      "dense_rank": null,
+      "bm25_rank": 4,
+      "rrf_score": 0.015273437499999999,
+      "content_preview": "| Trended Financial Highlights                       | FY25 Q4   | FY26 Q1   | FY26 Q2   | FY26 Q3   | FY26 Q4   |\n|----"
+    },
+    {
+      "rank": 17,
+      "chunk_id": "chk_b9143d619961b5bd",
+      "document_id": "msft_fy26_q2_investor",
+      "source_file": "msft_fy26_q2_investor",
+      "page": 8,
+      "dense_rank": null,
+      "bm25_rank": 5,
+      "rrf_score": 0.014615384615384615,
+      "content_preview": "Linkedln revenue grew 11% (up 10% CC) driven by growth in Marketing Solutions\n\n# FY26 Q2 Segment Highlights: Productivit"
+    },
+    {
+      "rank": 18,
+      "chunk_id": "chk_7a135a2eaeb4cd48",
+      "document_id": "msft_fy25_q2_earnings",
+      "source_file": "msft_fy25_q2_earnings",
+      "page": 1,
+      "dense_rank": null,
+      "bm25_rank": 17,
+      "rrf_score": 0.014285714285714287,
+      "content_preview": "Microsoft 365 Consumer products and cloud services revenue increased 8% driven by Microsoft 365 Consumer cloud revenue g"
+    },
+    {
+      "rank": 19,
+      "chunk_id": "chk_531a39448532c941",
+      "document_id": "msft_fy25_q3_earnings",
+      "source_file": "msft_fy25_q3_earnings",
+      "page": 1,
+      "dense_rank": 9,
+      "bm25_rank": null,
+      "rrf_score": 0.01355072463768116,
+      "content_preview": "\"We delivered a strong quarter with Microsoft Cloud revenue of $42.4 billion, up 20% (up 22% in constant currency) year-"
+    },
+    {
+      "rank": 20,
+      "chunk_id": "chk_2950dc2abea3479e",
+      "document_id": "msft_fy26_q2_investor",
+      "source_file": "msft_fy26_q2_investor",
+      "page": 9,
+      "dense_rank": null,
+      "bm25_rank": 12,
+      "rrf_score": 0.013194444444444443,
+      "content_preview": "Cost of revenue grew 44% (up 42% CC)\n\nGross margin dollars grew 20% (up 19% CC) and gross margin percentage decreased dr"
+    }
+  ],
+  "reranked_chunks": [
+    {
+      "rank": 1,
+      "chunk_id": "chk_cadf5075da1747ce",
+      "document_id": "msft_fy26_q2_earnings",
+      "source_file": "PressReleaseFY26Q2.pdf",
+      "page": 2,
+      "cross_encoder_score": null,
+      "content_preview": "Revenue in More Personal Computing was $14.3 billion and decreased 3%, with the following business highlights:\n\nRevenue "
+    },
+    {
+      "rank": 2,
+      "chunk_id": "chk_c41d3357de75cfd4",
+      "document_id": "msft_fy26_q2_investor",
+      "source_file": "msft_fy26_q2_investor",
+      "page": 3,
+      "cross_encoder_score": null,
+      "content_preview": "# Agenda\n\nOther income and expense was $10.0 billion driven by a gain as a result of the OpenAl recapitalization. On a n"
+    },
+    {
+      "rank": 3,
+      "chunk_id": "chk_2950dc2abea3479e",
+      "document_id": "msft_fy26_q2_investor",
+      "source_file": "msft_fy26_q2_investor",
+      "page": 9,
+      "cross_encoder_score": null,
+      "content_preview": "Cost of revenue grew 44% (up 42% CC)\n\nGross margin dollars grew 20% (up 19% CC) and gross margin percentage decreased dr"
+    },
+    {
+      "rank": 4,
+      "chunk_id": "chk_7131a2c0d8da7550",
+      "document_id": "msft_fy26_q2_investor",
+      "source_file": "msft_fy26_q2_investor",
+      "page": 6,
+      "cross_encoder_score": null,
+      "content_preview": "| Investor Metrics                                          | FY25 Q2   | FY25 Q3   | FY25 Q4   | FY26 Q1    | FY26 Q2  "
+    }
+  ],
+  "expanded_context": "SOURCE 1 [Directly Retrieved | Type: Audited Report / Press Release]\nEvidence IDs: ev_6550fd6b, ev_6d88958a, ev_72cb72e0, ev_7661eaec, ev_8a1e2a68, ev_9dad65f5, ev_b3e6ace3, ev_b3f7cf36, ev_b45ff33e, ev_b9b61a6d, ev_eeb6297e, ev_0c526fb7\nDocument: msft_fy26_q2_earnings\nPage: 2\nSection: None\nContent:\nRevenue in More Personal Computing was $14.3 billion and decreased 3%, with the following business highlights:\n\nRevenue in Productivity and Business Processes was $34.1 billion and increased 16% (up 14% in constant currency), with the following business highlights:\n\nLinkedIn revenue increased 11% (up 10% in constant currency)\n\n# Webcast Details\n\n# Business Outlook\n\nThis momentum is reflected in stories that showcase how our technology is shaping industries and driving customer success. We share innovation updates on our product blogs across Azure, Microsoft 365, and more on our Official Microsoft blog.\n\nMicrosoft returned $12.7 billion to shareholders in the form of dividends and share repurchases in the second quarter of fiscal year 2026, an increase of 32% compared to the second quarter of fiscal year 2025.\n\nMicrosoft 365 Commercial cloud revenue increased 17% (up 14% in constant currency)\n\nRevenue in Intelligent Cloud was $32.9 billion and increased 29% (up 28% in constant currency), with the following business highlights:\n\n# Quarterly Highlights, Product Releases, and Customer Stories\n\nWindows OEM and Devices revenue increased 1% (relatively unchanged in constant currency)\n\nThree Months Ended December 31,\n\nSOURCE 2 [Directly Retrieved | Type: Investor Presentation Slide]\nEvidence IDs: ev_f7038bd2, ev_08808a4e, ev_262db1a6, ev_424dc3f9, ev_480a002c, ev_50f9463b, ev_602632f9, ev_62ea8c7f, ev_6435a909\nDocument: msft_fy26_q2_investor\nPage: 3\nSection: None\nContent:\n# Agenda\n\nOther income and expense was $10.0 billion driven by a gain as a result of the OpenAl recapitalization. On a nonGAAP basis, results were $(0.0) billion as interest income was offset by interest expense, losses on investments and derivatives, and foreign currency remeasurement.\n\n# Summary of Results\n\n# FY26 Q2 Financial Summary\n\nCost of revenue increased 19% (up 18% CC) driven by growth in Microsoft Cloud\n\nDiluted earnings per share was $5.16, up 60% (up 58% CC). On a non-GAAP basis, EPS was $4.14, up 24% (up 21% CC).\n\nOperating income grew 21% (up 19% CC)\n\nGross margin increased 16% (up 14% CC) with growth across all segments. Gross margin percentage decreased slightly driven by continued investments in Al infrastructure and growing Al product usage, partially offset by efficiency gains across the Microsoft Cloud and sales mix shift to higher margin businesses.\n\nRevenue increased 17% (up 15% CC) driven by Intelligent Cloud and Productivity and Business Processes, partially offset by More Personal Computing\n\nSOURCE 3 [Directly Retrieved | Type: Investor Presentation Slide]\nEvidence IDs: ev_2bf24be3, ev_440c717b, ev_9367b2e4, ev_9e75ca09\nDocument: msft_fy26_q2_investor\nPage: 9\nSection: None\nContent:\nCost of revenue grew 44% (up 42% CC)\n\nGross margin dollars grew 20% (up 19% CC) and gross margin percentage decreased driven by the continued investments in Al infrastructure and sales mix shift to Azure, partially offset by efficiency gains in Azure\n\np    n  s ny  (p  n  r sd n\n\n# FY26 Q2 Segment Overview: Intelligent Cloud\n\nSOURCE 4 [Directly Retrieved | Type: Primary Financial Table]\nEvidence IDs: ev_9efb0e31\nDocument: msft_fy26_q2_investor\nPage: 6\nSection: None\nContent:\n| Investor Metrics                                          | FY25 Q2   | FY25 Q3   | FY25 Q4   | FY26 Q1    | FY26 Q2    |\n|-----------------------------------------------------------|-----------|-----------|-----------|------------|------------|\n| Commercial bookings growth (y/y)                          | 67% / 75% | 18% /17%  | 37% / 30% | 112% /111% | 230%/ 228% |\n| Commercial remaining performance obligation (in billions) | $298      | $315      | $368      | $392       | $625       |\n| Microsoft Cloud revenue (in billions)                     | $40.9     | $42.4     | $46.7     | $49.1      | $51.5      |\n| Microsoft Cloud revenue growth (y/y)                      | 21%       | 20%/22%   | 27% / 25% | 26% /25%   | 26%/24%    |\n| Microsoft Cloud gross margin percentage                   | 70%       | %69       | 68%       | 68%        | 67%        |\n",
+  "sources": [
+    {
+      "chunk_id": "chk_cadf5075da1747ce",
+      "document_id": "msft_fy26_q2_earnings",
+      "file": "PressReleaseFY26Q2.pdf",
+      "page": 2,
+      "section": null,
+      "content": "Revenue in More Personal Computing was $14.3 billion and decreased 3%, with the following business highlights:\n\nRevenue in Productivity and Business Processes was $34.1 billion and increased 16% (up 14% in constant currency), with the following business highlights:\n\nLinkedIn revenue increased 11% (up 10% in constant currency)\n\n# Webcast Details\n\n# Business Outlook\n\nThis momentum is reflected in stories that showcase how our technology is shaping industries and driving customer success. We share innovation updates on our product blogs across Azure, Microsoft 365, and more on our Official Microsoft blog.\n\nMicrosoft returned $12.7 billion to shareholders in the form of dividends and share repurchases in the second quarter of fiscal year 2026, an increase of 32% compared to the second quarter of fiscal year 2025.\n\nMicrosoft 365 Commercial cloud revenue increased 17% (up 14% in constant currency)\n\nRevenue in Intelligent Cloud was $32.9 billion and increased 29% (up 28% in constant currency), with the following business highlights:\n\n# Quarterly Highlights, Product Releases, and Customer Stories\n\nWindows OEM and Devices revenue increased 1% (relatively unchanged in constant currency)\n\nThree Months Ended December 31,",
+      "evidence_ids": [
+        "ev_6550fd6b",
+        "ev_6d88958a",
+        "ev_72cb72e0",
+        "ev_7661eaec",
+        "ev_8a1e2a68",
+        "ev_9dad65f5",
+        "ev_b3e6ace3",
+        "ev_b3f7cf36",
+        "ev_b45ff33e",
+        "ev_b9b61a6d",
+        "ev_eeb6297e",
+        "ev_0c526fb7"
+      ]
+    },
+    {
+      "chunk_id": "chk_c41d3357de75cfd4",
+      "document_id": "msft_fy26_q2_investor",
+      "file": "msft_fy26_q2_investor.pdf",
+      "page": 3,
+      "section": null,
+      "content": "# Agenda\n\nOther income and expense was $10.0 billion driven by a gain as a result of the OpenAl recapitalization. On a nonGAAP basis, results were $(0.0) billion as interest income was offset by interest expense, losses on investments and derivatives, and foreign currency remeasurement.\n\n# Summary of Results\n\n# FY26 Q2 Financial Summary\n\nCost of revenue increased 19% (up 18% CC) driven by growth in Microsoft Cloud\n\nDiluted earnings per share was $5.16, up 60% (up 58% CC). On a non-GAAP basis, EPS was $4.14, up 24% (up 21% CC).\n\nOperating income grew 21% (up 19% CC)\n\nGross margin increased 16% (up 14% CC) with growth across all segments. Gross margin percentage decreased slightly driven by continued investments in Al infrastructure and growing Al product usage, partially offset by efficiency gains across the Microsoft Cloud and sales mix shift to higher margin businesses.\n\nRevenue increased 17% (up 15% CC) driven by Intelligent Cloud and Productivity and Business Processes, partially offset by More Personal Computing",
+      "evidence_ids": [
+        "ev_f7038bd2",
+        "ev_08808a4e",
+        "ev_262db1a6",
+        "ev_424dc3f9",
+        "ev_480a002c",
+        "ev_50f9463b",
+        "ev_602632f9",
+        "ev_62ea8c7f",
+        "ev_6435a909"
+      ]
+    },
+    {
+      "chunk_id": "chk_2950dc2abea3479e",
+      "document_id": "msft_fy26_q2_investor",
+      "file": "msft_fy26_q2_investor.pdf",
+      "page": 9,
+      "section": null,
+      "content": "Cost of revenue grew 44% (up 42% CC)\n\nGross margin dollars grew 20% (up 19% CC) and gross margin percentage decreased driven by the continued investments in Al infrastructure and sales mix shift to Azure, partially offset by efficiency gains in Azure\n\np    n  s ny  (p  n  r sd n\n\n# FY26 Q2 Segment Overview: Intelligent Cloud",
+      "evidence_ids": [
+        "ev_2bf24be3",
+        "ev_440c717b",
+        "ev_9367b2e4",
+        "ev_9e75ca09"
+      ]
+    },
+    {
+      "chunk_id": "chk_7131a2c0d8da7550",
+      "document_id": "msft_fy26_q2_investor",
+      "file": "msft_fy26_q2_investor.pdf",
+      "page": 6,
+      "section": null,
+      "content": "| Investor Metrics                                          | FY25 Q2   | FY25 Q3   | FY25 Q4   | FY26 Q1    | FY26 Q2    |\n|-----------------------------------------------------------|-----------|-----------|-----------|------------|------------|\n| Commercial bookings growth (y/y)                          | 67% / 75% | 18% /17%  | 37% / 30% | 112% /111% | 230%/ 228% |\n| Commercial remaining performance obligation (in billions) | $298      | $315      | $368      | $392       | $625       |\n| Microsoft Cloud revenue (in billions)                     | $40.9     | $42.4     | $46.7     | $49.1      | $51.5      |\n| Microsoft Cloud revenue growth (y/y)                      | 21%       | 20%/22%   | 27% / 25% | 26% /25%   | 26%/24%    |\n| Microsoft Cloud gross margin percentage                   | 70%       | %69       | 68%       | 68%        | 67%        |",
+      "evidence_ids": [
+        "ev_9efb0e31"
+      ]
+    }
+  ],
+  "calculation_plan": {
+    "operation": "none",
+    "inputs": {}
+  },
+  "generated_answer": "Based on the provided context, Microsoft returned **$12.7 billion** to shareholders in the second quarter of fiscal year 2026.\n\nThis amount was distributed in the form of dividends and share repurchases. According to Source 1 (Audited Report / Press Release), this figure represents a 32% increase compared to the second quarter of fiscal year 2025.\n\n**Source:**\n*   **Document:** msft_fy26_q2_earnings (Source 1)\n*   **Evidence ID:** ev_6550fd6b (and others listed in Source 1)\n*   **Quote:** \"Microsoft returned $12.7 billion to shareholders in the form of dividends and share repurchases in the second quarter of fiscal year 2026, an increase of 32% compared to the second quarter of fiscal year 2025.\"",
+  "citations": [
+    {
+      "chunk_id": "chk_cadf5075da1747ce",
+      "document_id": "msft_fy26_q2_earnings",
+      "file": "PressReleaseFY26Q2.pdf",
+      "page": 2,
+      "section": null,
+      "content": "Revenue in More Personal Computing was $14.3 billion and decreased 3%, with the following business highlights:\n\nRevenue in Productivity and Business Processes was $34.1 billion and increased 16% (up 14% in constant currency), with the following business highlights:\n\nLinkedIn revenue increased 11% (up 10% in constant currency)\n\n# Webcast Details\n\n# Business Outlook\n\nThis momentum is reflected in stories that showcase how our technology is shaping industries and driving customer success. We share innovation updates on our product blogs across Azure, Microsoft 365, and more on our Official Microsoft blog.\n\nMicrosoft returned $12.7 billion to shareholders in the form of dividends and share repurchases in the second quarter of fiscal year 2026, an increase of 32% compared to the second quarter of fiscal year 2025.\n\nMicrosoft 365 Commercial cloud revenue increased 17% (up 14% in constant currency)\n\nRevenue in Intelligent Cloud was $32.9 billion and increased 29% (up 28% in constant currency), with the following business highlights:\n\n# Quarterly Highlights, Product Releases, and Customer Stories\n\nWindows OEM and Devices revenue increased 1% (relatively unchanged in constant currency)\n\nThree Months Ended December 31,",
+      "evidence_ids": [
+        "ev_6550fd6b",
+        "ev_6d88958a",
+        "ev_72cb72e0",
+        "ev_7661eaec",
+        "ev_8a1e2a68",
+        "ev_9dad65f5",
+        "ev_b3e6ace3",
+        "ev_b3f7cf36",
+        "ev_b45ff33e",
+        "ev_b9b61a6d",
+        "ev_eeb6297e",
+        "ev_0c526fb7"
+      ]
+    },
+    {
+      "chunk_id": "chk_c41d3357de75cfd4",
+      "document_id": "msft_fy26_q2_investor",
+      "file": "msft_fy26_q2_investor.pdf",
+      "page": 3,
+      "section": null,
+      "content": "# Agenda\n\nOther income and expense was $10.0 billion driven by a gain as a result of the OpenAl recapitalization. On a nonGAAP basis, results were $(0.0) billion as interest income was offset by interest expense, losses on investments and derivatives, and foreign currency remeasurement.\n\n# Summary of Results\n\n# FY26 Q2 Financial Summary\n\nCost of revenue increased 19% (up 18% CC) driven by growth in Microsoft Cloud\n\nDiluted earnings per share was $5.16, up 60% (up 58% CC). On a non-GAAP basis, EPS was $4.14, up 24% (up 21% CC).\n\nOperating income grew 21% (up 19% CC)\n\nGross margin increased 16% (up 14% CC) with growth across all segments. Gross margin percentage decreased slightly driven by continued investments in Al infrastructure and growing Al product usage, partially offset by efficiency gains across the Microsoft Cloud and sales mix shift to higher margin businesses.\n\nRevenue increased 17% (up 15% CC) driven by Intelligent Cloud and Productivity and Business Processes, partially offset by More Personal Computing",
+      "evidence_ids": [
+        "ev_f7038bd2",
+        "ev_08808a4e",
+        "ev_262db1a6",
+        "ev_424dc3f9",
+        "ev_480a002c",
+        "ev_50f9463b",
+        "ev_602632f9",
+        "ev_62ea8c7f",
+        "ev_6435a909"
+      ]
+    },
+    {
+      "chunk_id": "chk_2950dc2abea3479e",
+      "document_id": "msft_fy26_q2_investor",
+      "file": "msft_fy26_q2_investor.pdf",
+      "page": 9,
+      "section": null,
+      "content": "Cost of revenue grew 44% (up 42% CC)\n\nGross margin dollars grew 20% (up 19% CC) and gross margin percentage decreased driven by the continued investments in Al infrastructure and sales mix shift to Azure, partially offset by efficiency gains in Azure\n\np    n  s ny  (p  n  r sd n\n\n# FY26 Q2 Segment Overview: Intelligent Cloud",
+      "evidence_ids": [
+        "ev_2bf24be3",
+        "ev_440c717b",
+        "ev_9367b2e4",
+        "ev_9e75ca09"
+      ]
+    },
+    {
+      "chunk_id": "chk_7131a2c0d8da7550",
+      "document_id": "msft_fy26_q2_investor",
+      "file": "msft_fy26_q2_investor.pdf",
+      "page": 6,
+      "section": null,
+      "content": "| Investor Metrics                                          | FY25 Q2   | FY25 Q3   | FY25 Q4   | FY26 Q1    | FY26 Q2    |\n|-----------------------------------------------------------|-----------|-----------|-----------|------------|------------|\n| Commercial bookings growth (y/y)                          | 67% / 75% | 18% /17%  | 37% / 30% | 112% /111% | 230%/ 228% |\n| Commercial remaining performance obligation (in billions) | $298      | $315      | $368      | $392       | $625       |\n| Microsoft Cloud revenue (in billions)                     | $40.9     | $42.4     | $46.7     | $49.1      | $51.5      |\n| Microsoft Cloud revenue growth (y/y)                      | 21%       | 20%/22%   | 27% / 25% | 26% /25%   | 26%/24%    |\n| Microsoft Cloud gross margin percentage                   | 70%       | %69       | 68%       | 68%        | 67%        |",
+      "evidence_ids": [
+        "ev_9efb0e31"
+      ]
+    }
+  ],
+  "validation": {
+    "status": "PASS",
+    "question": "How much did Microsoft return to shareholders in Q2 FY26?",
+    "citation_results": [
+      {
+        "evidence_id": "ev_6550fd6b",
+        "status": "PASS",
+        "detail": "Citation exists in supplied context."
+      }
+    ],
+    "numerical_validation": {
+      "status": "PASS",
+      "issues": []
+    },
+    "period_validation": {
+      "status": "PASS",
+      "issues": []
+    },
+    "evidence_grounding": "PASS",
+    "issues": [],
+    "validated_evidence_ids": [
+      "ev_b3f7cf36",
+      "ev_f7038bd2",
+      "ev_62ea8c7f",
+      "ev_7661eaec",
+      "ev_9e75ca09",
+      "ev_440c717b",
+      "ev_b45ff33e",
+      "ev_8a1e2a68",
+      "ev_08808a4e",
+      "ev_2bf24be3",
+      "ev_6d88958a",
+      "ev_9dad65f5",
+      "ev_9efb0e31",
+      "ev_b3e6ace3",
+      "ev_6435a909",
+      "ev_50f9463b",
+      "ev_eeb6297e",
+      "ev_9367b2e4",
+      "ev_262db1a6",
+      "ev_0c526fb7",
+      "ev_6550fd6b",
+      "ev_72cb72e0",
+      "ev_602632f9",
+      "ev_480a002c",
+      "ev_424dc3f9",
+      "ev_b9b61a6d"
+    ]
+  },
+  "retry_count": 0,
+  "abstention": {
+    "abstained": false,
+    "reason": "NONE",
+    "message": "",
+    "final_validation_status": "PASS",
+    "original_answer": "Based on the provided context, Microsoft returned **$12.7 billion** to shareholders in the second quarter of fiscal year 2026.\n\nThis amount was distributed in the form of dividends and share repurchases. According to Source 1 (Audited Report / Press Release), this figure represents a 32% increase compared to the second quarter of fiscal year 2025.\n\n**Source:**\n*   **Document:** msft_fy26_q2_earnings (Source 1)\n*   **Evidence ID:** ev_6550fd6b (and others listed in Source 1)\n*   **Quote:** \"Microsoft returned $12.7 billion to shareholders in the form of dividends and share repurchases in the second quarter of fiscal year 2026, an increase of 32% compared to the second quarter of fiscal year 2025.\""
+  },
+  "is_abstained": false,
+  "latency": {
+    "retrieval": 2.2890284061431885,
+    "reranking": 0.0,
+    "expansion": 0.8624942302703857,
+    "generation": 21.115008115768433,
+    "validation": 0.0009982585906982422,
+    "total": 24.27053427696228
+  }
+}

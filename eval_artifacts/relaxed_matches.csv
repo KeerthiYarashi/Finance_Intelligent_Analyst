@@ -1,0 +1,6 @@
+question_id,candidate_chunk_id,document_id,rank,verdict,matched_detail
+Q07,chk_6a5c6413dcdf28e0,PressReleaseFY26Q1.pdf,8,CONTENT_VERIFIED_MATCH,Matched facts: ['18%'] in 'dynamics 365 revenue increased 18% (up 16% in constant currency)  revenue in intelligent cloud was $30.9 billion and inc'
+Q07,chk_1ccc2bf59ec5081d,PressReleaseFY26Q3.pdf,9,CONTENT_VERIFIED_MATCH,"Matched facts: ['18%'] in 'net income was $31.8 billion and increased 23% on a gaap basis, and increased 20% (up 18% in constant currency) on a non'"
+Q12,chk_cfeeed9d83fc8736,PressReleaseFY26Q1.pdf,4,CONTENT_VERIFIED_MATCH,Matched facts: ['6%'] in 'windows oem and devices revenue increased 6%  # business outlook  revenue in more personal computing was $13.8 billion a'
+Q14,chk_5b67917a267da4cc,PressReleaseFY26Q4.pdf,3,CONTENT_VERIFIED_MATCH,"Matched facts: ['risk'] in 'for more information about risks and uncertainties associated with microsoft's business, please refer to the ""management'"
+Q14,chk_0b8501dc00bff110,PressReleaseFY26Q2.pdf,5,CONTENT_VERIFIED_MATCH,"Matched facts: ['regulatory'] in 'potential consequences of new, existing, and evolving legal and regulatory requirements;  for more information about ris'"

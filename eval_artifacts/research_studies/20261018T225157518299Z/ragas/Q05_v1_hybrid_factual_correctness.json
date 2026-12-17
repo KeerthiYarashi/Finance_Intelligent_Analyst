@@ -1,0 +1,52 @@
+{
+  "id": "Q05",
+  "system": "v1_hybrid",
+  "metric": "factual_correctness",
+  "trace_sha256": "647f985954431778817ab6321a72f536e6d34abf7b69aaee11a532493420f1cd",
+  "score": 0.0,
+  "status": "scored",
+  "judge_calls": [
+    {
+      "status": "success",
+      "input_tokens": 535,
+      "output_tokens": 149,
+      "seconds": 0.6720000000004802,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "a318ce1e2703d5aef8a08eb0b3317571556469f477ebae5adfe1309b7a6cdcbe",
+      "completion": "{\n  \"claims\": [\n    \"Microsoft's AI business had an annual revenue run rate of $13 billion for the quarter ended December 31, 2024 (FY25 Q2), up 175% year-over-year.\",\n    \"Microsoft's AI business had an annual revenue run rate of $37 billion for the quarter ended March 31, 2026 (FY26 Q3), up 123% year-over-year.\"\n  ]\n}",
+      "finish_reason": "stop"
+    },
+    {
+      "status": "success",
+      "input_tokens": 396,
+      "output_tokens": 85,
+      "seconds": 1.860000000000582,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "6ed4e0aa1f1b947d832dae4bcab2aed3f89b577b89317d12218ffd526558111a",
+      "completion": "{\"claims\":[\"The amount is $37 billion.\",\"It increased by 123%.\"]}",
+      "finish_reason": "stop"
+    },
+    {
+      "status": "success",
+      "input_tokens": 963,
+      "output_tokens": 313,
+      "seconds": 1.125,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "6c3bf9f77098129ffdc7ac77f4fd508ddc1c582529ba9f0b67a06cb939fe0f5b",
+      "completion": "{\n  \"statements\": [\n    {\n      \"statement\": \"Microsoft's AI business had an annual revenue run rate of $13 billion for the quarter ended December 31, 2024 (FY25 Q2), up 175% year-over-year.\",\n      \"reason\": \"The context only provides \\\"$37 billion, up 123%\\\" and does not mention $13 billion or a 175% increase, so this statement cannot be inferred.\",\n      \"verdict\": 0\n    },\n    {\n      \"statement\": \"Microsoft's AI business had an annual revenue run rate of $37 billion for the quarter ended March 31, 2026 (FY26 Q3), up 123% year-over-year.\",\n      \"reason\": \"While the context includes the figures \\\"$37 billion, up 123%\\\", it does not specify the quarter or fiscal year, so the full statement cannot be directly inferred from the given context.\",\n      \"verdict\": 0\n    }\n  ]\n}",
+      "finish_reason": "stop"
+    },
+    {
+      "status": "success",
+      "input_tokens": 1038,
+      "output_tokens": 293,
+      "seconds": 1.9530000000004293,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "4deec0dacf7a025c9f826e05e6df5f9a22bc881241dfbfb3855006491928a04e",
+      "completion": "{\n  \"statements\": [\n    {\n      \"statement\": \"The amount is $37 billion.\",\n      \"reason\": \"The context provides two possible annual revenue run rates ($13\u202fbillion and $37\u202fbillion) and does not specify which one applies, so the amount cannot be definitively inferred as $37\u202fbillion.\",\n      \"verdict\": 0\n    },\n    {\n      \"statement\": \"It increased by 123%.\",\n      \"reason\": \"The context explicitly states that for the quarter ended March 31, 2026 (FY26 Q3) the AI business surpassed an annual revenue run rate of $37\u202fbillion, up 123% year\u2011over\u2011year.\",\n      \"verdict\": 1\n    }\n  ]\n}",
+      "finish_reason": "stop"
+    }
+  ],
+  "human_review": false,
+  "wall_seconds": 27.811999999999898
+}

@@ -1,0 +1,82 @@
+{
+  "id": "Q02",
+  "system": "latest_source_bound",
+  "metric": "context_precision",
+  "trace_sha256": "22b8be02c28c6e1a990ae47b2da5e03939ea9e6c86f954a340827abe4b3be44c",
+  "score": 0.3333333333,
+  "status": "scored",
+  "judge_calls": [
+    {
+      "status": "success",
+      "input_tokens": 1250,
+      "output_tokens": 128,
+      "seconds": 1.2970000000004802,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "e6d8c0b87fe571cb562e5694cce658a6090a511315938f16e8c2bb01c8b9b134",
+      "completion": "{\"reason\":\"The context provides net income figures for 2024 and 2025, but does not contain any information about FY26. Therefore it does not support the answer claiming the net income for Q2 FY26.\",\"verdict\":0}",
+      "finish_reason": "stop"
+    },
+    {
+      "status": "success",
+      "input_tokens": 1095,
+      "output_tokens": 133,
+      "seconds": 1.4380000000001019,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "9c85d774c8dc2362d9fde7c5d9050e9ed8ce49361d045827b1221800926c980b",
+      "completion": "{\n    \"reason\": \"The context only mentions the impact of OpenAI investments on net income (an increase of $7.6\u202fbillion) but does not provide the actual net income figure for Q2 FY26. Therefore, it does not contain the $38.458\u202fbillion amount given in the answer.\",\n    \"verdict\": 0\n}",
+      "finish_reason": "stop"
+    },
+    {
+      "status": "success",
+      "input_tokens": 1567,
+      "output_tokens": 131,
+      "seconds": 0.8900000000003274,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "ea25cd4c3a58ce0a69d99eb236907241b32119a6d40da352a79da60a1b0ca9f2",
+      "completion": "{\n    \"reason\": \"The context provides a table that includes a line for Net income with a value of $38.5 (presumably billion) for FY26 Q2, which directly supports the answer of $38.458 billion. Therefore the context is useful for deriving the answer.\",\n    \"verdict\": 1\n}",
+      "finish_reason": "stop"
+    },
+    {
+      "status": "success",
+      "input_tokens": 1231,
+      "output_tokens": 119,
+      "seconds": 0.6099999999996726,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "44f8b533281a21c090a628e8e9f4da1615f5838cace045fd842128473f86289d",
+      "completion": "{\n    \"reason\": \"The context provides information on revenue, operating income, EPS, and other financial metrics for FY26 Q2, but it does not mention the net income figure. Therefore, it does not help derive the answer of $38.458 billion.\",\n    \"verdict\": 0\n}",
+      "finish_reason": "stop"
+    },
+    {
+      "status": "success",
+      "input_tokens": 1056,
+      "output_tokens": 117,
+      "seconds": 0.625,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "12d8c1f7a28177739703e211a1404d63c9b96ec0cd9d6b2d4389209b262ae9db",
+      "completion": "{\n    \"reason\": \"The context discusses gross margin and operating income for FY26 Q2 but does not provide any information about net income, so it does not help derive the answer of $38.458 billion.\",\n    \"verdict\": 0\n}",
+      "finish_reason": "stop"
+    },
+    {
+      "status": "success",
+      "input_tokens": 1102,
+      "output_tokens": 112,
+      "seconds": 1.2650000000003274,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "ec5517cf2f901afd91f5ff964dbdba8317e7309c5cc0be4087984249074e8fea",
+      "completion": "{\n    \"reason\": \"The context provides details on operating income, revenue, and gross margin for FY26 Q2, but it does not mention net income. Therefore, it does not contain the information needed to derive the given answer of $38.458 billion.\",\n    \"verdict\": 0\n}",
+      "finish_reason": "stop"
+    },
+    {
+      "status": "success",
+      "input_tokens": 1255,
+      "output_tokens": 105,
+      "seconds": 1.9539999999997235,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "321d281d9c8a3098dc92ec0932bda77568dedc6f0b1862b445f1374a7b01afa1",
+      "completion": "{\"reason\":\"The context states that net income was $24.1\u202fbillion, which does not match the answer of $38.458\u202fbillion; therefore the provided context does not support the given answer.\",\"verdict\":0}",
+      "finish_reason": "stop"
+    }
+  ],
+  "human_review": false,
+  "wall_seconds": 92.04699999999957
+}

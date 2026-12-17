@@ -1,0 +1,52 @@
+{
+  "id": "Q07",
+  "system": "v1_hybrid",
+  "metric": "factual_correctness",
+  "trace_sha256": "568aa4628357bc07afb5c285c4331273b337a96eb4c632dc5100cd1805dc36cf",
+  "score": 0.0,
+  "status": "scored",
+  "judge_calls": [
+    {
+      "status": "success",
+      "input_tokens": 403,
+      "output_tokens": 83,
+      "seconds": 1.3279999999995198,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "9388a0d068206e0fa9e855edf1c1ba9abab94b60926dd5c4e303506fa2f8ea56",
+      "completion": "{\n  \"claims\": [\n    \"There is an 18% difference between $90,007M and $76,441M.\"\n  ]\n}",
+      "finish_reason": "stop"
+    },
+    {
+      "status": "success",
+      "input_tokens": 549,
+      "output_tokens": 275,
+      "seconds": 1.75,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "33e96f39a040f7647273249df31b05d53f1a6a65df3826d02261f6dda73a4ad8",
+      "completion": "{\n  \"claims\": [\n    \"The year-over-year revenue growth rate for Q4 FY26 was 18%.\",\n    \"Source 5 lists total revenue for FY26 Q4 as $90.0 billion with a growth of 18%.\",\n    \"Source 8 corroborates the FY26 Q4 financial summary showing an 18% growth rate.\",\n    \"The constant currency growth for FY26 Q4 was 17%, but the standard YoY GAAP growth rate is 18%.\"\n  ]\n}",
+      "finish_reason": "stop"
+    },
+    {
+      "status": "success",
+      "input_tokens": 1056,
+      "output_tokens": 145,
+      "seconds": 0.6559999999999491,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "21198182bfbff545a82429d190470763a4fc496cd64c6eee0005c416f273ba55",
+      "completion": "{\n  \"statements\": [\n    {\n      \"statement\": \"There is an 18% difference between $90,007M and $76,441M.\",\n      \"reason\": \"The context provides a YoY revenue growth rate of 18% for Q4 FY26 and the revenue amount of $90.0 billion, but it does not mention the figure $76,441M nor any calculation of a difference between $90,007M and $76,441M. Therefore, the statement cannot be directly inferred from the given context.\",\n      \"verdict\": 0\n    }\n  ]\n}",
+      "finish_reason": "stop"
+    },
+    {
+      "status": "success",
+      "input_tokens": 985,
+      "output_tokens": 442,
+      "seconds": 1.1409999999996217,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "9d7ea0fcfa13aa3cfc442b23349d438a223b7096b6ea84202f576fec8127b6f1",
+      "completion": "{\n  \"statements\": [\n    {\n      \"statement\": \"The year-over-year revenue growth rate for Q4 FY26 was 18%.\",\n      \"reason\": \"The context only provides a generic 18% growth figure with two monetary values, without specifying a quarter or fiscal year, so the statement cannot be directly inferred.\",\n      \"verdict\": 0\n    },\n    {\n      \"statement\": \"Source 5 lists total revenue for FY26 Q4 as $90.0 billion with a growth of 18%.\",\n      \"reason\": \"The context does not mention any source identifiers, fiscal year designations, or that the $90,007M figure corresponds to FY26 Q4, thus the statement cannot be inferred.\",\n      \"verdict\": 0\n    },\n    {\n      \"statement\": \"Source 8 corroborates the FY26 Q4 financial summary showing an 18% growth rate.\",\n      \"reason\": \"The context provides no information about sources, FY26 Q4, or any corroborating documents, so this statement cannot be inferred.\",\n      \"verdict\": 0\n    },\n    {\n      \"statement\": \"The constant currency growth for FY26 Q4 was 17%, but the standard YoY GAAP growth rate is 18%.\",\n      \"reason\": \"The context only mentions an 18% growth figure and does not discuss constant currency growth, fiscal periods, or GAAP versus other measures, so the statement cannot be inferred.\",\n      \"verdict\": 0\n    }\n  ]\n}",
+      "finish_reason": "stop"
+    }
+  ],
+  "human_review": false,
+  "wall_seconds": 26.859999999999673
+}

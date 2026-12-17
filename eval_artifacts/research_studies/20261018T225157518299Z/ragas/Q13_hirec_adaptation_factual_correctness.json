@@ -1,0 +1,48 @@
+{
+  "id": "Q13",
+  "system": "hirec_adaptation",
+  "metric": "factual_correctness",
+  "trace_sha256": "bafdaac2b41ba0070cee62830f6d033010ab0f5542b8c06e65eed63c5e1aeb87",
+  "score": null,
+  "status": "error",
+  "judge_calls": [
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    },
+    {
+      "status": "success",
+      "input_tokens": 406,
+      "output_tokens": 99,
+      "seconds": 0.5939999999991414,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "00c438856039dc8971097c461c66b4490e78ab45addb645334447fc6a3527802",
+      "completion": "{\n  \"claims\": [\n    \"The CEO made statements about pushing the AI frontier.\",\n    \"The AI business has a revenue run rate.\",\n    \"There is investment in AI.\"\n  ]\n}",
+      "finish_reason": "stop"
+    },
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    },
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    },
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    },
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    }
+  ],
+  "human_review": false,
+  "error_class": "RateLimitError",
+  "wall_seconds": 120.26599999999962
+}

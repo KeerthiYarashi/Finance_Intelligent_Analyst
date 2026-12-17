@@ -1,0 +1,22 @@
+{
+  "id": "Q06",
+  "system": "v1_graph",
+  "metric": "context_recall",
+  "trace_sha256": "6615ff6e76890d04950d2dc7ceda6514c298a07ab9e1cfc5c0643d760cfb0988",
+  "score": 0.2,
+  "status": "scored",
+  "judge_calls": [
+    {
+      "status": "success",
+      "input_tokens": 2661,
+      "output_tokens": 510,
+      "seconds": 1.6880000000001019,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "c6c39e8876ce19eedc784e958a3a67c1af4d51e2b0b9ef3e07b6bfbe749ac1b2",
+      "completion": "{\n  \"classifications\": [\n    {\n      \"statement\": \"Q1: 48.87%\",\n      \"reason\": \"The context does not provide an operating margin figure for FY26 Q1.\",\n      \"attributed\": 0\n    },\n    {\n      \"statement\": \"Q2: 47.09%\",\n      \"reason\": \"The context does not provide an operating margin figure for FY26 Q2.\",\n      \"attributed\": 0\n    },\n    {\n      \"statement\": \"Q3: 46.33%\",\n      \"reason\": \"The context does not provide an operating margin figure for FY26 Q3.\",\n      \"attributed\": 0\n    },\n    {\n      \"statement\": \"Q4: 45.11%\",\n      \"reason\": \"The context lists an operating income percentage of 45% for FY26 Q4, which closely matches the stated 45.11%.\",\n      \"attributed\": 1\n    },\n    {\n      \"statement\": \"Decreasing each quarter.\",\n      \"reason\": \"While the answer\u2019s numbers show a decline, the context only supplies a single quarter\u2019s operating margin, so the trend cannot be confirmed from the given context.\",\n      \"attributed\": 0\n    }\n  ]\n}",
+      "finish_reason": "stop"
+    }
+  ],
+  "human_review": false,
+  "wall_seconds": 13.657000000000153
+}

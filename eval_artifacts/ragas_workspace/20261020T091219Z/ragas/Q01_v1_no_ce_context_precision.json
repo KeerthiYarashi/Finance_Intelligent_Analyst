@@ -1,0 +1,52 @@
+{
+  "id": "Q01",
+  "system": "v1_no_ce",
+  "metric": "context_precision",
+  "trace_sha256": "a7228bf185ce057adddbe5d4b47e3e6f81269ad54f64a43f4fad3293fed4f5de",
+  "score": 0.0,
+  "status": "scored",
+  "judge_calls": [
+    {
+      "status": "success",
+      "input_tokens": 1234,
+      "output_tokens": 109,
+      "seconds": 0.7970000000004802,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "4514e6d576885d11963842cff1a44e2a53287eadd46127c745a731739a99ad66",
+      "completion": "{\n  \"reason\": \"The provided context contains detailed Microsoft cloud revenue and related metrics, but it does not include the company's total revenue figure for Q4 FY26, which is the information required to support the answer of $90.0 billion.\",\n  \"verdict\": 0\n}",
+      "finish_reason": "stop"
+    },
+    {
+      "status": "success",
+      "input_tokens": 1277,
+      "output_tokens": 108,
+      "seconds": 0.625,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "e0ea2cf738d15f03425774a327c461867fc4692a8548ca2e02935d6c2595155d",
+      "completion": "{\n  \"reason\": \"The provided context only contains a table of growth percentages for various Microsoft services and does not include any information about total revenue for Q4 FY26, so it does not help derive the answer of $90.0\u202fbillion.\",\n  \"verdict\": 0\n}",
+      "finish_reason": "stop"
+    },
+    {
+      "status": "success",
+      "input_tokens": 1181,
+      "output_tokens": 108,
+      "seconds": 0.8279999999995198,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "3cf73a5079ef1ee10260bf49b4ee456cb12efe02f777e866d21ce09e1770fddf",
+      "completion": "{\n  \"reason\": \"The context only provides percentage growth metrics for various segments and does not contain any actual revenue figures for FY26 Q4, so it does not support the specific answer of $90.0\u202fbillion.\",\n  \"verdict\": 0\n}",
+      "finish_reason": "stop"
+    },
+    {
+      "status": "success",
+      "input_tokens": 1193,
+      "output_tokens": 126,
+      "seconds": 1.344000000000051,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "1adecb47028d3cee5bcafcfddb6986fc3bbfb451972953183fe14af8a3e87f8d",
+      "completion": "{\n  \"reason\": \"The context provides revenue figures for fiscal year 2025 Q4 ($76.4 billion) and other FY25 details, but does not contain any information about Microsoft's total revenue in Q4 FY26. Therefore, the context was not useful for arriving at the answer of $90.0 billion.\",\n  \"verdict\": 0\n}",
+      "finish_reason": "stop"
+    }
+  ],
+  "human_review": false,
+  "wall_seconds": 51.59400000000005
+}

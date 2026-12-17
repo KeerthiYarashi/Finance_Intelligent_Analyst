@@ -1,0 +1,241 @@
+{
+  "question_id": "Q19",
+  "question": "What was the growth in the latest period?",
+  "category": "ambiguous",
+  "answerable": true,
+  "expected_answer": "Should identify latest quarter as Q4 FY26 and report revenue growth of 18%",
+  "generated_answer": "Based on the provided context, the latest period is the quarter ended June 30, 2026 (FY26 Q4). The growth figures for this period are:\n\n*   **Revenue:** Increased 18% (up 17% in constant currency)\n*   **Operating income:** Increased 18%\n*   **Net income:** Increased 31% on a GAAP basis, and increased 22% on a non-GAAP basis\n*   **Diluted earnings per share:** Increased 32% on a GAAP basis, and increased 23% on a non-GAAP basis\n\nSource: PressReleaseFY26Q4.pdf, Page: 0",
+  "citations": [
+    {
+      "file": "PressReleaseFY26Q4.pdf",
+      "page": 1,
+      "year": 2026,
+      "quarter": "Q4"
+    },
+    {
+      "file": "PressReleaseFY26Q2.pdf",
+      "page": 1,
+      "year": 2026,
+      "quarter": "Q2"
+    },
+    {
+      "file": "PressReleaseFY26Q1.pdf",
+      "page": 1,
+      "year": 2026,
+      "quarter": "Q1"
+    },
+    {
+      "file": "PressReleaseFY26Q3.pdf",
+      "page": 1,
+      "year": 2026,
+      "quarter": "Q3"
+    }
+  ],
+  "retrieved_top20": [
+    {
+      "rank": 1,
+      "source": "PressReleaseFY26Q1.pdf",
+      "page": 1,
+      "quarter": "Q1",
+      "score": 0.482,
+      "snippet": "highlights: \n\u2022 Windows OEM and Devices revenue increased 6% \n\u2022 Xbox content and services revenue increased 1% (relativel"
+    },
+    {
+      "rank": 2,
+      "source": "PressReleaseFY26Q4.pdf",
+      "page": 1,
+      "quarter": "Q4",
+      "score": 0.4727,
+      "snippet": "currency), with the following business highlights: \n\u2022 Windows OEM and Devices revenue decreased 7%  \n\u2022 XBOX content and "
+    },
+    {
+      "rank": 3,
+      "source": "PressReleaseFY26Q2.pdf",
+      "page": 0,
+      "quarter": "Q2",
+      "score": 0.4724,
+      "snippet": "Microsoft. \u201cWe are pushing the frontier across our entire AI stack to drive new value for our customers \nand partners.\u201d "
+    },
+    {
+      "rank": 4,
+      "source": "PressReleaseFY26Q1.pdf",
+      "page": 0,
+      "quarter": "Q1",
+      "score": 0.4689,
+      "snippet": "Microsoft Cloud and AI Strength Drives First Quarter Results \nREDMOND, Wash. \u2014 October 29, 2025 \u2014 Microsoft Corp. today "
+    },
+    {
+      "rank": 5,
+      "source": "PressReleaseFY26Q1.pdf",
+      "page": 3,
+      "quarter": "Q1",
+      "score": 0.4672,
+      "snippet": "Percentage Change Y/Y Constant Currency 17% 22% 11% 11% \nPercentage Change Y/Y (non-GAAP) Constant Currency 17% 22% 21% "
+    },
+    {
+      "rank": 6,
+      "source": "PressReleaseFY26Q2.pdf",
+      "page": 10,
+      "quarter": "Q2",
+      "score": 0.4665,
+      "snippet": "SEGMENT RESULTS \n(In millions) (Unaudited) \n                \n  Three Months Ended \nDecember 31, \n  Six Months Ended \nDec"
+    },
+    {
+      "rank": 7,
+      "source": "PressReleaseFY26Q4.pdf",
+      "page": 0,
+      "quarter": "Q4",
+      "score": 0.464,
+      "snippet": "Microsoft Cloud and AI Strength Fuels Fourth Quarter Results \nREDMOND, Wash. \u2014 July 29, 2026 \u2014 Microsoft Corp. today ann"
+    },
+    {
+      "rank": 8,
+      "source": "PressReleaseFY26Q2.pdf",
+      "page": 0,
+      "quarter": "Q2",
+      "score": 0.4634,
+      "snippet": "Microsoft Cloud and AI Strength Drives Second Quarter Results \nREDMOND, Wash. \u2014 January 28, 2026 \u2014 Microsoft Corp. today"
+    },
+    {
+      "rank": 9,
+      "source": "PressReleaseFY26Q4.pdf",
+      "page": 11,
+      "quarter": "Q4",
+      "score": 0.4599,
+      "snippet": "SEGMENT RESULTS \n(In millions) (Unaudited) \n                \n  Three Months Ended \nJune 30, \n  Twelve Months Ended  \nJun"
+    },
+    {
+      "rank": 10,
+      "source": "PressReleaseFY26Q3.pdf",
+      "page": 0,
+      "quarter": "Q3",
+      "score": 0.4584,
+      "snippet": "Microsoft Cloud and AI Strength Fuels Third Quarter Results \nREDMOND, Wash. \u2014 April 29, 2026 \u2014 Microsoft Corp. today ann"
+    },
+    {
+      "rank": 11,
+      "source": "PressReleaseFY26Q1.pdf",
+      "page": 0,
+      "quarter": "Q1",
+      "score": 0.4582,
+      "snippet": "\u201cIt\u2019s why we continue to increase our investments in AI across both capital and talent to meet the massive \nopportunity "
+    },
+    {
+      "rank": 12,
+      "source": "PressReleaseFY26Q4.pdf",
+      "page": 2,
+      "quarter": "Q4",
+      "score": 0.4577,
+      "snippet": "Twelve Months Ended June 30, \n 2026  2025  Percentage Change Y/Y  Percentage Change Y/Y \n($ in millions, \nexcept per \nsh"
+    },
+    {
+      "rank": 13,
+      "source": "PressReleaseFY26Q2.pdf",
+      "page": 3,
+      "quarter": "Q2",
+      "score": 0.4574,
+      "snippet": "Percentage Change Y/Y (non-GAAP) Constant Currency 15% 19% 21% 21% \n \nSegment Revenue Constant Currency Reconciliation \n"
+    },
+    {
+      "rank": 14,
+      "source": "PressReleaseFY26Q2.pdf",
+      "page": 9,
+      "quarter": "Q2",
+      "score": 0.4562,
+      "snippet": "Maturities of investments 12,417   2,604   18,448   4,740  \nSales of investments 5,691   2,559   8,953   4,527  \nOther, "
+    },
+    {
+      "rank": 15,
+      "source": "PressReleaseFY26Q2.pdf",
+      "page": 1,
+      "quarter": "Q2",
+      "score": 0.4559,
+      "snippet": "constant currency) \nMicrosoft returned $12.7 billion to shareholders in the form of dividends and share repurchases in t"
+    },
+    {
+      "rank": 16,
+      "source": "PressReleaseFY26Q3.pdf",
+      "page": 10,
+      "quarter": "Q3",
+      "score": 0.455,
+      "snippet": "SEGMENT RESULTS \n(In millions) (Unaudited) \n                \n  Three Months Ended \nMarch 31, \n  Nine Months Ended \nMarch"
+    },
+    {
+      "rank": 17,
+      "source": "PressReleaseFY26Q3.pdf",
+      "page": 1,
+      "quarter": "Q3",
+      "score": 0.4501,
+      "snippet": "\u2022 Microsoft 365 Consumer cloud revenue increased 33% (up 29% in constant currency)  \n\u2022 LinkedIn revenue increased 12% (u"
+    },
+    {
+      "rank": 18,
+      "source": "PressReleaseFY26Q3.pdf",
+      "page": 9,
+      "quarter": "Q3",
+      "score": 0.4484,
+      "snippet": "Maturities of investments 11,976   6,721   30,424   11,461  \nSales of investments 6,358   2,161   15,311   6,688  \nOther"
+    },
+    {
+      "rank": 19,
+      "source": "PressReleaseFY26Q3.pdf",
+      "page": 0,
+      "quarter": "Q3",
+      "score": 0.4475,
+      "snippet": "officer of Microsoft. \u201cOur AI business surpassed an annual revenue run rate of $37 billion, up 123% year-\nover-year.\u201d \n "
+    },
+    {
+      "rank": 20,
+      "source": "PressReleaseFY26Q1.pdf",
+      "page": 10,
+      "quarter": "Q1",
+      "score": 0.4445,
+      "snippet": "SEGMENT RESULTS \n(In millions) (Unaudited) \n      \n  Three Months Ended \nSeptember 30,   \n  2025 2024 \nProductivity and "
+    }
+  ],
+  "reranked_top4": [
+    {
+      "source": "PressReleaseFY26Q4.pdf",
+      "page": 0,
+      "quarter": "Q4",
+      "snippet": "Microsoft Cloud and AI Strength Fuels Fourth Quarter Results \nREDMOND, Wash. \u2014 July 29, 2026 \u2014 Microsoft Corp. today ann"
+    },
+    {
+      "source": "PressReleaseFY26Q2.pdf",
+      "page": 0,
+      "quarter": "Q2",
+      "snippet": "Microsoft Cloud and AI Strength Drives Second Quarter Results \nREDMOND, Wash. \u2014 January 28, 2026 \u2014 Microsoft Corp. today"
+    },
+    {
+      "source": "PressReleaseFY26Q1.pdf",
+      "page": 0,
+      "quarter": "Q1",
+      "snippet": "Microsoft Cloud and AI Strength Drives First Quarter Results \nREDMOND, Wash. \u2014 October 29, 2025 \u2014 Microsoft Corp. today "
+    },
+    {
+      "source": "PressReleaseFY26Q3.pdf",
+      "page": 0,
+      "quarter": "Q3",
+      "snippet": "Microsoft Cloud and AI Strength Fuels Third Quarter Results \nREDMOND, Wash. \u2014 April 29, 2026 \u2014 Microsoft Corp. today ann"
+    }
+  ],
+  "latency": {
+    "retrieval": 0.024869203567504883,
+    "reranking": 2.8935275077819824,
+    "generation": 9.592016220092773,
+    "total": 12.51041293144226
+  },
+  "answer_status": "Correct",
+  "numerical_status": "N/A",
+  "temporal_status": "Correct",
+  "citation_status": "Correct",
+  "evidence_coverage": 1.0,
+  "retriever_found_gold": true,
+  "reranker_kept_gold": true,
+  "abstention_status": "N/A",
+  "error_types": [
+    "NO_ERROR"
+  ],
+  "git_commit_hash": "1891c9a7395451dc8c686f5b110f49be8fa81d6e",
+  "config": "v0_baseline"
+}

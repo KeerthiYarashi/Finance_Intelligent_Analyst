@@ -1,0 +1,111 @@
+{
+  "question_id": "DEV_07",
+  "question": "What percentage growth is reported for Microsoft Cloud in Q1 FY26 in the press release?",
+  "answerable": true,
+  "gold_answer": "26% reported (25% constant currency)",
+  "generated_answer": "I can't provide a reliable answer because the generated answer could not be sufficiently validated against the retrieved evidence.",
+  "verdict": "False Abstention",
+  "is_valid": false,
+  "is_abstained": true,
+  "retrieved_candidates": [
+    {
+      "chunk_id": "chk_7a8dcc291e4bb1e1",
+      "document_id": "msft_fy26_q1_investor",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "| Investor Metrics                                          | FY25 Q1   | FY25 Q2   | FY25 Q3   | FY25 Q4   | FY26 Q1    |\n|-----------------------------------------------------------|-----------|-----------|-----------|-----------|------------|\n| Commercial bookings growth (y/y)                          | 30% /23%  | 67% / 75% | 18%/17%   | 37%/30%   | 112% /111% |\n| Commercial remaining performance obligation (in billions) | $259      | $298      | $315      | $368      | $392       |\n| Microsoft Cloud revenue (in billions)                     | $38.9     | $40.9     | $42.4     | $46.7     | $49.1      |\n| Microsoft Cloud revenue growth (y/y)                      | 22%       | 21%       | 20%/22%   | 27% / 25% | 26%/25%    |\n| Microsoft Cloud gross margin percentage                   | 71%       | 70%       | 69%       | 68%       | 68%        |",
+      "evidence_ids": [
+        "ev_37c85c56"
+      ],
+      "section": null,
+      "page_start": 6,
+      "page_end": 6,
+      "chunk_type": "table",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.800753641173462,
+      "dense_rank": 14,
+      "dense_score": 0.800753641173462,
+      "bm25_rank": 6,
+      "rrf_score": 0.03296478296478297,
+      "rank": 1
+    },
+    {
+      "chunk_id": "chk_1ff055032ee6916b",
+      "document_id": "msft_fy26_q4_investor",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "| Investor Metrics                                          | FY25 Q4   | FY26 Q1   | FY26 Q2    | FY26 Q3     | FY26 Q4   |\n|-----------------------------------------------------------|-----------|-----------|------------|-------------|-----------|\n| Commercial bookings growth (y/y)                          | 37%/30%   | 112%/111% | 230% /228% | (4)% / (6)% | 10%/11%   |\n| Commercial remaining performance obligation (in billions) | $368      | $392      | $625       | $627        | $678      |\n| Microsoft Cloud revenue (in billions)                     | $46.7     | $49.1     | $51.5      | $54.5       | $59.3     |\n| Microsoft Cloud revenue growth (y/y)                      | 27% / 25% | 26%/25%   | 26% / 24%  | 29% /25%    | 27%       |\n| Microsoft Cloud gross margin percentage                   | 68%       | 68%       | 67%        | 66%         | 65%       |",
+      "evidence_ids": [
+        "ev_f601d653"
+      ],
+      "section": null,
+      "page_start": 7,
+      "page_end": 7,
+      "chunk_type": "table",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.802665615161229,
+      "dense_rank": 10,
+      "dense_score": 0.802665615161229,
+      "bm25_rank": 1,
+      "rrf_score": 0.02998887587822014,
+      "rank": 2
+    },
+    {
+      "chunk_id": "chk_6162dbb1c80fff90",
+      "document_id": "msft_fy26_q4_investor",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "| Investor Metrics                                    | FY25 Q4   | FY26 Q1   | FY26 Q2   | FY26 Q3   | FY26 Q4   |\n|-----------------------------------------------------|-----------|-----------|-----------|-----------|-----------|\n| Microsoft 365 Commercial cloud revenue growth (y/y) | 18%/16%   | 17%/15%   | 17%/14%   | 19%/15%   | 14%       |\n| Microsoft 365 Commercial seat growth (y/y)          | 6%        | 6%        | 6%        | 6%        | 6%        |\n| Microsoft 365 Consumer cloud revenue growth (y/y)   | 20%       | 26%/25%   | 29%/27%   | 33%/29%   | 24%/22%   |\n| LinkedIn revenue growth (y/y)                       | 9% / 8%   | 10%/9%    | 11%/10%   | 12%/9%    | 12%/10%   |\n| Dynamics 365 revenue growth (y/y)                   | 23%/21%   | 18%/16%   | 19%/17%   | 22%/17%   | 13%/12%   |",
+      "evidence_ids": [
+        "ev_537fc293"
+      ],
+      "section": null,
+      "page_start": 9,
+      "page_end": 9,
+      "chunk_type": "table",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.822255373001099,
+      "dense_rank": 2,
+      "dense_score": 0.822255373001099,
+      "bm25_rank": 19,
+      "rrf_score": 0.028139546753777046,
+      "rank": 3
+    },
+    {
+      "chunk_id": "chk_c10e5e5e3a1e62bb",
+      "document_id": "msft_fy26_q3_investor",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "| Investor Metrics                                          | FY25 Q3   | FY25 Q4   | FY26 Q1   | FY26 Q2   | FY26 Q3     |\n|-----------------------------------------------------------|-----------|-----------|-----------|-----------|-------------|\n| Commercial bookings growth (y/y)                          | 18%/17%   | 37% / 30% | 112%/111% | 230%/228% | (4)% / (6)% |\n| Commercial remaining performance obligation (in billions) | $315      | $368      | $392      | $625      | $627        |\n| Microsoft Cloud revenue (in billions)                     | $42.4     | $46.7     | $49.1     | $51.5     | $54.5       |\n| Microsoft Cloud revenue growth (y/y)                      | 20%/22%   | 27% /25%  | 26%/25%   | 26% /24%  | 29%/25%     |\n| Microsoft Cloud gross margin percentage                   | %69       | 68%       | 68%       | 67%       | 66%         |",
+      "evidence_ids": [
+        "ev_bcfbe922"
+      ],
+      "section": null,
+      "page_start": 6,
+      "page_end": 6,
+      "chunk_type": "table",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.796545755554359,
+      "dense_rank": 20,
+      "dense_score": 0.796545755554359,
+      "bm25_rank": 5,
+      "rrf_score": 0.02725721153846154,
+      "rank": 4
+    }
+  ],
+  "latency": {
+    "total": 29.13121247291565,
+    "retrieval": 2.1196882724761963,
+    "expansion": 0.816396951675415,
+    "generation": 26.195127248764038,
+    "validation": 0.0
+  }
+}

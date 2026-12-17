@@ -1,0 +1,432 @@
+{
+  "question_id": "Q03",
+  "run_id": 3,
+  "config": "v1_hybrid_no_ce",
+  "git_commit_hash": "1891c9a7395451dc8c686f5b110f49be8fa81d6e",
+  "timestamp": "2026-10-13T20:39:00.464030",
+  "query": "How much did Microsoft return to shareholders in Q2 FY26?",
+  "category": "direct_factual",
+  "answerable": true,
+  "expected_answer": "$12.7 billion in dividends and share repurchases",
+  "acceptable_keywords": [
+    "12.7"
+  ],
+  "relevant_sources": [
+    "PressReleaseFY26Q2.pdf"
+  ],
+  "required_quarters": [
+    "Q2"
+  ],
+  "analysis": {
+    "query": "How much did Microsoft return to shareholders in Q2 FY26?",
+    "query_type": "NUMERICAL",
+    "fiscal_periods": [
+      "Q2 FY26"
+    ],
+    "target_metrics": [],
+    "document_preference": "earnings",
+    "requires_calculation": true,
+    "requires_visual_reasoning": false,
+    "requires_multi_document": false,
+    "is_conversational": false,
+    "is_conceptual": false
+  },
+  "rewritten_query": "How much did Microsoft return to shareholders in Q2 FY26?",
+  "retrieved_candidates_count": 20,
+  "retrieved_candidates": [
+    {
+      "rank": 1,
+      "chunk_id": "chk_7131a2c0d8da7550",
+      "document_id": "msft_fy26_q2_investor",
+      "source_file": "msft_fy26_q2_investor",
+      "page": 6,
+      "dense_rank": 2,
+      "bm25_rank": 1,
+      "rrf_score": 0.037400846113167636,
+      "content_preview": "| Investor Metrics                                          | FY25 Q2   | FY25 Q3   | FY25 Q4   | FY26 Q1    | FY26 Q2  "
+    },
+    {
+      "rank": 2,
+      "chunk_id": "chk_846b1420fe38db0f",
+      "document_id": "msft_fy26_q2_investor",
+      "source_file": "msft_fy26_q2_investor",
+      "page": 8,
+      "dense_rank": 10,
+      "bm25_rank": 7,
+      "rrf_score": 0.03359275053304904,
+      "content_preview": "| Investor Metrics                                    | FY25 Q2   | FY25 Q3   | FY25 Q4   | FY26 Q1   | FY26 Q2   |\n|---"
+    },
+    {
+      "rank": 3,
+      "chunk_id": "chk_a0ecee93cde37276",
+      "document_id": "msft_fy26_q2_investor",
+      "source_file": "msft_fy26_q2_investor",
+      "page": 12,
+      "dense_rank": 7,
+      "bm25_rank": 11,
+      "rrf_score": 0.03336136220306916,
+      "content_preview": "| Investor Metrics                                          | FY25 Q2   | FY25 Q3   | FY25 Q4   | FY26 Q1   | FY26 Q2   "
+    },
+    {
+      "rank": 4,
+      "chunk_id": "chk_1ff055032ee6916b",
+      "document_id": "msft_fy26_q4_investor",
+      "source_file": "msft_fy26_q4_investor",
+      "page": 7,
+      "dense_rank": 6,
+      "bm25_rank": 2,
+      "rrf_score": 0.030576735092864123,
+      "content_preview": "| Investor Metrics                                          | FY25 Q4   | FY26 Q1   | FY26 Q2    | FY26 Q3     | FY26 Q4"
+    },
+    {
+      "rank": 5,
+      "chunk_id": "chk_990f72efc8d0772a",
+      "document_id": "msft_fy25_annual_annual",
+      "source_file": "msft_fy25_annual_annual",
+      "page": 31,
+      "dense_rank": 4,
+      "bm25_rank": 8,
+      "rrf_score": 0.030330882352941176,
+      "content_preview": "During fiscal years 2025 and 2024, our Board of Directors declared dividends totaling $24.7 billion and $22.3 billion, r"
+    },
+    {
+      "rank": 6,
+      "chunk_id": "chk_c10e5e5e3a1e62bb",
+      "document_id": "msft_fy26_q3_investor",
+      "source_file": "msft_fy26_q3_investor",
+      "page": 6,
+      "dense_rank": 12,
+      "bm25_rank": 3,
+      "rrf_score": 0.029092261904761902,
+      "content_preview": "| Investor Metrics                                          | FY25 Q3   | FY25 Q4   | FY26 Q1   | FY26 Q2   | FY26 Q3   "
+    },
+    {
+      "rank": 7,
+      "chunk_id": "chk_7a8dcc291e4bb1e1",
+      "document_id": "msft_fy26_q1_investor",
+      "source_file": "msft_fy26_q1_investor",
+      "page": 6,
+      "dense_rank": 13,
+      "bm25_rank": 9,
+      "rrf_score": 0.027557077625570775,
+      "content_preview": "| Investor Metrics                                          | FY25 Q1   | FY25 Q2   | FY25 Q3   | FY25 Q4   | FY26 Q1   "
+    },
+    {
+      "rank": 8,
+      "chunk_id": "chk_6162dbb1c80fff90",
+      "document_id": "msft_fy26_q4_investor",
+      "source_file": "msft_fy26_q4_investor",
+      "page": 9,
+      "dense_rank": 14,
+      "bm25_rank": 10,
+      "rrf_score": 0.02717374517374517,
+      "content_preview": "| Investor Metrics                                    | FY25 Q4   | FY26 Q1   | FY26 Q2   | FY26 Q3   | FY26 Q4   |\n|---"
+    },
+    {
+      "rank": 9,
+      "chunk_id": "chk_af55eb0ea5ff2163",
+      "document_id": "msft_fy26_q4_investor",
+      "source_file": "msft_fy26_q4_investor",
+      "page": 13,
+      "dense_rank": 8,
+      "bm25_rank": 19,
+      "rrf_score": 0.026748417721518987,
+      "content_preview": "| Investor Metrics                                 | FY25 Q4   | FY26 Q1   | FY26 Q2     | FY26 Q3     | FY26 Q4   |\n|--"
+    },
+    {
+      "rank": 10,
+      "chunk_id": "chk_2fa29b96c7eb3c41",
+      "document_id": "msft_fy26_q3_investor",
+      "source_file": "msft_fy26_q3_investor",
+      "page": 8,
+      "dense_rank": 20,
+      "bm25_rank": 16,
+      "rrf_score": 0.025080592105263155,
+      "content_preview": "| Investor Metrics                                    | FY25 Q3   | FY25 Q4   | FY26 Q1   | FY26 Q2   | FY26 Q3   |\n|---"
+    },
+    {
+      "rank": 11,
+      "chunk_id": "chk_2013fdd8ad971787",
+      "document_id": "msft_fy26_q2_investor",
+      "source_file": "msft_fy26_q2_investor",
+      "page": 7,
+      "dense_rank": 19,
+      "bm25_rank": 14,
+      "rrf_score": 0.02486315429353404,
+      "content_preview": "# Results\n\nOperating income grew 22% (up 19% CC) and operating margins increased driven by operating leverage and higher"
+    },
+    {
+      "rank": 12,
+      "chunk_id": "chk_0475650e2f285da5",
+      "document_id": "msft_fy26_q3_investor",
+      "source_file": "msft_fy26_q3_investor",
+      "page": 4,
+      "dense_rank": 3,
+      "bm25_rank": 15,
+      "rrf_score": 0.023584126984126985,
+      "content_preview": "Other income and expense was $0.9 billion. On a nonGAAP basis, results were $1.0 billion as gains from investments and i"
+    },
+    {
+      "rank": 13,
+      "chunk_id": "chk_101eb15ade7a4f5d",
+      "document_id": "msft_fy26_q2_investor",
+      "source_file": "msft_fy26_q2_investor",
+      "page": 10,
+      "dense_rank": null,
+      "bm25_rank": 13,
+      "rrf_score": 0.015753424657534244,
+      "content_preview": "| Investor Metrics                                     | FY25 Q2   | FY25 Q3     | FY25 Q4     | FY26 Q1   | FY26 Q2   |"
+    },
+    {
+      "rank": 14,
+      "chunk_id": "chk_c41d3357de75cfd4",
+      "document_id": "msft_fy26_q2_investor",
+      "source_file": "msft_fy26_q2_investor",
+      "page": 3,
+      "dense_rank": 1,
+      "bm25_rank": null,
+      "rrf_score": 0.01557377049180328,
+      "content_preview": "# Agenda\n\nOther income and expense was $10.0 billion driven by a gain as a result of the OpenAl recapitalization. On a n"
+    },
+    {
+      "rank": 15,
+      "chunk_id": "chk_cadf5075da1747ce",
+      "document_id": "msft_fy26_q2_earnings",
+      "source_file": "PressReleaseFY26Q2.pdf",
+      "page": 2,
+      "dense_rank": 11,
+      "bm25_rank": null,
+      "rrf_score": 0.015492957746478875,
+      "content_preview": "Revenue in More Personal Computing was $14.3 billion and decreased 3%, with the following business highlights:\n\nRevenue "
+    },
+    {
+      "rank": 16,
+      "chunk_id": "chk_9f380a7319bba345",
+      "document_id": "msft_fy26_q4_investor",
+      "source_file": "msft_fy26_q4_investor",
+      "page": 6,
+      "dense_rank": null,
+      "bm25_rank": 4,
+      "rrf_score": 0.015273437499999999,
+      "content_preview": "| Trended Financial Highlights                       | FY25 Q4   | FY26 Q1   | FY26 Q2   | FY26 Q3   | FY26 Q4   |\n|----"
+    },
+    {
+      "rank": 17,
+      "chunk_id": "chk_b9143d619961b5bd",
+      "document_id": "msft_fy26_q2_investor",
+      "source_file": "msft_fy26_q2_investor",
+      "page": 8,
+      "dense_rank": null,
+      "bm25_rank": 5,
+      "rrf_score": 0.014615384615384615,
+      "content_preview": "Linkedln revenue grew 11% (up 10% CC) driven by growth in Marketing Solutions\n\n# FY26 Q2 Segment Highlights: Productivit"
+    },
+    {
+      "rank": 18,
+      "chunk_id": "chk_7a135a2eaeb4cd48",
+      "document_id": "msft_fy25_q2_earnings",
+      "source_file": "msft_fy25_q2_earnings",
+      "page": 1,
+      "dense_rank": null,
+      "bm25_rank": 17,
+      "rrf_score": 0.014285714285714287,
+      "content_preview": "Microsoft 365 Consumer products and cloud services revenue increased 8% driven by Microsoft 365 Consumer cloud revenue g"
+    },
+    {
+      "rank": 19,
+      "chunk_id": "chk_531a39448532c941",
+      "document_id": "msft_fy25_q3_earnings",
+      "source_file": "msft_fy25_q3_earnings",
+      "page": 1,
+      "dense_rank": 9,
+      "bm25_rank": null,
+      "rrf_score": 0.01355072463768116,
+      "content_preview": "\"We delivered a strong quarter with Microsoft Cloud revenue of $42.4 billion, up 20% (up 22% in constant currency) year-"
+    },
+    {
+      "rank": 20,
+      "chunk_id": "chk_2950dc2abea3479e",
+      "document_id": "msft_fy26_q2_investor",
+      "source_file": "msft_fy26_q2_investor",
+      "page": 9,
+      "dense_rank": null,
+      "bm25_rank": 12,
+      "rrf_score": 0.013194444444444443,
+      "content_preview": "Cost of revenue grew 44% (up 42% CC)\n\nGross margin dollars grew 20% (up 19% CC) and gross margin percentage decreased dr"
+    }
+  ],
+  "reranked_chunks": [
+    {
+      "rank": 1,
+      "chunk_id": "chk_7131a2c0d8da7550",
+      "document_id": "msft_fy26_q2_investor",
+      "source_file": "msft_fy26_q2_investor",
+      "page": 6,
+      "cross_encoder_score": null,
+      "content_preview": "| Investor Metrics                                          | FY25 Q2   | FY25 Q3   | FY25 Q4   | FY26 Q1    | FY26 Q2  "
+    },
+    {
+      "rank": 2,
+      "chunk_id": "chk_846b1420fe38db0f",
+      "document_id": "msft_fy26_q2_investor",
+      "source_file": "msft_fy26_q2_investor",
+      "page": 8,
+      "cross_encoder_score": null,
+      "content_preview": "| Investor Metrics                                    | FY25 Q2   | FY25 Q3   | FY25 Q4   | FY26 Q1   | FY26 Q2   |\n|---"
+    },
+    {
+      "rank": 3,
+      "chunk_id": "chk_a0ecee93cde37276",
+      "document_id": "msft_fy26_q2_investor",
+      "source_file": "msft_fy26_q2_investor",
+      "page": 12,
+      "cross_encoder_score": null,
+      "content_preview": "| Investor Metrics                                          | FY25 Q2   | FY25 Q3   | FY25 Q4   | FY26 Q1   | FY26 Q2   "
+    },
+    {
+      "rank": 4,
+      "chunk_id": "chk_1ff055032ee6916b",
+      "document_id": "msft_fy26_q4_investor",
+      "source_file": "msft_fy26_q4_investor",
+      "page": 7,
+      "cross_encoder_score": null,
+      "content_preview": "| Investor Metrics                                          | FY25 Q4   | FY26 Q1   | FY26 Q2    | FY26 Q3     | FY26 Q4"
+    }
+  ],
+  "expanded_context": "SOURCE 1 [Directly Retrieved | Type: Primary Financial Table]\nEvidence IDs: ev_9efb0e31\nDocument: msft_fy26_q2_investor\nPage: 6\nSection: None\nContent:\n| Investor Metrics                                          | FY25 Q2   | FY25 Q3   | FY25 Q4   | FY26 Q1    | FY26 Q2    |\n|-----------------------------------------------------------|-----------|-----------|-----------|------------|------------|\n| Commercial bookings growth (y/y)                          | 67% / 75% | 18% /17%  | 37% / 30% | 112% /111% | 230%/ 228% |\n| Commercial remaining performance obligation (in billions) | $298      | $315      | $368      | $392       | $625       |\n| Microsoft Cloud revenue (in billions)                     | $40.9     | $42.4     | $46.7     | $49.1      | $51.5      |\n| Microsoft Cloud revenue growth (y/y)                      | 21%       | 20%/22%   | 27% / 25% | 26% /25%   | 26%/24%    |\n| Microsoft Cloud gross margin percentage                   | 70%       | %69       | 68%       | 68%        | 67%        |\n\nSOURCE 2 [Directly Retrieved | Type: Primary Financial Table]\nEvidence IDs: ev_2e44d744\nDocument: msft_fy26_q2_investor\nPage: 8\nSection: None\nContent:\n| Investor Metrics                                    | FY25 Q2   | FY25 Q3   | FY25 Q4   | FY26 Q1   | FY26 Q2   |\n|-----------------------------------------------------|-----------|-----------|-----------|-----------|-----------|\n| Microsoft 365 Commercial cloud revenue growth (y/y) | 16%/15%   | 12%/15%   | 18%/16%   | 17%/15%   | 17%/14%   |\n| Microsoft 365 Commercial seat growth (y/y)          | 7%        | 7%        | 6%        | 6%        | 6%        |\n| Microsoft 365 Consumer cloud revenue growth (y/y)   | 8%        | 10% /12%  | 20%       | 26%/25%   | 29%/27%   |\n| LinkedIn revenue growth (y/y)                       | 9%        | 7%/8%     | 9% / 8%   | 10%/9%    | 11%/10%   |\n| Dynamics 365 revenue growth (y/y)                   | 19%/18%   | 16%/18%   | 23%/21%   | 18%/16%   | 19%/17%   |\n\nSOURCE 3 [Directly Retrieved | Type: Primary Financial Table]\nEvidence IDs: ev_f601d653\nDocument: msft_fy26_q4_investor\nPage: 7\nSection: None\nContent:\n| Investor Metrics                                          | FY25 Q4   | FY26 Q1   | FY26 Q2    | FY26 Q3     | FY26 Q4   |\n|-----------------------------------------------------------|-----------|-----------|------------|-------------|-----------|\n| Commercial bookings growth (y/y)                          | 37%/30%   | 112%/111% | 230% /228% | (4)% / (6)% | 10%/11%   |\n| Commercial remaining performance obligation (in billions) | $368      | $392      | $625       | $627        | $678      |\n| Microsoft Cloud revenue (in billions)                     | $46.7     | $49.1     | $51.5      | $54.5       | $59.3     |\n| Microsoft Cloud revenue growth (y/y)                      | 27% / 25% | 26%/25%   | 26% / 24%  | 29% /25%    | 27%       |\n| Microsoft Cloud gross margin percentage                   | 68%       | 68%       | 67%        | 66%         | 65%       |\n",
+  "sources": [
+    {
+      "chunk_id": "chk_7131a2c0d8da7550",
+      "document_id": "msft_fy26_q2_investor",
+      "file": "msft_fy26_q2_investor.pdf",
+      "page": 6,
+      "section": null,
+      "content": "| Investor Metrics                                          | FY25 Q2   | FY25 Q3   | FY25 Q4   | FY26 Q1    | FY26 Q2    |\n|-----------------------------------------------------------|-----------|-----------|-----------|------------|------------|\n| Commercial bookings growth (y/y)                          | 67% / 75% | 18% /17%  | 37% / 30% | 112% /111% | 230%/ 228% |\n| Commercial remaining performance obligation (in billions) | $298      | $315      | $368      | $392       | $625       |\n| Microsoft Cloud revenue (in billions)                     | $40.9     | $42.4     | $46.7     | $49.1      | $51.5      |\n| Microsoft Cloud revenue growth (y/y)                      | 21%       | 20%/22%   | 27% / 25% | 26% /25%   | 26%/24%    |\n| Microsoft Cloud gross margin percentage                   | 70%       | %69       | 68%       | 68%        | 67%        |",
+      "evidence_ids": [
+        "ev_9efb0e31"
+      ]
+    },
+    {
+      "chunk_id": "chk_846b1420fe38db0f",
+      "document_id": "msft_fy26_q2_investor",
+      "file": "msft_fy26_q2_investor.pdf",
+      "page": 8,
+      "section": null,
+      "content": "| Investor Metrics                                    | FY25 Q2   | FY25 Q3   | FY25 Q4   | FY26 Q1   | FY26 Q2   |\n|-----------------------------------------------------|-----------|-----------|-----------|-----------|-----------|\n| Microsoft 365 Commercial cloud revenue growth (y/y) | 16%/15%   | 12%/15%   | 18%/16%   | 17%/15%   | 17%/14%   |\n| Microsoft 365 Commercial seat growth (y/y)          | 7%        | 7%        | 6%        | 6%        | 6%        |\n| Microsoft 365 Consumer cloud revenue growth (y/y)   | 8%        | 10% /12%  | 20%       | 26%/25%   | 29%/27%   |\n| LinkedIn revenue growth (y/y)                       | 9%        | 7%/8%     | 9% / 8%   | 10%/9%    | 11%/10%   |\n| Dynamics 365 revenue growth (y/y)                   | 19%/18%   | 16%/18%   | 23%/21%   | 18%/16%   | 19%/17%   |",
+      "evidence_ids": [
+        "ev_2e44d744"
+      ]
+    },
+    {
+      "chunk_id": "chk_a0ecee93cde37276",
+      "document_id": "msft_fy26_q2_investor",
+      "file": "msft_fy26_q2_investor.pdf",
+      "page": 12,
+      "section": null,
+      "content": "| Investor Metrics                                          | FY25 Q2   | FY25 Q3   | FY25 Q4   | FY26 Q1   | FY26 Q2     |\n|-----------------------------------------------------------|-----------|-----------|-----------|-----------|-------------|\n| Windows OEM and Devices revenue growth (y/y)              | 4%        | 3%        | 3%        | 6%        | 1%/0%       |\n| Xbox content and services revenue growth (y/y)            | 2%        | 8%/9%     | 13%/12%   | 1%/ 0%    | (5)% / (6)% |\n| Search and news advertising revenue (ex TAC) growth (y/y) | 21%/20%   | 21% / 23% | 21%/20%   | 16%/15%   | 10%/9%      |",
+      "evidence_ids": [
+        "ev_3526e18f"
+      ]
+    },
+    {
+      "chunk_id": "chk_1ff055032ee6916b",
+      "document_id": "msft_fy26_q4_investor",
+      "file": "msft_fy26_q4_investor.pdf",
+      "page": 7,
+      "section": null,
+      "content": "| Investor Metrics                                          | FY25 Q4   | FY26 Q1   | FY26 Q2    | FY26 Q3     | FY26 Q4   |\n|-----------------------------------------------------------|-----------|-----------|------------|-------------|-----------|\n| Commercial bookings growth (y/y)                          | 37%/30%   | 112%/111% | 230% /228% | (4)% / (6)% | 10%/11%   |\n| Commercial remaining performance obligation (in billions) | $368      | $392      | $625       | $627        | $678      |\n| Microsoft Cloud revenue (in billions)                     | $46.7     | $49.1     | $51.5      | $54.5       | $59.3     |\n| Microsoft Cloud revenue growth (y/y)                      | 27% / 25% | 26%/25%   | 26% / 24%  | 29% /25%    | 27%       |\n| Microsoft Cloud gross margin percentage                   | 68%       | 68%       | 67%        | 66%         | 65%       |",
+      "evidence_ids": [
+        "ev_f601d653"
+      ]
+    }
+  ],
+  "calculation_plan": {
+    "operation": "none",
+    "inputs": {}
+  },
+  "generated_answer": "Based on the provided context, there is **insufficient evidence** to determine how much Microsoft returned to shareholders in Q2 FY26.\n\nThe provided sources (Source 1, Source 2, and Source 3) contain data regarding:\n*   Commercial bookings growth\n*   Commercial remaining performance obligation (RPO)\n*   Microsoft Cloud revenue and growth\n*   Microsoft Cloud gross margin\n*   Specific product revenue growth (Microsoft 365, LinkedIn, Dynamics 365)\n\nNone of the tables or text in the provided context include data on **shareholder returns**, such as dividends paid, share repurchases (buybacks), or total capital returned to shareholders. Therefore, I cannot answer this question using the verified facts provided.",
+  "citations": [
+    {
+      "chunk_id": "chk_7131a2c0d8da7550",
+      "document_id": "msft_fy26_q2_investor",
+      "file": "msft_fy26_q2_investor.pdf",
+      "page": 6,
+      "section": null,
+      "content": "| Investor Metrics                                          | FY25 Q2   | FY25 Q3   | FY25 Q4   | FY26 Q1    | FY26 Q2    |\n|-----------------------------------------------------------|-----------|-----------|-----------|------------|------------|\n| Commercial bookings growth (y/y)                          | 67% / 75% | 18% /17%  | 37% / 30% | 112% /111% | 230%/ 228% |\n| Commercial remaining performance obligation (in billions) | $298      | $315      | $368      | $392       | $625       |\n| Microsoft Cloud revenue (in billions)                     | $40.9     | $42.4     | $46.7     | $49.1      | $51.5      |\n| Microsoft Cloud revenue growth (y/y)                      | 21%       | 20%/22%   | 27% / 25% | 26% /25%   | 26%/24%    |\n| Microsoft Cloud gross margin percentage                   | 70%       | %69       | 68%       | 68%        | 67%        |",
+      "evidence_ids": [
+        "ev_9efb0e31"
+      ]
+    },
+    {
+      "chunk_id": "chk_846b1420fe38db0f",
+      "document_id": "msft_fy26_q2_investor",
+      "file": "msft_fy26_q2_investor.pdf",
+      "page": 8,
+      "section": null,
+      "content": "| Investor Metrics                                    | FY25 Q2   | FY25 Q3   | FY25 Q4   | FY26 Q1   | FY26 Q2   |\n|-----------------------------------------------------|-----------|-----------|-----------|-----------|-----------|\n| Microsoft 365 Commercial cloud revenue growth (y/y) | 16%/15%   | 12%/15%   | 18%/16%   | 17%/15%   | 17%/14%   |\n| Microsoft 365 Commercial seat growth (y/y)          | 7%        | 7%        | 6%        | 6%        | 6%        |\n| Microsoft 365 Consumer cloud revenue growth (y/y)   | 8%        | 10% /12%  | 20%       | 26%/25%   | 29%/27%   |\n| LinkedIn revenue growth (y/y)                       | 9%        | 7%/8%     | 9% / 8%   | 10%/9%    | 11%/10%   |\n| Dynamics 365 revenue growth (y/y)                   | 19%/18%   | 16%/18%   | 23%/21%   | 18%/16%   | 19%/17%   |",
+      "evidence_ids": [
+        "ev_2e44d744"
+      ]
+    },
+    {
+      "chunk_id": "chk_a0ecee93cde37276",
+      "document_id": "msft_fy26_q2_investor",
+      "file": "msft_fy26_q2_investor.pdf",
+      "page": 12,
+      "section": null,
+      "content": "| Investor Metrics                                          | FY25 Q2   | FY25 Q3   | FY25 Q4   | FY26 Q1   | FY26 Q2     |\n|-----------------------------------------------------------|-----------|-----------|-----------|-----------|-------------|\n| Windows OEM and Devices revenue growth (y/y)              | 4%        | 3%        | 3%        | 6%        | 1%/0%       |\n| Xbox content and services revenue growth (y/y)            | 2%        | 8%/9%     | 13%/12%   | 1%/ 0%    | (5)% / (6)% |\n| Search and news advertising revenue (ex TAC) growth (y/y) | 21%/20%   | 21% / 23% | 21%/20%   | 16%/15%   | 10%/9%      |",
+      "evidence_ids": [
+        "ev_3526e18f"
+      ]
+    },
+    {
+      "chunk_id": "chk_1ff055032ee6916b",
+      "document_id": "msft_fy26_q4_investor",
+      "file": "msft_fy26_q4_investor.pdf",
+      "page": 7,
+      "section": null,
+      "content": "| Investor Metrics                                          | FY25 Q4   | FY26 Q1   | FY26 Q2    | FY26 Q3     | FY26 Q4   |\n|-----------------------------------------------------------|-----------|-----------|------------|-------------|-----------|\n| Commercial bookings growth (y/y)                          | 37%/30%   | 112%/111% | 230% /228% | (4)% / (6)% | 10%/11%   |\n| Commercial remaining performance obligation (in billions) | $368      | $392      | $625       | $627        | $678      |\n| Microsoft Cloud revenue (in billions)                     | $46.7     | $49.1     | $51.5      | $54.5       | $59.3     |\n| Microsoft Cloud revenue growth (y/y)                      | 27% / 25% | 26%/25%   | 26% / 24%  | 29% /25%    | 27%       |\n| Microsoft Cloud gross margin percentage                   | 68%       | 68%       | 67%        | 66%         | 65%       |",
+      "evidence_ids": [
+        "ev_f601d653"
+      ]
+    }
+  ],
+  "validation": {
+    "status": "PASS",
+    "question": "How much did Microsoft return to shareholders in Q2 FY26?",
+    "citation_results": [],
+    "numerical_validation": {
+      "status": "PASS",
+      "issues": []
+    },
+    "period_validation": {
+      "status": "PASS",
+      "issues": []
+    },
+    "evidence_grounding": "PASS",
+    "issues": [],
+    "validated_evidence_ids": [
+      "ev_9efb0e31",
+      "ev_3526e18f",
+      "ev_f601d653",
+      "ev_2e44d744"
+    ]
+  },
+  "retry_count": 0,
+  "abstention": {
+    "abstained": false,
+    "reason": "NONE",
+    "message": "",
+    "final_validation_status": "PASS",
+    "original_answer": "Based on the provided context, there is **insufficient evidence** to determine how much Microsoft returned to shareholders in Q2 FY26.\n\nThe provided sources (Source 1, Source 2, and Source 3) contain data regarding:\n*   Commercial bookings growth\n*   Commercial remaining performance obligation (RPO)\n*   Microsoft Cloud revenue and growth\n*   Microsoft Cloud gross margin\n*   Specific product revenue growth (Microsoft 365, LinkedIn, Dynamics 365)\n\nNone of the tables or text in the provided context include data on **shareholder returns**, such as dividends paid, share repurchases (buybacks), or total capital returned to shareholders. Therefore, I cannot answer this question using the verified facts provided."
+  },
+  "is_abstained": false,
+  "latency": {
+    "retrieval": 2.0712473392486572,
+    "reranking": 0.0,
+    "expansion": 0.0,
+    "generation": 19.883284330368042,
+    "validation": 0.0,
+    "total": 21.9545316696167
+  }
+}

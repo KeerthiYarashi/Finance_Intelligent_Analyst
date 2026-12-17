@@ -1,0 +1,496 @@
+{
+  "question_id": "q019",
+  "phase": "phase10",
+  "retrieval_mode": "hybrid_ce",
+  "expected_evidence_ids": [],
+  "rrf_candidates": [
+    {
+      "rank": 1,
+      "chunk_id": "chk_c10e5e5e3a1e62bb",
+      "document_id": "msft_fy26_q3_investor",
+      "evidence_ids": [
+        "ev_bcfbe922"
+      ],
+      "similarity": 0.695789241288811,
+      "dense_rank": 9,
+      "bm25_rank": 1,
+      "rrf_score": 0.030886196246139225,
+      "cross_encoder_score": -2.8756909370422363,
+      "content_preview": "| Investor Metrics                                          | FY25 Q3   | FY25 Q4   | FY26 Q1   | FY26 Q2   | FY26 Q3     |\n|-----------------------------------------------------------|-----------|---"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "chk_2fa29b96c7eb3c41",
+      "document_id": "msft_fy26_q3_investor",
+      "evidence_ids": [
+        "ev_10f8a057"
+      ],
+      "similarity": 0.722796256292209,
+      "dense_rank": 1,
+      "bm25_rank": 11,
+      "rrf_score": 0.03047794966520434,
+      "cross_encoder_score": -3.1428403854370117,
+      "content_preview": "| Investor Metrics                                    | FY25 Q3   | FY25 Q4   | FY26 Q1   | FY26 Q2   | FY26 Q3   |\n|-----------------------------------------------------|-----------|-----------|-----"
+    },
+    {
+      "rank": 3,
+      "chunk_id": "chk_7131a2c0d8da7550",
+      "document_id": "msft_fy26_q2_investor",
+      "evidence_ids": [
+        "ev_9efb0e31"
+      ],
+      "similarity": 0.691325208286202,
+      "dense_rank": 11,
+      "bm25_rank": 3,
+      "rrf_score": 0.029957522915269395,
+      "cross_encoder_score": -3.011050224304199,
+      "content_preview": "| Investor Metrics                                          | FY25 Q2   | FY25 Q3   | FY25 Q4   | FY26 Q1    | FY26 Q2    |\n|-----------------------------------------------------------|-----------|---"
+    },
+    {
+      "rank": 4,
+      "chunk_id": "chk_1ff055032ee6916b",
+      "document_id": "msft_fy26_q4_investor",
+      "evidence_ids": [
+        "ev_f601d653"
+      ],
+      "similarity": 0.691186707686586,
+      "dense_rank": 13,
+      "bm25_rank": 2,
+      "rrf_score": 0.029827662395050816,
+      "cross_encoder_score": -3.0361196994781494,
+      "content_preview": "| Investor Metrics                                          | FY25 Q4   | FY26 Q1   | FY26 Q2    | FY26 Q3     | FY26 Q4   |\n|-----------------------------------------------------------|-----------|--"
+    },
+    {
+      "rank": 5,
+      "chunk_id": "chk_7a8dcc291e4bb1e1",
+      "document_id": "msft_fy26_q1_investor",
+      "evidence_ids": [
+        "ev_37c85c56"
+      ],
+      "similarity": 0.692301454451811,
+      "dense_rank": 10,
+      "bm25_rank": 6,
+      "rrf_score": 0.029437229437229435,
+      "cross_encoder_score": -3.5765504837036133,
+      "content_preview": "| Investor Metrics                                          | FY25 Q1   | FY25 Q2   | FY25 Q3   | FY25 Q4   | FY26 Q1    |\n|-----------------------------------------------------------|-----------|----"
+    },
+    {
+      "rank": 6,
+      "chunk_id": "chk_6162dbb1c80fff90",
+      "document_id": "msft_fy26_q4_investor",
+      "evidence_ids": [
+        "ev_537fc293"
+      ],
+      "similarity": 0.71910609957892,
+      "dense_rank": 2,
+      "bm25_rank": 17,
+      "rrf_score": 0.029116045245077504,
+      "cross_encoder_score": -3.1150197982788086,
+      "content_preview": "| Investor Metrics                                    | FY25 Q4   | FY26 Q1   | FY26 Q2   | FY26 Q3   | FY26 Q4   |\n|-----------------------------------------------------|-----------|-----------|-----"
+    },
+    {
+      "rank": 7,
+      "chunk_id": "chk_93f164bc1d1460b2",
+      "document_id": "msft_fy26_q3_investor",
+      "evidence_ids": [
+        "ev_f3d1dab2",
+        "ev_f4fa5ae8"
+      ],
+      "similarity": 0.688370408568121,
+      "dense_rank": 15,
+      "bm25_rank": 4,
+      "rrf_score": 0.028958333333333336,
+      "cross_encoder_score": -2.952850580215454,
+      "content_preview": "# FY26 Q3 Segment Overview: Intelligent Cloud\n\nGross margin dollars grew 19% (up 18% CC) and gross margin percentage decreased driven by the continued investments in Al infrastructure, partially offse"
+    },
+    {
+      "rank": 8,
+      "chunk_id": "chk_0475650e2f285da5",
+      "document_id": "msft_fy26_q3_investor",
+      "evidence_ids": [
+        "ev_ce9e8967",
+        "ev_dbbfd474",
+        "ev_eb4c2373",
+        "ev_fef3f30a",
+        "ev_140adc75",
+        "ev_4c4efe02",
+        "ev_55cdeabc",
+        "ev_5b1e9f3a",
+        "ev_638bc4f2",
+        "ev_6dd907f4",
+        "ev_8a77a960",
+        "ev_d5d94c00",
+        "ev_f6afe947"
+      ],
+      "similarity": 0.677197079491441,
+      "dense_rank": 18,
+      "bm25_rank": 8,
+      "rrf_score": 0.027526395173453996,
+      "cross_encoder_score": -3.8400511741638184,
+      "content_preview": "Other income and expense was $0.9 billion. On a nonGAAP basis, results were $1.0 billion as gains from investments and interest income were partially offset by losses on foreign currency remeasurement"
+    },
+    {
+      "rank": 9,
+      "chunk_id": "chk_846b1420fe38db0f",
+      "document_id": "msft_fy26_q2_investor",
+      "evidence_ids": [
+        "ev_2e44d744"
+      ],
+      "similarity": 0.713180980479151,
+      "dense_rank": 3,
+      "bm25_rank": null,
+      "rrf_score": 0.015873015873015872,
+      "cross_encoder_score": -3.5728607177734375,
+      "content_preview": "| Investor Metrics                                    | FY25 Q2   | FY25 Q3   | FY25 Q4   | FY26 Q1   | FY26 Q2   |\n|-----------------------------------------------------|-----------|-----------|-----"
+    },
+    {
+      "rank": 10,
+      "chunk_id": "chk_132b9a70637713dc",
+      "document_id": "msft_fy26_q1_investor",
+      "evidence_ids": [
+        "ev_41338030"
+      ],
+      "similarity": 0.711975416897995,
+      "dense_rank": 4,
+      "bm25_rank": null,
+      "rrf_score": 0.015625,
+      "cross_encoder_score": -4.006061553955078,
+      "content_preview": "| Investor Metrics                                    | FY25 Q1   | FY25 Q2   | FY25 Q3   | FY25 Q4   | FY26 Q1   |\n|-----------------------------------------------------|-----------|-----------|-----"
+    },
+    {
+      "rank": 11,
+      "chunk_id": "chk_b0d93c77500596b0",
+      "document_id": "msft_fy25_q1_earnings",
+      "evidence_ids": [
+        "ev_997f2144",
+        "ev_9cb50835",
+        "ev_9cd5cc0d",
+        "ev_9d5d7a55"
+      ],
+      "similarity": 0.705257776849668,
+      "dense_rank": 5,
+      "bm25_rank": null,
+      "rrf_score": 0.015384615384615385,
+      "cross_encoder_score": -5.584845066070557,
+      "content_preview": "Microsoft Security\n\n$517.53\n\n# 2025 ANNUAL REPORT\n\nAzure"
+    },
+    {
+      "rank": 12,
+      "chunk_id": "chk_60ad1b3249650069",
+      "document_id": "msft_fy26_q3_investor",
+      "evidence_ids": [
+        "ev_754c15f2",
+        "ev_80208884",
+        "ev_8aeba426",
+        "ev_d23be774",
+        "ev_f4589c8b",
+        "ev_057124c6"
+      ],
+      "similarity": null,
+      "dense_rank": null,
+      "bm25_rank": 5,
+      "rrf_score": 0.015384615384615385,
+      "cross_encoder_score": -2.953636407852173,
+      "content_preview": "Operating expenses grew 11% (up 9% CC) driven by continued investments in R&D compute capacity, Al talent, and data to support product development that benefits the entire portfolio, as well as higher"
+    },
+    {
+      "rank": 13,
+      "chunk_id": "chk_5b67917a267da4cc",
+      "document_id": "msft_fy26_q4_earnings",
+      "evidence_ids": [
+        "ev_6ff47c4f",
+        "ev_766816c6",
+        "ev_768cb243",
+        "ev_76f0f2d2",
+        "ev_7fedb5c4",
+        "ev_9b999133",
+        "ev_9bcb9038"
+      ],
+      "similarity": 0.703305664954096,
+      "dense_rank": 6,
+      "bm25_rank": null,
+      "rrf_score": 0.015151515151515152,
+      "cross_encoder_score": -5.387084007263184,
+      "content_preview": "For more information about risks and uncertainties associated with Microsoft's business, please refer to the \"Management's Discussion and Analysis of Financial Condition and Results of Operations\" and"
+    },
+    {
+      "rank": 14,
+      "chunk_id": "chk_8f55ed5481c4e38b",
+      "document_id": "msft_fy26_q3_investor",
+      "evidence_ids": [
+        "ev_052003bf"
+      ],
+      "similarity": 0.699694952359645,
+      "dense_rank": 7,
+      "bm25_rank": null,
+      "rrf_score": 0.014925373134328358,
+      "cross_encoder_score": -4.0889177322387695,
+      "content_preview": "| Investor Metrics                                     | FY25 Q3     | FY25 Q4     | FY26 Q1   | FY26 Q2   | FY26 Q3   |\n|------------------------------------------------------|-------------|---------"
+    },
+    {
+      "rank": 15,
+      "chunk_id": "chk_3576cd6571c18ff7",
+      "document_id": "msft_fy26_q3_investor",
+      "evidence_ids": [
+        "ev_d0c2571e",
+        "ev_dd983ba0",
+        "ev_f54d8108",
+        "ev_f96ab6be"
+      ],
+      "similarity": null,
+      "dense_rank": null,
+      "bm25_rank": 7,
+      "rrf_score": 0.014925373134328358,
+      "cross_encoder_score": -3.5175137519836426,
+      "content_preview": "Microsoft Cloud revenue of $54.5 billion increased 29% (up 25% CC), reflecting strong demand across the Azure platform as well as first-party Al applications and services\n\nIn addition, building and ru"
+    },
+    {
+      "rank": 16,
+      "chunk_id": "chk_dc24a837076d61c1",
+      "document_id": "msft_fy26_q4_investor",
+      "evidence_ids": [
+        "ev_08b88cb3"
+      ],
+      "similarity": 0.696029326201359,
+      "dense_rank": 8,
+      "bm25_rank": null,
+      "rrf_score": 0.014705882352941176,
+      "cross_encoder_score": -3.915102958679199,
+      "content_preview": "| Investor Metrics                                     | FY25 Q4     | FY26 Q1   | FY26 Q2   | FY26 Q3   | FY26 Q4   |\n|------------------------------------------------------|-------------|-----------"
+    },
+    {
+      "rank": 17,
+      "chunk_id": "chk_a1b7c2290b73f5ec",
+      "document_id": "msft_fy26_q4_investor",
+      "evidence_ids": [
+        "ev_fc88f580",
+        "ev_fec760fa",
+        "ev_2620a038",
+        "ev_32dbf88a",
+        "ev_96a4fdc0",
+        "ev_b22b6471"
+      ],
+      "similarity": null,
+      "dense_rank": null,
+      "bm25_rank": 9,
+      "rrf_score": 0.014492753623188406,
+      "cross_encoder_score": -4.3762407302856445,
+      "content_preview": "Microsoft Cloud includes Microsoft 365 Commercial cloud, Azure and other cloud services, the commercial portion of LinkedIn, and Dynamics 365. Includes non-GAAP constant currency s n    d  s   t - d  "
+    },
+    {
+      "rank": 18,
+      "chunk_id": "chk_9f380a7319bba345",
+      "document_id": "msft_fy26_q4_investor",
+      "evidence_ids": [
+        "ev_8eeefe96"
+      ],
+      "similarity": null,
+      "dense_rank": null,
+      "bm25_rank": 10,
+      "rrf_score": 0.014285714285714285,
+      "cross_encoder_score": -5.882988452911377,
+      "content_preview": "| Trended Financial Highlights                       | FY25 Q4   | FY26 Q1   | FY26 Q2   | FY26 Q3   | FY26 Q4   |\n|----------------------------------------------------|-----------|-----------|-------"
+    },
+    {
+      "rank": 19,
+      "chunk_id": "chk_1ccc2bf59ec5081d",
+      "document_id": "msft_fy26_q3_earnings",
+      "evidence_ids": [
+        "ev_07a89340",
+        "ev_14e4ee6f",
+        "ev_2582e149",
+        "ev_341f254c",
+        "ev_4229cac5",
+        "ev_42a3049d",
+        "ev_48b41467",
+        "ev_61ac3414",
+        "ev_9a361e4c"
+      ],
+      "similarity": 0.69123397417271,
+      "dense_rank": 12,
+      "bm25_rank": null,
+      "rrf_score": 0.013888888888888888,
+      "cross_encoder_score": -10.034955978393555,
+      "content_preview": "Net income was $31.8 billion and increased 23% on a GAAP basis, and increased 20% (up 18% in constant currency) on a non-GAAP basis\n\n# Microsoft Cloud and AI Strength Fuels Third Quarter Results\n\n# Bu"
+    },
+    {
+      "rank": 20,
+      "chunk_id": "chk_34ab1083a0669e4a",
+      "document_id": "msft_fy26_q3_investor",
+      "evidence_ids": [
+        "ev_3959b088",
+        "ev_4eb80b38",
+        "ev_54d275d3",
+        "ev_6abf844d",
+        "ev_88f8c6b1",
+        "ev_95892312",
+        "ev_9646c940"
+      ],
+      "similarity": null,
+      "dense_rank": null,
+      "bm25_rank": 12,
+      "rrf_score": 0.013888888888888888,
+      "cross_encoder_score": -5.146484851837158,
+      "content_preview": "Microsoft 365 Commercial cloud revenue grew 19% (up 15% CC) with growth in revenue per user driven by E5 and M365 Copilot, which now exceeds 20 million paid seats. Microsoft 365 Commercial seats grew "
+    }
+  ],
+  "ranked_chunks": [
+    {
+      "rank": 1,
+      "chunk_id": "chk_c10e5e5e3a1e62bb",
+      "document_id": "msft_fy26_q3_investor",
+      "evidence_ids": [
+        "ev_bcfbe922"
+      ],
+      "similarity": 0.695789241288811,
+      "dense_rank": 9,
+      "bm25_rank": 1,
+      "rrf_score": 0.030886196246139225,
+      "cross_encoder_score": -2.8756909370422363,
+      "content_preview": "| Investor Metrics                                          | FY25 Q3   | FY25 Q4   | FY26 Q1   | FY26 Q2   | FY26 Q3     |\n|-----------------------------------------------------------|-----------|---"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "chk_93f164bc1d1460b2",
+      "document_id": "msft_fy26_q3_investor",
+      "evidence_ids": [
+        "ev_f3d1dab2",
+        "ev_f4fa5ae8"
+      ],
+      "similarity": 0.688370408568121,
+      "dense_rank": 15,
+      "bm25_rank": 4,
+      "rrf_score": 0.028958333333333336,
+      "cross_encoder_score": -2.952850580215454,
+      "content_preview": "# FY26 Q3 Segment Overview: Intelligent Cloud\n\nGross margin dollars grew 19% (up 18% CC) and gross margin percentage decreased driven by the continued investments in Al infrastructure, partially offse"
+    },
+    {
+      "rank": 3,
+      "chunk_id": "chk_60ad1b3249650069",
+      "document_id": "msft_fy26_q3_investor",
+      "evidence_ids": [
+        "ev_754c15f2",
+        "ev_80208884",
+        "ev_8aeba426",
+        "ev_d23be774",
+        "ev_f4589c8b",
+        "ev_057124c6"
+      ],
+      "similarity": null,
+      "dense_rank": null,
+      "bm25_rank": 5,
+      "rrf_score": 0.015384615384615385,
+      "cross_encoder_score": -2.953636407852173,
+      "content_preview": "Operating expenses grew 11% (up 9% CC) driven by continued investments in R&D compute capacity, Al talent, and data to support product development that benefits the entire portfolio, as well as higher"
+    },
+    {
+      "rank": 4,
+      "chunk_id": "chk_7131a2c0d8da7550",
+      "document_id": "msft_fy26_q2_investor",
+      "evidence_ids": [
+        "ev_9efb0e31"
+      ],
+      "similarity": 0.691325208286202,
+      "dense_rank": 11,
+      "bm25_rank": 3,
+      "rrf_score": 0.029957522915269395,
+      "cross_encoder_score": -3.011050224304199,
+      "content_preview": "| Investor Metrics                                          | FY25 Q2   | FY25 Q3   | FY25 Q4   | FY26 Q1    | FY26 Q2    |\n|-----------------------------------------------------------|-----------|---"
+    },
+    {
+      "rank": 5,
+      "chunk_id": "chk_1ff055032ee6916b",
+      "document_id": "msft_fy26_q4_investor",
+      "evidence_ids": [
+        "ev_f601d653"
+      ],
+      "similarity": 0.691186707686586,
+      "dense_rank": 13,
+      "bm25_rank": 2,
+      "rrf_score": 0.029827662395050816,
+      "cross_encoder_score": -3.0361196994781494,
+      "content_preview": "| Investor Metrics                                          | FY25 Q4   | FY26 Q1   | FY26 Q2    | FY26 Q3     | FY26 Q4   |\n|-----------------------------------------------------------|-----------|--"
+    },
+    {
+      "rank": 6,
+      "chunk_id": "chk_6162dbb1c80fff90",
+      "document_id": "msft_fy26_q4_investor",
+      "evidence_ids": [
+        "ev_537fc293"
+      ],
+      "similarity": 0.71910609957892,
+      "dense_rank": 2,
+      "bm25_rank": 17,
+      "rrf_score": 0.029116045245077504,
+      "cross_encoder_score": -3.1150197982788086,
+      "content_preview": "| Investor Metrics                                    | FY25 Q4   | FY26 Q1   | FY26 Q2   | FY26 Q3   | FY26 Q4   |\n|-----------------------------------------------------|-----------|-----------|-----"
+    },
+    {
+      "rank": 7,
+      "chunk_id": "chk_2fa29b96c7eb3c41",
+      "document_id": "msft_fy26_q3_investor",
+      "evidence_ids": [
+        "ev_10f8a057"
+      ],
+      "similarity": 0.722796256292209,
+      "dense_rank": 1,
+      "bm25_rank": 11,
+      "rrf_score": 0.03047794966520434,
+      "cross_encoder_score": -3.1428403854370117,
+      "content_preview": "| Investor Metrics                                    | FY25 Q3   | FY25 Q4   | FY26 Q1   | FY26 Q2   | FY26 Q3   |\n|-----------------------------------------------------|-----------|-----------|-----"
+    },
+    {
+      "rank": 8,
+      "chunk_id": "chk_3576cd6571c18ff7",
+      "document_id": "msft_fy26_q3_investor",
+      "evidence_ids": [
+        "ev_d0c2571e",
+        "ev_dd983ba0",
+        "ev_f54d8108",
+        "ev_f96ab6be"
+      ],
+      "similarity": null,
+      "dense_rank": null,
+      "bm25_rank": 7,
+      "rrf_score": 0.014925373134328358,
+      "cross_encoder_score": -3.5175137519836426,
+      "content_preview": "Microsoft Cloud revenue of $54.5 billion increased 29% (up 25% CC), reflecting strong demand across the Azure platform as well as first-party Al applications and services\n\nIn addition, building and ru"
+    },
+    {
+      "rank": 9,
+      "chunk_id": "chk_846b1420fe38db0f",
+      "document_id": "msft_fy26_q2_investor",
+      "evidence_ids": [
+        "ev_2e44d744"
+      ],
+      "similarity": 0.713180980479151,
+      "dense_rank": 3,
+      "bm25_rank": null,
+      "rrf_score": 0.015873015873015872,
+      "cross_encoder_score": -3.5728607177734375,
+      "content_preview": "| Investor Metrics                                    | FY25 Q2   | FY25 Q3   | FY25 Q4   | FY26 Q1   | FY26 Q2   |\n|-----------------------------------------------------|-----------|-----------|-----"
+    },
+    {
+      "rank": 10,
+      "chunk_id": "chk_7a8dcc291e4bb1e1",
+      "document_id": "msft_fy26_q1_investor",
+      "evidence_ids": [
+        "ev_37c85c56"
+      ],
+      "similarity": 0.692301454451811,
+      "dense_rank": 10,
+      "bm25_rank": 6,
+      "rrf_score": 0.029437229437229435,
+      "cross_encoder_score": -3.5765504837036133,
+      "content_preview": "| Investor Metrics                                          | FY25 Q1   | FY25 Q2   | FY25 Q3   | FY25 Q4   | FY26 Q1    |\n|-----------------------------------------------------------|-----------|----"
+    }
+  ],
+  "ground_truth_in_rrf_pool": false,
+  "ce_effect": "NOT_APPLICABLE",
+  "latency": 0.925877571105957,
+  "recall_at_1": 0,
+  "recall_at_5": 0,
+  "recall_at_10": 0,
+  "mrr": 0.0,
+  "first_relevant_chunk_rank": null
+}

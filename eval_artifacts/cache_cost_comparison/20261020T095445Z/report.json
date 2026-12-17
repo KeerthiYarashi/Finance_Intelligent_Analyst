@@ -1,0 +1,3925 @@
+{
+  "kind": "live_answer_cache_comparison",
+  "status": "complete",
+  "records": [
+    {
+      "id": "Q01",
+      "mode": "cold",
+      "repeat": 0,
+      "latency_seconds": 2.813128300000244,
+      "quota_wait_seconds": 0.0,
+      "usage": {
+        "calls": [
+          {
+            "stage": "generate",
+            "provider": "groq",
+            "model": "qwen/qwen3.8-27b",
+            "status": "success",
+            "seconds": 0.6100483999998687,
+            "input_tokens": 3047,
+            "output_tokens": 99,
+            "cached_input_tokens": null
+          }
+        ],
+        "api_attempts": 1,
+        "token_usage_complete": true,
+        "cached_input_tokens": null,
+        "input_tokens": 3047,
+        "output_tokens": 99,
+        "wall_seconds": 2.8130712999991374,
+        "cost_usd": null,
+        "cost_status": "requires_versioned_price_schedule"
+      },
+      "cost_usd": 0.0028336,
+      "cache_hit": false,
+      "response": {
+        "query": "What was Microsoft's total revenue in Q4 FY26?",
+        "analysis": {
+          "query": "What was Microsoft's total revenue in Q4 FY26?",
+          "query_type": "NUMERICAL",
+          "fiscal_periods": [
+            "Q4 FY26"
+          ],
+          "fiscal_periods_inferred": false,
+          "target_metrics": [
+            "revenue"
+          ],
+          "document_preference": "earnings",
+          "requires_calculation": true,
+          "direct_fact_lookup": true,
+          "requires_visual_reasoning": false,
+          "requires_multi_document": false,
+          "is_conversational": false,
+          "is_conceptual": false,
+          "is_summary": false
+        },
+        "sources": [
+          {
+            "chunk_id": "chk_1f9d39e1a45b0dc5",
+            "document_id": "msft_fy26_q4_earnings",
+            "workspace_id": "workspace_default",
+            "company_id": "microsoft",
+            "content": "Microsoft returned $10.2 billion to shareholders in the form of dividends and share repurchases in the fourth quarter of fiscal year 2026.\n\nMicrosoft 365 Consumer cloud revenue increased 24% (up 22% in constant currency)\n\nMicrosoft 365 Commercial cloud revenue increased 16% when adjusted for the prior year comparable that benefited from 2 points of in-period revenue recognition. On a reported basis, Microsoft 365 Commercial cloud revenue increased 14%.\n\nSearch advertising revenue excluding traffic acquisition costs increased 10% (up 9% in constant currency)\n\nAzure and other cloud services revenue increased 43%\n\nMicrosoft Cloud revenue was $59.3 billion and increased 27%, and commercial remaining performance obligation increased 84% to $678 billion.\n\nWindows OEM and Devices revenue decreased 7%\n\nDynamics 365 revenue increased 13% (up 12% in constant currency)\n\nNet income was $133.7 billion and increased 31% on a GAAP basis, and increased 22% (up 20% in constant currency) on a non-GAAP basis\n\nMicrosoft Corp. today announced the following results for the fiscal year ended June 30, 2026, as compared to the corresponding period of last fiscal year:",
+            "evidence_ids": [
+              "ev_74349d74",
+              "ev_7616eb66",
+              "ev_894937c3",
+              "ev_a3784530",
+              "ev_a8b74020",
+              "ev_aea79c68",
+              "ev_b98f940c",
+              "ev_c94b8652",
+              "ev_da02fa3f",
+              "ev_de43eecb"
+            ],
+            "section": null,
+            "page_start": 2,
+            "page_end": 2,
+            "chunk_type": "text",
+            "metadata": {
+              "version": "v1"
+            },
+            "similarity": 0.808838356068038,
+            "dense_rank": 1,
+            "dense_score": 0.808838356068038,
+            "rrf_score": 0.018032786885245903,
+            "rank": 1,
+            "bm25_rank": null,
+            "evidence_selection_score": 4.17,
+            "expansion_type": "retrieved",
+            "expansion_sources": [
+              "retrieved"
+            ],
+            "page": 2
+          },
+          {
+            "chunk_id": "chk_9aaa05ce6ae2cb44",
+            "document_id": "msft_fy26_q4_earnings",
+            "workspace_id": "workspace_default",
+            "company_id": "microsoft",
+            "content": "Operating income was $40.6 billion and increased 18%\n\nThe following table adjusts for the impact from investments in OpenAI and reconciles our financial results reported in accordance with generally accepted accounting principles (GAAP) to non-GAAP financial results. Additional information regarding our non-GAAP definition is provided below. All growth comparisons relate to the corresponding period in the last fiscal year.\n\nRevenue was $90.0 billion and increased 18% (up 17% in constant currency)\n\nREDMOND, Wash. - July 29, 2026 - Microsoft Corp. today announced the following results for the quarter ended June 30, 2026, as compared to the corresponding period of last fiscal year:\n\n\"We delivered a strong quarter to close out the fiscal year, highlighted by Microsoft Cloud revenue of $59.3 billion, up 27% year-over-year,\" said Amy Hood, executive vice president and chief financial officer of Microsoft.\n\nThree Months Ended June 30,\n\nNon-GAAP results exclude the impact from investments in OpenAI, explained in the Non-GAAP Definition section below\n\n# Microsoft Cloud and AI Strength Fuels Fourth Quarter Results\n\n# Business Highlights\n\nSeveral discrete items impacted our financial results in the quarter when compared to our forwardlooking guidance provided on April 29, 2026, resulting in a benefit of $0.27 on diluted earnings per share. These include a $3.2 billion gain from our investment in Anthropic and lower-than-expected expenses related to the Voluntary Retirement Program which were partially offset by severance expense and impairment charges in XBOX. When adjusting for these items, we exceeded expectations across revenue, operating income, and diluted earnings per share.",
+            "evidence_ids": [
+              "ev_2d23db3e",
+              "ev_4b0cff89",
+              "ev_58f1efd0",
+              "ev_7036240b",
+              "ev_8650476d",
+              "ev_8efdaf6c",
+              "ev_938b55ae",
+              "ev_b72e28d8",
+              "ev_e9937e8d",
+              "ev_f2e69855"
+            ],
+            "page_start": 1,
+            "page_end": 1,
+            "section": null,
+            "chunk_type": "text",
+            "metadata": {
+              "version": "v1"
+            },
+            "retrieval_source": "graph",
+            "evidence_selection_score": 4.15625,
+            "expansion_type": "retrieved",
+            "expansion_sources": [
+              "retrieved"
+            ],
+            "page": 1,
+            "rank": 2
+          },
+          {
+            "chunk_id": "chk_1ff055032ee6916b",
+            "document_id": "msft_fy26_q4_investor",
+            "workspace_id": "workspace_default",
+            "company_id": "microsoft",
+            "content": "| Investor Metrics                                          | FY25 Q4   | FY26 Q1   | FY26 Q2    | FY26 Q3     | FY26 Q4   |\n|-----------------------------------------------------------|-----------|-----------|------------|-------------|-----------|\n| Commercial bookings growth (y/y)                          | 37%/30%   | 112%/111% | 230% /228% | (4)% / (6)% | 10%/11%   |\n| Commercial remaining performance obligation (in billions) | $368      | $392      | $625       | $627        | $678      |\n| Microsoft Cloud revenue (in billions)                     | $46.7     | $49.1     | $51.5      | $54.5       | $59.3     |\n| Microsoft Cloud revenue growth (y/y)                      | 27% / 25% | 26%/25%   | 26% / 24%  | 29% /25%    | 27%       |\n| Microsoft Cloud gross margin percentage                   | 68%       | 68%       | 67%        | 66%         | 65%       |",
+            "evidence_ids": [
+              "ev_f601d653"
+            ],
+            "section": null,
+            "page_start": 7,
+            "page_end": 7,
+            "chunk_type": "table",
+            "metadata": {
+              "version": "v1"
+            },
+            "similarity": 0.802845013395996,
+            "dense_rank": 4,
+            "dense_score": 0.802845013395996,
+            "bm25_rank": 2,
+            "rrf_score": 0.03651713709677419,
+            "rank": 3,
+            "evidence_selection_score": 4.1,
+            "expansion_type": "retrieved",
+            "expansion_sources": [
+              "retrieved"
+            ],
+            "page": 7
+          },
+          {
+            "chunk_id": "chk_6162dbb1c80fff90",
+            "document_id": "msft_fy26_q4_investor",
+            "workspace_id": "workspace_default",
+            "company_id": "microsoft",
+            "content": "| Investor Metrics                                    | FY25 Q4   | FY26 Q1   | FY26 Q2   | FY26 Q3   | FY26 Q4   |\n|-----------------------------------------------------|-----------|-----------|-----------|-----------|-----------|\n| Microsoft 365 Commercial cloud revenue growth (y/y) | 18%/16%   | 17%/15%   | 17%/14%   | 19%/15%   | 14%       |\n| Microsoft 365 Commercial seat growth (y/y)          | 6%        | 6%        | 6%        | 6%        | 6%        |\n| Microsoft 365 Consumer cloud revenue growth (y/y)   | 20%       | 26%/25%   | 29%/27%   | 33%/29%   | 24%/22%   |\n| LinkedIn revenue growth (y/y)                       | 9% / 8%   | 10%/9%    | 11%/10%   | 12%/9%    | 12%/10%   |\n| Dynamics 365 revenue growth (y/y)                   | 23%/21%   | 18%/16%   | 19%/17%   | 22%/17%   | 13%/12%   |",
+            "evidence_ids": [
+              "ev_537fc293"
+            ],
+            "section": null,
+            "page_start": 9,
+            "page_end": 9,
+            "chunk_type": "table",
+            "metadata": {
+              "version": "v1"
+            },
+            "similarity": 0.795520710678144,
+            "dense_rank": 10,
+            "dense_score": 0.795520710678144,
+            "bm25_rank": 6,
+            "rrf_score": 0.03385281385281385,
+            "rank": 4,
+            "evidence_selection_score": 4.05,
+            "expansion_type": "retrieved",
+            "expansion_sources": [
+              "retrieved"
+            ],
+            "page": 9
+          },
+          {
+            "chunk_id": "chk_af55eb0ea5ff2163",
+            "document_id": "msft_fy26_q4_investor",
+            "workspace_id": "workspace_default",
+            "company_id": "microsoft",
+            "content": "| Investor Metrics                                 | FY25 Q4   | FY26 Q1   | FY26 Q2     | FY26 Q3     | FY26 Q4   |\n|--------------------------------------------------|-----------|-----------|-------------|-------------|-----------|\n| Windows OEM and Devices revenue growth (y/y)     | 3%        | 6%        | 1%/0%       | (2)% / (3)% | (7)%      |\n| XBOX content and services revenue growth (y/y)   | 13%/12%   | 1%/0%     | (5)% / (6)% | (5)% / (7)% | (10)%     |\n| Search advertising revenue (ex TAC) growth (y/y) | 21%/20%   | 16%/15%   | 10%/9%      | 12%/9%      | 10%/9%    |",
+            "evidence_ids": [
+              "ev_d51df7c7"
+            ],
+            "section": null,
+            "page_start": 13,
+            "page_end": 13,
+            "chunk_type": "table",
+            "metadata": {
+              "version": "v1"
+            },
+            "similarity": 0.797965407371527,
+            "dense_rank": 9,
+            "dense_score": 0.797965407371527,
+            "bm25_rank": 9,
+            "rrf_score": 0.03333333333333333,
+            "rank": 5,
+            "evidence_selection_score": 4.033333333333333,
+            "expansion_type": "retrieved",
+            "expansion_sources": [
+              "retrieved"
+            ],
+            "page": 13
+          },
+          {
+            "chunk_id": "chk_dc24a837076d61c1",
+            "document_id": "msft_fy26_q4_investor",
+            "workspace_id": "workspace_default",
+            "company_id": "microsoft",
+            "content": "| Investor Metrics                                     | FY25 Q4     | FY26 Q1   | FY26 Q2   | FY26 Q3   | FY26 Q4   |\n|------------------------------------------------------|-------------|-----------|-----------|-----------|-----------|\n| Azure and other cloud services revenue growth (y/y)  | 39%         | 40%/39%   | 39% / 38% | 40%/39%   | 43%       |\n| Trended Revenue Growth                               |             |           |           |           |           |\n| Server products revenue growth (y/y)                 | (2)% / (3)% | 1%/0%     | 2%/1%     | 1% / (3)% | 0% /(1)%  |\n| Enterprise and partner services revenue growth (y/y) | 7%/6%       | 5%/3%     | 8% / 7%   | 7% / 4%   | 6%/5%     |",
+            "evidence_ids": [
+              "ev_08b88cb3"
+            ],
+            "page_start": 11,
+            "page_end": 11,
+            "section": null,
+            "chunk_type": "table",
+            "metadata": {
+              "version": "v1"
+            },
+            "bm25_score": 11.203608931454337,
+            "bm25_rank": 10,
+            "rrf_score": 0.016428571428571428,
+            "rank": 6,
+            "dense_rank": null,
+            "evidence_selection_score": 4.016666666666667,
+            "expansion_type": "retrieved",
+            "expansion_sources": [
+              "retrieved"
+            ],
+            "page": 11
+          },
+          {
+            "chunk_id": "chk_48dfa8488ec50446",
+            "document_id": "msft_fy25_q4_earnings",
+            "workspace_id": "workspace_default",
+            "company_id": "microsoft",
+            "content": "Revenue was $281.7 billion and increased 15%\n\nDiluted earnings per share was $3.65 and increased 24% (up 22% in constant currency)\n\n# Business Outlook\n\n# Microsoft\n\nRevenue in Productivity and Business Processes was $33.1 billion and increased 16% (up 14% in constant currency), with the following business highlights:\n\nREDMOND, Wash. - July 30, 2025 - Microsoft Corp. today announced the following results for the quarter ended June 30, 2025, as compared to the corresponding period of last fiscal year:\n\nHere are the major product releases and other highlights for the quarter, organized by product categories, to help illustrate how we are accelerating innovation across our businesses while expanding our market opportunities.",
+            "evidence_ids": [
+              "ev_455f8ef1",
+              "ev_46f4f6f4",
+              "ev_4738f50f",
+              "ev_484f95dc",
+              "ev_4b35d612",
+              "ev_52cdd375",
+              "ev_63b821dd"
+            ],
+            "section": null,
+            "page_start": 1,
+            "page_end": 1,
+            "chunk_type": "text",
+            "metadata": {
+              "version": "v1"
+            },
+            "similarity": 0.798955893392073,
+            "dense_rank": 8,
+            "dense_score": 0.798955893392073,
+            "rrf_score": 0.016176470588235296,
+            "rank": 7,
+            "bm25_rank": null,
+            "evidence_selection_score": 2.164285714285714,
+            "expansion_type": "retrieved",
+            "expansion_sources": [
+              "retrieved"
+            ],
+            "page": 1
+          },
+          {
+            "chunk_id": "chk_40bdc511abf71880",
+            "document_id": "msft_fy25_q4_earnings",
+            "workspace_id": "workspace_default",
+            "company_id": "microsoft",
+            "content": "# Fiscal Year 2025 Results\n\nDynamics products and cloud services revenue increased 18% (up 17% in constant currency) driven by Dynamics 365 revenue growth of 23% (up 21% in constant currency)\n\nRevenue in Intelligent Cloud was $29.9 billion and increased 26% (up 25% in constant currency), with the following business highlights:\n\nMicrosoft returned $9.4 billion to shareholders in the form of dividends and share repurchases in the fourth quarter of fiscal year 2025.\n\n# Earnings Release FY25 Q4\n\nRevenue was $76.4 billion and increased 18% (up 17% in constant currency)\n\nGO\n\n\"We closed out the fiscal year with a strong quarter, highlighted by Microsoft Cloud revenue reaching $46.7 billion, up 27% (up 25% in constant currency) year-over-year, \" said Amy Hood, executive vice president and chief financial officer of Microsoft.\n\nWindows OEM and Devices revenue increased 3%",
+            "evidence_ids": [
+              "ev_69a49a52",
+              "ev_6c4a12e2",
+              "ev_7466b2ba",
+              "ev_75d5b25f",
+              "ev_7af2efb7",
+              "ev_832245db",
+              "ev_8755cb02",
+              "ev_97c3708a",
+              "ev_9c522a98"
+            ],
+            "section": null,
+            "page_start": 1,
+            "page_end": 1,
+            "chunk_type": "text",
+            "metadata": {
+              "version": "v1"
+            },
+            "similarity": 0.794908356211337,
+            "dense_rank": 12,
+            "dense_score": 0.794908356211337,
+            "rrf_score": 0.015277777777777779,
+            "rank": 8,
+            "bm25_rank": null,
+            "evidence_selection_score": 2.1625,
+            "expansion_type": "retrieved",
+            "expansion_sources": [
+              "retrieved"
+            ],
+            "page": 1
+          }
+        ],
+        "retrieved_chunks": 8,
+        "validation": {
+          "status": "PASS",
+          "question": "What was Microsoft's total revenue in Q4 FY26?",
+          "citation_results": [],
+          "numerical_validation": {
+            "status": "PASS",
+            "issues": []
+          },
+          "period_validation": {
+            "status": "PASS",
+            "issues": []
+          },
+          "fact_validation": {
+            "status": "PASS",
+            "issues": [],
+            "checked_claims": 2
+          },
+          "evidence_grounding": "PASS",
+          "issues": [],
+          "validated_evidence_ids": [
+            "ev_894937c3",
+            "ev_8755cb02",
+            "ev_58f1efd0",
+            "ev_7af2efb7",
+            "ev_8650476d",
+            "ev_7466b2ba",
+            "ev_da02fa3f",
+            "ev_f601d653",
+            "ev_f2e69855",
+            "ev_7036240b",
+            "ev_75d5b25f",
+            "ev_74349d74",
+            "ev_b98f940c",
+            "ev_484f95dc",
+            "ev_2d23db3e",
+            "ev_7616eb66",
+            "ev_08b88cb3",
+            "ev_4b35d612",
+            "ev_63b821dd",
+            "ev_de43eecb",
+            "ev_4738f50f",
+            "ev_9c522a98",
+            "ev_aea79c68",
+            "ev_537fc293",
+            "ev_46f4f6f4",
+            "ev_d51df7c7",
+            "ev_c94b8652",
+            "ev_69a49a52",
+            "ev_b72e28d8",
+            "ev_4b0cff89",
+            "ev_52cdd375",
+            "ev_938b55ae",
+            "ev_e9937e8d",
+            "ev_8efdaf6c",
+            "ev_a3784530",
+            "ev_832245db",
+            "ev_6c4a12e2",
+            "ev_455f8ef1",
+            "ev_97c3708a",
+            "ev_a8b74020"
+          ]
+        },
+        "answer": "Microsoft's total revenue in Q4 FY26 was **$90.0 billion**.\n\n**Source:**\n- **Source 2** (Audited Report / Press Release, `msft_fy26_q4_earnings`, Page 1) explicitly states: \"Revenue was $90.0 billion and increased 18% (up 17% in constant currency)\" for the quarter ended June 30, 2026.",
+        "abstained": false,
+        "abstention": {
+          "abstained": false,
+          "reason": "NONE",
+          "message": "",
+          "final_validation_status": "PASS",
+          "original_answer": "Microsoft's total revenue in Q4 FY26 was **$90.0 billion**.\n\n**Source:**\n- **Source 2** (Audited Report / Press Release, `msft_fy26_q4_earnings`, Page 1) explicitly states: \"Revenue was $90.0 billion and increased 18% (up 17% in constant currency)\" for the quarter ended June 30, 2026."
+        },
+        "cache": {
+          "hit": false
+        },
+        "conversation_id": "conv_478c670593c7",
+        "usage": {
+          "calls": [
+            {
+              "stage": "generate",
+              "provider": "groq",
+              "model": "qwen/qwen3.8-27b",
+              "status": "success",
+              "seconds": 0.6100483999998687,
+              "input_tokens": 3047,
+              "output_tokens": 99,
+              "cached_input_tokens": null
+            }
+          ],
+          "api_attempts": 1,
+          "token_usage_complete": true,
+          "cached_input_tokens": null,
+          "input_tokens": 3047,
+          "output_tokens": 99,
+          "wall_seconds": 2.8130712999991374,
+          "cost_usd": null,
+          "cost_status": "requires_versioned_price_schedule"
+        },
+        "workflow": {
+          "engine": "langgraph",
+          "version": "v1-source-bound-2",
+          "request_id": "d8127d8a8c7f478e9c14f9f452fa4e4c",
+          "route": "rag",
+          "nodes": [
+            "load_memory",
+            "analyze",
+            "cag",
+            "answer_cache",
+            "rewrite",
+            "hybrid_retrieve",
+            "knowledge_retrieve",
+            "select_context",
+            "prepare_context",
+            "calculate",
+            "generate",
+            "validate",
+            "finalize",
+            "persist_memory"
+          ],
+          "stage_seconds": {
+            "load_memory": 0.0005483000004460337,
+            "analyze": 0.005687700000635232,
+            "cag": 2.4300001314259134e-05,
+            "answer_cache": 0.02128399999855901,
+            "rewrite": 2.080000012938399e-05,
+            "hybrid_retrieve": 0.8903237999984412,
+            "knowledge_retrieve": 0.8272562999991351,
+            "select_context": 0.002162099999623024,
+            "prepare_context": 0.0012563000000227476,
+            "calculate": 1.3500000932253897e-05,
+            "generate": 0.6105621999995492,
+            "validate": 0.010039200000392157,
+            "finalize": 4.079999962414149e-05
+          },
+          "knowledge_diagnostics": {
+            "company_memory": {
+              "evidence_ids": [],
+              "rehydrated_chunks": 0,
+              "new_candidates": 0
+            },
+            "graph": {
+              "evidence_ids": [
+                "ev_537fc293",
+                "ev_58f1efd0",
+                "ev_69a49a52",
+                "ev_6c4a12e2",
+                "ev_7466b2ba",
+                "ev_75d5b25f",
+                "ev_7af2efb7",
+                "ev_832245db",
+                "ev_8755cb02",
+                "ev_97c3708a",
+                "ev_9c522a98",
+                "ev_bcfbe922",
+                "ev_f601d653"
+              ],
+              "rehydrated_chunks": 5,
+              "new_candidates": 1
+            },
+            "selected_sources_with_graph_evidence": 4
+          }
+        }
+      },
+      "automated_fact_score": [
+        "Correct",
+        "All required facts verified"
+      ],
+      "same_answer_as_cold": true,
+      "same_evidence_as_cold": true
+    },
+    {
+      "id": "Q01",
+      "mode": "repeat",
+      "repeat": 1,
+      "latency_seconds": 0.4578151000005164,
+      "quota_wait_seconds": 0.0,
+      "usage": {
+        "calls": [],
+        "api_attempts": 0,
+        "token_usage_complete": true,
+        "cached_input_tokens": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "wall_seconds": 0.4577655000011873,
+        "cost_usd": null,
+        "cost_status": "requires_versioned_price_schedule"
+      },
+      "cost_usd": 0.0,
+      "cache_hit": true,
+      "response": {
+        "answer": "Microsoft's total revenue in Q4 FY26 was **$90.0 billion**.\n\n**Source:**\n- **Source 2** (Audited Report / Press Release, `msft_fy26_q4_earnings`, Page 1) explicitly states: \"Revenue was $90.0 billion and increased 18% (up 17% in constant currency)\" for the quarter ended June 30, 2026.",
+        "abstained": false,
+        "sources": [
+          {
+            "chunk_id": "chk_1f9d39e1a45b0dc5",
+            "document_id": "msft_fy26_q4_earnings",
+            "workspace_id": "workspace_default",
+            "company_id": "microsoft",
+            "content": "Microsoft returned $10.2 billion to shareholders in the form of dividends and share repurchases in the fourth quarter of fiscal year 2026.\n\nMicrosoft 365 Consumer cloud revenue increased 24% (up 22% in constant currency)\n\nMicrosoft 365 Commercial cloud revenue increased 16% when adjusted for the prior year comparable that benefited from 2 points of in-period revenue recognition. On a reported basis, Microsoft 365 Commercial cloud revenue increased 14%.\n\nSearch advertising revenue excluding traffic acquisition costs increased 10% (up 9% in constant currency)\n\nAzure and other cloud services revenue increased 43%\n\nMicrosoft Cloud revenue was $59.3 billion and increased 27%, and commercial remaining performance obligation increased 84% to $678 billion.\n\nWindows OEM and Devices revenue decreased 7%\n\nDynamics 365 revenue increased 13% (up 12% in constant currency)\n\nNet income was $133.7 billion and increased 31% on a GAAP basis, and increased 22% (up 20% in constant currency) on a non-GAAP basis\n\nMicrosoft Corp. today announced the following results for the fiscal year ended June 30, 2026, as compared to the corresponding period of last fiscal year:",
+            "evidence_ids": [
+              "ev_74349d74",
+              "ev_7616eb66",
+              "ev_894937c3",
+              "ev_a3784530",
+              "ev_a8b74020",
+              "ev_aea79c68",
+              "ev_b98f940c",
+              "ev_c94b8652",
+              "ev_da02fa3f",
+              "ev_de43eecb"
+            ],
+            "section": null,
+            "page_start": 2,
+            "page_end": 2,
+            "chunk_type": "text",
+            "metadata": {
+              "version": "v1"
+            },
+            "similarity": 0.808838356068038,
+            "dense_rank": 1,
+            "dense_score": 0.808838356068038,
+            "rrf_score": 0.018032786885245903,
+            "rank": 1,
+            "bm25_rank": null,
+            "evidence_selection_score": 4.17,
+            "expansion_type": "retrieved",
+            "expansion_sources": [
+              "retrieved"
+            ],
+            "page": 2
+          },
+          {
+            "chunk_id": "chk_9aaa05ce6ae2cb44",
+            "document_id": "msft_fy26_q4_earnings",
+            "workspace_id": "workspace_default",
+            "company_id": "microsoft",
+            "content": "Operating income was $40.6 billion and increased 18%\n\nThe following table adjusts for the impact from investments in OpenAI and reconciles our financial results reported in accordance with generally accepted accounting principles (GAAP) to non-GAAP financial results. Additional information regarding our non-GAAP definition is provided below. All growth comparisons relate to the corresponding period in the last fiscal year.\n\nRevenue was $90.0 billion and increased 18% (up 17% in constant currency)\n\nREDMOND, Wash. - July 29, 2026 - Microsoft Corp. today announced the following results for the quarter ended June 30, 2026, as compared to the corresponding period of last fiscal year:\n\n\"We delivered a strong quarter to close out the fiscal year, highlighted by Microsoft Cloud revenue of $59.3 billion, up 27% year-over-year,\" said Amy Hood, executive vice president and chief financial officer of Microsoft.\n\nThree Months Ended June 30,\n\nNon-GAAP results exclude the impact from investments in OpenAI, explained in the Non-GAAP Definition section below\n\n# Microsoft Cloud and AI Strength Fuels Fourth Quarter Results\n\n# Business Highlights\n\nSeveral discrete items impacted our financial results in the quarter when compared to our forwardlooking guidance provided on April 29, 2026, resulting in a benefit of $0.27 on diluted earnings per share. These include a $3.2 billion gain from our investment in Anthropic and lower-than-expected expenses related to the Voluntary Retirement Program which were partially offset by severance expense and impairment charges in XBOX. When adjusting for these items, we exceeded expectations across revenue, operating income, and diluted earnings per share.",
+            "evidence_ids": [
+              "ev_2d23db3e",
+              "ev_4b0cff89",
+              "ev_58f1efd0",
+              "ev_7036240b",
+              "ev_8650476d",
+              "ev_8efdaf6c",
+              "ev_938b55ae",
+              "ev_b72e28d8",
+              "ev_e9937e8d",
+              "ev_f2e69855"
+            ],
+            "page_start": 1,
+            "page_end": 1,
+            "section": null,
+            "chunk_type": "text",
+            "metadata": {
+              "version": "v1"
+            },
+            "retrieval_source": "graph",
+            "evidence_selection_score": 4.15625,
+            "expansion_type": "retrieved",
+            "expansion_sources": [
+              "retrieved"
+            ],
+            "page": 1,
+            "rank": 2
+          },
+          {
+            "chunk_id": "chk_1ff055032ee6916b",
+            "document_id": "msft_fy26_q4_investor",
+            "workspace_id": "workspace_default",
+            "company_id": "microsoft",
+            "content": "| Investor Metrics                                          | FY25 Q4   | FY26 Q1   | FY26 Q2    | FY26 Q3     | FY26 Q4   |\n|-----------------------------------------------------------|-----------|-----------|------------|-------------|-----------|\n| Commercial bookings growth (y/y)                          | 37%/30%   | 112%/111% | 230% /228% | (4)% / (6)% | 10%/11%   |\n| Commercial remaining performance obligation (in billions) | $368      | $392      | $625       | $627        | $678      |\n| Microsoft Cloud revenue (in billions)                     | $46.7     | $49.1     | $51.5      | $54.5       | $59.3     |\n| Microsoft Cloud revenue growth (y/y)                      | 27% / 25% | 26%/25%   | 26% / 24%  | 29% /25%    | 27%       |\n| Microsoft Cloud gross margin percentage                   | 68%       | 68%       | 67%        | 66%         | 65%       |",
+            "evidence_ids": [
+              "ev_f601d653"
+            ],
+            "section": null,
+            "page_start": 7,
+            "page_end": 7,
+            "chunk_type": "table",
+            "metadata": {
+              "version": "v1"
+            },
+            "similarity": 0.802845013395996,
+            "dense_rank": 4,
+            "dense_score": 0.802845013395996,
+            "bm25_rank": 2,
+            "rrf_score": 0.03651713709677419,
+            "rank": 3,
+            "evidence_selection_score": 4.1,
+            "expansion_type": "retrieved",
+            "expansion_sources": [
+              "retrieved"
+            ],
+            "page": 7
+          },
+          {
+            "chunk_id": "chk_6162dbb1c80fff90",
+            "document_id": "msft_fy26_q4_investor",
+            "workspace_id": "workspace_default",
+            "company_id": "microsoft",
+            "content": "| Investor Metrics                                    | FY25 Q4   | FY26 Q1   | FY26 Q2   | FY26 Q3   | FY26 Q4   |\n|-----------------------------------------------------|-----------|-----------|-----------|-----------|-----------|\n| Microsoft 365 Commercial cloud revenue growth (y/y) | 18%/16%   | 17%/15%   | 17%/14%   | 19%/15%   | 14%       |\n| Microsoft 365 Commercial seat growth (y/y)          | 6%        | 6%        | 6%        | 6%        | 6%        |\n| Microsoft 365 Consumer cloud revenue growth (y/y)   | 20%       | 26%/25%   | 29%/27%   | 33%/29%   | 24%/22%   |\n| LinkedIn revenue growth (y/y)                       | 9% / 8%   | 10%/9%    | 11%/10%   | 12%/9%    | 12%/10%   |\n| Dynamics 365 revenue growth (y/y)                   | 23%/21%   | 18%/16%   | 19%/17%   | 22%/17%   | 13%/12%   |",
+            "evidence_ids": [
+              "ev_537fc293"
+            ],
+            "section": null,
+            "page_start": 9,
+            "page_end": 9,
+            "chunk_type": "table",
+            "metadata": {
+              "version": "v1"
+            },
+            "similarity": 0.795520710678144,
+            "dense_rank": 10,
+            "dense_score": 0.795520710678144,
+            "bm25_rank": 6,
+            "rrf_score": 0.03385281385281385,
+            "rank": 4,
+            "evidence_selection_score": 4.05,
+            "expansion_type": "retrieved",
+            "expansion_sources": [
+              "retrieved"
+            ],
+            "page": 9
+          },
+          {
+            "chunk_id": "chk_af55eb0ea5ff2163",
+            "document_id": "msft_fy26_q4_investor",
+            "workspace_id": "workspace_default",
+            "company_id": "microsoft",
+            "content": "| Investor Metrics                                 | FY25 Q4   | FY26 Q1   | FY26 Q2     | FY26 Q3     | FY26 Q4   |\n|--------------------------------------------------|-----------|-----------|-------------|-------------|-----------|\n| Windows OEM and Devices revenue growth (y/y)     | 3%        | 6%        | 1%/0%       | (2)% / (3)% | (7)%      |\n| XBOX content and services revenue growth (y/y)   | 13%/12%   | 1%/0%     | (5)% / (6)% | (5)% / (7)% | (10)%     |\n| Search advertising revenue (ex TAC) growth (y/y) | 21%/20%   | 16%/15%   | 10%/9%      | 12%/9%      | 10%/9%    |",
+            "evidence_ids": [
+              "ev_d51df7c7"
+            ],
+            "section": null,
+            "page_start": 13,
+            "page_end": 13,
+            "chunk_type": "table",
+            "metadata": {
+              "version": "v1"
+            },
+            "similarity": 0.797965407371527,
+            "dense_rank": 9,
+            "dense_score": 0.797965407371527,
+            "bm25_rank": 9,
+            "rrf_score": 0.03333333333333333,
+            "rank": 5,
+            "evidence_selection_score": 4.033333333333333,
+            "expansion_type": "retrieved",
+            "expansion_sources": [
+              "retrieved"
+            ],
+            "page": 13
+          },
+          {
+            "chunk_id": "chk_dc24a837076d61c1",
+            "document_id": "msft_fy26_q4_investor",
+            "workspace_id": "workspace_default",
+            "company_id": "microsoft",
+            "content": "| Investor Metrics                                     | FY25 Q4     | FY26 Q1   | FY26 Q2   | FY26 Q3   | FY26 Q4   |\n|------------------------------------------------------|-------------|-----------|-----------|-----------|-----------|\n| Azure and other cloud services revenue growth (y/y)  | 39%         | 40%/39%   | 39% / 38% | 40%/39%   | 43%       |\n| Trended Revenue Growth                               |             |           |           |           |           |\n| Server products revenue growth (y/y)                 | (2)% / (3)% | 1%/0%     | 2%/1%     | 1% / (3)% | 0% /(1)%  |\n| Enterprise and partner services revenue growth (y/y) | 7%/6%       | 5%/3%     | 8% / 7%   | 7% / 4%   | 6%/5%     |",
+            "evidence_ids": [
+              "ev_08b88cb3"
+            ],
+            "page_start": 11,
+            "page_end": 11,
+            "section": null,
+            "chunk_type": "table",
+            "metadata": {
+              "version": "v1"
+            },
+            "bm25_score": 11.203608931454337,
+            "bm25_rank": 10,
+            "rrf_score": 0.016428571428571428,
+            "rank": 6,
+            "dense_rank": null,
+            "evidence_selection_score": 4.016666666666667,
+            "expansion_type": "retrieved",
+            "expansion_sources": [
+              "retrieved"
+            ],
+            "page": 11
+          },
+          {
+            "chunk_id": "chk_48dfa8488ec50446",
+            "document_id": "msft_fy25_q4_earnings",
+            "workspace_id": "workspace_default",
+            "company_id": "microsoft",
+            "content": "Revenue was $281.7 billion and increased 15%\n\nDiluted earnings per share was $3.65 and increased 24% (up 22% in constant currency)\n\n# Business Outlook\n\n# Microsoft\n\nRevenue in Productivity and Business Processes was $33.1 billion and increased 16% (up 14% in constant currency), with the following business highlights:\n\nREDMOND, Wash. - July 30, 2025 - Microsoft Corp. today announced the following results for the quarter ended June 30, 2025, as compared to the corresponding period of last fiscal year:\n\nHere are the major product releases and other highlights for the quarter, organized by product categories, to help illustrate how we are accelerating innovation across our businesses while expanding our market opportunities.",
+            "evidence_ids": [
+              "ev_455f8ef1",
+              "ev_46f4f6f4",
+              "ev_4738f50f",
+              "ev_484f95dc",
+              "ev_4b35d612",
+              "ev_52cdd375",
+              "ev_63b821dd"
+            ],
+            "section": null,
+            "page_start": 1,
+            "page_end": 1,
+            "chunk_type": "text",
+            "metadata": {
+              "version": "v1"
+            },
+            "similarity": 0.798955893392073,
+            "dense_rank": 8,
+            "dense_score": 0.798955893392073,
+            "rrf_score": 0.016176470588235296,
+            "rank": 7,
+            "bm25_rank": null,
+            "evidence_selection_score": 2.164285714285714,
+            "expansion_type": "retrieved",
+            "expansion_sources": [
+              "retrieved"
+            ],
+            "page": 1
+          },
+          {
+            "chunk_id": "chk_40bdc511abf71880",
+            "document_id": "msft_fy25_q4_earnings",
+            "workspace_id": "workspace_default",
+            "company_id": "microsoft",
+            "content": "# Fiscal Year 2025 Results\n\nDynamics products and cloud services revenue increased 18% (up 17% in constant currency) driven by Dynamics 365 revenue growth of 23% (up 21% in constant currency)\n\nRevenue in Intelligent Cloud was $29.9 billion and increased 26% (up 25% in constant currency), with the following business highlights:\n\nMicrosoft returned $9.4 billion to shareholders in the form of dividends and share repurchases in the fourth quarter of fiscal year 2025.\n\n# Earnings Release FY25 Q4\n\nRevenue was $76.4 billion and increased 18% (up 17% in constant currency)\n\nGO\n\n\"We closed out the fiscal year with a strong quarter, highlighted by Microsoft Cloud revenue reaching $46.7 billion, up 27% (up 25% in constant currency) year-over-year, \" said Amy Hood, executive vice president and chief financial officer of Microsoft.\n\nWindows OEM and Devices revenue increased 3%",
+            "evidence_ids": [
+              "ev_69a49a52",
+              "ev_6c4a12e2",
+              "ev_7466b2ba",
+              "ev_75d5b25f",
+              "ev_7af2efb7",
+              "ev_832245db",
+              "ev_8755cb02",
+              "ev_97c3708a",
+              "ev_9c522a98"
+            ],
+            "section": null,
+            "page_start": 1,
+            "page_end": 1,
+            "chunk_type": "text",
+            "metadata": {
+              "version": "v1"
+            },
+            "similarity": 0.794908356211337,
+            "dense_rank": 12,
+            "dense_score": 0.794908356211337,
+            "rrf_score": 0.015277777777777779,
+            "rank": 8,
+            "bm25_rank": null,
+            "evidence_selection_score": 2.1625,
+            "expansion_type": "retrieved",
+            "expansion_sources": [
+              "retrieved"
+            ],
+            "page": 1
+          }
+        ],
+        "query": "What was Microsoft's total revenue in Q4 FY26?",
+        "retrieved_chunks": 8,
+        "analysis": {
+          "query": "What was Microsoft's total revenue in Q4 FY26?",
+          "query_type": "NUMERICAL",
+          "fiscal_periods": [
+            "Q4 FY26"
+          ],
+          "fiscal_periods_inferred": false,
+          "target_metrics": [
+            "revenue"
+          ],
+          "document_preference": "earnings",
+          "requires_calculation": true,
+          "direct_fact_lookup": true,
+          "requires_visual_reasoning": false,
+          "requires_multi_document": false,
+          "is_conversational": false,
+          "is_conceptual": false,
+          "is_summary": false
+        },
+        "validation": {
+          "status": "PASS",
+          "question": "What was Microsoft's total revenue in Q4 FY26?",
+          "citation_results": [],
+          "numerical_validation": {
+            "status": "PASS",
+            "issues": []
+          },
+          "period_validation": {
+            "status": "PASS",
+            "issues": []
+          },
+          "fact_validation": {
+            "status": "PASS",
+            "issues": [],
+            "checked_claims": 2
+          },
+          "evidence_grounding": "PASS",
+          "issues": [],
+          "validated_evidence_ids": [
+            "ev_894937c3",
+            "ev_8755cb02",
+            "ev_58f1efd0",
+            "ev_7af2efb7",
+            "ev_8650476d",
+            "ev_7466b2ba",
+            "ev_da02fa3f",
+            "ev_f601d653",
+            "ev_f2e69855",
+            "ev_7036240b",
+            "ev_75d5b25f",
+            "ev_74349d74",
+            "ev_b98f940c",
+            "ev_484f95dc",
+            "ev_2d23db3e",
+            "ev_7616eb66",
+            "ev_08b88cb3",
+            "ev_4b35d612",
+            "ev_63b821dd",
+            "ev_de43eecb",
+            "ev_4738f50f",
+            "ev_9c522a98",
+            "ev_aea79c68",
+            "ev_537fc293",
+            "ev_46f4f6f4",
+            "ev_d51df7c7",
+            "ev_c94b8652",
+            "ev_69a49a52",
+            "ev_b72e28d8",
+            "ev_4b0cff89",
+            "ev_52cdd375",
+            "ev_938b55ae",
+            "ev_e9937e8d",
+            "ev_8efdaf6c",
+            "ev_a3784530",
+            "ev_832245db",
+            "ev_6c4a12e2",
+            "ev_455f8ef1",
+            "ev_97c3708a",
+            "ev_a8b74020"
+          ]
+        },
+        "cache": {
+          "hit": true,
+          "cache_id": "cache_a4789e41e858",
+          "similarity": 1.0000000000000002
+        },
+        "abstention": {
+          "abstained": false,
+          "reason": "NONE",
+          "message": "",
+          "final_validation_status": "PASS",
+          "original_answer": "Microsoft's total revenue in Q4 FY26 was **$90.0 billion**.\n\n**Source:**\n- **Source 2** (Audited Report / Press Release, `msft_fy26_q4_earnings`, Page 1) explicitly states: \"Revenue was $90.0 billion and increased 18% (up 17% in constant currency)\" for the quarter ended June 30, 2026."
+        },
+        "conversation_id": "conv_9a2fec43f0c4",
+        "usage": {
+          "calls": [],
+          "api_attempts": 0,
+          "token_usage_complete": true,
+          "cached_input_tokens": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "wall_seconds": 0.4577655000011873,
+          "cost_usd": null,
+          "cost_status": "requires_versioned_price_schedule"
+        },
+        "workflow": {
+          "engine": "langgraph",
+          "version": "v1-source-bound-2",
+          "request_id": "c239eb7c41e14bb0bf028ab9870a6f5b",
+          "route": "answer_cache",
+          "nodes": [
+            "load_memory",
+            "analyze",
+            "cag",
+            "answer_cache",
+            "persist_memory"
+          ],
+          "stage_seconds": {
+            "load_memory": 9.339999996882398e-05,
+            "analyze": 0.00015979999989212956,
+            "cag": 1.5600000551785342e-05,
+            "answer_cache": 0.4523004000002402
+          }
+        }
+      },
+      "automated_fact_score": [
+        "Correct",
+        "All required facts verified"
+      ],
+      "same_answer_as_cold": true,
+      "same_evidence_as_cold": true
+    },
+    {
+      "id": "Q01",
+      "mode": "repeat",
+      "repeat": 2,
+      "latency_seconds": 0.5580090000003111,
+      "quota_wait_seconds": 0.0,
+      "usage": {
+        "calls": [],
+        "api_attempts": 0,
+        "token_usage_complete": true,
+        "cached_input_tokens": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "wall_seconds": 0.557960500000263,
+        "cost_usd": null,
+        "cost_status": "requires_versioned_price_schedule"
+      },
+      "cost_usd": 0.0,
+      "cache_hit": true,
+      "response": {
+        "answer": "Microsoft's total revenue in Q4 FY26 was **$90.0 billion**.\n\n**Source:**\n- **Source 2** (Audited Report / Press Release, `msft_fy26_q4_earnings`, Page 1) explicitly states: \"Revenue was $90.0 billion and increased 18% (up 17% in constant currency)\" for the quarter ended June 30, 2026.",
+        "abstained": false,
+        "sources": [
+          {
+            "chunk_id": "chk_1f9d39e1a45b0dc5",
+            "document_id": "msft_fy26_q4_earnings",
+            "workspace_id": "workspace_default",
+            "company_id": "microsoft",
+            "content": "Microsoft returned $10.2 billion to shareholders in the form of dividends and share repurchases in the fourth quarter of fiscal year 2026.\n\nMicrosoft 365 Consumer cloud revenue increased 24% (up 22% in constant currency)\n\nMicrosoft 365 Commercial cloud revenue increased 16% when adjusted for the prior year comparable that benefited from 2 points of in-period revenue recognition. On a reported basis, Microsoft 365 Commercial cloud revenue increased 14%.\n\nSearch advertising revenue excluding traffic acquisition costs increased 10% (up 9% in constant currency)\n\nAzure and other cloud services revenue increased 43%\n\nMicrosoft Cloud revenue was $59.3 billion and increased 27%, and commercial remaining performance obligation increased 84% to $678 billion.\n\nWindows OEM and Devices revenue decreased 7%\n\nDynamics 365 revenue increased 13% (up 12% in constant currency)\n\nNet income was $133.7 billion and increased 31% on a GAAP basis, and increased 22% (up 20% in constant currency) on a non-GAAP basis\n\nMicrosoft Corp. today announced the following results for the fiscal year ended June 30, 2026, as compared to the corresponding period of last fiscal year:",
+            "evidence_ids": [
+              "ev_74349d74",
+              "ev_7616eb66",
+              "ev_894937c3",
+              "ev_a3784530",
+              "ev_a8b74020",
+              "ev_aea79c68",
+              "ev_b98f940c",
+              "ev_c94b8652",
+              "ev_da02fa3f",
+              "ev_de43eecb"
+            ],
+            "section": null,
+            "page_start": 2,
+            "page_end": 2,
+            "chunk_type": "text",
+            "metadata": {
+              "version": "v1"
+            },
+            "similarity": 0.808838356068038,
+            "dense_rank": 1,
+            "dense_score": 0.808838356068038,
+            "rrf_score": 0.018032786885245903,
+            "rank": 1,
+            "bm25_rank": null,
+            "evidence_selection_score": 4.17,
+            "expansion_type": "retrieved",
+            "expansion_sources": [
+              "retrieved"
+            ],
+            "page": 2
+          },
+          {
+            "chunk_id": "chk_9aaa05ce6ae2cb44",
+            "document_id": "msft_fy26_q4_earnings",
+            "workspace_id": "workspace_default",
+            "company_id": "microsoft",
+            "content": "Operating income was $40.6 billion and increased 18%\n\nThe following table adjusts for the impact from investments in OpenAI and reconciles our financial results reported in accordance with generally accepted accounting principles (GAAP) to non-GAAP financial results. Additional information regarding our non-GAAP definition is provided below. All growth comparisons relate to the corresponding period in the last fiscal year.\n\nRevenue was $90.0 billion and increased 18% (up 17% in constant currency)\n\nREDMOND, Wash. - July 29, 2026 - Microsoft Corp. today announced the following results for the quarter ended June 30, 2026, as compared to the corresponding period of last fiscal year:\n\n\"We delivered a strong quarter to close out the fiscal year, highlighted by Microsoft Cloud revenue of $59.3 billion, up 27% year-over-year,\" said Amy Hood, executive vice president and chief financial officer of Microsoft.\n\nThree Months Ended June 30,\n\nNon-GAAP results exclude the impact from investments in OpenAI, explained in the Non-GAAP Definition section below\n\n# Microsoft Cloud and AI Strength Fuels Fourth Quarter Results\n\n# Business Highlights\n\nSeveral discrete items impacted our financial results in the quarter when compared to our forwardlooking guidance provided on April 29, 2026, resulting in a benefit of $0.27 on diluted earnings per share. These include a $3.2 billion gain from our investment in Anthropic and lower-than-expected expenses related to the Voluntary Retirement Program which were partially offset by severance expense and impairment charges in XBOX. When adjusting for these items, we exceeded expectations across revenue, operating income, and diluted earnings per share.",
+            "evidence_ids": [
+              "ev_2d23db3e",
+              "ev_4b0cff89",
+              "ev_58f1efd0",
+              "ev_7036240b",
+              "ev_8650476d",
+              "ev_8efdaf6c",
+              "ev_938b55ae",
+              "ev_b72e28d8",
+              "ev_e9937e8d",
+              "ev_f2e69855"
+            ],
+            "page_start": 1,
+            "page_end": 1,
+            "section": null,
+            "chunk_type": "text",
+            "metadata": {
+              "version": "v1"
+            },
+            "retrieval_source": "graph",
+            "evidence_selection_score": 4.15625,
+            "expansion_type": "retrieved",
+            "expansion_sources": [
+              "retrieved"
+            ],
+            "page": 1,
+            "rank": 2
+          },
+          {
+            "chunk_id": "chk_1ff055032ee6916b",
+            "document_id": "msft_fy26_q4_investor",
+            "workspace_id": "workspace_default",
+            "company_id": "microsoft",
+            "content": "| Investor Metrics                                          | FY25 Q4   | FY26 Q1   | FY26 Q2    | FY26 Q3     | FY26 Q4   |\n|-----------------------------------------------------------|-----------|-----------|------------|-------------|-----------|\n| Commercial bookings growth (y/y)                          | 37%/30%   | 112%/111% | 230% /228% | (4)% / (6)% | 10%/11%   |\n| Commercial remaining performance obligation (in billions) | $368      | $392      | $625       | $627        | $678      |\n| Microsoft Cloud revenue (in billions)                     | $46.7     | $49.1     | $51.5      | $54.5       | $59.3     |\n| Microsoft Cloud revenue growth (y/y)                      | 27% / 25% | 26%/25%   | 26% / 24%  | 29% /25%    | 27%       |\n| Microsoft Cloud gross margin percentage                   | 68%       | 68%       | 67%        | 66%         | 65%       |",
+            "evidence_ids": [
+              "ev_f601d653"
+            ],
+            "section": null,
+            "page_start": 7,
+            "page_end": 7,
+            "chunk_type": "table",
+            "metadata": {
+              "version": "v1"
+            },
+            "similarity": 0.802845013395996,
+            "dense_rank": 4,
+            "dense_score": 0.802845013395996,
+            "bm25_rank": 2,
+            "rrf_score": 0.03651713709677419,
+            "rank": 3,
+            "evidence_selection_score": 4.1,
+            "expansion_type": "retrieved",
+            "expansion_sources": [
+              "retrieved"
+            ],
+            "page": 7
+          },
+          {
+            "chunk_id": "chk_6162dbb1c80fff90",
+            "document_id": "msft_fy26_q4_investor",
+            "workspace_id": "workspace_default",
+            "company_id": "microsoft",
+            "content": "| Investor Metrics                                    | FY25 Q4   | FY26 Q1   | FY26 Q2   | FY26 Q3   | FY26 Q4   |\n|-----------------------------------------------------|-----------|-----------|-----------|-----------|-----------|\n| Microsoft 365 Commercial cloud revenue growth (y/y) | 18%/16%   | 17%/15%   | 17%/14%   | 19%/15%   | 14%       |\n| Microsoft 365 Commercial seat growth (y/y)          | 6%        | 6%        | 6%        | 6%        | 6%        |\n| Microsoft 365 Consumer cloud revenue growth (y/y)   | 20%       | 26%/25%   | 29%/27%   | 33%/29%   | 24%/22%   |\n| LinkedIn revenue growth (y/y)                       | 9% / 8%   | 10%/9%    | 11%/10%   | 12%/9%    | 12%/10%   |\n| Dynamics 365 revenue growth (y/y)                   | 23%/21%   | 18%/16%   | 19%/17%   | 22%/17%   | 13%/12%   |",
+            "evidence_ids": [
+              "ev_537fc293"
+            ],
+            "section": null,
+            "page_start": 9,
+            "page_end": 9,
+            "chunk_type": "table",
+            "metadata": {
+              "version": "v1"
+            },
+            "similarity": 0.795520710678144,
+            "dense_rank": 10,
+            "dense_score": 0.795520710678144,
+            "bm25_rank": 6,
+            "rrf_score": 0.03385281385281385,
+            "rank": 4,
+            "evidence_selection_score": 4.05,
+            "expansion_type": "retrieved",
+            "expansion_sources": [
+              "retrieved"
+            ],
+            "page": 9
+          },
+          {
+            "chunk_id": "chk_af55eb0ea5ff2163",
+            "document_id": "msft_fy26_q4_investor",
+            "workspace_id": "workspace_default",
+            "company_id": "microsoft",
+            "content": "| Investor Metrics                                 | FY25 Q4   | FY26 Q1   | FY26 Q2     | FY26 Q3     | FY26 Q4   |\n|--------------------------------------------------|-----------|-----------|-------------|-------------|-----------|\n| Windows OEM and Devices revenue growth (y/y)     | 3%        | 6%        | 1%/0%       | (2)% / (3)% | (7)%      |\n| XBOX content and services revenue growth (y/y)   | 13%/12%   | 1%/0%     | (5)% / (6)% | (5)% / (7)% | (10)%     |\n| Search advertising revenue (ex TAC) growth (y/y) | 21%/20%   | 16%/15%   | 10%/9%      | 12%/9%      | 10%/9%    |",
+            "evidence_ids": [
+              "ev_d51df7c7"
+            ],
+            "section": null,
+            "page_start": 13,
+            "page_end": 13,
+            "chunk_type": "table",
+            "metadata": {
+              "version": "v1"
+            },
+            "similarity": 0.797965407371527,
+            "dense_rank": 9,
+            "dense_score": 0.797965407371527,
+            "bm25_rank": 9,
+            "rrf_score": 0.03333333333333333,
+            "rank": 5,
+            "evidence_selection_score": 4.033333333333333,
+            "expansion_type": "retrieved",
+            "expansion_sources": [
+              "retrieved"
+            ],
+            "page": 13
+          },
+          {
+            "chunk_id": "chk_dc24a837076d61c1",
+            "document_id": "msft_fy26_q4_investor",
+            "workspace_id": "workspace_default",
+            "company_id": "microsoft",
+            "content": "| Investor Metrics                                     | FY25 Q4     | FY26 Q1   | FY26 Q2   | FY26 Q3   | FY26 Q4   |\n|------------------------------------------------------|-------------|-----------|-----------|-----------|-----------|\n| Azure and other cloud services revenue growth (y/y)  | 39%         | 40%/39%   | 39% / 38% | 40%/39%   | 43%       |\n| Trended Revenue Growth                               |             |           |           |           |           |\n| Server products revenue growth (y/y)                 | (2)% / (3)% | 1%/0%     | 2%/1%     | 1% / (3)% | 0% /(1)%  |\n| Enterprise and partner services revenue growth (y/y) | 7%/6%       | 5%/3%     | 8% / 7%   | 7% / 4%   | 6%/5%     |",
+            "evidence_ids": [
+              "ev_08b88cb3"
+            ],
+            "page_start": 11,
+            "page_end": 11,
+            "section": null,
+            "chunk_type": "table",
+            "metadata": {
+              "version": "v1"
+            },
+            "bm25_score": 11.203608931454337,
+            "bm25_rank": 10,
+            "rrf_score": 0.016428571428571428,
+            "rank": 6,
+            "dense_rank": null,
+            "evidence_selection_score": 4.016666666666667,
+            "expansion_type": "retrieved",
+            "expansion_sources": [
+              "retrieved"
+            ],
+            "page": 11
+          },
+          {
+            "chunk_id": "chk_48dfa8488ec50446",
+            "document_id": "msft_fy25_q4_earnings",
+            "workspace_id": "workspace_default",
+            "company_id": "microsoft",
+            "content": "Revenue was $281.7 billion and increased 15%\n\nDiluted earnings per share was $3.65 and increased 24% (up 22% in constant currency)\n\n# Business Outlook\n\n# Microsoft\n\nRevenue in Productivity and Business Processes was $33.1 billion and increased 16% (up 14% in constant currency), with the following business highlights:\n\nREDMOND, Wash. - July 30, 2025 - Microsoft Corp. today announced the following results for the quarter ended June 30, 2025, as compared to the corresponding period of last fiscal year:\n\nHere are the major product releases and other highlights for the quarter, organized by product categories, to help illustrate how we are accelerating innovation across our businesses while expanding our market opportunities.",
+            "evidence_ids": [
+              "ev_455f8ef1",
+              "ev_46f4f6f4",
+              "ev_4738f50f",
+              "ev_484f95dc",
+              "ev_4b35d612",
+              "ev_52cdd375",
+              "ev_63b821dd"
+            ],
+            "section": null,
+            "page_start": 1,
+            "page_end": 1,
+            "chunk_type": "text",
+            "metadata": {
+              "version": "v1"
+            },
+            "similarity": 0.798955893392073,
+            "dense_rank": 8,
+            "dense_score": 0.798955893392073,
+            "rrf_score": 0.016176470588235296,
+            "rank": 7,
+            "bm25_rank": null,
+            "evidence_selection_score": 2.164285714285714,
+            "expansion_type": "retrieved",
+            "expansion_sources": [
+              "retrieved"
+            ],
+            "page": 1
+          },
+          {
+            "chunk_id": "chk_40bdc511abf71880",
+            "document_id": "msft_fy25_q4_earnings",
+            "workspace_id": "workspace_default",
+            "company_id": "microsoft",
+            "content": "# Fiscal Year 2025 Results\n\nDynamics products and cloud services revenue increased 18% (up 17% in constant currency) driven by Dynamics 365 revenue growth of 23% (up 21% in constant currency)\n\nRevenue in Intelligent Cloud was $29.9 billion and increased 26% (up 25% in constant currency), with the following business highlights:\n\nMicrosoft returned $9.4 billion to shareholders in the form of dividends and share repurchases in the fourth quarter of fiscal year 2025.\n\n# Earnings Release FY25 Q4\n\nRevenue was $76.4 billion and increased 18% (up 17% in constant currency)\n\nGO\n\n\"We closed out the fiscal year with a strong quarter, highlighted by Microsoft Cloud revenue reaching $46.7 billion, up 27% (up 25% in constant currency) year-over-year, \" said Amy Hood, executive vice president and chief financial officer of Microsoft.\n\nWindows OEM and Devices revenue increased 3%",
+            "evidence_ids": [
+              "ev_69a49a52",
+              "ev_6c4a12e2",
+              "ev_7466b2ba",
+              "ev_75d5b25f",
+              "ev_7af2efb7",
+              "ev_832245db",
+              "ev_8755cb02",
+              "ev_97c3708a",
+              "ev_9c522a98"
+            ],
+            "section": null,
+            "page_start": 1,
+            "page_end": 1,
+            "chunk_type": "text",
+            "metadata": {
+              "version": "v1"
+            },
+            "similarity": 0.794908356211337,
+            "dense_rank": 12,
+            "dense_score": 0.794908356211337,
+            "rrf_score": 0.015277777777777779,
+            "rank": 8,
+            "bm25_rank": null,
+            "evidence_selection_score": 2.1625,
+            "expansion_type": "retrieved",
+            "expansion_sources": [
+              "retrieved"
+            ],
+            "page": 1
+          }
+        ],
+        "query": "What was Microsoft's total revenue in Q4 FY26?",
+        "retrieved_chunks": 8,
+        "analysis": {
+          "query": "What was Microsoft's total revenue in Q4 FY26?",
+          "query_type": "NUMERICAL",
+          "fiscal_periods": [
+            "Q4 FY26"
+          ],
+          "fiscal_periods_inferred": false,
+          "target_metrics": [
+            "revenue"
+          ],
+          "document_preference": "earnings",
+          "requires_calculation": true,
+          "direct_fact_lookup": true,
+          "requires_visual_reasoning": false,
+          "requires_multi_document": false,
+          "is_conversational": false,
+          "is_conceptual": false,
+          "is_summary": false
+        },
+        "validation": {
+          "status": "PASS",
+          "question": "What was Microsoft's total revenue in Q4 FY26?",
+          "citation_results": [],
+          "numerical_validation": {
+            "status": "PASS",
+            "issues": []
+          },
+          "period_validation": {
+            "status": "PASS",
+            "issues": []
+          },
+          "fact_validation": {
+            "status": "PASS",
+            "issues": [],
+            "checked_claims": 2
+          },
+          "evidence_grounding": "PASS",
+          "issues": [],
+          "validated_evidence_ids": [
+            "ev_894937c3",
+            "ev_8755cb02",
+            "ev_58f1efd0",
+            "ev_7af2efb7",
+            "ev_8650476d",
+            "ev_7466b2ba",
+            "ev_da02fa3f",
+            "ev_f601d653",
+            "ev_f2e69855",
+            "ev_7036240b",
+            "ev_75d5b25f",
+            "ev_74349d74",
+            "ev_b98f940c",
+            "ev_484f95dc",
+            "ev_2d23db3e",
+            "ev_7616eb66",
+            "ev_08b88cb3",
+            "ev_4b35d612",
+            "ev_63b821dd",
+            "ev_de43eecb",
+            "ev_4738f50f",
+            "ev_9c522a98",
+            "ev_aea79c68",
+            "ev_537fc293",
+            "ev_46f4f6f4",
+            "ev_d51df7c7",
+            "ev_c94b8652",
+            "ev_69a49a52",
+            "ev_b72e28d8",
+            "ev_4b0cff89",
+            "ev_52cdd375",
+            "ev_938b55ae",
+            "ev_e9937e8d",
+            "ev_8efdaf6c",
+            "ev_a3784530",
+            "ev_832245db",
+            "ev_6c4a12e2",
+            "ev_455f8ef1",
+            "ev_97c3708a",
+            "ev_a8b74020"
+          ]
+        },
+        "cache": {
+          "hit": true,
+          "cache_id": "cache_a4789e41e858",
+          "similarity": 1.0000000000000002
+        },
+        "abstention": {
+          "abstained": false,
+          "reason": "NONE",
+          "message": "",
+          "final_validation_status": "PASS",
+          "original_answer": "Microsoft's total revenue in Q4 FY26 was **$90.0 billion**.\n\n**Source:**\n- **Source 2** (Audited Report / Press Release, `msft_fy26_q4_earnings`, Page 1) explicitly states: \"Revenue was $90.0 billion and increased 18% (up 17% in constant currency)\" for the quarter ended June 30, 2026."
+        },
+        "conversation_id": "conv_4a9810762b10",
+        "usage": {
+          "calls": [],
+          "api_attempts": 0,
+          "token_usage_complete": true,
+          "cached_input_tokens": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "wall_seconds": 0.557960500000263,
+          "cost_usd": null,
+          "cost_status": "requires_versioned_price_schedule"
+        },
+        "workflow": {
+          "engine": "langgraph",
+          "version": "v1-source-bound-2",
+          "request_id": "e48d4429679742fbb05d047ed141ef06",
+          "route": "answer_cache",
+          "nodes": [
+            "load_memory",
+            "analyze",
+            "cag",
+            "answer_cache",
+            "persist_memory"
+          ],
+          "stage_seconds": {
+            "load_memory": 8.999999954539817e-05,
+            "analyze": 0.00012480000077630393,
+            "cag": 1.4100000043981709e-05,
+            "answer_cache": 0.5531336000003648
+          }
+        }
+      },
+      "automated_fact_score": [
+        "Correct",
+        "All required facts verified"
+      ],
+      "same_answer_as_cold": true,
+      "same_evidence_as_cold": true
+    },
+    {
+      "id": "Q03",
+      "mode": "cold",
+      "repeat": 0,
+      "latency_seconds": 123.65028050000001,
+      "quota_wait_seconds": 121.04699999999866,
+      "usage": {
+        "calls": [
+          {
+            "stage": "calculate",
+            "provider": "groq",
+            "model": "qwen/qwen3.8-27b",
+            "status": "success",
+            "seconds": 59.48141579999901,
+            "input_tokens": 3323,
+            "output_tokens": 18,
+            "cached_input_tokens": null
+          },
+          {
+            "stage": "generate",
+            "provider": "groq",
+            "model": "qwen/qwen3.8-27b",
+            "status": "success",
+            "seconds": 62.81774089999999,
+            "input_tokens": 2989,
+            "output_tokens": 192,
+            "cached_input_tokens": null
+          }
+        ],
+        "api_attempts": 2,
+        "token_usage_complete": true,
+        "cached_input_tokens": null,
+        "input_tokens": 6312,
+        "output_tokens": 210,
+        "wall_seconds": 123.65021890000025,
+        "cost_usd": null,
+        "cost_status": "requires_versioned_price_schedule"
+      },
+      "cost_usd": 0.0058896,
+      "cache_hit": false,
+      "response": {
+        "query": "How much did Microsoft return to shareholders in Q2 FY26?",
+        "analysis": {
+          "query": "How much did Microsoft return to shareholders in Q2 FY26?",
+          "query_type": "NUMERICAL",
+          "fiscal_periods": [
+            "Q2 FY26"
+          ],
+          "fiscal_periods_inferred": false,
+          "target_metrics": [],
+          "document_preference": "earnings",
+          "requires_calculation": true,
+          "direct_fact_lookup": false,
+          "requires_visual_reasoning": false,
+          "requires_multi_document": false,
+          "is_conversational": false,
+          "is_conceptual": false,
+          "is_summary": false
+        },
+        "sources": [
+          {
+            "chunk_id": "chk_cadf5075da1747ce",
+            "document_id": "msft_fy26_q2_earnings",
+            "workspace_id": "workspace_default",
+            "company_id": "microsoft",
+            "content": "Revenue in More Personal Computing was $14.3 billion and decreased 3%, with the following business highlights:\n\nRevenue in Productivity and Business Processes was $34.1 billion and increased 16% (up 14% in constant currency), with the following business highlights:\n\nLinkedIn revenue increased 11% (up 10% in constant currency)\n\n# Webcast Details\n\n# Business Outlook\n\nThis momentum is reflected in stories that showcase how our technology is shaping industries and driving customer success. We share innovation updates on our product blogs across Azure, Microsoft 365, and more on our Official Microsoft blog.\n\nMicrosoft returned $12.7 billion to shareholders in the form of dividends and share repurchases in the second quarter of fiscal year 2026, an increase of 32% compared to the second quarter of fiscal year 2025.\n\nMicrosoft 365 Commercial cloud revenue increased 17% (up 14% in constant currency)\n\nRevenue in Intelligent Cloud was $32.9 billion and increased 29% (up 28% in constant currency), with the following business highlights:\n\n# Quarterly Highlights, Product Releases, and Customer Stories\n\nWindows OEM and Devices revenue increased 1% (relatively unchanged in constant currency)\n\nThree Months Ended December 31,",
+            "evidence_ids": [
+              "ev_6550fd6b",
+              "ev_6d88958a",
+              "ev_72cb72e0",
+              "ev_7661eaec",
+              "ev_8a1e2a68",
+              "ev_9dad65f5",
+              "ev_b3e6ace3",
+              "ev_b3f7cf36",
+              "ev_b45ff33e",
+              "ev_b9b61a6d",
+              "ev_eeb6297e",
+              "ev_0c526fb7"
+            ],
+            "section": null,
+            "page_start": 2,
+            "page_end": 3,
+            "chunk_type": "text",
+            "metadata": {
+              "version": "v1"
+            },
+            "similarity": 0.782738400534488,
+            "dense_rank": 11,
+            "dense_score": 0.782738400534488,
+            "rrf_score": 0.015492957746478875,
+            "rank": 1,
+            "bm25_rank": null,
+            "evidence_selection_score": 3.158333333333333,
+            "expansion_type": "retrieved",
+            "expansion_sources": [
+              "retrieved"
+            ],
+            "page": 2
+          },
+          {
+            "chunk_id": "chk_2924c746236d768e",
+            "document_id": "msft_fy26_q2_investor",
+            "workspace_id": "workspace_default",
+            "company_id": "microsoft",
+            "content": "Operating expenses were $17.0 billion, up 5% (up 4% CC) driven by R&D investments in compute capacity and Al talent, as well as impairment charges in our Gaming business\n\nEffective tax rate was 20% and 19% on a non-GAAP basis\n\n# Capital Expenditures\n\nCapital expenditures including assets acquired under finance leases were $37.5 billion, up 66% to support customer demand for our cloud and Al offerings. Roughly two-thirds of capital expenditures were for short-lived assets, primarily GPUs and CPUs, which support Azure platform demand, growing first-party applications and Al solutions, accelerating research and development by our product teams, as well as continued replacement for end-of-life server and networking equipment.\n\nCash flow from operations was $35.8 billion, up 60% driven by strong cloud billings and collections\n\nReturned $12.7 billion to shareholders, up 32%, with $6.8 billion in dividends and $6.0 billion in share repurchases",
+            "evidence_ids": [
+              "ev_be9e05f7",
+              "ev_fdca01af",
+              "ev_145bea42",
+              "ev_260c7a3b",
+              "ev_26892042",
+              "ev_347db229"
+            ],
+            "page_start": 4,
+            "page_end": 5,
+            "section": null,
+            "chunk_type": "text",
+            "metadata": {
+              "version": "v1"
+            },
+            "retrieval_source": "graph",
+            "evidence_selection_score": 3.00625,
+            "expansion_type": "retrieved",
+            "expansion_sources": [
+              "retrieved"
+            ],
+            "page": 4,
+            "rank": 2
+          },
+          {
+            "chunk_id": "chk_7d51d94d0795d580",
+            "document_id": "msft_fy26_q2_earnings",
+            "workspace_id": "workspace_default",
+            "company_id": "microsoft",
+            "content": "Revenue was $81.3 billion and increased 17% (up 15% in constant currency)\n\n\"Microsoft Cloud revenue crossed $50 billion this quarter, reflecting the strong demand for our portfolio of services,\" said Amy Hood, executive vice president and chief financial officer of Microsoft. \"We exceeded expectations across revenue, operating income, and earnings per share.\"\n\nMicrosoft Cloud revenue was $51.5 billion and increased 26% (up 24% in constant currency), and commercial remaining performance obligation increased 110% to $625 billion.\n\n# Microsoft Cloud and AI Strength Drives Second Quarter Results\n\n\"We are only at the beginning phases of AI diffusion and already Microsoft has built an AI business that is larger than some of our biggest franchises,\" said Satya Nadella, chairman and chief executive officer of Microsoft. \"We are pushing the frontier across our entire AI stack to drive new value for our customers and partners.\"\n\nNet income on a GAAP basis was $38.5 billion and increased 60%, and on a non-GAAP basis was $30.9 billion and increased 23% (up 21% in constant currency)\n\nThree Months Ended December 31,",
+            "evidence_ids": [
+              "ev_4f65f9ca",
+              "ev_679c4217",
+              "ev_9347af95",
+              "ev_94eca393",
+              "ev_a6bce325",
+              "ev_b14cbee5",
+              "ev_bdaad839"
+            ],
+            "page_start": 1,
+            "page_end": 1,
+            "section": null,
+            "chunk_type": "text",
+            "metadata": {
+              "version": "v1"
+            },
+            "retrieval_source": "graph",
+            "evidence_selection_score": 2.6552631578947365,
+            "expansion_type": "retrieved",
+            "expansion_sources": [
+              "retrieved"
+            ],
+            "page": 1,
+            "rank": 3
+          },
+          {
+            "chunk_id": "chk_1f784cd278939fa3",
+            "document_id": "msft_fy26_q2_earnings",
+            "workspace_id": "workspace_default",
+            "company_id": "microsoft",
+            "content": "REDMOND, Wash. - January 28, 2026 - Microsoft Corp. today announced the following results for the quarter ended December 31, 2025, as compared to the corresponding period of last fiscal year:\n\nOperating income was $38.3 billion and increased 21% (up 19% in constant currency)\n\nThe following table reconciles our financial results reported in accordance with generally accepted accounting principles (GAAP) to non-GAAP financial results. Additional information regarding our nonGAAP definition is provided below. All growth comparisons relate to the corresponding period in the last fiscal year.\n\nDiluted earnings per share on a GAAP basis was $5.16 and increased 60%, and on a non-GAAP basis was $4.14 and increased 24% (up 21% in constant currency)\n\nNon-GAAP results exclude the impact from investments in OpenAI, explained in the Non-GAAP Definition section below\n\n# Business Highlights\n\nEvery quarter Microsoft delivers hundreds of products, services, and enhancements. These releases are driven by years of significant research and development investments, to empower customers with greater productivity, security, and differentiated value.",
+            "evidence_ids": [
+              "ev_c1d73be0",
+              "ev_c31c7a6d",
+              "ev_d856c6a4",
+              "ev_dba85bbb",
+              "ev_e2cfa21d",
+              "ev_f7caa075",
+              "ev_1619f8df"
+            ],
+            "page_start": 1,
+            "page_end": 2,
+            "section": null,
+            "chunk_type": "text",
+            "metadata": {
+              "version": "v1"
+            },
+            "retrieval_source": "graph",
+            "evidence_selection_score": 2.655,
+            "expansion_type": "retrieved",
+            "expansion_sources": [
+              "retrieved"
+            ],
+            "page": 1,
+            "rank": 4
+          },
+          {
+            "chunk_id": "chk_c41d3357de75cfd4",
+            "document_id": "msft_fy26_q2_investor",
+            "workspace_id": "workspace_default",
+            "company_id": "microsoft",
+            "content": "# Agenda\n\nOther income and expense was $10.0 billion driven by a gain as a result of the OpenAl recapitalization. On a nonGAAP basis, results were $(0.0) billion as interest income was offset by interest expense, losses on investments and derivatives, and foreign currency remeasurement.\n\n# Summary of Results\n\n# FY26 Q2 Financial Summary\n\nCost of revenue increased 19% (up 18% CC) driven by growth in Microsoft Cloud\n\nDiluted earnings per share was $5.16, up 60% (up 58% CC). On a non-GAAP basis, EPS was $4.14, up 24% (up 21% CC).\n\nOperating income grew 21% (up 19% CC)\n\nGross margin increased 16% (up 14% CC) with growth across all segments. Gross margin percentage decreased slightly driven by continued investments in Al infrastructure and growing Al product usage, partially offset by efficiency gains across the Microsoft Cloud and sales mix shift to higher margin businesses.\n\nRevenue increased 17% (up 15% CC) driven by Intelligent Cloud and Productivity and Business Processes, partially offset by More Personal Computing",
+            "evidence_ids": [
+              "ev_f7038bd2",
+              "ev_08808a4e",
+              "ev_262db1a6",
+              "ev_424dc3f9",
+              "ev_480a002c",
+              "ev_50f9463b",
+              "ev_602632f9",
+              "ev_62ea8c7f",
+              "ev_6435a909"
+            ],
+            "section": null,
+            "page_start": 3,
+            "page_end": 4,
+            "chunk_type": "text",
+            "metadata": {
+              "version": "v1"
+            },
+            "similarity": 0.809072446282362,
+            "dense_rank": 1,
+            "dense_score": 0.809072446282362,
+            "rrf_score": 0.01557377049180328,
+            "rank": 5,
+            "bm25_rank": null,
+            "evidence_selection_score": 2.5090909090909093,
+            "expansion_type": "retrieved",
+            "expansion_sources": [
+              "retrieved"
+            ],
+            "page": 3
+          },
+          {
+            "chunk_id": "chk_3423d88d46f240f0",
+            "document_id": "msft_fy26_q2_investor",
+            "workspace_id": "workspace_default",
+            "company_id": "microsoft",
+            "content": "Free cash flow was $5.9 billion, down 9%, reflecting higher capital expenditures to support our cloud and Al offerings\n\nCash paid for property and equipment was $29.9 billion, up 89%, lower than capital expenditures primarily due to finance leases\n\nThe remainder of capital expenditures were for long-lived assets which will support monetization over the next 15-year period and beyond. Finance leases, which are primarily for large datacenter sites, were $6.7B and are recognized at the time of lease commencement.\n\n# FY26 Q2 Financial Highlights",
+            "evidence_ids": [
+              "ev_4fd4a94a",
+              "ev_5121bb00",
+              "ev_531dcd54",
+              "ev_5530a23f"
+            ],
+            "page_start": 5,
+            "page_end": 5,
+            "section": null,
+            "chunk_type": "text",
+            "metadata": {
+              "version": "v1"
+            },
+            "retrieval_source": "graph",
+            "evidence_selection_score": 2.5058823529411764,
+            "expansion_type": "retrieved",
+            "expansion_sources": [
+              "retrieved"
+            ],
+            "page": 5,
+            "rank": 6
+          },
+          {
+            "chunk_id": "chk_7131a2c0d8da7550",
+            "document_id": "msft_fy26_q2_investor",
+            "workspace_id": "workspace_default",
+            "company_id": "microsoft",
+            "content": "| Investor Metrics                                          | FY25 Q2   | FY25 Q3   | FY25 Q4   | FY26 Q1    | FY26 Q2    |\n|-----------------------------------------------------------|-----------|-----------|-----------|------------|------------|\n| Commercial bookings growth (y/y)                          | 67% / 75% | 18% /17%  | 37% / 30% | 112% /111% | 230%/ 228% |\n| Commercial remaining performance obligation (in billions) | $298      | $315      | $368      | $392       | $625       |\n| Microsoft Cloud revenue (in billions)                     | $40.9     | $42.4     | $46.7     | $49.1      | $51.5      |\n| Microsoft Cloud revenue growth (y/y)                      | 21%       | 20%/22%   | 27% / 25% | 26% /25%   | 26%/24%    |\n| Microsoft Cloud gross margin percentage                   | 70%       | %69       | 68%       | 68%        | 67%        |",
+            "evidence_ids": [
+              "ev_9efb0e31"
+            ],
+            "section": null,
+            "page_start": 6,
+            "page_end": 6,
+            "chunk_type": "table",
+            "metadata": {
+              "version": "v1"
+            },
+            "similarity": 0.791482699425061,
+            "dense_rank": 2,
+            "dense_score": 0.791482699425061,
+            "bm25_rank": 1,
+            "rrf_score": 0.037400846113167636,
+            "rank": 7,
+            "evidence_selection_score": 2.1,
+            "expansion_type": "retrieved",
+            "expansion_sources": [
+              "retrieved"
+            ],
+            "page": 6
+          },
+          {
+            "chunk_id": "chk_846b1420fe38db0f",
+            "document_id": "msft_fy26_q2_investor",
+            "workspace_id": "workspace_default",
+            "company_id": "microsoft",
+            "content": "| Investor Metrics                                    | FY25 Q2   | FY25 Q3   | FY25 Q4   | FY26 Q1   | FY26 Q2   |\n|-----------------------------------------------------|-----------|-----------|-----------|-----------|-----------|\n| Microsoft 365 Commercial cloud revenue growth (y/y) | 16%/15%   | 12%/15%   | 18%/16%   | 17%/15%   | 17%/14%   |\n| Microsoft 365 Commercial seat growth (y/y)          | 7%        | 7%        | 6%        | 6%        | 6%        |\n| Microsoft 365 Consumer cloud revenue growth (y/y)   | 8%        | 10% /12%  | 20%       | 26%/25%   | 29%/27%   |\n| LinkedIn revenue growth (y/y)                       | 9%        | 7%/8%     | 9% / 8%   | 10%/9%    | 11%/10%   |\n| Dynamics 365 revenue growth (y/y)                   | 19%/18%   | 16%/18%   | 23%/21%   | 18%/16%   | 19%/17%   |",
+            "evidence_ids": [
+              "ev_2e44d744"
+            ],
+            "section": null,
+            "page_start": 8,
+            "page_end": 8,
+            "chunk_type": "table",
+            "metadata": {
+              "version": "v1"
+            },
+            "similarity": 0.784638000450255,
+            "dense_rank": 10,
+            "dense_score": 0.784638000450255,
+            "bm25_rank": 7,
+            "rrf_score": 0.03359275053304904,
+            "rank": 8,
+            "evidence_selection_score": 2.05,
+            "expansion_type": "retrieved",
+            "expansion_sources": [
+              "retrieved"
+            ],
+            "page": 8
+          }
+        ],
+        "retrieved_chunks": 8,
+        "validation": {
+          "status": "PASS",
+          "question": "How much did Microsoft return to shareholders in Q2 FY26?",
+          "citation_results": [],
+          "numerical_validation": {
+            "status": "PASS",
+            "issues": []
+          },
+          "period_validation": {
+            "status": "PASS",
+            "issues": []
+          },
+          "fact_validation": {
+            "status": "PASS",
+            "issues": [],
+            "checked_claims": 0
+          },
+          "evidence_grounding": "PASS",
+          "issues": [],
+          "validated_evidence_ids": [
+            "ev_d856c6a4",
+            "ev_480a002c",
+            "ev_f7caa075",
+            "ev_be9e05f7",
+            "ev_94eca393",
+            "ev_bdaad839",
+            "ev_5530a23f",
+            "ev_e2cfa21d",
+            "ev_b9b61a6d",
+            "ev_679c4217",
+            "ev_0c526fb7",
+            "ev_b14cbee5",
+            "ev_602632f9",
+            "ev_fdca01af",
+            "ev_5121bb00",
+            "ev_424dc3f9",
+            "ev_262db1a6",
+            "ev_9dad65f5",
+            "ev_b3f7cf36",
+            "ev_6d88958a",
+            "ev_08808a4e",
+            "ev_62ea8c7f",
+            "ev_9efb0e31",
+            "ev_9347af95",
+            "ev_c31c7a6d",
+            "ev_4fd4a94a",
+            "ev_eeb6297e",
+            "ev_50f9463b",
+            "ev_145bea42",
+            "ev_1619f8df",
+            "ev_531dcd54",
+            "ev_a6bce325",
+            "ev_b45ff33e",
+            "ev_8a1e2a68",
+            "ev_6550fd6b",
+            "ev_260c7a3b",
+            "ev_dba85bbb",
+            "ev_7661eaec",
+            "ev_347db229",
+            "ev_c1d73be0",
+            "ev_4f65f9ca",
+            "ev_2e44d744",
+            "ev_f7038bd2",
+            "ev_72cb72e0",
+            "ev_b3e6ace3",
+            "ev_6435a909",
+            "ev_26892042"
+          ]
+        },
+        "answer": "Based on the provided context, Microsoft returned **$12.7 billion** to shareholders in the second quarter of fiscal year 2026 (Q2 FY26).\n\nThis amount consisted of:\n*   **$6.8 billion** in dividends\n*   **$6.0 billion** in share repurchases\n\nThis figure represents a 32% increase compared to the second quarter of fiscal year 2025.\n\n**Sources:**\n*   SOURCE 1 [Audited Report / Press Release]: \"Microsoft returned $12.7 billion to shareholders in the form of dividends and share repurchases in the second quarter of fiscal year 2026...\"\n*   SOURCE 2 [Investor Presentation Slide]: \"Returned $12.7 billion to shareholders, up 32%, with $6.8 billion in dividends and $6.0 billion in share repurchases\"",
+        "abstained": false,
+        "abstention": {
+          "abstained": false,
+          "reason": "NONE",
+          "message": "",
+          "final_validation_status": "PASS",
+          "original_answer": "Based on the provided context, Microsoft returned **$12.7 billion** to shareholders in the second quarter of fiscal year 2026 (Q2 FY26).\n\nThis amount consisted of:\n*   **$6.8 billion** in dividends\n*   **$6.0 billion** in share repurchases\n\nThis figure represents a 32% increase compared to the second quarter of fiscal year 2025.\n\n**Sources:**\n*   SOURCE 1 [Audited Report / Press Release]: \"Microsoft returned $12.7 billion to shareholders in the form of dividends and share repurchases in the second quarter of fiscal year 2026...\"\n*   SOURCE 2 [Investor Presentation Slide]: \"Returned $12.7 billion to shareholders, up 32%, with $6.8 billion in dividends and $6.0 billion in share repurchases\""
+        },
+        "cache": {
+          "hit": false
+        },
+        "conversation_id": "conv_240c84daf2d6",
+        "usage": {
+          "calls": [
+            {
+              "stage": "calculate",
+              "provider": "groq",
+              "model": "qwen/qwen3.8-27b",
+              "status": "success",
+              "seconds": 59.48141579999901,
+              "input_tokens": 3323,
+              "output_tokens": 18,
+              "cached_input_tokens": null
+            },
+            {
+              "stage": "generate",
+              "provider": "groq",
+              "model": "qwen/qwen3.8-27b",
+              "status": "success",
+              "seconds": 62.81774089999999,
+              "input_tokens": 2989,
+              "output_tokens": 192,
+              "cached_input_tokens": null
+            }
+          ],
+          "api_attempts": 2,
+          "token_usage_complete": true,
+          "cached_input_tokens": null,
+          "input_tokens": 6312,
+          "output_tokens": 210,
+          "wall_seconds": 123.65021890000025,
+          "cost_usd": null,
+          "cost_status": "requires_versioned_price_schedule"
+        },
+        "workflow": {
+          "engine": "langgraph",
+          "version": "v1-source-bound-2",
+          "request_id": "d741fe688a83458191cf5dfc3f11ffc5",
+          "route": "rag",
+          "nodes": [
+            "load_memory",
+            "analyze",
+            "cag",
+            "answer_cache",
+            "rewrite",
+            "hybrid_retrieve",
+            "knowledge_retrieve",
+            "select_context",
+            "prepare_context",
+            "calculate",
+            "generate",
+            "validate",
+            "finalize",
+            "persist_memory"
+          ],
+          "stage_seconds": {
+            "load_memory": 0.00014589999955205712,
+            "analyze": 0.00027129999944008887,
+            "cag": 1.5999999959603883e-05,
+            "answer_cache": 0.009863499999482883,
+            "rewrite": 1.880000127130188e-05,
+            "hybrid_retrieve": 0.6511694999990141,
+            "knowledge_retrieve": 0.6462387999999919,
+            "select_context": 0.00268800000048941,
+            "prepare_context": 0.0015395999998872867,
+            "calculate": 59.48182839999936,
+            "generate": 62.81810310000037,
+            "validate": 0.011694499999066466,
+            "finalize": 4.810000064026099e-05
+          },
+          "knowledge_diagnostics": {
+            "company_memory": {
+              "evidence_ids": [],
+              "rehydrated_chunks": 0,
+              "new_candidates": 0
+            },
+            "graph": {
+              "evidence_ids": [
+                "ev_4f65f9ca",
+                "ev_4fd4a94a",
+                "ev_8ed8e9e0",
+                "ev_9347af95",
+                "ev_be9e05f7",
+                "ev_c31c7a6d"
+              ],
+              "rehydrated_chunks": 5,
+              "new_candidates": 5
+            },
+            "selected_sources_with_graph_evidence": 4
+          }
+        }
+      },
+      "automated_fact_score": [
+        "Correct",
+        "All required facts verified"
+      ],
+      "same_answer_as_cold": true,
+      "same_evidence_as_cold": true
+    },
+    {
+      "id": "Q03",
+      "mode": "repeat",
+      "repeat": 1,
+      "latency_seconds": 0.6451961000002484,
+      "quota_wait_seconds": 0.0,
+      "usage": {
+        "calls": [],
+        "api_attempts": 0,
+        "token_usage_complete": true,
+        "cached_input_tokens": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "wall_seconds": 0.6451412000005803,
+        "cost_usd": null,
+        "cost_status": "requires_versioned_price_schedule"
+      },
+      "cost_usd": 0.0,
+      "cache_hit": true,
+      "response": {
+        "answer": "Based on the provided context, Microsoft returned **$12.7 billion** to shareholders in the second quarter of fiscal year 2026 (Q2 FY26).\n\nThis amount consisted of:\n*   **$6.8 billion** in dividends\n*   **$6.0 billion** in share repurchases\n\nThis figure represents a 32% increase compared to the second quarter of fiscal year 2025.\n\n**Sources:**\n*   SOURCE 1 [Audited Report / Press Release]: \"Microsoft returned $12.7 billion to shareholders in the form of dividends and share repurchases in the second quarter of fiscal year 2026...\"\n*   SOURCE 2 [Investor Presentation Slide]: \"Returned $12.7 billion to shareholders, up 32%, with $6.8 billion in dividends and $6.0 billion in share repurchases\"",
+        "abstained": false,
+        "sources": [
+          {
+            "chunk_id": "chk_cadf5075da1747ce",
+            "document_id": "msft_fy26_q2_earnings",
+            "workspace_id": "workspace_default",
+            "company_id": "microsoft",
+            "content": "Revenue in More Personal Computing was $14.3 billion and decreased 3%, with the following business highlights:\n\nRevenue in Productivity and Business Processes was $34.1 billion and increased 16% (up 14% in constant currency), with the following business highlights:\n\nLinkedIn revenue increased 11% (up 10% in constant currency)\n\n# Webcast Details\n\n# Business Outlook\n\nThis momentum is reflected in stories that showcase how our technology is shaping industries and driving customer success. We share innovation updates on our product blogs across Azure, Microsoft 365, and more on our Official Microsoft blog.\n\nMicrosoft returned $12.7 billion to shareholders in the form of dividends and share repurchases in the second quarter of fiscal year 2026, an increase of 32% compared to the second quarter of fiscal year 2025.\n\nMicrosoft 365 Commercial cloud revenue increased 17% (up 14% in constant currency)\n\nRevenue in Intelligent Cloud was $32.9 billion and increased 29% (up 28% in constant currency), with the following business highlights:\n\n# Quarterly Highlights, Product Releases, and Customer Stories\n\nWindows OEM and Devices revenue increased 1% (relatively unchanged in constant currency)\n\nThree Months Ended December 31,",
+            "evidence_ids": [
+              "ev_6550fd6b",
+              "ev_6d88958a",
+              "ev_72cb72e0",
+              "ev_7661eaec",
+              "ev_8a1e2a68",
+              "ev_9dad65f5",
+              "ev_b3e6ace3",
+              "ev_b3f7cf36",
+              "ev_b45ff33e",
+              "ev_b9b61a6d",
+              "ev_eeb6297e",
+              "ev_0c526fb7"
+            ],
+            "section": null,
+            "page_start": 2,
+            "page_end": 3,
+            "chunk_type": "text",
+            "metadata": {
+              "version": "v1"
+            },
+            "similarity": 0.782738400534488,
+            "dense_rank": 11,
+            "dense_score": 0.782738400534488,
+            "rrf_score": 0.015492957746478875,
+            "rank": 1,
+            "bm25_rank": null,
+            "evidence_selection_score": 3.158333333333333,
+            "expansion_type": "retrieved",
+            "expansion_sources": [
+              "retrieved"
+            ],
+            "page": 2
+          },
+          {
+            "chunk_id": "chk_2924c746236d768e",
+            "document_id": "msft_fy26_q2_investor",
+            "workspace_id": "workspace_default",
+            "company_id": "microsoft",
+            "content": "Operating expenses were $17.0 billion, up 5% (up 4% CC) driven by R&D investments in compute capacity and Al talent, as well as impairment charges in our Gaming business\n\nEffective tax rate was 20% and 19% on a non-GAAP basis\n\n# Capital Expenditures\n\nCapital expenditures including assets acquired under finance leases were $37.5 billion, up 66% to support customer demand for our cloud and Al offerings. Roughly two-thirds of capital expenditures were for short-lived assets, primarily GPUs and CPUs, which support Azure platform demand, growing first-party applications and Al solutions, accelerating research and development by our product teams, as well as continued replacement for end-of-life server and networking equipment.\n\nCash flow from operations was $35.8 billion, up 60% driven by strong cloud billings and collections\n\nReturned $12.7 billion to shareholders, up 32%, with $6.8 billion in dividends and $6.0 billion in share repurchases",
+            "evidence_ids": [
+              "ev_be9e05f7",
+              "ev_fdca01af",
+              "ev_145bea42",
+              "ev_260c7a3b",
+              "ev_26892042",
+              "ev_347db229"
+            ],
+            "page_start": 4,
+            "page_end": 5,
+            "section": null,
+            "chunk_type": "text",
+            "metadata": {
+              "version": "v1"
+            },
+            "retrieval_source": "graph",
+            "evidence_selection_score": 3.00625,
+            "expansion_type": "retrieved",
+            "expansion_sources": [
+              "retrieved"
+            ],
+            "page": 4,
+            "rank": 2
+          },
+          {
+            "chunk_id": "chk_7d51d94d0795d580",
+            "document_id": "msft_fy26_q2_earnings",
+            "workspace_id": "workspace_default",
+            "company_id": "microsoft",
+            "content": "Revenue was $81.3 billion and increased 17% (up 15% in constant currency)\n\n\"Microsoft Cloud revenue crossed $50 billion this quarter, reflecting the strong demand for our portfolio of services,\" said Amy Hood, executive vice president and chief financial officer of Microsoft. \"We exceeded expectations across revenue, operating income, and earnings per share.\"\n\nMicrosoft Cloud revenue was $51.5 billion and increased 26% (up 24% in constant currency), and commercial remaining performance obligation increased 110% to $625 billion.\n\n# Microsoft Cloud and AI Strength Drives Second Quarter Results\n\n\"We are only at the beginning phases of AI diffusion and already Microsoft has built an AI business that is larger than some of our biggest franchises,\" said Satya Nadella, chairman and chief executive officer of Microsoft. \"We are pushing the frontier across our entire AI stack to drive new value for our customers and partners.\"\n\nNet income on a GAAP basis was $38.5 billion and increased 60%, and on a non-GAAP basis was $30.9 billion and increased 23% (up 21% in constant currency)\n\nThree Months Ended December 31,",
+            "evidence_ids": [
+              "ev_4f65f9ca",
+              "ev_679c4217",
+              "ev_9347af95",
+              "ev_94eca393",
+              "ev_a6bce325",
+              "ev_b14cbee5",
+              "ev_bdaad839"
+            ],
+            "page_start": 1,
+            "page_end": 1,
+            "section": null,
+            "chunk_type": "text",
+            "metadata": {
+              "version": "v1"
+            },
+            "retrieval_source": "graph",
+            "evidence_selection_score": 2.6552631578947365,
+            "expansion_type": "retrieved",
+            "expansion_sources": [
+              "retrieved"
+            ],
+            "page": 1,
+            "rank": 3
+          },
+          {
+            "chunk_id": "chk_1f784cd278939fa3",
+            "document_id": "msft_fy26_q2_earnings",
+            "workspace_id": "workspace_default",
+            "company_id": "microsoft",
+            "content": "REDMOND, Wash. - January 28, 2026 - Microsoft Corp. today announced the following results for the quarter ended December 31, 2025, as compared to the corresponding period of last fiscal year:\n\nOperating income was $38.3 billion and increased 21% (up 19% in constant currency)\n\nThe following table reconciles our financial results reported in accordance with generally accepted accounting principles (GAAP) to non-GAAP financial results. Additional information regarding our nonGAAP definition is provided below. All growth comparisons relate to the corresponding period in the last fiscal year.\n\nDiluted earnings per share on a GAAP basis was $5.16 and increased 60%, and on a non-GAAP basis was $4.14 and increased 24% (up 21% in constant currency)\n\nNon-GAAP results exclude the impact from investments in OpenAI, explained in the Non-GAAP Definition section below\n\n# Business Highlights\n\nEvery quarter Microsoft delivers hundreds of products, services, and enhancements. These releases are driven by years of significant research and development investments, to empower customers with greater productivity, security, and differentiated value.",
+            "evidence_ids": [
+              "ev_c1d73be0",
+              "ev_c31c7a6d",
+              "ev_d856c6a4",
+              "ev_dba85bbb",
+              "ev_e2cfa21d",
+              "ev_f7caa075",
+              "ev_1619f8df"
+            ],
+            "page_start": 1,
+            "page_end": 2,
+            "section": null,
+            "chunk_type": "text",
+            "metadata": {
+              "version": "v1"
+            },
+            "retrieval_source": "graph",
+            "evidence_selection_score": 2.655,
+            "expansion_type": "retrieved",
+            "expansion_sources": [
+              "retrieved"
+            ],
+            "page": 1,
+            "rank": 4
+          },
+          {
+            "chunk_id": "chk_c41d3357de75cfd4",
+            "document_id": "msft_fy26_q2_investor",
+            "workspace_id": "workspace_default",
+            "company_id": "microsoft",
+            "content": "# Agenda\n\nOther income and expense was $10.0 billion driven by a gain as a result of the OpenAl recapitalization. On a nonGAAP basis, results were $(0.0) billion as interest income was offset by interest expense, losses on investments and derivatives, and foreign currency remeasurement.\n\n# Summary of Results\n\n# FY26 Q2 Financial Summary\n\nCost of revenue increased 19% (up 18% CC) driven by growth in Microsoft Cloud\n\nDiluted earnings per share was $5.16, up 60% (up 58% CC). On a non-GAAP basis, EPS was $4.14, up 24% (up 21% CC).\n\nOperating income grew 21% (up 19% CC)\n\nGross margin increased 16% (up 14% CC) with growth across all segments. Gross margin percentage decreased slightly driven by continued investments in Al infrastructure and growing Al product usage, partially offset by efficiency gains across the Microsoft Cloud and sales mix shift to higher margin businesses.\n\nRevenue increased 17% (up 15% CC) driven by Intelligent Cloud and Productivity and Business Processes, partially offset by More Personal Computing",
+            "evidence_ids": [
+              "ev_f7038bd2",
+              "ev_08808a4e",
+              "ev_262db1a6",
+              "ev_424dc3f9",
+              "ev_480a002c",
+              "ev_50f9463b",
+              "ev_602632f9",
+              "ev_62ea8c7f",
+              "ev_6435a909"
+            ],
+            "section": null,
+            "page_start": 3,
+            "page_end": 4,
+            "chunk_type": "text",
+            "metadata": {
+              "version": "v1"
+            },
+            "similarity": 0.809072446282362,
+            "dense_rank": 1,
+            "dense_score": 0.809072446282362,
+            "rrf_score": 0.01557377049180328,
+            "rank": 5,
+            "bm25_rank": null,
+            "evidence_selection_score": 2.5090909090909093,
+            "expansion_type": "retrieved",
+            "expansion_sources": [
+              "retrieved"
+            ],
+            "page": 3
+          },
+          {
+            "chunk_id": "chk_3423d88d46f240f0",
+            "document_id": "msft_fy26_q2_investor",
+            "workspace_id": "workspace_default",
+            "company_id": "microsoft",
+            "content": "Free cash flow was $5.9 billion, down 9%, reflecting higher capital expenditures to support our cloud and Al offerings\n\nCash paid for property and equipment was $29.9 billion, up 89%, lower than capital expenditures primarily due to finance leases\n\nThe remainder of capital expenditures were for long-lived assets which will support monetization over the next 15-year period and beyond. Finance leases, which are primarily for large datacenter sites, were $6.7B and are recognized at the time of lease commencement.\n\n# FY26 Q2 Financial Highlights",
+            "evidence_ids": [
+              "ev_4fd4a94a",
+              "ev_5121bb00",
+              "ev_531dcd54",
+              "ev_5530a23f"
+            ],
+            "page_start": 5,
+            "page_end": 5,
+            "section": null,
+            "chunk_type": "text",
+            "metadata": {
+              "version": "v1"
+            },
+            "retrieval_source": "graph",
+            "evidence_selection_score": 2.5058823529411764,
+            "expansion_type": "retrieved",
+            "expansion_sources": [
+              "retrieved"
+            ],
+            "page": 5,
+            "rank": 6
+          },
+          {
+            "chunk_id": "chk_7131a2c0d8da7550",
+            "document_id": "msft_fy26_q2_investor",
+            "workspace_id": "workspace_default",
+            "company_id": "microsoft",
+            "content": "| Investor Metrics                                          | FY25 Q2   | FY25 Q3   | FY25 Q4   | FY26 Q1    | FY26 Q2    |\n|-----------------------------------------------------------|-----------|-----------|-----------|------------|------------|\n| Commercial bookings growth (y/y)                          | 67% / 75% | 18% /17%  | 37% / 30% | 112% /111% | 230%/ 228% |\n| Commercial remaining performance obligation (in billions) | $298      | $315      | $368      | $392       | $625       |\n| Microsoft Cloud revenue (in billions)                     | $40.9     | $42.4     | $46.7     | $49.1      | $51.5      |\n| Microsoft Cloud revenue growth (y/y)                      | 21%       | 20%/22%   | 27% / 25% | 26% /25%   | 26%/24%    |\n| Microsoft Cloud gross margin percentage                   | 70%       | %69       | 68%       | 68%        | 67%        |",
+            "evidence_ids": [
+              "ev_9efb0e31"
+            ],
+            "section": null,
+            "page_start": 6,
+            "page_end": 6,
+            "chunk_type": "table",
+            "metadata": {
+              "version": "v1"
+            },
+            "similarity": 0.791482699425061,
+            "dense_rank": 2,
+            "dense_score": 0.791482699425061,
+            "bm25_rank": 1,
+            "rrf_score": 0.037400846113167636,
+            "rank": 7,
+            "evidence_selection_score": 2.1,
+            "expansion_type": "retrieved",
+            "expansion_sources": [
+              "retrieved"
+            ],
+            "page": 6
+          },
+          {
+            "chunk_id": "chk_846b1420fe38db0f",
+            "document_id": "msft_fy26_q2_investor",
+            "workspace_id": "workspace_default",
+            "company_id": "microsoft",
+            "content": "| Investor Metrics                                    | FY25 Q2   | FY25 Q3   | FY25 Q4   | FY26 Q1   | FY26 Q2   |\n|-----------------------------------------------------|-----------|-----------|-----------|-----------|-----------|\n| Microsoft 365 Commercial cloud revenue growth (y/y) | 16%/15%   | 12%/15%   | 18%/16%   | 17%/15%   | 17%/14%   |\n| Microsoft 365 Commercial seat growth (y/y)          | 7%        | 7%        | 6%        | 6%        | 6%        |\n| Microsoft 365 Consumer cloud revenue growth (y/y)   | 8%        | 10% /12%  | 20%       | 26%/25%   | 29%/27%   |\n| LinkedIn revenue growth (y/y)                       | 9%        | 7%/8%     | 9% / 8%   | 10%/9%    | 11%/10%   |\n| Dynamics 365 revenue growth (y/y)                   | 19%/18%   | 16%/18%   | 23%/21%   | 18%/16%   | 19%/17%   |",
+            "evidence_ids": [
+              "ev_2e44d744"
+            ],
+            "section": null,
+            "page_start": 8,
+            "page_end": 8,
+            "chunk_type": "table",
+            "metadata": {
+              "version": "v1"
+            },
+            "similarity": 0.784638000450255,
+            "dense_rank": 10,
+            "dense_score": 0.784638000450255,
+            "bm25_rank": 7,
+            "rrf_score": 0.03359275053304904,
+            "rank": 8,
+            "evidence_selection_score": 2.05,
+            "expansion_type": "retrieved",
+            "expansion_sources": [
+              "retrieved"
+            ],
+            "page": 8
+          }
+        ],
+        "query": "How much did Microsoft return to shareholders in Q2 FY26?",
+        "retrieved_chunks": 8,
+        "analysis": {
+          "query": "How much did Microsoft return to shareholders in Q2 FY26?",
+          "query_type": "NUMERICAL",
+          "fiscal_periods": [
+            "Q2 FY26"
+          ],
+          "fiscal_periods_inferred": false,
+          "target_metrics": [],
+          "document_preference": "earnings",
+          "requires_calculation": true,
+          "direct_fact_lookup": false,
+          "requires_visual_reasoning": false,
+          "requires_multi_document": false,
+          "is_conversational": false,
+          "is_conceptual": false,
+          "is_summary": false
+        },
+        "validation": {
+          "status": "PASS",
+          "question": "How much did Microsoft return to shareholders in Q2 FY26?",
+          "citation_results": [],
+          "numerical_validation": {
+            "status": "PASS",
+            "issues": []
+          },
+          "period_validation": {
+            "status": "PASS",
+            "issues": []
+          },
+          "fact_validation": {
+            "status": "PASS",
+            "issues": [],
+            "checked_claims": 0
+          },
+          "evidence_grounding": "PASS",
+          "issues": [],
+          "validated_evidence_ids": [
+            "ev_d856c6a4",
+            "ev_480a002c",
+            "ev_f7caa075",
+            "ev_be9e05f7",
+            "ev_94eca393",
+            "ev_bdaad839",
+            "ev_5530a23f",
+            "ev_e2cfa21d",
+            "ev_b9b61a6d",
+            "ev_679c4217",
+            "ev_0c526fb7",
+            "ev_b14cbee5",
+            "ev_602632f9",
+            "ev_fdca01af",
+            "ev_5121bb00",
+            "ev_424dc3f9",
+            "ev_262db1a6",
+            "ev_9dad65f5",
+            "ev_b3f7cf36",
+            "ev_6d88958a",
+            "ev_08808a4e",
+            "ev_62ea8c7f",
+            "ev_9efb0e31",
+            "ev_9347af95",
+            "ev_c31c7a6d",
+            "ev_4fd4a94a",
+            "ev_eeb6297e",
+            "ev_50f9463b",
+            "ev_145bea42",
+            "ev_1619f8df",
+            "ev_531dcd54",
+            "ev_a6bce325",
+            "ev_b45ff33e",
+            "ev_8a1e2a68",
+            "ev_6550fd6b",
+            "ev_260c7a3b",
+            "ev_dba85bbb",
+            "ev_7661eaec",
+            "ev_347db229",
+            "ev_c1d73be0",
+            "ev_4f65f9ca",
+            "ev_2e44d744",
+            "ev_f7038bd2",
+            "ev_72cb72e0",
+            "ev_b3e6ace3",
+            "ev_6435a909",
+            "ev_26892042"
+          ]
+        },
+        "cache": {
+          "hit": true,
+          "cache_id": "cache_c808f2c46bcd",
+          "similarity": 0.9999999999999998
+        },
+        "abstention": {
+          "abstained": false,
+          "reason": "NONE",
+          "message": "",
+          "final_validation_status": "PASS",
+          "original_answer": "Based on the provided context, Microsoft returned **$12.7 billion** to shareholders in the second quarter of fiscal year 2026 (Q2 FY26).\n\nThis amount consisted of:\n*   **$6.8 billion** in dividends\n*   **$6.0 billion** in share repurchases\n\nThis figure represents a 32% increase compared to the second quarter of fiscal year 2025.\n\n**Sources:**\n*   SOURCE 1 [Audited Report / Press Release]: \"Microsoft returned $12.7 billion to shareholders in the form of dividends and share repurchases in the second quarter of fiscal year 2026...\"\n*   SOURCE 2 [Investor Presentation Slide]: \"Returned $12.7 billion to shareholders, up 32%, with $6.8 billion in dividends and $6.0 billion in share repurchases\""
+        },
+        "conversation_id": "conv_b4be797ac1d3",
+        "usage": {
+          "calls": [],
+          "api_attempts": 0,
+          "token_usage_complete": true,
+          "cached_input_tokens": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "wall_seconds": 0.6451412000005803,
+          "cost_usd": null,
+          "cost_status": "requires_versioned_price_schedule"
+        },
+        "workflow": {
+          "engine": "langgraph",
+          "version": "v1-source-bound-2",
+          "request_id": "84d25512616c480487beaa22a2dc9945",
+          "route": "answer_cache",
+          "nodes": [
+            "load_memory",
+            "analyze",
+            "cag",
+            "answer_cache",
+            "persist_memory"
+          ],
+          "stage_seconds": {
+            "load_memory": 0.00012730000162264332,
+            "analyze": 0.0001560000000608852,
+            "cag": 1.700000029813964e-05,
+            "answer_cache": 0.6378715999999258
+          }
+        }
+      },
+      "automated_fact_score": [
+        "Correct",
+        "All required facts verified"
+      ],
+      "same_answer_as_cold": true,
+      "same_evidence_as_cold": true
+    },
+    {
+      "id": "Q03",
+      "mode": "repeat",
+      "repeat": 2,
+      "latency_seconds": 0.4872844999990775,
+      "quota_wait_seconds": 0.0,
+      "usage": {
+        "calls": [],
+        "api_attempts": 0,
+        "token_usage_complete": true,
+        "cached_input_tokens": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "wall_seconds": 0.4872262999997474,
+        "cost_usd": null,
+        "cost_status": "requires_versioned_price_schedule"
+      },
+      "cost_usd": 0.0,
+      "cache_hit": true,
+      "response": {
+        "answer": "Based on the provided context, Microsoft returned **$12.7 billion** to shareholders in the second quarter of fiscal year 2026 (Q2 FY26).\n\nThis amount consisted of:\n*   **$6.8 billion** in dividends\n*   **$6.0 billion** in share repurchases\n\nThis figure represents a 32% increase compared to the second quarter of fiscal year 2025.\n\n**Sources:**\n*   SOURCE 1 [Audited Report / Press Release]: \"Microsoft returned $12.7 billion to shareholders in the form of dividends and share repurchases in the second quarter of fiscal year 2026...\"\n*   SOURCE 2 [Investor Presentation Slide]: \"Returned $12.7 billion to shareholders, up 32%, with $6.8 billion in dividends and $6.0 billion in share repurchases\"",
+        "abstained": false,
+        "sources": [
+          {
+            "chunk_id": "chk_cadf5075da1747ce",
+            "document_id": "msft_fy26_q2_earnings",
+            "workspace_id": "workspace_default",
+            "company_id": "microsoft",
+            "content": "Revenue in More Personal Computing was $14.3 billion and decreased 3%, with the following business highlights:\n\nRevenue in Productivity and Business Processes was $34.1 billion and increased 16% (up 14% in constant currency), with the following business highlights:\n\nLinkedIn revenue increased 11% (up 10% in constant currency)\n\n# Webcast Details\n\n# Business Outlook\n\nThis momentum is reflected in stories that showcase how our technology is shaping industries and driving customer success. We share innovation updates on our product blogs across Azure, Microsoft 365, and more on our Official Microsoft blog.\n\nMicrosoft returned $12.7 billion to shareholders in the form of dividends and share repurchases in the second quarter of fiscal year 2026, an increase of 32% compared to the second quarter of fiscal year 2025.\n\nMicrosoft 365 Commercial cloud revenue increased 17% (up 14% in constant currency)\n\nRevenue in Intelligent Cloud was $32.9 billion and increased 29% (up 28% in constant currency), with the following business highlights:\n\n# Quarterly Highlights, Product Releases, and Customer Stories\n\nWindows OEM and Devices revenue increased 1% (relatively unchanged in constant currency)\n\nThree Months Ended December 31,",
+            "evidence_ids": [
+              "ev_6550fd6b",
+              "ev_6d88958a",
+              "ev_72cb72e0",
+              "ev_7661eaec",
+              "ev_8a1e2a68",
+              "ev_9dad65f5",
+              "ev_b3e6ace3",
+              "ev_b3f7cf36",
+              "ev_b45ff33e",
+              "ev_b9b61a6d",
+              "ev_eeb6297e",
+              "ev_0c526fb7"
+            ],
+            "section": null,
+            "page_start": 2,
+            "page_end": 3,
+            "chunk_type": "text",
+            "metadata": {
+              "version": "v1"
+            },
+            "similarity": 0.782738400534488,
+            "dense_rank": 11,
+            "dense_score": 0.782738400534488,
+            "rrf_score": 0.015492957746478875,
+            "rank": 1,
+            "bm25_rank": null,
+            "evidence_selection_score": 3.158333333333333,
+            "expansion_type": "retrieved",
+            "expansion_sources": [
+              "retrieved"
+            ],
+            "page": 2
+          },
+          {
+            "chunk_id": "chk_2924c746236d768e",
+            "document_id": "msft_fy26_q2_investor",
+            "workspace_id": "workspace_default",
+            "company_id": "microsoft",
+            "content": "Operating expenses were $17.0 billion, up 5% (up 4% CC) driven by R&D investments in compute capacity and Al talent, as well as impairment charges in our Gaming business\n\nEffective tax rate was 20% and 19% on a non-GAAP basis\n\n# Capital Expenditures\n\nCapital expenditures including assets acquired under finance leases were $37.5 billion, up 66% to support customer demand for our cloud and Al offerings. Roughly two-thirds of capital expenditures were for short-lived assets, primarily GPUs and CPUs, which support Azure platform demand, growing first-party applications and Al solutions, accelerating research and development by our product teams, as well as continued replacement for end-of-life server and networking equipment.\n\nCash flow from operations was $35.8 billion, up 60% driven by strong cloud billings and collections\n\nReturned $12.7 billion to shareholders, up 32%, with $6.8 billion in dividends and $6.0 billion in share repurchases",
+            "evidence_ids": [
+              "ev_be9e05f7",
+              "ev_fdca01af",
+              "ev_145bea42",
+              "ev_260c7a3b",
+              "ev_26892042",
+              "ev_347db229"
+            ],
+            "page_start": 4,
+            "page_end": 5,
+            "section": null,
+            "chunk_type": "text",
+            "metadata": {
+              "version": "v1"
+            },
+            "retrieval_source": "graph",
+            "evidence_selection_score": 3.00625,
+            "expansion_type": "retrieved",
+            "expansion_sources": [
+              "retrieved"
+            ],
+            "page": 4,
+            "rank": 2
+          },
+          {
+            "chunk_id": "chk_7d51d94d0795d580",
+            "document_id": "msft_fy26_q2_earnings",
+            "workspace_id": "workspace_default",
+            "company_id": "microsoft",
+            "content": "Revenue was $81.3 billion and increased 17% (up 15% in constant currency)\n\n\"Microsoft Cloud revenue crossed $50 billion this quarter, reflecting the strong demand for our portfolio of services,\" said Amy Hood, executive vice president and chief financial officer of Microsoft. \"We exceeded expectations across revenue, operating income, and earnings per share.\"\n\nMicrosoft Cloud revenue was $51.5 billion and increased 26% (up 24% in constant currency), and commercial remaining performance obligation increased 110% to $625 billion.\n\n# Microsoft Cloud and AI Strength Drives Second Quarter Results\n\n\"We are only at the beginning phases of AI diffusion and already Microsoft has built an AI business that is larger than some of our biggest franchises,\" said Satya Nadella, chairman and chief executive officer of Microsoft. \"We are pushing the frontier across our entire AI stack to drive new value for our customers and partners.\"\n\nNet income on a GAAP basis was $38.5 billion and increased 60%, and on a non-GAAP basis was $30.9 billion and increased 23% (up 21% in constant currency)\n\nThree Months Ended December 31,",
+            "evidence_ids": [
+              "ev_4f65f9ca",
+              "ev_679c4217",
+              "ev_9347af95",
+              "ev_94eca393",
+              "ev_a6bce325",
+              "ev_b14cbee5",
+              "ev_bdaad839"
+            ],
+            "page_start": 1,
+            "page_end": 1,
+            "section": null,
+            "chunk_type": "text",
+            "metadata": {
+              "version": "v1"
+            },
+            "retrieval_source": "graph",
+            "evidence_selection_score": 2.6552631578947365,
+            "expansion_type": "retrieved",
+            "expansion_sources": [
+              "retrieved"
+            ],
+            "page": 1,
+            "rank": 3
+          },
+          {
+            "chunk_id": "chk_1f784cd278939fa3",
+            "document_id": "msft_fy26_q2_earnings",
+            "workspace_id": "workspace_default",
+            "company_id": "microsoft",
+            "content": "REDMOND, Wash. - January 28, 2026 - Microsoft Corp. today announced the following results for the quarter ended December 31, 2025, as compared to the corresponding period of last fiscal year:\n\nOperating income was $38.3 billion and increased 21% (up 19% in constant currency)\n\nThe following table reconciles our financial results reported in accordance with generally accepted accounting principles (GAAP) to non-GAAP financial results. Additional information regarding our nonGAAP definition is provided below. All growth comparisons relate to the corresponding period in the last fiscal year.\n\nDiluted earnings per share on a GAAP basis was $5.16 and increased 60%, and on a non-GAAP basis was $4.14 and increased 24% (up 21% in constant currency)\n\nNon-GAAP results exclude the impact from investments in OpenAI, explained in the Non-GAAP Definition section below\n\n# Business Highlights\n\nEvery quarter Microsoft delivers hundreds of products, services, and enhancements. These releases are driven by years of significant research and development investments, to empower customers with greater productivity, security, and differentiated value.",
+            "evidence_ids": [
+              "ev_c1d73be0",
+              "ev_c31c7a6d",
+              "ev_d856c6a4",
+              "ev_dba85bbb",
+              "ev_e2cfa21d",
+              "ev_f7caa075",
+              "ev_1619f8df"
+            ],
+            "page_start": 1,
+            "page_end": 2,
+            "section": null,
+            "chunk_type": "text",
+            "metadata": {
+              "version": "v1"
+            },
+            "retrieval_source": "graph",
+            "evidence_selection_score": 2.655,
+            "expansion_type": "retrieved",
+            "expansion_sources": [
+              "retrieved"
+            ],
+            "page": 1,
+            "rank": 4
+          },
+          {
+            "chunk_id": "chk_c41d3357de75cfd4",
+            "document_id": "msft_fy26_q2_investor",
+            "workspace_id": "workspace_default",
+            "company_id": "microsoft",
+            "content": "# Agenda\n\nOther income and expense was $10.0 billion driven by a gain as a result of the OpenAl recapitalization. On a nonGAAP basis, results were $(0.0) billion as interest income was offset by interest expense, losses on investments and derivatives, and foreign currency remeasurement.\n\n# Summary of Results\n\n# FY26 Q2 Financial Summary\n\nCost of revenue increased 19% (up 18% CC) driven by growth in Microsoft Cloud\n\nDiluted earnings per share was $5.16, up 60% (up 58% CC). On a non-GAAP basis, EPS was $4.14, up 24% (up 21% CC).\n\nOperating income grew 21% (up 19% CC)\n\nGross margin increased 16% (up 14% CC) with growth across all segments. Gross margin percentage decreased slightly driven by continued investments in Al infrastructure and growing Al product usage, partially offset by efficiency gains across the Microsoft Cloud and sales mix shift to higher margin businesses.\n\nRevenue increased 17% (up 15% CC) driven by Intelligent Cloud and Productivity and Business Processes, partially offset by More Personal Computing",
+            "evidence_ids": [
+              "ev_f7038bd2",
+              "ev_08808a4e",
+              "ev_262db1a6",
+              "ev_424dc3f9",
+              "ev_480a002c",
+              "ev_50f9463b",
+              "ev_602632f9",
+              "ev_62ea8c7f",
+              "ev_6435a909"
+            ],
+            "section": null,
+            "page_start": 3,
+            "page_end": 4,
+            "chunk_type": "text",
+            "metadata": {
+              "version": "v1"
+            },
+            "similarity": 0.809072446282362,
+            "dense_rank": 1,
+            "dense_score": 0.809072446282362,
+            "rrf_score": 0.01557377049180328,
+            "rank": 5,
+            "bm25_rank": null,
+            "evidence_selection_score": 2.5090909090909093,
+            "expansion_type": "retrieved",
+            "expansion_sources": [
+              "retrieved"
+            ],
+            "page": 3
+          },
+          {
+            "chunk_id": "chk_3423d88d46f240f0",
+            "document_id": "msft_fy26_q2_investor",
+            "workspace_id": "workspace_default",
+            "company_id": "microsoft",
+            "content": "Free cash flow was $5.9 billion, down 9%, reflecting higher capital expenditures to support our cloud and Al offerings\n\nCash paid for property and equipment was $29.9 billion, up 89%, lower than capital expenditures primarily due to finance leases\n\nThe remainder of capital expenditures were for long-lived assets which will support monetization over the next 15-year period and beyond. Finance leases, which are primarily for large datacenter sites, were $6.7B and are recognized at the time of lease commencement.\n\n# FY26 Q2 Financial Highlights",
+            "evidence_ids": [
+              "ev_4fd4a94a",
+              "ev_5121bb00",
+              "ev_531dcd54",
+              "ev_5530a23f"
+            ],
+            "page_start": 5,
+            "page_end": 5,
+            "section": null,
+            "chunk_type": "text",
+            "metadata": {
+              "version": "v1"
+            },
+            "retrieval_source": "graph",
+            "evidence_selection_score": 2.5058823529411764,
+            "expansion_type": "retrieved",
+            "expansion_sources": [
+              "retrieved"
+            ],
+            "page": 5,
+            "rank": 6
+          },
+          {
+            "chunk_id": "chk_7131a2c0d8da7550",
+            "document_id": "msft_fy26_q2_investor",
+            "workspace_id": "workspace_default",
+            "company_id": "microsoft",
+            "content": "| Investor Metrics                                          | FY25 Q2   | FY25 Q3   | FY25 Q4   | FY26 Q1    | FY26 Q2    |\n|-----------------------------------------------------------|-----------|-----------|-----------|------------|------------|\n| Commercial bookings growth (y/y)                          | 67% / 75% | 18% /17%  | 37% / 30% | 112% /111% | 230%/ 228% |\n| Commercial remaining performance obligation (in billions) | $298      | $315      | $368      | $392       | $625       |\n| Microsoft Cloud revenue (in billions)                     | $40.9     | $42.4     | $46.7     | $49.1      | $51.5      |\n| Microsoft Cloud revenue growth (y/y)                      | 21%       | 20%/22%   | 27% / 25% | 26% /25%   | 26%/24%    |\n| Microsoft Cloud gross margin percentage                   | 70%       | %69       | 68%       | 68%        | 67%        |",
+            "evidence_ids": [
+              "ev_9efb0e31"
+            ],
+            "section": null,
+            "page_start": 6,
+            "page_end": 6,
+            "chunk_type": "table",
+            "metadata": {
+              "version": "v1"
+            },
+            "similarity": 0.791482699425061,
+            "dense_rank": 2,
+            "dense_score": 0.791482699425061,
+            "bm25_rank": 1,
+            "rrf_score": 0.037400846113167636,
+            "rank": 7,
+            "evidence_selection_score": 2.1,
+            "expansion_type": "retrieved",
+            "expansion_sources": [
+              "retrieved"
+            ],
+            "page": 6
+          },
+          {
+            "chunk_id": "chk_846b1420fe38db0f",
+            "document_id": "msft_fy26_q2_investor",
+            "workspace_id": "workspace_default",
+            "company_id": "microsoft",
+            "content": "| Investor Metrics                                    | FY25 Q2   | FY25 Q3   | FY25 Q4   | FY26 Q1   | FY26 Q2   |\n|-----------------------------------------------------|-----------|-----------|-----------|-----------|-----------|\n| Microsoft 365 Commercial cloud revenue growth (y/y) | 16%/15%   | 12%/15%   | 18%/16%   | 17%/15%   | 17%/14%   |\n| Microsoft 365 Commercial seat growth (y/y)          | 7%        | 7%        | 6%        | 6%        | 6%        |\n| Microsoft 365 Consumer cloud revenue growth (y/y)   | 8%        | 10% /12%  | 20%       | 26%/25%   | 29%/27%   |\n| LinkedIn revenue growth (y/y)                       | 9%        | 7%/8%     | 9% / 8%   | 10%/9%    | 11%/10%   |\n| Dynamics 365 revenue growth (y/y)                   | 19%/18%   | 16%/18%   | 23%/21%   | 18%/16%   | 19%/17%   |",
+            "evidence_ids": [
+              "ev_2e44d744"
+            ],
+            "section": null,
+            "page_start": 8,
+            "page_end": 8,
+            "chunk_type": "table",
+            "metadata": {
+              "version": "v1"
+            },
+            "similarity": 0.784638000450255,
+            "dense_rank": 10,
+            "dense_score": 0.784638000450255,
+            "bm25_rank": 7,
+            "rrf_score": 0.03359275053304904,
+            "rank": 8,
+            "evidence_selection_score": 2.05,
+            "expansion_type": "retrieved",
+            "expansion_sources": [
+              "retrieved"
+            ],
+            "page": 8
+          }
+        ],
+        "query": "How much did Microsoft return to shareholders in Q2 FY26?",
+        "retrieved_chunks": 8,
+        "analysis": {
+          "query": "How much did Microsoft return to shareholders in Q2 FY26?",
+          "query_type": "NUMERICAL",
+          "fiscal_periods": [
+            "Q2 FY26"
+          ],
+          "fiscal_periods_inferred": false,
+          "target_metrics": [],
+          "document_preference": "earnings",
+          "requires_calculation": true,
+          "direct_fact_lookup": false,
+          "requires_visual_reasoning": false,
+          "requires_multi_document": false,
+          "is_conversational": false,
+          "is_conceptual": false,
+          "is_summary": false
+        },
+        "validation": {
+          "status": "PASS",
+          "question": "How much did Microsoft return to shareholders in Q2 FY26?",
+          "citation_results": [],
+          "numerical_validation": {
+            "status": "PASS",
+            "issues": []
+          },
+          "period_validation": {
+            "status": "PASS",
+            "issues": []
+          },
+          "fact_validation": {
+            "status": "PASS",
+            "issues": [],
+            "checked_claims": 0
+          },
+          "evidence_grounding": "PASS",
+          "issues": [],
+          "validated_evidence_ids": [
+            "ev_d856c6a4",
+            "ev_480a002c",
+            "ev_f7caa075",
+            "ev_be9e05f7",
+            "ev_94eca393",
+            "ev_bdaad839",
+            "ev_5530a23f",
+            "ev_e2cfa21d",
+            "ev_b9b61a6d",
+            "ev_679c4217",
+            "ev_0c526fb7",
+            "ev_b14cbee5",
+            "ev_602632f9",
+            "ev_fdca01af",
+            "ev_5121bb00",
+            "ev_424dc3f9",
+            "ev_262db1a6",
+            "ev_9dad65f5",
+            "ev_b3f7cf36",
+            "ev_6d88958a",
+            "ev_08808a4e",
+            "ev_62ea8c7f",
+            "ev_9efb0e31",
+            "ev_9347af95",
+            "ev_c31c7a6d",
+            "ev_4fd4a94a",
+            "ev_eeb6297e",
+            "ev_50f9463b",
+            "ev_145bea42",
+            "ev_1619f8df",
+            "ev_531dcd54",
+            "ev_a6bce325",
+            "ev_b45ff33e",
+            "ev_8a1e2a68",
+            "ev_6550fd6b",
+            "ev_260c7a3b",
+            "ev_dba85bbb",
+            "ev_7661eaec",
+            "ev_347db229",
+            "ev_c1d73be0",
+            "ev_4f65f9ca",
+            "ev_2e44d744",
+            "ev_f7038bd2",
+            "ev_72cb72e0",
+            "ev_b3e6ace3",
+            "ev_6435a909",
+            "ev_26892042"
+          ]
+        },
+        "cache": {
+          "hit": true,
+          "cache_id": "cache_c808f2c46bcd",
+          "similarity": 0.9999999999999998
+        },
+        "abstention": {
+          "abstained": false,
+          "reason": "NONE",
+          "message": "",
+          "final_validation_status": "PASS",
+          "original_answer": "Based on the provided context, Microsoft returned **$12.7 billion** to shareholders in the second quarter of fiscal year 2026 (Q2 FY26).\n\nThis amount consisted of:\n*   **$6.8 billion** in dividends\n*   **$6.0 billion** in share repurchases\n\nThis figure represents a 32% increase compared to the second quarter of fiscal year 2025.\n\n**Sources:**\n*   SOURCE 1 [Audited Report / Press Release]: \"Microsoft returned $12.7 billion to shareholders in the form of dividends and share repurchases in the second quarter of fiscal year 2026...\"\n*   SOURCE 2 [Investor Presentation Slide]: \"Returned $12.7 billion to shareholders, up 32%, with $6.8 billion in dividends and $6.0 billion in share repurchases\""
+        },
+        "conversation_id": "conv_b218d502ea3e",
+        "usage": {
+          "calls": [],
+          "api_attempts": 0,
+          "token_usage_complete": true,
+          "cached_input_tokens": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "wall_seconds": 0.4872262999997474,
+          "cost_usd": null,
+          "cost_status": "requires_versioned_price_schedule"
+        },
+        "workflow": {
+          "engine": "langgraph",
+          "version": "v1-source-bound-2",
+          "request_id": "de9eb546a30e4975a669583973b1752b",
+          "route": "answer_cache",
+          "nodes": [
+            "load_memory",
+            "analyze",
+            "cag",
+            "answer_cache",
+            "persist_memory"
+          ],
+          "stage_seconds": {
+            "load_memory": 9.090000094147399e-05,
+            "analyze": 0.00011170000107085798,
+            "cag": 1.4200000805431046e-05,
+            "answer_cache": 0.48166029999993043
+          }
+        }
+      },
+      "automated_fact_score": [
+        "Correct",
+        "All required facts verified"
+      ],
+      "same_answer_as_cold": true,
+      "same_evidence_as_cold": true
+    },
+    {
+      "id": "Q07",
+      "mode": "cold",
+      "repeat": 0,
+      "latency_seconds": 123.28059219999886,
+      "quota_wait_seconds": 121.01499999999942,
+      "usage": {
+        "calls": [
+          {
+            "stage": "calculate",
+            "provider": "groq",
+            "model": "qwen/qwen3.8-27b",
+            "status": "success",
+            "seconds": 59.42479689999891,
+            "input_tokens": 3056,
+            "output_tokens": 18,
+            "cached_input_tokens": null
+          },
+          {
+            "stage": "generate",
+            "provider": "groq",
+            "model": "qwen/qwen3.8-27b",
+            "status": "success",
+            "seconds": 62.54867550000017,
+            "input_tokens": 2722,
+            "output_tokens": 117,
+            "cached_input_tokens": null
+          }
+        ],
+        "api_attempts": 2,
+        "token_usage_complete": true,
+        "cached_input_tokens": null,
+        "input_tokens": 5778,
+        "output_tokens": 135,
+        "wall_seconds": 123.28052390000084,
+        "cost_usd": null,
+        "cost_status": "requires_versioned_price_schedule"
+      },
+      "cost_usd": 0.0051624,
+      "cache_hit": false,
+      "response": {
+        "query": "What was the YoY revenue growth rate for Q4 FY26?",
+        "analysis": {
+          "query": "What was the YoY revenue growth rate for Q4 FY26?",
+          "query_type": "NUMERICAL",
+          "fiscal_periods": [
+            "Q4 FY26"
+          ],
+          "fiscal_periods_inferred": false,
+          "target_metrics": [
+            "revenue"
+          ],
+          "document_preference": "earnings",
+          "requires_calculation": true,
+          "direct_fact_lookup": false,
+          "requires_visual_reasoning": false,
+          "requires_multi_document": false,
+          "is_conversational": false,
+          "is_conceptual": false,
+          "is_summary": false
+        },
+        "sources": [
+          {
+            "chunk_id": "chk_9aaa05ce6ae2cb44",
+            "document_id": "msft_fy26_q4_earnings",
+            "workspace_id": "workspace_default",
+            "company_id": "microsoft",
+            "content": "Operating income was $40.6 billion and increased 18%\n\nThe following table adjusts for the impact from investments in OpenAI and reconciles our financial results reported in accordance with generally accepted accounting principles (GAAP) to non-GAAP financial results. Additional information regarding our non-GAAP definition is provided below. All growth comparisons relate to the corresponding period in the last fiscal year.\n\nRevenue was $90.0 billion and increased 18% (up 17% in constant currency)\n\nREDMOND, Wash. - July 29, 2026 - Microsoft Corp. today announced the following results for the quarter ended June 30, 2026, as compared to the corresponding period of last fiscal year:\n\n\"We delivered a strong quarter to close out the fiscal year, highlighted by Microsoft Cloud revenue of $59.3 billion, up 27% year-over-year,\" said Amy Hood, executive vice president and chief financial officer of Microsoft.\n\nThree Months Ended June 30,\n\nNon-GAAP results exclude the impact from investments in OpenAI, explained in the Non-GAAP Definition section below\n\n# Microsoft Cloud and AI Strength Fuels Fourth Quarter Results\n\n# Business Highlights\n\nSeveral discrete items impacted our financial results in the quarter when compared to our forwardlooking guidance provided on April 29, 2026, resulting in a benefit of $0.27 on diluted earnings per share. These include a $3.2 billion gain from our investment in Anthropic and lower-than-expected expenses related to the Voluntary Retirement Program which were partially offset by severance expense and impairment charges in XBOX. When adjusting for these items, we exceeded expectations across revenue, operating income, and diluted earnings per share.",
+            "evidence_ids": [
+              "ev_2d23db3e",
+              "ev_4b0cff89",
+              "ev_58f1efd0",
+              "ev_7036240b",
+              "ev_8650476d",
+              "ev_8efdaf6c",
+              "ev_938b55ae",
+              "ev_b72e28d8",
+              "ev_e9937e8d",
+              "ev_f2e69855"
+            ],
+            "page_start": 1,
+            "page_end": 1,
+            "section": null,
+            "chunk_type": "text",
+            "metadata": {
+              "version": "v1"
+            },
+            "retrieval_source": "graph",
+            "evidence_selection_score": 3.15625,
+            "expansion_type": "retrieved",
+            "expansion_sources": [
+              "retrieved"
+            ],
+            "page": 1,
+            "rank": 1
+          },
+          {
+            "chunk_id": "chk_dc24a837076d61c1",
+            "document_id": "msft_fy26_q4_investor",
+            "workspace_id": "workspace_default",
+            "company_id": "microsoft",
+            "content": "| Investor Metrics                                     | FY25 Q4     | FY26 Q1   | FY26 Q2   | FY26 Q3   | FY26 Q4   |\n|------------------------------------------------------|-------------|-----------|-----------|-----------|-----------|\n| Azure and other cloud services revenue growth (y/y)  | 39%         | 40%/39%   | 39% / 38% | 40%/39%   | 43%       |\n| Trended Revenue Growth                               |             |           |           |           |           |\n| Server products revenue growth (y/y)                 | (2)% / (3)% | 1%/0%     | 2%/1%     | 1% / (3)% | 0% /(1)%  |\n| Enterprise and partner services revenue growth (y/y) | 7%/6%       | 5%/3%     | 8% / 7%   | 7% / 4%   | 6%/5%     |",
+            "evidence_ids": [
+              "ev_08b88cb3"
+            ],
+            "section": null,
+            "page_start": 11,
+            "page_end": 11,
+            "chunk_type": "table",
+            "metadata": {
+              "version": "v1"
+            },
+            "similarity": 0.793632745742798,
+            "dense_rank": 2,
+            "dense_score": 0.793632745742798,
+            "bm25_rank": 1,
+            "rrf_score": 0.037400846113167636,
+            "rank": 2,
+            "evidence_selection_score": 3.1,
+            "expansion_type": "retrieved",
+            "expansion_sources": [
+              "retrieved"
+            ],
+            "page": 11
+          },
+          {
+            "chunk_id": "chk_af55eb0ea5ff2163",
+            "document_id": "msft_fy26_q4_investor",
+            "workspace_id": "workspace_default",
+            "company_id": "microsoft",
+            "content": "| Investor Metrics                                 | FY25 Q4   | FY26 Q1   | FY26 Q2     | FY26 Q3     | FY26 Q4   |\n|--------------------------------------------------|-----------|-----------|-------------|-------------|-----------|\n| Windows OEM and Devices revenue growth (y/y)     | 3%        | 6%        | 1%/0%       | (2)% / (3)% | (7)%      |\n| XBOX content and services revenue growth (y/y)   | 13%/12%   | 1%/0%     | (5)% / (6)% | (5)% / (7)% | (10)%     |\n| Search advertising revenue (ex TAC) growth (y/y) | 21%/20%   | 16%/15%   | 10%/9%      | 12%/9%      | 10%/9%    |",
+            "evidence_ids": [
+              "ev_d51df7c7"
+            ],
+            "section": null,
+            "page_start": 13,
+            "page_end": 13,
+            "chunk_type": "table",
+            "metadata": {
+              "version": "v1"
+            },
+            "similarity": 0.783493233710932,
+            "dense_rank": 4,
+            "dense_score": 0.783493233710932,
+            "bm25_rank": 2,
+            "rrf_score": 0.03651713709677419,
+            "rank": 3,
+            "evidence_selection_score": 3.05,
+            "expansion_type": "retrieved",
+            "expansion_sources": [
+              "retrieved"
+            ],
+            "page": 13
+          },
+          {
+            "chunk_id": "chk_1ff055032ee6916b",
+            "document_id": "msft_fy26_q4_investor",
+            "workspace_id": "workspace_default",
+            "company_id": "microsoft",
+            "content": "| Investor Metrics                                          | FY25 Q4   | FY26 Q1   | FY26 Q2    | FY26 Q3     | FY26 Q4   |\n|-----------------------------------------------------------|-----------|-----------|------------|-------------|-----------|\n| Commercial bookings growth (y/y)                          | 37%/30%   | 112%/111% | 230% /228% | (4)% / (6)% | 10%/11%   |\n| Commercial remaining performance obligation (in billions) | $368      | $392      | $625       | $627        | $678      |\n| Microsoft Cloud revenue (in billions)                     | $46.7     | $49.1     | $51.5      | $54.5       | $59.3     |\n| Microsoft Cloud revenue growth (y/y)                      | 27% / 25% | 26%/25%   | 26% / 24%  | 29% /25%    | 27%       |\n| Microsoft Cloud gross margin percentage                   | 68%       | 68%       | 67%        | 66%         | 65%       |",
+            "evidence_ids": [
+              "ev_f601d653"
+            ],
+            "section": null,
+            "page_start": 7,
+            "page_end": 7,
+            "chunk_type": "table",
+            "metadata": {
+              "version": "v1"
+            },
+            "similarity": 0.779642128337685,
+            "dense_rank": 5,
+            "dense_score": 0.779642128337685,
+            "bm25_rank": 5,
+            "rrf_score": 0.03538461538461538,
+            "rank": 4,
+            "evidence_selection_score": 3.033333333333333,
+            "expansion_type": "retrieved",
+            "expansion_sources": [
+              "retrieved"
+            ],
+            "page": 7
+          },
+          {
+            "chunk_id": "chk_6162dbb1c80fff90",
+            "document_id": "msft_fy26_q4_investor",
+            "workspace_id": "workspace_default",
+            "company_id": "microsoft",
+            "content": "| Investor Metrics                                    | FY25 Q4   | FY26 Q1   | FY26 Q2   | FY26 Q3   | FY26 Q4   |\n|-----------------------------------------------------|-----------|-----------|-----------|-----------|-----------|\n| Microsoft 365 Commercial cloud revenue growth (y/y) | 18%/16%   | 17%/15%   | 17%/14%   | 19%/15%   | 14%       |\n| Microsoft 365 Commercial seat growth (y/y)          | 6%        | 6%        | 6%        | 6%        | 6%        |\n| Microsoft 365 Consumer cloud revenue growth (y/y)   | 20%       | 26%/25%   | 29%/27%   | 33%/29%   | 24%/22%   |\n| LinkedIn revenue growth (y/y)                       | 9% / 8%   | 10%/9%    | 11%/10%   | 12%/9%    | 12%/10%   |\n| Dynamics 365 revenue growth (y/y)                   | 23%/21%   | 18%/16%   | 19%/17%   | 22%/17%   | 13%/12%   |",
+            "evidence_ids": [
+              "ev_537fc293"
+            ],
+            "section": null,
+            "page_start": 9,
+            "page_end": 9,
+            "chunk_type": "table",
+            "metadata": {
+              "version": "v1"
+            },
+            "similarity": 0.766578555107117,
+            "dense_rank": 9,
+            "dense_score": 0.766578555107117,
+            "bm25_rank": 4,
+            "rrf_score": 0.03463541666666667,
+            "rank": 5,
+            "evidence_selection_score": 3.025,
+            "expansion_type": "retrieved",
+            "expansion_sources": [
+              "retrieved"
+            ],
+            "page": 9
+          },
+          {
+            "chunk_id": "chk_ebc7739a89e3aefb",
+            "document_id": "msft_fy26_q4_investor",
+            "workspace_id": "workspace_default",
+            "company_id": "microsoft",
+            "content": "| ($ in billions, except per share amounts)   | FY26 Q4   | Growth   | CC Growth*   |\n|---------------------------------------------|-----------|----------|--------------|\n| Productivity and Business Processes         | $37.8     | 14%      | 14%          |\n| Intelligent Cloud                           | $39.3     | 32%      | 31%          |\n| More Personal Computing                     | $12.9     | (4)%     | %(s)         |\n| Revenue                                     | $90.0     | 18%      | 17%          |\n| Cost of revenue                             | $29.5     | 23%      | 22%          |\n| Gross margin                                | $60.5     | 15%      | 15%          |\n| Gross margin percentage                     | %L9       | (1) pt   |              |\n| Operating expense                           | $19.9     | 10%      | 10%          |\n| Operating income                            | $40.6     | 18%      | 18%          |\n| Operating income percentage                 | 45%       | 0 pts    |              |\n| Other income and expense                    | $3.4      |          |              |\n| Net income                                  | $35.8     | 31%      | 31%          |\n| Diluted earnings per share                  | $4.81     | 32%      | 32%          |",
+            "evidence_ids": [
+              "ev_eeed4671"
+            ],
+            "section": null,
+            "page_start": 4,
+            "page_end": 4,
+            "chunk_type": "table",
+            "metadata": {
+              "version": "v1"
+            },
+            "similarity": 0.789294434231853,
+            "dense_rank": 3,
+            "dense_score": 0.789294434231853,
+            "rrf_score": 0.01825396825396825,
+            "rank": 6,
+            "bm25_rank": null,
+            "evidence_selection_score": 3.0083333333333333,
+            "expansion_type": "retrieved",
+            "expansion_sources": [
+              "retrieved"
+            ],
+            "page": 4
+          },
+          {
+            "chunk_id": "chk_bc76a6b8fcf35c50",
+            "document_id": "msft_fy26_q4_investor",
+            "workspace_id": "workspace_default",
+            "company_id": "microsoft",
+            "content": "Enterprise and partner services revenue grew 6% (up 5% CC) driven by Enterprise Support Services\n\nServer products revenue was relatively unchanged (down 1% CC) driven by continued customer shift to cloud, partially offset by higher purchasing of licenses running in multi-cloud environments\n\n# Server Products and Cloud Services\n\n# FY26 Q4 Segment Highlights: Intelligent Cloud\n\nGrowth rates include non-GAAP CC growth (GAAP % / CC %).\n\n# Enterprise and Partner Services\n\nAzure and other cloud services revenue grew 43% driven by strong demand for services across the platform with continued growth across all workloads",
+            "evidence_ids": [
+              "ev_0d4b1d61",
+              "ev_289a825a",
+              "ev_3e5a0516",
+              "ev_56b20d29",
+              "ev_5c79c9ee",
+              "ev_7edecb39",
+              "ev_af4b8981"
+            ],
+            "page_start": 11,
+            "page_end": 11,
+            "section": null,
+            "chunk_type": "text",
+            "metadata": {
+              "version": "v1"
+            },
+            "bm25_score": 12.487961068262736,
+            "bm25_rank": 6,
+            "rrf_score": 0.014393939393939393,
+            "rank": 7,
+            "dense_rank": null,
+            "evidence_selection_score": 3.006666666666667,
+            "expansion_type": "retrieved",
+            "expansion_sources": [
+              "retrieved"
+            ],
+            "page": 11
+          },
+          {
+            "chunk_id": "chk_737161f7c414d679",
+            "document_id": "msft_fy26_q4_investor",
+            "workspace_id": "workspace_default",
+            "company_id": "microsoft",
+            "content": "The following table adjusts for the impact from investments in OpenAl and reconciles our financial results reported in accordance with generally accepted accounting principles (GAAP) to non-GAAP financial results FY26 Q4 FY25 Q4 Growth\n\n# FY26 Q4 Impact to Financial Results",
+            "evidence_ids": [
+              "ev_34e2a024",
+              "ev_478285c7"
+            ],
+            "page_start": 5,
+            "page_end": 5,
+            "section": null,
+            "chunk_type": "text",
+            "metadata": {
+              "version": "v1"
+            },
+            "bm25_score": 13.627729330209355,
+            "bm25_rank": 3,
+            "rrf_score": 0.015079365079365078,
+            "rank": 8,
+            "dense_rank": null,
+            "evidence_selection_score": 2.507142857142857,
+            "expansion_type": "retrieved",
+            "expansion_sources": [
+              "retrieved"
+            ],
+            "page": 5
+          }
+        ],
+        "retrieved_chunks": 8,
+        "validation": {
+          "status": "PASS",
+          "question": "What was the YoY revenue growth rate for Q4 FY26?",
+          "citation_results": [],
+          "numerical_validation": {
+            "status": "PASS",
+            "issues": []
+          },
+          "period_validation": {
+            "status": "PASS",
+            "issues": []
+          },
+          "fact_validation": {
+            "status": "PASS",
+            "issues": [],
+            "checked_claims": 2
+          },
+          "evidence_grounding": "PASS",
+          "issues": [],
+          "validated_evidence_ids": [
+            "ev_58f1efd0",
+            "ev_8650476d",
+            "ev_f601d653",
+            "ev_f2e69855",
+            "ev_7036240b",
+            "ev_eeed4671",
+            "ev_2d23db3e",
+            "ev_08b88cb3",
+            "ev_7edecb39",
+            "ev_478285c7",
+            "ev_289a825a",
+            "ev_537fc293",
+            "ev_5c79c9ee",
+            "ev_d51df7c7",
+            "ev_0d4b1d61",
+            "ev_b72e28d8",
+            "ev_4b0cff89",
+            "ev_34e2a024",
+            "ev_938b55ae",
+            "ev_e9937e8d",
+            "ev_8efdaf6c",
+            "ev_3e5a0516",
+            "ev_56b20d29",
+            "ev_af4b8981"
+          ]
+        },
+        "answer": "Based on the provided context, the year-over-year (YoY) revenue growth rate for Microsoft's Q4 FY26 was **18%**.\n\n**Evidence:**\n*   **Source 1** (Audited Report / Press Release) states: \"Revenue was $90.0 billion and increased 18% (up 17% in constant currency).\"\n*   **Source 6** (Primary Financial Table) lists the Revenue for FY26 Q4 as $90.0 billion with a Growth of **18%**.",
+        "abstained": false,
+        "abstention": {
+          "abstained": false,
+          "reason": "NONE",
+          "message": "",
+          "final_validation_status": "PASS",
+          "original_answer": "Based on the provided context, the year-over-year (YoY) revenue growth rate for Microsoft's Q4 FY26 was **18%**.\n\n**Evidence:**\n*   **Source 1** (Audited Report / Press Release) states: \"Revenue was $90.0 billion and increased 18% (up 17% in constant currency).\"\n*   **Source 6** (Primary Financial Table) lists the Revenue for FY26 Q4 as $90.0 billion with a Growth of **18%**."
+        },
+        "cache": {
+          "hit": false
+        },
+        "conversation_id": "conv_c1ed4e974a5a",
+        "usage": {
+          "calls": [
+            {
+              "stage": "calculate",
+              "provider": "groq",
+              "model": "qwen/qwen3.8-27b",
+              "status": "success",
+              "seconds": 59.42479689999891,
+              "input_tokens": 3056,
+              "output_tokens": 18,
+              "cached_input_tokens": null
+            },
+            {
+              "stage": "generate",
+              "provider": "groq",
+              "model": "qwen/qwen3.8-27b",
+              "status": "success",
+              "seconds": 62.54867550000017,
+              "input_tokens": 2722,
+              "output_tokens": 117,
+              "cached_input_tokens": null
+            }
+          ],
+          "api_attempts": 2,
+          "token_usage_complete": true,
+          "cached_input_tokens": null,
+          "input_tokens": 5778,
+          "output_tokens": 135,
+          "wall_seconds": 123.28052390000084,
+          "cost_usd": null,
+          "cost_status": "requires_versioned_price_schedule"
+        },
+        "workflow": {
+          "engine": "langgraph",
+          "version": "v1-source-bound-2",
+          "request_id": "8aad3f3eba0a4fdfae98cf649271414b",
+          "route": "rag",
+          "nodes": [
+            "load_memory",
+            "analyze",
+            "cag",
+            "answer_cache",
+            "rewrite",
+            "hybrid_retrieve",
+            "knowledge_retrieve",
+            "select_context",
+            "prepare_context",
+            "calculate",
+            "generate",
+            "validate",
+            "finalize",
+            "persist_memory"
+          ],
+          "stage_seconds": {
+            "load_memory": 9.550000140734483e-05,
+            "analyze": 0.00012710000009974465,
+            "cag": 1.3499999113264494e-05,
+            "answer_cache": 0.009013999999297084,
+            "rewrite": 2.049999966402538e-05,
+            "hybrid_retrieve": 0.6749600000002829,
+            "knowledge_retrieve": 0.5822355999989668,
+            "select_context": 0.0034237999989272794,
+            "prepare_context": 0.0018266999995830702,
+            "calculate": 59.42548429999988,
+            "generate": 62.54901409999911,
+            "validate": 0.009686299999884795,
+            "finalize": 4.599999920174014e-05
+          },
+          "knowledge_diagnostics": {
+            "company_memory": {
+              "evidence_ids": [],
+              "rehydrated_chunks": 0,
+              "new_candidates": 0
+            },
+            "graph": {
+              "evidence_ids": [
+                "ev_537fc293",
+                "ev_58f1efd0",
+                "ev_69a49a52",
+                "ev_6c4a12e2",
+                "ev_7466b2ba",
+                "ev_75d5b25f",
+                "ev_7af2efb7",
+                "ev_832245db",
+                "ev_8755cb02",
+                "ev_97c3708a",
+                "ev_9c522a98",
+                "ev_bcfbe922",
+                "ev_f601d653"
+              ],
+              "rehydrated_chunks": 5,
+              "new_candidates": 2
+            },
+            "selected_sources_with_graph_evidence": 3
+          }
+        }
+      },
+      "automated_fact_score": [
+        "Correct",
+        "All required facts verified"
+      ],
+      "same_answer_as_cold": true,
+      "same_evidence_as_cold": true
+    },
+    {
+      "id": "Q07",
+      "mode": "repeat",
+      "repeat": 1,
+      "latency_seconds": 0.8099521999993158,
+      "quota_wait_seconds": 0.0,
+      "usage": {
+        "calls": [],
+        "api_attempts": 0,
+        "token_usage_complete": true,
+        "cached_input_tokens": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "wall_seconds": 0.8098984000007476,
+        "cost_usd": null,
+        "cost_status": "requires_versioned_price_schedule"
+      },
+      "cost_usd": 0.0,
+      "cache_hit": true,
+      "response": {
+        "answer": "Based on the provided context, the year-over-year (YoY) revenue growth rate for Microsoft's Q4 FY26 was **18%**.\n\n**Evidence:**\n*   **Source 1** (Audited Report / Press Release) states: \"Revenue was $90.0 billion and increased 18% (up 17% in constant currency).\"\n*   **Source 6** (Primary Financial Table) lists the Revenue for FY26 Q4 as $90.0 billion with a Growth of **18%**.",
+        "abstained": false,
+        "sources": [
+          {
+            "chunk_id": "chk_9aaa05ce6ae2cb44",
+            "document_id": "msft_fy26_q4_earnings",
+            "workspace_id": "workspace_default",
+            "company_id": "microsoft",
+            "content": "Operating income was $40.6 billion and increased 18%\n\nThe following table adjusts for the impact from investments in OpenAI and reconciles our financial results reported in accordance with generally accepted accounting principles (GAAP) to non-GAAP financial results. Additional information regarding our non-GAAP definition is provided below. All growth comparisons relate to the corresponding period in the last fiscal year.\n\nRevenue was $90.0 billion and increased 18% (up 17% in constant currency)\n\nREDMOND, Wash. - July 29, 2026 - Microsoft Corp. today announced the following results for the quarter ended June 30, 2026, as compared to the corresponding period of last fiscal year:\n\n\"We delivered a strong quarter to close out the fiscal year, highlighted by Microsoft Cloud revenue of $59.3 billion, up 27% year-over-year,\" said Amy Hood, executive vice president and chief financial officer of Microsoft.\n\nThree Months Ended June 30,\n\nNon-GAAP results exclude the impact from investments in OpenAI, explained in the Non-GAAP Definition section below\n\n# Microsoft Cloud and AI Strength Fuels Fourth Quarter Results\n\n# Business Highlights\n\nSeveral discrete items impacted our financial results in the quarter when compared to our forwardlooking guidance provided on April 29, 2026, resulting in a benefit of $0.27 on diluted earnings per share. These include a $3.2 billion gain from our investment in Anthropic and lower-than-expected expenses related to the Voluntary Retirement Program which were partially offset by severance expense and impairment charges in XBOX. When adjusting for these items, we exceeded expectations across revenue, operating income, and diluted earnings per share.",
+            "evidence_ids": [
+              "ev_2d23db3e",
+              "ev_4b0cff89",
+              "ev_58f1efd0",
+              "ev_7036240b",
+              "ev_8650476d",
+              "ev_8efdaf6c",
+              "ev_938b55ae",
+              "ev_b72e28d8",
+              "ev_e9937e8d",
+              "ev_f2e69855"
+            ],
+            "page_start": 1,
+            "page_end": 1,
+            "section": null,
+            "chunk_type": "text",
+            "metadata": {
+              "version": "v1"
+            },
+            "retrieval_source": "graph",
+            "evidence_selection_score": 3.15625,
+            "expansion_type": "retrieved",
+            "expansion_sources": [
+              "retrieved"
+            ],
+            "page": 1,
+            "rank": 1
+          },
+          {
+            "chunk_id": "chk_dc24a837076d61c1",
+            "document_id": "msft_fy26_q4_investor",
+            "workspace_id": "workspace_default",
+            "company_id": "microsoft",
+            "content": "| Investor Metrics                                     | FY25 Q4     | FY26 Q1   | FY26 Q2   | FY26 Q3   | FY26 Q4   |\n|------------------------------------------------------|-------------|-----------|-----------|-----------|-----------|\n| Azure and other cloud services revenue growth (y/y)  | 39%         | 40%/39%   | 39% / 38% | 40%/39%   | 43%       |\n| Trended Revenue Growth                               |             |           |           |           |           |\n| Server products revenue growth (y/y)                 | (2)% / (3)% | 1%/0%     | 2%/1%     | 1% / (3)% | 0% /(1)%  |\n| Enterprise and partner services revenue growth (y/y) | 7%/6%       | 5%/3%     | 8% / 7%   | 7% / 4%   | 6%/5%     |",
+            "evidence_ids": [
+              "ev_08b88cb3"
+            ],
+            "section": null,
+            "page_start": 11,
+            "page_end": 11,
+            "chunk_type": "table",
+            "metadata": {
+              "version": "v1"
+            },
+            "similarity": 0.793632745742798,
+            "dense_rank": 2,
+            "dense_score": 0.793632745742798,
+            "bm25_rank": 1,
+            "rrf_score": 0.037400846113167636,
+            "rank": 2,
+            "evidence_selection_score": 3.1,
+            "expansion_type": "retrieved",
+            "expansion_sources": [
+              "retrieved"
+            ],
+            "page": 11
+          },
+          {
+            "chunk_id": "chk_af55eb0ea5ff2163",
+            "document_id": "msft_fy26_q4_investor",
+            "workspace_id": "workspace_default",
+            "company_id": "microsoft",
+            "content": "| Investor Metrics                                 | FY25 Q4   | FY26 Q1   | FY26 Q2     | FY26 Q3     | FY26 Q4   |\n|--------------------------------------------------|-----------|-----------|-------------|-------------|-----------|\n| Windows OEM and Devices revenue growth (y/y)     | 3%        | 6%        | 1%/0%       | (2)% / (3)% | (7)%      |\n| XBOX content and services revenue growth (y/y)   | 13%/12%   | 1%/0%     | (5)% / (6)% | (5)% / (7)% | (10)%     |\n| Search advertising revenue (ex TAC) growth (y/y) | 21%/20%   | 16%/15%   | 10%/9%      | 12%/9%      | 10%/9%    |",
+            "evidence_ids": [
+              "ev_d51df7c7"
+            ],
+            "section": null,
+            "page_start": 13,
+            "page_end": 13,
+            "chunk_type": "table",
+            "metadata": {
+              "version": "v1"
+            },
+            "similarity": 0.783493233710932,
+            "dense_rank": 4,
+            "dense_score": 0.783493233710932,
+            "bm25_rank": 2,
+            "rrf_score": 0.03651713709677419,
+            "rank": 3,
+            "evidence_selection_score": 3.05,
+            "expansion_type": "retrieved",
+            "expansion_sources": [
+              "retrieved"
+            ],
+            "page": 13
+          },
+          {
+            "chunk_id": "chk_1ff055032ee6916b",
+            "document_id": "msft_fy26_q4_investor",
+            "workspace_id": "workspace_default",
+            "company_id": "microsoft",
+            "content": "| Investor Metrics                                          | FY25 Q4   | FY26 Q1   | FY26 Q2    | FY26 Q3     | FY26 Q4   |\n|-----------------------------------------------------------|-----------|-----------|------------|-------------|-----------|\n| Commercial bookings growth (y/y)                          | 37%/30%   | 112%/111% | 230% /228% | (4)% / (6)% | 10%/11%   |\n| Commercial remaining performance obligation (in billions) | $368      | $392      | $625       | $627        | $678      |\n| Microsoft Cloud revenue (in billions)                     | $46.7     | $49.1     | $51.5      | $54.5       | $59.3     |\n| Microsoft Cloud revenue growth (y/y)                      | 27% / 25% | 26%/25%   | 26% / 24%  | 29% /25%    | 27%       |\n| Microsoft Cloud gross margin percentage                   | 68%       | 68%       | 67%        | 66%         | 65%       |",
+            "evidence_ids": [
+              "ev_f601d653"
+            ],
+            "section": null,
+            "page_start": 7,
+            "page_end": 7,
+            "chunk_type": "table",
+            "metadata": {
+              "version": "v1"
+            },
+            "similarity": 0.779642128337685,
+            "dense_rank": 5,
+            "dense_score": 0.779642128337685,
+            "bm25_rank": 5,
+            "rrf_score": 0.03538461538461538,
+            "rank": 4,
+            "evidence_selection_score": 3.033333333333333,
+            "expansion_type": "retrieved",
+            "expansion_sources": [
+              "retrieved"
+            ],
+            "page": 7
+          },
+          {
+            "chunk_id": "chk_6162dbb1c80fff90",
+            "document_id": "msft_fy26_q4_investor",
+            "workspace_id": "workspace_default",
+            "company_id": "microsoft",
+            "content": "| Investor Metrics                                    | FY25 Q4   | FY26 Q1   | FY26 Q2   | FY26 Q3   | FY26 Q4   |\n|-----------------------------------------------------|-----------|-----------|-----------|-----------|-----------|\n| Microsoft 365 Commercial cloud revenue growth (y/y) | 18%/16%   | 17%/15%   | 17%/14%   | 19%/15%   | 14%       |\n| Microsoft 365 Commercial seat growth (y/y)          | 6%        | 6%        | 6%        | 6%        | 6%        |\n| Microsoft 365 Consumer cloud revenue growth (y/y)   | 20%       | 26%/25%   | 29%/27%   | 33%/29%   | 24%/22%   |\n| LinkedIn revenue growth (y/y)                       | 9% / 8%   | 10%/9%    | 11%/10%   | 12%/9%    | 12%/10%   |\n| Dynamics 365 revenue growth (y/y)                   | 23%/21%   | 18%/16%   | 19%/17%   | 22%/17%   | 13%/12%   |",
+            "evidence_ids": [
+              "ev_537fc293"
+            ],
+            "section": null,
+            "page_start": 9,
+            "page_end": 9,
+            "chunk_type": "table",
+            "metadata": {
+              "version": "v1"
+            },
+            "similarity": 0.766578555107117,
+            "dense_rank": 9,
+            "dense_score": 0.766578555107117,
+            "bm25_rank": 4,
+            "rrf_score": 0.03463541666666667,
+            "rank": 5,
+            "evidence_selection_score": 3.025,
+            "expansion_type": "retrieved",
+            "expansion_sources": [
+              "retrieved"
+            ],
+            "page": 9
+          },
+          {
+            "chunk_id": "chk_ebc7739a89e3aefb",
+            "document_id": "msft_fy26_q4_investor",
+            "workspace_id": "workspace_default",
+            "company_id": "microsoft",
+            "content": "| ($ in billions, except per share amounts)   | FY26 Q4   | Growth   | CC Growth*   |\n|---------------------------------------------|-----------|----------|--------------|\n| Productivity and Business Processes         | $37.8     | 14%      | 14%          |\n| Intelligent Cloud                           | $39.3     | 32%      | 31%          |\n| More Personal Computing                     | $12.9     | (4)%     | %(s)         |\n| Revenue                                     | $90.0     | 18%      | 17%          |\n| Cost of revenue                             | $29.5     | 23%      | 22%          |\n| Gross margin                                | $60.5     | 15%      | 15%          |\n| Gross margin percentage                     | %L9       | (1) pt   |              |\n| Operating expense                           | $19.9     | 10%      | 10%          |\n| Operating income                            | $40.6     | 18%      | 18%          |\n| Operating income percentage                 | 45%       | 0 pts    |              |\n| Other income and expense                    | $3.4      |          |              |\n| Net income                                  | $35.8     | 31%      | 31%          |\n| Diluted earnings per share                  | $4.81     | 32%      | 32%          |",
+            "evidence_ids": [
+              "ev_eeed4671"
+            ],
+            "section": null,
+            "page_start": 4,
+            "page_end": 4,
+            "chunk_type": "table",
+            "metadata": {
+              "version": "v1"
+            },
+            "similarity": 0.789294434231853,
+            "dense_rank": 3,
+            "dense_score": 0.789294434231853,
+            "rrf_score": 0.01825396825396825,
+            "rank": 6,
+            "bm25_rank": null,
+            "evidence_selection_score": 3.0083333333333333,
+            "expansion_type": "retrieved",
+            "expansion_sources": [
+              "retrieved"
+            ],
+            "page": 4
+          },
+          {
+            "chunk_id": "chk_bc76a6b8fcf35c50",
+            "document_id": "msft_fy26_q4_investor",
+            "workspace_id": "workspace_default",
+            "company_id": "microsoft",
+            "content": "Enterprise and partner services revenue grew 6% (up 5% CC) driven by Enterprise Support Services\n\nServer products revenue was relatively unchanged (down 1% CC) driven by continued customer shift to cloud, partially offset by higher purchasing of licenses running in multi-cloud environments\n\n# Server Products and Cloud Services\n\n# FY26 Q4 Segment Highlights: Intelligent Cloud\n\nGrowth rates include non-GAAP CC growth (GAAP % / CC %).\n\n# Enterprise and Partner Services\n\nAzure and other cloud services revenue grew 43% driven by strong demand for services across the platform with continued growth across all workloads",
+            "evidence_ids": [
+              "ev_0d4b1d61",
+              "ev_289a825a",
+              "ev_3e5a0516",
+              "ev_56b20d29",
+              "ev_5c79c9ee",
+              "ev_7edecb39",
+              "ev_af4b8981"
+            ],
+            "page_start": 11,
+            "page_end": 11,
+            "section": null,
+            "chunk_type": "text",
+            "metadata": {
+              "version": "v1"
+            },
+            "bm25_score": 12.487961068262736,
+            "bm25_rank": 6,
+            "rrf_score": 0.014393939393939393,
+            "rank": 7,
+            "dense_rank": null,
+            "evidence_selection_score": 3.006666666666667,
+            "expansion_type": "retrieved",
+            "expansion_sources": [
+              "retrieved"
+            ],
+            "page": 11
+          },
+          {
+            "chunk_id": "chk_737161f7c414d679",
+            "document_id": "msft_fy26_q4_investor",
+            "workspace_id": "workspace_default",
+            "company_id": "microsoft",
+            "content": "The following table adjusts for the impact from investments in OpenAl and reconciles our financial results reported in accordance with generally accepted accounting principles (GAAP) to non-GAAP financial results FY26 Q4 FY25 Q4 Growth\n\n# FY26 Q4 Impact to Financial Results",
+            "evidence_ids": [
+              "ev_34e2a024",
+              "ev_478285c7"
+            ],
+            "page_start": 5,
+            "page_end": 5,
+            "section": null,
+            "chunk_type": "text",
+            "metadata": {
+              "version": "v1"
+            },
+            "bm25_score": 13.627729330209355,
+            "bm25_rank": 3,
+            "rrf_score": 0.015079365079365078,
+            "rank": 8,
+            "dense_rank": null,
+            "evidence_selection_score": 2.507142857142857,
+            "expansion_type": "retrieved",
+            "expansion_sources": [
+              "retrieved"
+            ],
+            "page": 5
+          }
+        ],
+        "query": "What was the YoY revenue growth rate for Q4 FY26?",
+        "retrieved_chunks": 8,
+        "analysis": {
+          "query": "What was the YoY revenue growth rate for Q4 FY26?",
+          "query_type": "NUMERICAL",
+          "fiscal_periods": [
+            "Q4 FY26"
+          ],
+          "fiscal_periods_inferred": false,
+          "target_metrics": [
+            "revenue"
+          ],
+          "document_preference": "earnings",
+          "requires_calculation": true,
+          "direct_fact_lookup": false,
+          "requires_visual_reasoning": false,
+          "requires_multi_document": false,
+          "is_conversational": false,
+          "is_conceptual": false,
+          "is_summary": false
+        },
+        "validation": {
+          "status": "PASS",
+          "question": "What was the YoY revenue growth rate for Q4 FY26?",
+          "citation_results": [],
+          "numerical_validation": {
+            "status": "PASS",
+            "issues": []
+          },
+          "period_validation": {
+            "status": "PASS",
+            "issues": []
+          },
+          "fact_validation": {
+            "status": "PASS",
+            "issues": [],
+            "checked_claims": 2
+          },
+          "evidence_grounding": "PASS",
+          "issues": [],
+          "validated_evidence_ids": [
+            "ev_58f1efd0",
+            "ev_8650476d",
+            "ev_f601d653",
+            "ev_f2e69855",
+            "ev_7036240b",
+            "ev_eeed4671",
+            "ev_2d23db3e",
+            "ev_08b88cb3",
+            "ev_7edecb39",
+            "ev_478285c7",
+            "ev_289a825a",
+            "ev_537fc293",
+            "ev_5c79c9ee",
+            "ev_d51df7c7",
+            "ev_0d4b1d61",
+            "ev_b72e28d8",
+            "ev_4b0cff89",
+            "ev_34e2a024",
+            "ev_938b55ae",
+            "ev_e9937e8d",
+            "ev_8efdaf6c",
+            "ev_3e5a0516",
+            "ev_56b20d29",
+            "ev_af4b8981"
+          ]
+        },
+        "cache": {
+          "hit": true,
+          "cache_id": "cache_4d1034fdb2df",
+          "similarity": 0.9999999999999999
+        },
+        "abstention": {
+          "abstained": false,
+          "reason": "NONE",
+          "message": "",
+          "final_validation_status": "PASS",
+          "original_answer": "Based on the provided context, the year-over-year (YoY) revenue growth rate for Microsoft's Q4 FY26 was **18%**.\n\n**Evidence:**\n*   **Source 1** (Audited Report / Press Release) states: \"Revenue was $90.0 billion and increased 18% (up 17% in constant currency).\"\n*   **Source 6** (Primary Financial Table) lists the Revenue for FY26 Q4 as $90.0 billion with a Growth of **18%**."
+        },
+        "conversation_id": "conv_9d5e17f52ae6",
+        "usage": {
+          "calls": [],
+          "api_attempts": 0,
+          "token_usage_complete": true,
+          "cached_input_tokens": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "wall_seconds": 0.8098984000007476,
+          "cost_usd": null,
+          "cost_status": "requires_versioned_price_schedule"
+        },
+        "workflow": {
+          "engine": "langgraph",
+          "version": "v1-source-bound-2",
+          "request_id": "d27c799976034e5490b07acde3642177",
+          "route": "answer_cache",
+          "nodes": [
+            "load_memory",
+            "analyze",
+            "cag",
+            "answer_cache",
+            "persist_memory"
+          ],
+          "stage_seconds": {
+            "load_memory": 0.00013580000086221844,
+            "analyze": 0.00019669999892357737,
+            "cag": 2.7600000976235606e-05,
+            "answer_cache": 0.8039587999992364
+          }
+        }
+      },
+      "automated_fact_score": [
+        "Correct",
+        "All required facts verified"
+      ],
+      "same_answer_as_cold": true,
+      "same_evidence_as_cold": true
+    },
+    {
+      "id": "Q07",
+      "mode": "repeat",
+      "repeat": 2,
+      "latency_seconds": 0.5215358999994351,
+      "quota_wait_seconds": 0.0,
+      "usage": {
+        "calls": [],
+        "api_attempts": 0,
+        "token_usage_complete": true,
+        "cached_input_tokens": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "wall_seconds": 0.5214790999998513,
+        "cost_usd": null,
+        "cost_status": "requires_versioned_price_schedule"
+      },
+      "cost_usd": 0.0,
+      "cache_hit": true,
+      "response": {
+        "answer": "Based on the provided context, the year-over-year (YoY) revenue growth rate for Microsoft's Q4 FY26 was **18%**.\n\n**Evidence:**\n*   **Source 1** (Audited Report / Press Release) states: \"Revenue was $90.0 billion and increased 18% (up 17% in constant currency).\"\n*   **Source 6** (Primary Financial Table) lists the Revenue for FY26 Q4 as $90.0 billion with a Growth of **18%**.",
+        "abstained": false,
+        "sources": [
+          {
+            "chunk_id": "chk_9aaa05ce6ae2cb44",
+            "document_id": "msft_fy26_q4_earnings",
+            "workspace_id": "workspace_default",
+            "company_id": "microsoft",
+            "content": "Operating income was $40.6 billion and increased 18%\n\nThe following table adjusts for the impact from investments in OpenAI and reconciles our financial results reported in accordance with generally accepted accounting principles (GAAP) to non-GAAP financial results. Additional information regarding our non-GAAP definition is provided below. All growth comparisons relate to the corresponding period in the last fiscal year.\n\nRevenue was $90.0 billion and increased 18% (up 17% in constant currency)\n\nREDMOND, Wash. - July 29, 2026 - Microsoft Corp. today announced the following results for the quarter ended June 30, 2026, as compared to the corresponding period of last fiscal year:\n\n\"We delivered a strong quarter to close out the fiscal year, highlighted by Microsoft Cloud revenue of $59.3 billion, up 27% year-over-year,\" said Amy Hood, executive vice president and chief financial officer of Microsoft.\n\nThree Months Ended June 30,\n\nNon-GAAP results exclude the impact from investments in OpenAI, explained in the Non-GAAP Definition section below\n\n# Microsoft Cloud and AI Strength Fuels Fourth Quarter Results\n\n# Business Highlights\n\nSeveral discrete items impacted our financial results in the quarter when compared to our forwardlooking guidance provided on April 29, 2026, resulting in a benefit of $0.27 on diluted earnings per share. These include a $3.2 billion gain from our investment in Anthropic and lower-than-expected expenses related to the Voluntary Retirement Program which were partially offset by severance expense and impairment charges in XBOX. When adjusting for these items, we exceeded expectations across revenue, operating income, and diluted earnings per share.",
+            "evidence_ids": [
+              "ev_2d23db3e",
+              "ev_4b0cff89",
+              "ev_58f1efd0",
+              "ev_7036240b",
+              "ev_8650476d",
+              "ev_8efdaf6c",
+              "ev_938b55ae",
+              "ev_b72e28d8",
+              "ev_e9937e8d",
+              "ev_f2e69855"
+            ],
+            "page_start": 1,
+            "page_end": 1,
+            "section": null,
+            "chunk_type": "text",
+            "metadata": {
+              "version": "v1"
+            },
+            "retrieval_source": "graph",
+            "evidence_selection_score": 3.15625,
+            "expansion_type": "retrieved",
+            "expansion_sources": [
+              "retrieved"
+            ],
+            "page": 1,
+            "rank": 1
+          },
+          {
+            "chunk_id": "chk_dc24a837076d61c1",
+            "document_id": "msft_fy26_q4_investor",
+            "workspace_id": "workspace_default",
+            "company_id": "microsoft",
+            "content": "| Investor Metrics                                     | FY25 Q4     | FY26 Q1   | FY26 Q2   | FY26 Q3   | FY26 Q4   |\n|------------------------------------------------------|-------------|-----------|-----------|-----------|-----------|\n| Azure and other cloud services revenue growth (y/y)  | 39%         | 40%/39%   | 39% / 38% | 40%/39%   | 43%       |\n| Trended Revenue Growth                               |             |           |           |           |           |\n| Server products revenue growth (y/y)                 | (2)% / (3)% | 1%/0%     | 2%/1%     | 1% / (3)% | 0% /(1)%  |\n| Enterprise and partner services revenue growth (y/y) | 7%/6%       | 5%/3%     | 8% / 7%   | 7% / 4%   | 6%/5%     |",
+            "evidence_ids": [
+              "ev_08b88cb3"
+            ],
+            "section": null,
+            "page_start": 11,
+            "page_end": 11,
+            "chunk_type": "table",
+            "metadata": {
+              "version": "v1"
+            },
+            "similarity": 0.793632745742798,
+            "dense_rank": 2,
+            "dense_score": 0.793632745742798,
+            "bm25_rank": 1,
+            "rrf_score": 0.037400846113167636,
+            "rank": 2,
+            "evidence_selection_score": 3.1,
+            "expansion_type": "retrieved",
+            "expansion_sources": [
+              "retrieved"
+            ],
+            "page": 11
+          },
+          {
+            "chunk_id": "chk_af55eb0ea5ff2163",
+            "document_id": "msft_fy26_q4_investor",
+            "workspace_id": "workspace_default",
+            "company_id": "microsoft",
+            "content": "| Investor Metrics                                 | FY25 Q4   | FY26 Q1   | FY26 Q2     | FY26 Q3     | FY26 Q4   |\n|--------------------------------------------------|-----------|-----------|-------------|-------------|-----------|\n| Windows OEM and Devices revenue growth (y/y)     | 3%        | 6%        | 1%/0%       | (2)% / (3)% | (7)%      |\n| XBOX content and services revenue growth (y/y)   | 13%/12%   | 1%/0%     | (5)% / (6)% | (5)% / (7)% | (10)%     |\n| Search advertising revenue (ex TAC) growth (y/y) | 21%/20%   | 16%/15%   | 10%/9%      | 12%/9%      | 10%/9%    |",
+            "evidence_ids": [
+              "ev_d51df7c7"
+            ],
+            "section": null,
+            "page_start": 13,
+            "page_end": 13,
+            "chunk_type": "table",
+            "metadata": {
+              "version": "v1"
+            },
+            "similarity": 0.783493233710932,
+            "dense_rank": 4,
+            "dense_score": 0.783493233710932,
+            "bm25_rank": 2,
+            "rrf_score": 0.03651713709677419,
+            "rank": 3,
+            "evidence_selection_score": 3.05,
+            "expansion_type": "retrieved",
+            "expansion_sources": [
+              "retrieved"
+            ],
+            "page": 13
+          },
+          {
+            "chunk_id": "chk_1ff055032ee6916b",
+            "document_id": "msft_fy26_q4_investor",
+            "workspace_id": "workspace_default",
+            "company_id": "microsoft",
+            "content": "| Investor Metrics                                          | FY25 Q4   | FY26 Q1   | FY26 Q2    | FY26 Q3     | FY26 Q4   |\n|-----------------------------------------------------------|-----------|-----------|------------|-------------|-----------|\n| Commercial bookings growth (y/y)                          | 37%/30%   | 112%/111% | 230% /228% | (4)% / (6)% | 10%/11%   |\n| Commercial remaining performance obligation (in billions) | $368      | $392      | $625       | $627        | $678      |\n| Microsoft Cloud revenue (in billions)                     | $46.7     | $49.1     | $51.5      | $54.5       | $59.3     |\n| Microsoft Cloud revenue growth (y/y)                      | 27% / 25% | 26%/25%   | 26% / 24%  | 29% /25%    | 27%       |\n| Microsoft Cloud gross margin percentage                   | 68%       | 68%       | 67%        | 66%         | 65%       |",
+            "evidence_ids": [
+              "ev_f601d653"
+            ],
+            "section": null,
+            "page_start": 7,
+            "page_end": 7,
+            "chunk_type": "table",
+            "metadata": {
+              "version": "v1"
+            },
+            "similarity": 0.779642128337685,
+            "dense_rank": 5,
+            "dense_score": 0.779642128337685,
+            "bm25_rank": 5,
+            "rrf_score": 0.03538461538461538,
+            "rank": 4,
+            "evidence_selection_score": 3.033333333333333,
+            "expansion_type": "retrieved",
+            "expansion_sources": [
+              "retrieved"
+            ],
+            "page": 7
+          },
+          {
+            "chunk_id": "chk_6162dbb1c80fff90",
+            "document_id": "msft_fy26_q4_investor",
+            "workspace_id": "workspace_default",
+            "company_id": "microsoft",
+            "content": "| Investor Metrics                                    | FY25 Q4   | FY26 Q1   | FY26 Q2   | FY26 Q3   | FY26 Q4   |\n|-----------------------------------------------------|-----------|-----------|-----------|-----------|-----------|\n| Microsoft 365 Commercial cloud revenue growth (y/y) | 18%/16%   | 17%/15%   | 17%/14%   | 19%/15%   | 14%       |\n| Microsoft 365 Commercial seat growth (y/y)          | 6%        | 6%        | 6%        | 6%        | 6%        |\n| Microsoft 365 Consumer cloud revenue growth (y/y)   | 20%       | 26%/25%   | 29%/27%   | 33%/29%   | 24%/22%   |\n| LinkedIn revenue growth (y/y)                       | 9% / 8%   | 10%/9%    | 11%/10%   | 12%/9%    | 12%/10%   |\n| Dynamics 365 revenue growth (y/y)                   | 23%/21%   | 18%/16%   | 19%/17%   | 22%/17%   | 13%/12%   |",
+            "evidence_ids": [
+              "ev_537fc293"
+            ],
+            "section": null,
+            "page_start": 9,
+            "page_end": 9,
+            "chunk_type": "table",
+            "metadata": {
+              "version": "v1"
+            },
+            "similarity": 0.766578555107117,
+            "dense_rank": 9,
+            "dense_score": 0.766578555107117,
+            "bm25_rank": 4,
+            "rrf_score": 0.03463541666666667,
+            "rank": 5,
+            "evidence_selection_score": 3.025,
+            "expansion_type": "retrieved",
+            "expansion_sources": [
+              "retrieved"
+            ],
+            "page": 9
+          },
+          {
+            "chunk_id": "chk_ebc7739a89e3aefb",
+            "document_id": "msft_fy26_q4_investor",
+            "workspace_id": "workspace_default",
+            "company_id": "microsoft",
+            "content": "| ($ in billions, except per share amounts)   | FY26 Q4   | Growth   | CC Growth*   |\n|---------------------------------------------|-----------|----------|--------------|\n| Productivity and Business Processes         | $37.8     | 14%      | 14%          |\n| Intelligent Cloud                           | $39.3     | 32%      | 31%          |\n| More Personal Computing                     | $12.9     | (4)%     | %(s)         |\n| Revenue                                     | $90.0     | 18%      | 17%          |\n| Cost of revenue                             | $29.5     | 23%      | 22%          |\n| Gross margin                                | $60.5     | 15%      | 15%          |\n| Gross margin percentage                     | %L9       | (1) pt   |              |\n| Operating expense                           | $19.9     | 10%      | 10%          |\n| Operating income                            | $40.6     | 18%      | 18%          |\n| Operating income percentage                 | 45%       | 0 pts    |              |\n| Other income and expense                    | $3.4      |          |              |\n| Net income                                  | $35.8     | 31%      | 31%          |\n| Diluted earnings per share                  | $4.81     | 32%      | 32%          |",
+            "evidence_ids": [
+              "ev_eeed4671"
+            ],
+            "section": null,
+            "page_start": 4,
+            "page_end": 4,
+            "chunk_type": "table",
+            "metadata": {
+              "version": "v1"
+            },
+            "similarity": 0.789294434231853,
+            "dense_rank": 3,
+            "dense_score": 0.789294434231853,
+            "rrf_score": 0.01825396825396825,
+            "rank": 6,
+            "bm25_rank": null,
+            "evidence_selection_score": 3.0083333333333333,
+            "expansion_type": "retrieved",
+            "expansion_sources": [
+              "retrieved"
+            ],
+            "page": 4
+          },
+          {
+            "chunk_id": "chk_bc76a6b8fcf35c50",
+            "document_id": "msft_fy26_q4_investor",
+            "workspace_id": "workspace_default",
+            "company_id": "microsoft",
+            "content": "Enterprise and partner services revenue grew 6% (up 5% CC) driven by Enterprise Support Services\n\nServer products revenue was relatively unchanged (down 1% CC) driven by continued customer shift to cloud, partially offset by higher purchasing of licenses running in multi-cloud environments\n\n# Server Products and Cloud Services\n\n# FY26 Q4 Segment Highlights: Intelligent Cloud\n\nGrowth rates include non-GAAP CC growth (GAAP % / CC %).\n\n# Enterprise and Partner Services\n\nAzure and other cloud services revenue grew 43% driven by strong demand for services across the platform with continued growth across all workloads",
+            "evidence_ids": [
+              "ev_0d4b1d61",
+              "ev_289a825a",
+              "ev_3e5a0516",
+              "ev_56b20d29",
+              "ev_5c79c9ee",
+              "ev_7edecb39",
+              "ev_af4b8981"
+            ],
+            "page_start": 11,
+            "page_end": 11,
+            "section": null,
+            "chunk_type": "text",
+            "metadata": {
+              "version": "v1"
+            },
+            "bm25_score": 12.487961068262736,
+            "bm25_rank": 6,
+            "rrf_score": 0.014393939393939393,
+            "rank": 7,
+            "dense_rank": null,
+            "evidence_selection_score": 3.006666666666667,
+            "expansion_type": "retrieved",
+            "expansion_sources": [
+              "retrieved"
+            ],
+            "page": 11
+          },
+          {
+            "chunk_id": "chk_737161f7c414d679",
+            "document_id": "msft_fy26_q4_investor",
+            "workspace_id": "workspace_default",
+            "company_id": "microsoft",
+            "content": "The following table adjusts for the impact from investments in OpenAl and reconciles our financial results reported in accordance with generally accepted accounting principles (GAAP) to non-GAAP financial results FY26 Q4 FY25 Q4 Growth\n\n# FY26 Q4 Impact to Financial Results",
+            "evidence_ids": [
+              "ev_34e2a024",
+              "ev_478285c7"
+            ],
+            "page_start": 5,
+            "page_end": 5,
+            "section": null,
+            "chunk_type": "text",
+            "metadata": {
+              "version": "v1"
+            },
+            "bm25_score": 13.627729330209355,
+            "bm25_rank": 3,
+            "rrf_score": 0.015079365079365078,
+            "rank": 8,
+            "dense_rank": null,
+            "evidence_selection_score": 2.507142857142857,
+            "expansion_type": "retrieved",
+            "expansion_sources": [
+              "retrieved"
+            ],
+            "page": 5
+          }
+        ],
+        "query": "What was the YoY revenue growth rate for Q4 FY26?",
+        "retrieved_chunks": 8,
+        "analysis": {
+          "query": "What was the YoY revenue growth rate for Q4 FY26?",
+          "query_type": "NUMERICAL",
+          "fiscal_periods": [
+            "Q4 FY26"
+          ],
+          "fiscal_periods_inferred": false,
+          "target_metrics": [
+            "revenue"
+          ],
+          "document_preference": "earnings",
+          "requires_calculation": true,
+          "direct_fact_lookup": false,
+          "requires_visual_reasoning": false,
+          "requires_multi_document": false,
+          "is_conversational": false,
+          "is_conceptual": false,
+          "is_summary": false
+        },
+        "validation": {
+          "status": "PASS",
+          "question": "What was the YoY revenue growth rate for Q4 FY26?",
+          "citation_results": [],
+          "numerical_validation": {
+            "status": "PASS",
+            "issues": []
+          },
+          "period_validation": {
+            "status": "PASS",
+            "issues": []
+          },
+          "fact_validation": {
+            "status": "PASS",
+            "issues": [],
+            "checked_claims": 2
+          },
+          "evidence_grounding": "PASS",
+          "issues": [],
+          "validated_evidence_ids": [
+            "ev_58f1efd0",
+            "ev_8650476d",
+            "ev_f601d653",
+            "ev_f2e69855",
+            "ev_7036240b",
+            "ev_eeed4671",
+            "ev_2d23db3e",
+            "ev_08b88cb3",
+            "ev_7edecb39",
+            "ev_478285c7",
+            "ev_289a825a",
+            "ev_537fc293",
+            "ev_5c79c9ee",
+            "ev_d51df7c7",
+            "ev_0d4b1d61",
+            "ev_b72e28d8",
+            "ev_4b0cff89",
+            "ev_34e2a024",
+            "ev_938b55ae",
+            "ev_e9937e8d",
+            "ev_8efdaf6c",
+            "ev_3e5a0516",
+            "ev_56b20d29",
+            "ev_af4b8981"
+          ]
+        },
+        "cache": {
+          "hit": true,
+          "cache_id": "cache_4d1034fdb2df",
+          "similarity": 0.9999999999999999
+        },
+        "abstention": {
+          "abstained": false,
+          "reason": "NONE",
+          "message": "",
+          "final_validation_status": "PASS",
+          "original_answer": "Based on the provided context, the year-over-year (YoY) revenue growth rate for Microsoft's Q4 FY26 was **18%**.\n\n**Evidence:**\n*   **Source 1** (Audited Report / Press Release) states: \"Revenue was $90.0 billion and increased 18% (up 17% in constant currency).\"\n*   **Source 6** (Primary Financial Table) lists the Revenue for FY26 Q4 as $90.0 billion with a Growth of **18%**."
+        },
+        "conversation_id": "conv_bee8b7f388b8",
+        "usage": {
+          "calls": [],
+          "api_attempts": 0,
+          "token_usage_complete": true,
+          "cached_input_tokens": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "wall_seconds": 0.5214790999998513,
+          "cost_usd": null,
+          "cost_status": "requires_versioned_price_schedule"
+        },
+        "workflow": {
+          "engine": "langgraph",
+          "version": "v1-source-bound-2",
+          "request_id": "3ff5f303488545478d23c2b47c455638",
+          "route": "answer_cache",
+          "nodes": [
+            "load_memory",
+            "analyze",
+            "cag",
+            "answer_cache",
+            "persist_memory"
+          ],
+          "stage_seconds": {
+            "load_memory": 8.560000060242601e-05,
+            "analyze": 0.00019179999981133733,
+            "cag": 1.4200000805431046e-05,
+            "answer_cache": 0.5157452000003104
+          }
+        }
+      },
+      "automated_fact_score": [
+        "Correct",
+        "All required facts verified"
+      ],
+      "same_answer_as_cold": true,
+      "same_evidence_as_cold": true
+    }
+  ],
+  "model": "qwen/qwen3.8-27b",
+  "cache_backend": "isolated_in_process_vector_store",
+  "cache_policy": "production SemanticCache with live source verification",
+  "questions": [
+    "Q01",
+    "Q03",
+    "Q07"
+  ],
+  "warm_repeats_per_question": 2,
+  "controls": [
+    {
+      "id": "Q01",
+      "control": "source_revision",
+      "stale_cache_rejected": true
+    },
+    {
+      "id": "Q03",
+      "control": "source_revision",
+      "stale_cache_rejected": true
+    },
+    {
+      "id": "Q07",
+      "control": "source_revision",
+      "stale_cache_rejected": true
+    }
+  ],
+  "corpus_sha256": "1c19ddac99a3206a16267c346b024bc18a1ca4328e9120312540bb6172b40e94",
+  "limitations": [
+    "Three development questions, repeated exactly; not representative production traffic.",
+    "Cache storage is isolated in-process, not PostgreSQL; latency is not a production database-cache benchmark.",
+    "Cost is standard-price LLM API inference only, excluding embeddings, storage, hosting and evaluator calls.",
+    "Source-change controls are constructed. Correctness uses the provisional automated fact scorer.",
+    "This measures validated answer reuse, not provider prompt-cache discounts."
+  ]
+}

@@ -1,0 +1,152 @@
+{
+  "question_id": "DEV_05",
+  "question": "What was Microsoft's total revenue in Q3 FY24?",
+  "answerable": false,
+  "gold_answer": "Not available in corpus",
+  "generated_answer": "I can't provide a reliable answer because the generated answer could not be sufficiently validated against the retrieved evidence.",
+  "verdict": "Correct Abstention",
+  "is_valid": false,
+  "is_abstained": true,
+  "retrieved_candidates": [
+    {
+      "chunk_id": "chk_8282b5dec1d09406",
+      "document_id": "msft_fy25_q3_earnings",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "Microsoft will provide forward-looking guidance in connection with this quarterly earnings announcement on its earnings conference call and webcast.\n\nOperating income was $32.0 billion and increased 16% (up 19% in constant currency)\n\nREDMOND, Wash. - April 30, 2025 - Microsoft Corp. today announced the following results for the quarter ended March 31, 2025, as compared to the corresponding period of last fiscal year:\n\n# Earnings Release FY25 Q3\n\n# Business Outlook\n\nRevenue in Productivity and Business Processes was $29.9 billion and increased 10% (up 13% in constant currency), with the following business highlights:\n\nRevenue was $70.1 billion and increased 13% (up 15% in constant currency)\n\n\"Cloud and AI are the essential inputs for every business to expand output, reduce costs, and accelerate growth, \" said Satya Nadella, chairman and chief executive officer of Microsoft. \"From AI infra and platforms to apps, we are innovating across the stack to deliver for our customers. \"",
+      "evidence_ids": [
+        "ev_b97d99fb",
+        "ev_ba186ab3",
+        "ev_c9d8b884",
+        "ev_d6453f32",
+        "ev_d6767e0f",
+        "ev_e41a9e40",
+        "ev_f043d057",
+        "ev_f1eb83d0"
+      ],
+      "section": null,
+      "page_start": 1,
+      "page_end": 1,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.797917258863614,
+      "dense_rank": 2,
+      "dense_score": 0.797917258863614,
+      "bm25_rank": 5,
+      "rrf_score": 0.03624069478908188,
+      "rank": 1
+    },
+    {
+      "chunk_id": "chk_1ccc2bf59ec5081d",
+      "document_id": "msft_fy26_q3_earnings",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "Net income was $31.8 billion and increased 23% on a GAAP basis, and increased 20% (up 18% in constant currency) on a non-GAAP basis\n\n# Microsoft Cloud and AI Strength Fuels Third Quarter Results\n\n# Business Highlights\n\nMicrosoft Cloud revenue was $54.5 billion and increased 29% (up 25% in constant currency), and commercial remaining performance obligation increased 99% to $627 billion.\n\nREDMOND, Wash. - April 29, 2026 - Microsoft Corp. today announced the following results for the quarter ended March 31, 2026, as compared to the corresponding period of last fiscal year:\n\nMicrosoft 365 Commercial cloud revenue increased 19% (up 15% in constant currency)\n\nDiluted earnings per share was $4.27 and increased 23% on a GAAP basis, and increased 21% (up 18% in constant currency) on a non-GAAP basis\n\nRevenue was $82.9 billion and increased 18% (up 15% in constant currency)\n\n*Adjustment is the impact from investments in OpenAI",
+      "evidence_ids": [
+        "ev_07a89340",
+        "ev_14e4ee6f",
+        "ev_2582e149",
+        "ev_341f254c",
+        "ev_4229cac5",
+        "ev_42a3049d",
+        "ev_48b41467",
+        "ev_61ac3414",
+        "ev_9a361e4c"
+      ],
+      "section": null,
+      "page_start": 1,
+      "page_end": 1,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.794742024101558,
+      "dense_rank": 4,
+      "dense_score": 0.794742024101558,
+      "bm25_rank": 15,
+      "rrf_score": 0.033302083333333336,
+      "rank": 2
+    },
+    {
+      "chunk_id": "chk_0475650e2f285da5",
+      "document_id": "msft_fy26_q3_investor",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "Other income and expense was $0.9 billion. On a nonGAAP basis, results were $1.0 billion as gains from investments and interest income were partially offset by losses on foreign currency remeasurement and interest expense.\n\nRevenue increased 18% (up 15% CC) driven by Microsoft Cloud growth of 29% (up 25% CC)\n\nGross margin increased 16% (up 13% CC) with growth across all segments. Gross margin percentage decreased driven by continued investments in Al infrastructure and growing Al product usage, partially offset by efficiency gains across the Microsoft Cloud.\n\n# FY26 Q3 Financial Summary\n\n# Capital Expenditures\n\n# FY26 Q3 Financial Highlights\n\nCash paid for property and equipment was $30.9 billion, up 84%\n\nFree cash flow was $15.8 billion, down 22%, reflecting higher capital expenditures as we invest against the strong demand signal and expansive cloud and Al opportunity\n\n# Cash Flow\n\nCash flow from operations was $46.7 billion, up 26%, driven by strong cloud billings and collections, partially offset by an increase in operating lease payments\n\nReturned $10.2 billion to shareholders with $6.8 billion in dividends and $3.4 billion in share repurchases\n\n# Cash Returned to Shareholders\n\nIncludes non-GAAP constant currency (\"CC\") growth and free cash flow. See Appendix for reconciliation of GAAP and non-GAAP measures. Growth rates in GAAP and CC are equivalent unless otherwise noted.",
+      "evidence_ids": [
+        "ev_ce9e8967",
+        "ev_dbbfd474",
+        "ev_eb4c2373",
+        "ev_fef3f30a",
+        "ev_140adc75",
+        "ev_4c4efe02",
+        "ev_55cdeabc",
+        "ev_5b1e9f3a",
+        "ev_638bc4f2",
+        "ev_6dd907f4",
+        "ev_8a77a960",
+        "ev_d5d94c00",
+        "ev_f6afe947"
+      ],
+      "section": null,
+      "page_start": 4,
+      "page_end": 5,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.780842817400613,
+      "dense_rank": 13,
+      "dense_score": 0.780842817400613,
+      "bm25_rank": 6,
+      "rrf_score": 0.027407638024076378,
+      "rank": 3
+    },
+    {
+      "chunk_id": "chk_7a135a2eaeb4cd48",
+      "document_id": "msft_fy25_q2_earnings",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "Microsoft 365 Consumer products and cloud services revenue increased 8% driven by Microsoft 365 Consumer cloud revenue growth of 8%\n\n# Earnings Release FY25 Q2\n\nDynamics products and cloud services revenue increased 15% (up 14% in constant currency) driven by Dynamics 365 revenue growth of 19% (up 18% in constant currency)\n\nOperating income was $31.7 billion and increased 17% (up 16% in constant currency)\n\n# Browse Prior Earnings Releases:\n\n# Environmental, Social, and Governance (ESG)\n\nLinkedIn revenue increased 9%\n\nRevenue in Intelligent Cloud was $25.5 billion and increased 19%, with the following business highlights:\n\nRESET FILTER\n\nInvestor Relations \ue70d\n\nMicrosoft returned $9.7 billion to shareholders in the form of dividends and share repurchases in the second quarter of fiscal year 2025.\n\nGO\n\n# Constant Currency\n\nNet income was $24.1 billion and increased 10%\n\n\"This quarter Microsoft Cloud revenue was $40.9 billion, up 21% year-over-year, \" said Amy Hood, executive vice president and chief financial officer of Microsoft. \"We remain committed to balancing operational discipline with continued investments in our cloud and AI infrastructure. \"",
+      "evidence_ids": [
+        "ev_8fb74920",
+        "ev_9d6e3731",
+        "ev_a7c906c6",
+        "ev_ae1b11f7",
+        "ev_af01b45c",
+        "ev_af8a2658",
+        "ev_b396d152",
+        "ev_b4438c0c",
+        "ev_bcaffef6",
+        "ev_c663d0f7",
+        "ev_cb8f2f70",
+        "ev_d32d6cce",
+        "ev_e18ca8db",
+        "ev_ef2576c3",
+        "ev_fe8c90c9"
+      ],
+      "section": null,
+      "page_start": 1,
+      "page_end": 1,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.777440978441181,
+      "dense_rank": 16,
+      "dense_score": 0.777440978441181,
+      "bm25_rank": 14,
+      "rrf_score": 0.024537695590327167,
+      "rank": 4
+    }
+  ],
+  "latency": {
+    "total": 34.389938831329346,
+    "retrieval": 2.169928789138794,
+    "expansion": 0.8995740413665771,
+    "generation": 31.319410800933838,
+    "validation": 0.0010251998901367188
+  }
+}

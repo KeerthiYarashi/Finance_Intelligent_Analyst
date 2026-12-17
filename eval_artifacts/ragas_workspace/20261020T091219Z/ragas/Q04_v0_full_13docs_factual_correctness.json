@@ -1,0 +1,63 @@
+{
+  "id": "Q04",
+  "system": "v0_full_13docs",
+  "metric": "factual_correctness",
+  "trace_sha256": "a432ef3371a837f8efb9eb310f46fc27d2dbd061314b260f52844c183f4b78a1",
+  "score": null,
+  "status": "error",
+  "judge_calls": [
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    },
+    {
+      "status": "success",
+      "input_tokens": 454,
+      "output_tokens": 248,
+      "seconds": 0.9530000000013388,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "1f203ed469930e8638b55cbf3ad90ef5c3cf0db7342c54cc8f63193096cc9272",
+      "completion": "{\n  \"claims\": [\n    \"The information is not available in the uploaded documents.\",\n    \"The provided context contains financial results for Fiscal Year 2025 (FY25), including Q1, Q2, and the full year ending June 30, 2025.\",\n    \"The provided context does not contain data for Fiscal Year 2026 (FY26).\"\n  ]\n}",
+      "finish_reason": "stop"
+    },
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    },
+    {
+      "status": "success",
+      "input_tokens": 399,
+      "output_tokens": 77,
+      "seconds": 60.79700000000048,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "450bca4b57fabde0ff552ac2cda4b6f4567c8c63112bce3fb89e759c1d2e27bc",
+      "completion": "{\n  \"claims\": [\n    \"$331.8 billion equals $331,839 million.\"\n  ]\n}",
+      "finish_reason": "stop"
+    },
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    },
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    },
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    },
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    }
+  ],
+  "human_review": false,
+  "error_class": "RateLimitError",
+  "wall_seconds": 133.23500000000058
+}

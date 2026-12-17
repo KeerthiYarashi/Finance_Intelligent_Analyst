@@ -1,0 +1,38 @@
+{
+  "id": "Q09",
+  "system": "v1_graph_end_to_end",
+  "metric": "faithfulness",
+  "trace_sha256": "c92623e86b4e79e1b71d97b560941df5a4af8cfd56b3155a3c8d1924807eb2ea",
+  "score": null,
+  "status": "error",
+  "judge_calls": [
+    {
+      "status": "success",
+      "input_tokens": 757,
+      "output_tokens": 614,
+      "seconds": 2.0309999999990396,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "a7d02f1f2e56c0c3051353e7abf0d812b788db5a3bbb9de2adb2783cd4b83ea5",
+      "completion": "{\n  \"statements\": [\n    \"The evidence is insufficient to determine the total revenue for the latest quarter.\",\n    \"The provided sources include data up to FY26 Q4 (Source 2 and Source 3).\",\n    \"The latest quarter in the context is FY26 Q4.\",\n    \"Source 1 and Source 2 provide Microsoft Cloud revenue for FY26 Q4 ($59.3 billion), but they do not provide total company revenue.\",\n    \"Source 3 provides revenue growth percentages for specific segments (Microsoft 365, LinkedIn, Dynamics 365) for FY26 Q4, but it does not provide total revenue figures.\",\n    \"Source 4 is an earnings press release for FY26 Q2 (quarter ended December 31, 2025).\",\n    \"Source 4 mentions operating income and EPS, but it does not explicitly state total revenue in the provided text snippet.\",\n    \"Source 4 does not cover the latest quarter (FY26 Q4).\",\n    \"None of the provided primary financial tables or press releases contain the specific figure for total revenue for the latest quarter (FY26 Q4).\",\n    \"Microsoft Cloud revenue is a subset of total revenue and cannot be substituted for the total figure without additional data not present in the context.\",\n    \"Therefore, the total revenue for the latest quarter cannot be provided based on the verified facts in the provided context.\"\n  ]\n}",
+      "finish_reason": "stop"
+    },
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    },
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    },
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    }
+  ],
+  "human_review": false,
+  "error_class": "RateLimitError",
+  "wall_seconds": 134.46900000000096
+}

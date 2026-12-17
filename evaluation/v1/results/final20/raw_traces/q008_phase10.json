@@ -1,0 +1,536 @@
+{
+  "question_id": "q008",
+  "phase": "phase10",
+  "retrieval_mode": "hybrid_ce",
+  "expected_evidence_ids": [
+    "ev_26892042"
+  ],
+  "rrf_candidates": [
+    {
+      "rank": 1,
+      "chunk_id": "chk_5e1ea560b98d87d5",
+      "document_id": "msft_fy26_q1_investor",
+      "evidence_ids": [
+        "ev_43f165f0",
+        "ev_6d0f598f",
+        "ev_79ab6e83",
+        "ev_981352dc",
+        "ev_9e6c8f04"
+      ],
+      "similarity": 0.823315764168375,
+      "dense_rank": 1,
+      "bm25_rank": 1,
+      "rrf_score": 0.03278688524590164,
+      "cross_encoder_score": 6.496358394622803,
+      "content_preview": "# FY26 Q1 Financial Highlights\n\nCash flow from operations was $45.1 billion, up 32% driven by strong cloud billings and collections, partially offset by higher supplier payments\n\nFree cash flow was $2"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "chk_3423d88d46f240f0",
+      "document_id": "msft_fy26_q2_investor",
+      "evidence_ids": [
+        "ev_4fd4a94a",
+        "ev_5121bb00",
+        "ev_531dcd54",
+        "ev_5530a23f"
+      ],
+      "similarity": 0.768425689245802,
+      "dense_rank": 4,
+      "bm25_rank": 3,
+      "rrf_score": 0.03149801587301587,
+      "cross_encoder_score": 2.626042366027832,
+      "content_preview": "Free cash flow was $5.9 billion, down 9%, reflecting higher capital expenditures to support our cloud and Al offerings\n\nCash paid for property and equipment was $29.9 billion, up 89%, lower than capit"
+    },
+    {
+      "rank": 3,
+      "chunk_id": "chk_0475650e2f285da5",
+      "document_id": "msft_fy26_q3_investor",
+      "evidence_ids": [
+        "ev_ce9e8967",
+        "ev_dbbfd474",
+        "ev_eb4c2373",
+        "ev_fef3f30a",
+        "ev_140adc75",
+        "ev_4c4efe02",
+        "ev_55cdeabc",
+        "ev_5b1e9f3a",
+        "ev_638bc4f2",
+        "ev_6dd907f4",
+        "ev_8a77a960",
+        "ev_d5d94c00",
+        "ev_f6afe947"
+      ],
+      "similarity": 0.734592779552506,
+      "dense_rank": 10,
+      "bm25_rank": 2,
+      "rrf_score": 0.0304147465437788,
+      "cross_encoder_score": 1.6241586208343506,
+      "content_preview": "Other income and expense was $0.9 billion. On a nonGAAP basis, results were $1.0 billion as gains from investments and interest income were partially offset by losses on foreign currency remeasurement"
+    },
+    {
+      "rank": 4,
+      "chunk_id": "chk_77cf4a19ddad51b7",
+      "document_id": "msft_fy26_q4_investor",
+      "evidence_ids": [
+        "ev_932c87c4",
+        "ev_dc183a4b",
+        "ev_de92a8c0",
+        "ev_e2d6834c",
+        "ev_f1f0a1d6",
+        "ev_f4369c35",
+        "ev_02148fab",
+        "ev_10e9dbae",
+        "ev_74634a55",
+        "ev_749ee0fd"
+      ],
+      "similarity": 0.725405535859035,
+      "dense_rank": 13,
+      "bm25_rank": 5,
+      "rrf_score": 0.029083245521601686,
+      "cross_encoder_score": -1.5775792598724365,
+      "content_preview": "# Cash Flow\n\nFinance leases, primarily for large datacenter sites, were $5.6 billion and are recognized at the time of lease commencement\n\n# Cash Returned to Shareholders\n\nrr rs     sd a rg  nn r 'r  "
+    },
+    {
+      "rank": 5,
+      "chunk_id": "chk_9f380a7319bba345",
+      "document_id": "msft_fy26_q4_investor",
+      "evidence_ids": [
+        "ev_8eeefe96"
+      ],
+      "similarity": 0.740468426970746,
+      "dense_rank": 8,
+      "bm25_rank": 15,
+      "rrf_score": 0.02803921568627451,
+      "cross_encoder_score": -1.1470062732696533,
+      "content_preview": "| Trended Financial Highlights                       | FY25 Q4   | FY26 Q1   | FY26 Q2   | FY26 Q3   | FY26 Q4   |\n|----------------------------------------------------|-----------|-----------|-------"
+    },
+    {
+      "rank": 6,
+      "chunk_id": "chk_aef2a2d9fc159143",
+      "document_id": "msft_fy26_q2_investor",
+      "evidence_ids": [
+        "ev_a75ef479",
+        "ev_c7c56760",
+        "ev_d2d6254e",
+        "ev_147f7d19",
+        "ev_326515a3",
+        "ev_4f898975",
+        "ev_4fe47465"
+      ],
+      "similarity": 0.716069736597847,
+      "dense_rank": 16,
+      "bm25_rank": 19,
+      "rrf_score": 0.02581612258494337,
+      "cross_encoder_score": -9.187610626220703,
+      "content_preview": "# Cash Returned to Shareholders\n\nIncludes non-GAAP constant currency (\"CC\") growth and free cash flow. See Appendix for reconciliation of GAAP and non-GAAP measures. Growth rates in GAAP and CC are eq"
+    },
+    {
+      "rank": 7,
+      "chunk_id": "chk_6b15d84ae6124dcc",
+      "document_id": "msft_fy26_q4_investor",
+      "evidence_ids": [
+        "ev_1f696bae"
+      ],
+      "similarity": 0.801913225707806,
+      "dense_rank": 2,
+      "bm25_rank": null,
+      "rrf_score": 0.016129032258064516,
+      "cross_encoder_score": -1.3331010341644287,
+      "content_preview": "# FY26 Q4 Financial Summary"
+    },
+    {
+      "rank": 8,
+      "chunk_id": "chk_ffbd084d422bcc0c",
+      "document_id": "msft_fy26_q2_investor",
+      "evidence_ids": [
+        "ev_263d70b2",
+        "ev_5f8cf9a0",
+        "ev_7dc91d7d",
+        "ev_a6c1870f"
+      ],
+      "similarity": 0.772457086219105,
+      "dense_rank": 3,
+      "bm25_rank": null,
+      "rrf_score": 0.015873015873015872,
+      "cross_encoder_score": 1.8874891996383667,
+      "content_preview": "# FY26 Q2 Segment Overview: More Personal Computing\n\n# Results\n\nGross margin dollars grew 2% (increased 1% CC) and gross margin percentage increased driven by sales mix shift to higher margin business"
+    },
+    {
+      "rank": 9,
+      "chunk_id": "chk_ab9c7000aef708cb",
+      "document_id": "msft_fy25_annual_annual",
+      "evidence_ids": [
+        "ev_e8b7ccf4",
+        "ev_ec5da34c",
+        "ev_f6407f1d",
+        "ev_2187b4d9",
+        "ev_4021f946",
+        "ev_54b75d7f"
+      ],
+      "similarity": null,
+      "dense_rank": null,
+      "bm25_rank": 4,
+      "rrf_score": 0.015625,
+      "cross_encoder_score": -11.371618270874023,
+      "content_preview": "I asked our team: What are you working on today that, 15 years from now, you will look back on and say, \"we got it right\"? Hundreds of answers poured in spanning near-term priorities and long-term amb"
+    },
+    {
+      "rank": 10,
+      "chunk_id": "chk_0fffb66e7a14cc76",
+      "document_id": "msft_fy25_annual_annual",
+      "evidence_ids": [
+        "ev_0847dc54"
+      ],
+      "similarity": 0.760706708473367,
+      "dense_rank": 5,
+      "bm25_rank": null,
+      "rrf_score": 0.015384615384615385,
+      "cross_encoder_score": -7.337123870849609,
+      "content_preview": "# CASH FLOWS STATEMENTS"
+    },
+    {
+      "rank": 11,
+      "chunk_id": "chk_8d558f5d1c922f2b",
+      "document_id": "msft_fy25_q4_earnings",
+      "evidence_ids": [
+        "ev_694b1df0"
+      ],
+      "similarity": 0.754004024088503,
+      "dense_rank": 6,
+      "bm25_rank": null,
+      "rrf_score": 0.015151515151515152,
+      "cross_encoder_score": -8.53908634185791,
+      "content_preview": "# CASH FLOWS STATEMENTS (In millions) (Unaudited)"
+    },
+    {
+      "rank": 12,
+      "chunk_id": "chk_817ccd2ed5ee5da3",
+      "document_id": "msft_fy25_annual_annual",
+      "evidence_ids": [
+        "ev_d4fb6ce1",
+        "ev_e1ce7150"
+      ],
+      "similarity": null,
+      "dense_rank": null,
+      "bm25_rank": 6,
+      "rrf_score": 0.015151515151515152,
+      "cross_encoder_score": -11.385851860046387,
+      "content_preview": "Striking this balance is hard work, and few companies over the years have been able to do it. To succeed, we must continue to think in decades but execute in quarters, approaching each day with the hu"
+    },
+    {
+      "rank": 13,
+      "chunk_id": "chk_ebc7739a89e3aefb",
+      "document_id": "msft_fy26_q4_investor",
+      "evidence_ids": [
+        "ev_eeed4671"
+      ],
+      "similarity": 0.743322946330224,
+      "dense_rank": 7,
+      "bm25_rank": null,
+      "rrf_score": 0.014925373134328358,
+      "cross_encoder_score": -4.413446426391602,
+      "content_preview": "| ($ in billions, except per share amounts)   | FY26 Q4   | Growth   | CC Growth*   |\n|---------------------------------------------|-----------|----------|--------------|\n| Productivity and Business "
+    },
+    {
+      "rank": 14,
+      "chunk_id": "chk_1b7885b1cee26305",
+      "document_id": "msft_fy26_q2_investor",
+      "evidence_ids": [
+        "ev_3210a8b7"
+      ],
+      "similarity": null,
+      "dense_rank": null,
+      "bm25_rank": 7,
+      "rrf_score": 0.014925373134328358,
+      "cross_encoder_score": -5.724575996398926,
+      "content_preview": "| ($ in millions)                     | 2025      | 2024      | Percentage Change Y/Y   |\n|-------------------------------------|-----------|-----------|-------------------------|\n| Net Cash from Oper"
+    },
+    {
+      "rank": 15,
+      "chunk_id": "chk_654bcfdd3adbd53f",
+      "document_id": "msft_fy26_q1_investor",
+      "evidence_ids": [
+        "ev_4bade8dd"
+      ],
+      "similarity": null,
+      "dense_rank": null,
+      "bm25_rank": 8,
+      "rrf_score": 0.014705882352941176,
+      "cross_encoder_score": -5.746142387390137,
+      "content_preview": "| ($ in millions)                     | 2025      | 2024      | Percentage Change Y/Y   |\n|-------------------------------------|-----------|-----------|-------------------------|\n| Net Cash from Oper"
+    },
+    {
+      "rank": 16,
+      "chunk_id": "chk_9cfe57440378564f",
+      "document_id": "msft_fy25_annual_annual",
+      "evidence_ids": [
+        "ev_aa575f33"
+      ],
+      "similarity": 0.737962550338735,
+      "dense_rank": 9,
+      "bm25_rank": null,
+      "rrf_score": 0.014492753623188406,
+      "cross_encoder_score": -7.220014572143555,
+      "content_preview": "| Net cash from operations Financing Proceeds from issuance (repayments) of debt, maturities of 90 days or net Annual Report 2025 Discussion & Analysis   | 136,162 less, (5,746)   | 118,548 5,250   | "
+    },
+    {
+      "rank": 17,
+      "chunk_id": "chk_11fe5472ff23ee9b",
+      "document_id": "msft_fy26_q3_investor",
+      "evidence_ids": [
+        "ev_b1763391"
+      ],
+      "similarity": null,
+      "dense_rank": null,
+      "bm25_rank": 9,
+      "rrf_score": 0.014492753623188406,
+      "cross_encoder_score": -5.751437664031982,
+      "content_preview": "| ($ in millions)                     | 2026      | 2025      | Percentage Change Y/Y   |\n|-------------------------------------|-----------|-----------|-------------------------|\n| Net Cash from Oper"
+    },
+    {
+      "rank": 18,
+      "chunk_id": "chk_2a4af92dfb7f3379",
+      "document_id": "msft_fy26_q4_investor",
+      "evidence_ids": [
+        "ev_2659e650"
+      ],
+      "similarity": null,
+      "dense_rank": null,
+      "bm25_rank": 10,
+      "rrf_score": 0.014285714285714285,
+      "cross_encoder_score": -5.788669586181641,
+      "content_preview": "| ($ in millions)                     | 2026      | 2025      | Percentage Change Y/Y   |\n|-------------------------------------|-----------|-----------|-------------------------|\n| Net Cash from Oper"
+    },
+    {
+      "rank": 19,
+      "chunk_id": "chk_c41d3357de75cfd4",
+      "document_id": "msft_fy26_q2_investor",
+      "evidence_ids": [
+        "ev_f7038bd2",
+        "ev_08808a4e",
+        "ev_262db1a6",
+        "ev_424dc3f9",
+        "ev_480a002c",
+        "ev_50f9463b",
+        "ev_602632f9",
+        "ev_62ea8c7f",
+        "ev_6435a909"
+      ],
+      "similarity": 0.732977590947676,
+      "dense_rank": 11,
+      "bm25_rank": null,
+      "rrf_score": 0.014084507042253521,
+      "cross_encoder_score": 0.9568233489990234,
+      "content_preview": "# Agenda\n\nOther income and expense was $10.0 billion driven by a gain as a result of the OpenAl recapitalization. On a nonGAAP basis, results were $(0.0) billion as interest income was offset by inter"
+    },
+    {
+      "rank": 20,
+      "chunk_id": "chk_b5b3be36696138ac",
+      "document_id": "msft_fy25_annual_annual",
+      "evidence_ids": [
+        "ev_45490101",
+        "ev_7ba6051c",
+        "ev_84164462",
+        "ev_9642457d",
+        "ev_a2c6a822",
+        "ev_bcd2dabd",
+        "ev_c46376bc"
+      ],
+      "similarity": null,
+      "dense_rank": null,
+      "bm25_rank": 11,
+      "rrf_score": 0.014084507042253521,
+      "cross_encoder_score": -11.261821746826172,
+      "content_preview": "What We Offer\n\nWe believe AI should be as empowering as it is powerful, and we're committed to designing and deploying AI responsibly with safety and security from the outset.\n\n\" and \"Quantitative and"
+    }
+  ],
+  "ranked_chunks": [
+    {
+      "rank": 1,
+      "chunk_id": "chk_5e1ea560b98d87d5",
+      "document_id": "msft_fy26_q1_investor",
+      "evidence_ids": [
+        "ev_43f165f0",
+        "ev_6d0f598f",
+        "ev_79ab6e83",
+        "ev_981352dc",
+        "ev_9e6c8f04"
+      ],
+      "similarity": 0.823315764168375,
+      "dense_rank": 1,
+      "bm25_rank": 1,
+      "rrf_score": 0.03278688524590164,
+      "cross_encoder_score": 6.496358394622803,
+      "content_preview": "# FY26 Q1 Financial Highlights\n\nCash flow from operations was $45.1 billion, up 32% driven by strong cloud billings and collections, partially offset by higher supplier payments\n\nFree cash flow was $2"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "chk_3423d88d46f240f0",
+      "document_id": "msft_fy26_q2_investor",
+      "evidence_ids": [
+        "ev_4fd4a94a",
+        "ev_5121bb00",
+        "ev_531dcd54",
+        "ev_5530a23f"
+      ],
+      "similarity": 0.768425689245802,
+      "dense_rank": 4,
+      "bm25_rank": 3,
+      "rrf_score": 0.03149801587301587,
+      "cross_encoder_score": 2.626042366027832,
+      "content_preview": "Free cash flow was $5.9 billion, down 9%, reflecting higher capital expenditures to support our cloud and Al offerings\n\nCash paid for property and equipment was $29.9 billion, up 89%, lower than capit"
+    },
+    {
+      "rank": 3,
+      "chunk_id": "chk_ffbd084d422bcc0c",
+      "document_id": "msft_fy26_q2_investor",
+      "evidence_ids": [
+        "ev_263d70b2",
+        "ev_5f8cf9a0",
+        "ev_7dc91d7d",
+        "ev_a6c1870f"
+      ],
+      "similarity": 0.772457086219105,
+      "dense_rank": 3,
+      "bm25_rank": null,
+      "rrf_score": 0.015873015873015872,
+      "cross_encoder_score": 1.8874891996383667,
+      "content_preview": "# FY26 Q2 Segment Overview: More Personal Computing\n\n# Results\n\nGross margin dollars grew 2% (increased 1% CC) and gross margin percentage increased driven by sales mix shift to higher margin business"
+    },
+    {
+      "rank": 4,
+      "chunk_id": "chk_0475650e2f285da5",
+      "document_id": "msft_fy26_q3_investor",
+      "evidence_ids": [
+        "ev_ce9e8967",
+        "ev_dbbfd474",
+        "ev_eb4c2373",
+        "ev_fef3f30a",
+        "ev_140adc75",
+        "ev_4c4efe02",
+        "ev_55cdeabc",
+        "ev_5b1e9f3a",
+        "ev_638bc4f2",
+        "ev_6dd907f4",
+        "ev_8a77a960",
+        "ev_d5d94c00",
+        "ev_f6afe947"
+      ],
+      "similarity": 0.734592779552506,
+      "dense_rank": 10,
+      "bm25_rank": 2,
+      "rrf_score": 0.0304147465437788,
+      "cross_encoder_score": 1.6241586208343506,
+      "content_preview": "Other income and expense was $0.9 billion. On a nonGAAP basis, results were $1.0 billion as gains from investments and interest income were partially offset by losses on foreign currency remeasurement"
+    },
+    {
+      "rank": 5,
+      "chunk_id": "chk_c41d3357de75cfd4",
+      "document_id": "msft_fy26_q2_investor",
+      "evidence_ids": [
+        "ev_f7038bd2",
+        "ev_08808a4e",
+        "ev_262db1a6",
+        "ev_424dc3f9",
+        "ev_480a002c",
+        "ev_50f9463b",
+        "ev_602632f9",
+        "ev_62ea8c7f",
+        "ev_6435a909"
+      ],
+      "similarity": 0.732977590947676,
+      "dense_rank": 11,
+      "bm25_rank": null,
+      "rrf_score": 0.014084507042253521,
+      "cross_encoder_score": 0.9568233489990234,
+      "content_preview": "# Agenda\n\nOther income and expense was $10.0 billion driven by a gain as a result of the OpenAl recapitalization. On a nonGAAP basis, results were $(0.0) billion as interest income was offset by inter"
+    },
+    {
+      "rank": 6,
+      "chunk_id": "chk_9f380a7319bba345",
+      "document_id": "msft_fy26_q4_investor",
+      "evidence_ids": [
+        "ev_8eeefe96"
+      ],
+      "similarity": 0.740468426970746,
+      "dense_rank": 8,
+      "bm25_rank": 15,
+      "rrf_score": 0.02803921568627451,
+      "cross_encoder_score": -1.1470062732696533,
+      "content_preview": "| Trended Financial Highlights                       | FY25 Q4   | FY26 Q1   | FY26 Q2   | FY26 Q3   | FY26 Q4   |\n|----------------------------------------------------|-----------|-----------|-------"
+    },
+    {
+      "rank": 7,
+      "chunk_id": "chk_6b15d84ae6124dcc",
+      "document_id": "msft_fy26_q4_investor",
+      "evidence_ids": [
+        "ev_1f696bae"
+      ],
+      "similarity": 0.801913225707806,
+      "dense_rank": 2,
+      "bm25_rank": null,
+      "rrf_score": 0.016129032258064516,
+      "cross_encoder_score": -1.3331010341644287,
+      "content_preview": "# FY26 Q4 Financial Summary"
+    },
+    {
+      "rank": 8,
+      "chunk_id": "chk_77cf4a19ddad51b7",
+      "document_id": "msft_fy26_q4_investor",
+      "evidence_ids": [
+        "ev_932c87c4",
+        "ev_dc183a4b",
+        "ev_de92a8c0",
+        "ev_e2d6834c",
+        "ev_f1f0a1d6",
+        "ev_f4369c35",
+        "ev_02148fab",
+        "ev_10e9dbae",
+        "ev_74634a55",
+        "ev_749ee0fd"
+      ],
+      "similarity": 0.725405535859035,
+      "dense_rank": 13,
+      "bm25_rank": 5,
+      "rrf_score": 0.029083245521601686,
+      "cross_encoder_score": -1.5775792598724365,
+      "content_preview": "# Cash Flow\n\nFinance leases, primarily for large datacenter sites, were $5.6 billion and are recognized at the time of lease commencement\n\n# Cash Returned to Shareholders\n\nrr rs     sd a rg  nn r 'r  "
+    },
+    {
+      "rank": 9,
+      "chunk_id": "chk_ebc7739a89e3aefb",
+      "document_id": "msft_fy26_q4_investor",
+      "evidence_ids": [
+        "ev_eeed4671"
+      ],
+      "similarity": 0.743322946330224,
+      "dense_rank": 7,
+      "bm25_rank": null,
+      "rrf_score": 0.014925373134328358,
+      "cross_encoder_score": -4.413446426391602,
+      "content_preview": "| ($ in billions, except per share amounts)   | FY26 Q4   | Growth   | CC Growth*   |\n|---------------------------------------------|-----------|----------|--------------|\n| Productivity and Business "
+    },
+    {
+      "rank": 10,
+      "chunk_id": "chk_1b7885b1cee26305",
+      "document_id": "msft_fy26_q2_investor",
+      "evidence_ids": [
+        "ev_3210a8b7"
+      ],
+      "similarity": null,
+      "dense_rank": null,
+      "bm25_rank": 7,
+      "rrf_score": 0.014925373134328358,
+      "cross_encoder_score": -5.724575996398926,
+      "content_preview": "| ($ in millions)                     | 2025      | 2024      | Percentage Change Y/Y   |\n|-------------------------------------|-----------|-----------|-------------------------|\n| Net Cash from Oper"
+    }
+  ],
+  "ground_truth_in_rrf_pool": false,
+  "ce_effect": "GT_NOT_IN_RRF_POOL",
+  "latency": 1.3175771236419678,
+  "recall_at_1": 0,
+  "recall_at_5": 0,
+  "recall_at_10": 0,
+  "mrr": 0.0,
+  "first_relevant_chunk_rank": null
+}

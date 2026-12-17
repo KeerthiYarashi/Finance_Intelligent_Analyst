@@ -1,0 +1,579 @@
+{
+  "question_id": "q003",
+  "phase": "phase10",
+  "retrieval_mode": "hybrid_ce",
+  "expected_evidence_ids": [
+    "ev_5eddc808",
+    "ev_66e07489",
+    "ev_866f7e0f",
+    "ev_8ed8e9e0",
+    "ev_9d4f6c8e",
+    "ev_9ebbab0e",
+    "ev_9efb0e31"
+  ],
+  "rrf_candidates": [
+    {
+      "rank": 1,
+      "chunk_id": "chk_b9143d619961b5bd",
+      "document_id": "msft_fy26_q2_investor",
+      "evidence_ids": [
+        "ev_01513d57",
+        "ev_18620951",
+        "ev_1a97d15a"
+      ],
+      "similarity": 0.829537710006516,
+      "dense_rank": 5,
+      "bm25_rank": 2,
+      "rrf_score": 0.0315136476426799,
+      "cross_encoder_score": 7.795834064483643,
+      "content_preview": "Linkedln revenue grew 11% (up 10% CC) driven by growth in Marketing Solutions\n\n# FY26 Q2 Segment Highlights: Productivity and Business Processes\n\nMicrosoft 365 Commercial cloud revenue grew 17% (up 14"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "chk_7a135a2eaeb4cd48",
+      "document_id": "msft_fy25_q2_earnings",
+      "evidence_ids": [
+        "ev_8fb74920",
+        "ev_9d6e3731",
+        "ev_a7c906c6",
+        "ev_ae1b11f7",
+        "ev_af01b45c",
+        "ev_af8a2658",
+        "ev_b396d152",
+        "ev_b4438c0c",
+        "ev_bcaffef6",
+        "ev_c663d0f7",
+        "ev_cb8f2f70",
+        "ev_d32d6cce",
+        "ev_e18ca8db",
+        "ev_ef2576c3",
+        "ev_fe8c90c9"
+      ],
+      "similarity": 0.82954015379666,
+      "dense_rank": 4,
+      "bm25_rank": 3,
+      "rrf_score": 0.03149801587301587,
+      "cross_encoder_score": 6.3154296875,
+      "content_preview": "Microsoft 365 Consumer products and cloud services revenue increased 8% driven by Microsoft 365 Consumer cloud revenue growth of 8%\n\n# Earnings Release FY25 Q2\n\nDynamics products and cloud services re"
+    },
+    {
+      "rank": 3,
+      "chunk_id": "chk_2013fdd8ad971787",
+      "document_id": "msft_fy26_q2_investor",
+      "evidence_ids": [
+        "ev_48a997ab",
+        "ev_5d7d927d",
+        "ev_7155a370",
+        "ev_7fd41b34",
+        "ev_953453ee",
+        "ev_b87630fd"
+      ],
+      "similarity": 0.833189100052877,
+      "dense_rank": 3,
+      "bm25_rank": 8,
+      "rrf_score": 0.03057889822595705,
+      "cross_encoder_score": 6.8021674156188965,
+      "content_preview": "# Results\n\nOperating income grew 22% (up 19% CC) and operating margins increased driven by operating leverage and higher gross margins\n\n# FY26 Q2 Segment Overview: Productivity and Business Processes\n"
+    },
+    {
+      "rank": 4,
+      "chunk_id": "chk_c41d3357de75cfd4",
+      "document_id": "msft_fy26_q2_investor",
+      "evidence_ids": [
+        "ev_f7038bd2",
+        "ev_08808a4e",
+        "ev_262db1a6",
+        "ev_424dc3f9",
+        "ev_480a002c",
+        "ev_50f9463b",
+        "ev_602632f9",
+        "ev_62ea8c7f",
+        "ev_6435a909"
+      ],
+      "similarity": 0.827068885914226,
+      "dense_rank": 7,
+      "bm25_rank": 6,
+      "rrf_score": 0.03007688828584351,
+      "cross_encoder_score": 6.211037635803223,
+      "content_preview": "# Agenda\n\nOther income and expense was $10.0 billion driven by a gain as a result of the OpenAl recapitalization. On a nonGAAP basis, results were $(0.0) billion as interest income was offset by inter"
+    },
+    {
+      "rank": 5,
+      "chunk_id": "chk_8364132394537e75",
+      "document_id": "msft_fy25_q4_earnings",
+      "evidence_ids": [
+        "ev_9f75d13c",
+        "ev_9fab7ccb",
+        "ev_a0904a5f",
+        "ev_a398242c",
+        "ev_b7a8fae8",
+        "ev_bcfe41cd",
+        "ev_be7430c6",
+        "ev_c15fa919",
+        "ev_c54dd833",
+        "ev_d1761f10"
+      ],
+      "similarity": 0.815868686683865,
+      "dense_rank": 14,
+      "bm25_rank": 1,
+      "rrf_score": 0.029906956136464335,
+      "cross_encoder_score": 3.85469913482666,
+      "content_preview": "\"Cloud and AI is the driving force of business transformation across every industry and sector, \" said Satya Nadella, chairman and chief executive officer of Microsoft. \"We're innovating across the te"
+    },
+    {
+      "rank": 6,
+      "chunk_id": "chk_cadf5075da1747ce",
+      "document_id": "msft_fy26_q2_earnings",
+      "evidence_ids": [
+        "ev_6550fd6b",
+        "ev_6d88958a",
+        "ev_72cb72e0",
+        "ev_7661eaec",
+        "ev_8a1e2a68",
+        "ev_9dad65f5",
+        "ev_b3e6ace3",
+        "ev_b3f7cf36",
+        "ev_b45ff33e",
+        "ev_b9b61a6d",
+        "ev_eeb6297e",
+        "ev_0c526fb7"
+      ],
+      "similarity": 0.825065156809675,
+      "dense_rank": 8,
+      "bm25_rank": 11,
+      "rrf_score": 0.028790389395194696,
+      "cross_encoder_score": 2.955939769744873,
+      "content_preview": "Revenue in More Personal Computing was $14.3 billion and decreased 3%, with the following business highlights:\n\nRevenue in Productivity and Business Processes was $34.1 billion and increased 16% (up 1"
+    },
+    {
+      "rank": 7,
+      "chunk_id": "chk_7131a2c0d8da7550",
+      "document_id": "msft_fy26_q2_investor",
+      "evidence_ids": [
+        "ev_9efb0e31"
+      ],
+      "similarity": 0.811210714434306,
+      "dense_rank": 17,
+      "bm25_rank": 4,
+      "rrf_score": 0.028612012987012988,
+      "cross_encoder_score": 5.375039100646973,
+      "content_preview": "| Investor Metrics                                          | FY25 Q2   | FY25 Q3   | FY25 Q4   | FY26 Q1    | FY26 Q2    |\n|-----------------------------------------------------------|-----------|---"
+    },
+    {
+      "rank": 8,
+      "chunk_id": "chk_1ff055032ee6916b",
+      "document_id": "msft_fy26_q4_investor",
+      "evidence_ids": [
+        "ev_f601d653"
+      ],
+      "similarity": 0.808478104310214,
+      "dense_rank": 19,
+      "bm25_rank": 5,
+      "rrf_score": 0.02804284323271665,
+      "cross_encoder_score": 5.808407783508301,
+      "content_preview": "| Investor Metrics                                          | FY25 Q4   | FY26 Q1   | FY26 Q2    | FY26 Q3     | FY26 Q4   |\n|-----------------------------------------------------------|-----------|--"
+    },
+    {
+      "rank": 9,
+      "chunk_id": "chk_846b1420fe38db0f",
+      "document_id": "msft_fy26_q2_investor",
+      "evidence_ids": [
+        "ev_2e44d744"
+      ],
+      "similarity": 0.818923316130249,
+      "dense_rank": 11,
+      "bm25_rank": 15,
+      "rrf_score": 0.027417840375586856,
+      "cross_encoder_score": 4.509314060211182,
+      "content_preview": "| Investor Metrics                                    | FY25 Q2   | FY25 Q3   | FY25 Q4   | FY26 Q1   | FY26 Q2   |\n|-----------------------------------------------------|-----------|-----------|-----"
+    },
+    {
+      "rank": 10,
+      "chunk_id": "chk_646ebf48e45dcc8c",
+      "document_id": "msft_fy26_q3_earnings",
+      "evidence_ids": [
+        "ev_f059a4a5",
+        "ev_feca5746",
+        "ev_1d75748d",
+        "ev_1e47ed66",
+        "ev_260a7933",
+        "ev_2f8e482f",
+        "ev_36858415",
+        "ev_3ffa36f9",
+        "ev_6ef49f67",
+        "ev_85ba16cd"
+      ],
+      "similarity": 0.812195822669072,
+      "dense_rank": 15,
+      "bm25_rank": 18,
+      "rrf_score": 0.026153846153846153,
+      "cross_encoder_score": 3.103792190551758,
+      "content_preview": "\"We delivered results that exceeded expectations across revenue, operating income, and earnings per share, reflecting strong execution and growing demand for the Microsoft Cloud,\" said Amy Hood, execu"
+    },
+    {
+      "rank": 11,
+      "chunk_id": "chk_82e3d285349e024d",
+      "document_id": "msft_fy26_q2_investor",
+      "evidence_ids": [
+        "ev_5eddc808",
+        "ev_66e07489",
+        "ev_866f7e0f",
+        "ev_8ed8e9e0",
+        "ev_9d4f6c8e",
+        "ev_9ebbab0e"
+      ],
+      "similarity": 0.868766577537876,
+      "dense_rank": 1,
+      "bm25_rank": null,
+      "rrf_score": 0.01639344262295082,
+      "cross_encoder_score": 8.680486679077148,
+      "content_preview": "# Commercial Business\n\n# FY26 Q2 Commercial Highlights\n\nMicrosoft6\n\nMicrosoft Cloud revenue of $51.5 billion, up 26% (up 24% CC)\n\nGrowth rates include non-GAAP CC growth (GAAP % / CC %).\n\nCommercial b"
+    },
+    {
+      "rank": 12,
+      "chunk_id": "chk_7d51d94d0795d580",
+      "document_id": "msft_fy26_q2_earnings",
+      "evidence_ids": [
+        "ev_4f65f9ca",
+        "ev_679c4217",
+        "ev_9347af95",
+        "ev_94eca393",
+        "ev_a6bce325",
+        "ev_b14cbee5",
+        "ev_bdaad839"
+      ],
+      "similarity": 0.855986135484447,
+      "dense_rank": 2,
+      "bm25_rank": null,
+      "rrf_score": 0.016129032258064516,
+      "cross_encoder_score": 5.072446823120117,
+      "content_preview": "Revenue was $81.3 billion and increased 17% (up 15% in constant currency)\n\n\"Microsoft Cloud revenue crossed $50 billion this quarter, reflecting the strong demand for our portfolio of services,\" said "
+    },
+    {
+      "rank": 13,
+      "chunk_id": "chk_1f9d39e1a45b0dc5",
+      "document_id": "msft_fy26_q4_earnings",
+      "evidence_ids": [
+        "ev_74349d74",
+        "ev_7616eb66",
+        "ev_894937c3",
+        "ev_a3784530",
+        "ev_a8b74020",
+        "ev_aea79c68",
+        "ev_b98f940c",
+        "ev_c94b8652",
+        "ev_da02fa3f",
+        "ev_de43eecb"
+      ],
+      "similarity": 0.828186532475175,
+      "dense_rank": 6,
+      "bm25_rank": null,
+      "rrf_score": 0.015151515151515152,
+      "cross_encoder_score": 3.5431995391845703,
+      "content_preview": "Microsoft returned $10.2 billion to shareholders in the form of dividends and share repurchases in the fourth quarter of fiscal year 2026.\n\nMicrosoft 365 Consumer cloud revenue increased 24% (up 22% i"
+    },
+    {
+      "rank": 14,
+      "chunk_id": "chk_c10e5e5e3a1e62bb",
+      "document_id": "msft_fy26_q3_investor",
+      "evidence_ids": [
+        "ev_bcfbe922"
+      ],
+      "similarity": null,
+      "dense_rank": null,
+      "bm25_rank": 7,
+      "rrf_score": 0.014925373134328358,
+      "cross_encoder_score": 5.563767433166504,
+      "content_preview": "| Investor Metrics                                          | FY25 Q3   | FY25 Q4   | FY26 Q1   | FY26 Q2   | FY26 Q3     |\n|-----------------------------------------------------------|-----------|---"
+    },
+    {
+      "rank": 15,
+      "chunk_id": "chk_531a39448532c941",
+      "document_id": "msft_fy25_q3_earnings",
+      "evidence_ids": [
+        "ev_f727048a",
+        "ev_f746dad8",
+        "ev_ffe2aca0"
+      ],
+      "similarity": 0.820706865703247,
+      "dense_rank": 9,
+      "bm25_rank": null,
+      "rrf_score": 0.014492753623188406,
+      "cross_encoder_score": 4.472015857696533,
+      "content_preview": "\"We delivered a strong quarter with Microsoft Cloud revenue of $42.4 billion, up 20% (up 22% in constant currency) year-over-year driven by continued demand for our differentiated offerings, \" said Am"
+    },
+    {
+      "rank": 16,
+      "chunk_id": "chk_101eb15ade7a4f5d",
+      "document_id": "msft_fy26_q2_investor",
+      "evidence_ids": [
+        "ev_78c01124"
+      ],
+      "similarity": null,
+      "dense_rank": null,
+      "bm25_rank": 9,
+      "rrf_score": 0.014492753623188406,
+      "cross_encoder_score": 3.28741455078125,
+      "content_preview": "| Investor Metrics                                     | FY25 Q2   | FY25 Q3     | FY25 Q4     | FY26 Q1   | FY26 Q2   |\n|------------------------------------------------------|-----------|-----------"
+    },
+    {
+      "rank": 17,
+      "chunk_id": "chk_f150a2d64aa92e82",
+      "document_id": "msft_fy26_q1_investor",
+      "evidence_ids": [
+        "ev_f81d12e6",
+        "ev_15dad676"
+      ],
+      "similarity": 0.819493445248585,
+      "dense_rank": 10,
+      "bm25_rank": null,
+      "rrf_score": 0.014285714285714285,
+      "cross_encoder_score": 3.696200370788574,
+      "content_preview": "Microsoft 365 Consumer cloud revenue grew 26% (up 25% CC) driven by growth in revenue per user and Microsoft 365 Consumer subscriber growth of 7%\n\nOperating income grew 27%"
+    },
+    {
+      "rank": 18,
+      "chunk_id": "chk_e70b930714a3c962",
+      "document_id": "msft_fy25_annual_annual",
+      "evidence_ids": [
+        "ev_2361f172",
+        "ev_4b68f24d",
+        "ev_4be5edd6",
+        "ev_5ea79f4f",
+        "ev_87ea0535"
+      ],
+      "similarity": null,
+      "dense_rank": null,
+      "bm25_rank": 10,
+      "rrf_score": 0.014285714285714285,
+      "cross_encoder_score": 0.411780446767807,
+      "content_preview": "Our industry is dynamic and highly competitive, with frequent changes in both technologies and business models. Each industry shift is an opportunity to conceive new products, new technologies, or new"
+    },
+    {
+      "rank": 19,
+      "chunk_id": "chk_1ccc2bf59ec5081d",
+      "document_id": "msft_fy26_q3_earnings",
+      "evidence_ids": [
+        "ev_07a89340",
+        "ev_14e4ee6f",
+        "ev_2582e149",
+        "ev_341f254c",
+        "ev_4229cac5",
+        "ev_42a3049d",
+        "ev_48b41467",
+        "ev_61ac3414",
+        "ev_9a361e4c"
+      ],
+      "similarity": 0.817487285957886,
+      "dense_rank": 12,
+      "bm25_rank": null,
+      "rrf_score": 0.013888888888888888,
+      "cross_encoder_score": 4.303825855255127,
+      "content_preview": "Net income was $31.8 billion and increased 23% on a GAAP basis, and increased 20% (up 18% in constant currency) on a non-GAAP basis\n\n# Microsoft Cloud and AI Strength Fuels Third Quarter Results\n\n# Bu"
+    },
+    {
+      "rank": 20,
+      "chunk_id": "chk_dc24a837076d61c1",
+      "document_id": "msft_fy26_q4_investor",
+      "evidence_ids": [
+        "ev_08b88cb3"
+      ],
+      "similarity": null,
+      "dense_rank": null,
+      "bm25_rank": 12,
+      "rrf_score": 0.013888888888888888,
+      "cross_encoder_score": 3.4492058753967285,
+      "content_preview": "| Investor Metrics                                     | FY25 Q4     | FY26 Q1   | FY26 Q2   | FY26 Q3   | FY26 Q4   |\n|------------------------------------------------------|-------------|-----------"
+    }
+  ],
+  "ranked_chunks": [
+    {
+      "rank": 1,
+      "chunk_id": "chk_82e3d285349e024d",
+      "document_id": "msft_fy26_q2_investor",
+      "evidence_ids": [
+        "ev_5eddc808",
+        "ev_66e07489",
+        "ev_866f7e0f",
+        "ev_8ed8e9e0",
+        "ev_9d4f6c8e",
+        "ev_9ebbab0e"
+      ],
+      "similarity": 0.868766577537876,
+      "dense_rank": 1,
+      "bm25_rank": null,
+      "rrf_score": 0.01639344262295082,
+      "cross_encoder_score": 8.680486679077148,
+      "content_preview": "# Commercial Business\n\n# FY26 Q2 Commercial Highlights\n\nMicrosoft6\n\nMicrosoft Cloud revenue of $51.5 billion, up 26% (up 24% CC)\n\nGrowth rates include non-GAAP CC growth (GAAP % / CC %).\n\nCommercial b"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "chk_b9143d619961b5bd",
+      "document_id": "msft_fy26_q2_investor",
+      "evidence_ids": [
+        "ev_01513d57",
+        "ev_18620951",
+        "ev_1a97d15a"
+      ],
+      "similarity": 0.829537710006516,
+      "dense_rank": 5,
+      "bm25_rank": 2,
+      "rrf_score": 0.0315136476426799,
+      "cross_encoder_score": 7.795834064483643,
+      "content_preview": "Linkedln revenue grew 11% (up 10% CC) driven by growth in Marketing Solutions\n\n# FY26 Q2 Segment Highlights: Productivity and Business Processes\n\nMicrosoft 365 Commercial cloud revenue grew 17% (up 14"
+    },
+    {
+      "rank": 3,
+      "chunk_id": "chk_2013fdd8ad971787",
+      "document_id": "msft_fy26_q2_investor",
+      "evidence_ids": [
+        "ev_48a997ab",
+        "ev_5d7d927d",
+        "ev_7155a370",
+        "ev_7fd41b34",
+        "ev_953453ee",
+        "ev_b87630fd"
+      ],
+      "similarity": 0.833189100052877,
+      "dense_rank": 3,
+      "bm25_rank": 8,
+      "rrf_score": 0.03057889822595705,
+      "cross_encoder_score": 6.8021674156188965,
+      "content_preview": "# Results\n\nOperating income grew 22% (up 19% CC) and operating margins increased driven by operating leverage and higher gross margins\n\n# FY26 Q2 Segment Overview: Productivity and Business Processes\n"
+    },
+    {
+      "rank": 4,
+      "chunk_id": "chk_7a135a2eaeb4cd48",
+      "document_id": "msft_fy25_q2_earnings",
+      "evidence_ids": [
+        "ev_8fb74920",
+        "ev_9d6e3731",
+        "ev_a7c906c6",
+        "ev_ae1b11f7",
+        "ev_af01b45c",
+        "ev_af8a2658",
+        "ev_b396d152",
+        "ev_b4438c0c",
+        "ev_bcaffef6",
+        "ev_c663d0f7",
+        "ev_cb8f2f70",
+        "ev_d32d6cce",
+        "ev_e18ca8db",
+        "ev_ef2576c3",
+        "ev_fe8c90c9"
+      ],
+      "similarity": 0.82954015379666,
+      "dense_rank": 4,
+      "bm25_rank": 3,
+      "rrf_score": 0.03149801587301587,
+      "cross_encoder_score": 6.3154296875,
+      "content_preview": "Microsoft 365 Consumer products and cloud services revenue increased 8% driven by Microsoft 365 Consumer cloud revenue growth of 8%\n\n# Earnings Release FY25 Q2\n\nDynamics products and cloud services re"
+    },
+    {
+      "rank": 5,
+      "chunk_id": "chk_c41d3357de75cfd4",
+      "document_id": "msft_fy26_q2_investor",
+      "evidence_ids": [
+        "ev_f7038bd2",
+        "ev_08808a4e",
+        "ev_262db1a6",
+        "ev_424dc3f9",
+        "ev_480a002c",
+        "ev_50f9463b",
+        "ev_602632f9",
+        "ev_62ea8c7f",
+        "ev_6435a909"
+      ],
+      "similarity": 0.827068885914226,
+      "dense_rank": 7,
+      "bm25_rank": 6,
+      "rrf_score": 0.03007688828584351,
+      "cross_encoder_score": 6.211037635803223,
+      "content_preview": "# Agenda\n\nOther income and expense was $10.0 billion driven by a gain as a result of the OpenAl recapitalization. On a nonGAAP basis, results were $(0.0) billion as interest income was offset by inter"
+    },
+    {
+      "rank": 6,
+      "chunk_id": "chk_1ff055032ee6916b",
+      "document_id": "msft_fy26_q4_investor",
+      "evidence_ids": [
+        "ev_f601d653"
+      ],
+      "similarity": 0.808478104310214,
+      "dense_rank": 19,
+      "bm25_rank": 5,
+      "rrf_score": 0.02804284323271665,
+      "cross_encoder_score": 5.808407783508301,
+      "content_preview": "| Investor Metrics                                          | FY25 Q4   | FY26 Q1   | FY26 Q2    | FY26 Q3     | FY26 Q4   |\n|-----------------------------------------------------------|-----------|--"
+    },
+    {
+      "rank": 7,
+      "chunk_id": "chk_c10e5e5e3a1e62bb",
+      "document_id": "msft_fy26_q3_investor",
+      "evidence_ids": [
+        "ev_bcfbe922"
+      ],
+      "similarity": null,
+      "dense_rank": null,
+      "bm25_rank": 7,
+      "rrf_score": 0.014925373134328358,
+      "cross_encoder_score": 5.563767433166504,
+      "content_preview": "| Investor Metrics                                          | FY25 Q3   | FY25 Q4   | FY26 Q1   | FY26 Q2   | FY26 Q3     |\n|-----------------------------------------------------------|-----------|---"
+    },
+    {
+      "rank": 8,
+      "chunk_id": "chk_7131a2c0d8da7550",
+      "document_id": "msft_fy26_q2_investor",
+      "evidence_ids": [
+        "ev_9efb0e31"
+      ],
+      "similarity": 0.811210714434306,
+      "dense_rank": 17,
+      "bm25_rank": 4,
+      "rrf_score": 0.028612012987012988,
+      "cross_encoder_score": 5.375039100646973,
+      "content_preview": "| Investor Metrics                                          | FY25 Q2   | FY25 Q3   | FY25 Q4   | FY26 Q1    | FY26 Q2    |\n|-----------------------------------------------------------|-----------|---"
+    },
+    {
+      "rank": 9,
+      "chunk_id": "chk_7d51d94d0795d580",
+      "document_id": "msft_fy26_q2_earnings",
+      "evidence_ids": [
+        "ev_4f65f9ca",
+        "ev_679c4217",
+        "ev_9347af95",
+        "ev_94eca393",
+        "ev_a6bce325",
+        "ev_b14cbee5",
+        "ev_bdaad839"
+      ],
+      "similarity": 0.855986135484447,
+      "dense_rank": 2,
+      "bm25_rank": null,
+      "rrf_score": 0.016129032258064516,
+      "cross_encoder_score": 5.072446823120117,
+      "content_preview": "Revenue was $81.3 billion and increased 17% (up 15% in constant currency)\n\n\"Microsoft Cloud revenue crossed $50 billion this quarter, reflecting the strong demand for our portfolio of services,\" said "
+    },
+    {
+      "rank": 10,
+      "chunk_id": "chk_846b1420fe38db0f",
+      "document_id": "msft_fy26_q2_investor",
+      "evidence_ids": [
+        "ev_2e44d744"
+      ],
+      "similarity": 0.818923316130249,
+      "dense_rank": 11,
+      "bm25_rank": 15,
+      "rrf_score": 0.027417840375586856,
+      "cross_encoder_score": 4.509314060211182,
+      "content_preview": "| Investor Metrics                                    | FY25 Q2   | FY25 Q3   | FY25 Q4   | FY26 Q1   | FY26 Q2   |\n|-----------------------------------------------------|-----------|-----------|-----"
+    }
+  ],
+  "ground_truth_in_rrf_pool": true,
+  "ce_effect": "CE_IMPROVED",
+  "latency": 0.8376142978668213,
+  "recall_at_1": 1,
+  "recall_at_5": 1,
+  "recall_at_10": 1,
+  "mrr": 1.0,
+  "first_relevant_chunk_rank": 1
+}

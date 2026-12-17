@@ -1,0 +1,465 @@
+{
+  "question_id": "Q19",
+  "run_id": 1,
+  "config": "v1_hybrid_no_ce",
+  "git_commit_hash": "1891c9a7395451dc8c686f5b110f49be8fa81d6e",
+  "timestamp": "2026-10-14T16:44:17.250766",
+  "query": "What was the growth in the latest period?",
+  "category": "ambiguous",
+  "answerable": true,
+  "expected_answer": "Should identify latest quarter as Q4 FY26 and report revenue growth of 18%",
+  "acceptable_keywords": [
+    "18%",
+    "Q4"
+  ],
+  "relevant_sources": [
+    "PressReleaseFY26Q4.pdf"
+  ],
+  "required_quarters": [
+    "Q4"
+  ],
+  "analysis": {
+    "query": "What was the growth in the latest period?",
+    "query_type": "NUMERICAL",
+    "fiscal_periods": [
+      "FY26 Q4"
+    ],
+    "fiscal_periods_inferred": true,
+    "target_metrics": [],
+    "document_preference": "earnings",
+    "requires_calculation": true,
+    "requires_visual_reasoning": false,
+    "requires_multi_document": false,
+    "is_conversational": false,
+    "is_conceptual": false
+  },
+  "rewritten_query": "What was the growth in the latest period?",
+  "retrieved_candidates_count": 20,
+  "graph_enabled": true,
+  "graph_added_candidates": 0,
+  "retrieved_candidates": [
+    {
+      "rank": 1,
+      "chunk_id": "chk_3356c308ff83b80e",
+      "document_id": "msft_fy26_q4_earnings",
+      "source_file": "PressReleaseFY26Q4.pdf",
+      "page": 1,
+      "dense_rank": null,
+      "bm25_rank": 1,
+      "rrf_score": 0.022540983606557378,
+      "content_preview": "Net income was $35.8 billion and increased 31% on a GAAP basis, and was $35.3 billion and increased 22% on a non-GAAP ba"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "chk_a03a06cf277c8d6a",
+      "document_id": "msft_fy26_q4_earnings",
+      "source_file": "PressReleaseFY26Q4.pdf",
+      "page": 5,
+      "dense_rank": 12,
+      "bm25_rank": null,
+      "rrf_score": 0.019965277777777776,
+      "content_preview": "|                                     | 2026               | 2025               | Percentage Change Y/Y   |             "
+    },
+    {
+      "rank": 3,
+      "chunk_id": "chk_a723d8e855c44074",
+      "document_id": "msft_fy26_q4_investor",
+      "source_file": "msft_fy26_q4_investor",
+      "page": 18,
+      "dense_rank": 13,
+      "bm25_rank": null,
+      "rrf_score": 0.019691780821917807,
+      "content_preview": "|                                     | 2026               | 2025               | Percentage Change Y/Y   |             "
+    },
+    {
+      "rank": 4,
+      "chunk_id": "chk_435a360b303a6f78",
+      "document_id": "msft_fy25_annual_annual",
+      "source_file": "msft_fy25_annual_annual",
+      "page": 66,
+      "dense_rank": 1,
+      "bm25_rank": null,
+      "rrf_score": 0.01885245901639344,
+      "content_preview": "| (In millions) Year Ended June 30, Discussion & Analysis   | 2025   | 2024   | 2023   |\n|------------------------------"
+    },
+    {
+      "rank": 5,
+      "chunk_id": "chk_85043607cf917623",
+      "document_id": "msft_fy25_annual_annual",
+      "source_file": "msft_fy25_annual_annual",
+      "page": 24,
+      "dense_rank": 2,
+      "bm25_rank": null,
+      "rrf_score": 0.018548387096774192,
+      "content_preview": "| (In millions, except percentages)   | 2025   | 2024   | Percentage Change   |\n|-------------------------------------|-"
+    },
+    {
+      "rank": 6,
+      "chunk_id": "chk_ac8305c24e9b922b",
+      "document_id": "msft_fy25_annual_annual",
+      "source_file": "msft_fy25_annual_annual",
+      "page": 27,
+      "dense_rank": 5,
+      "bm25_rank": null,
+      "rrf_score": 0.01769230769230769,
+      "content_preview": "| (In millions, except percentages) Discussion & Analysis   | 2025     | 2024     | Percentage Change   |\n|-------------"
+    },
+    {
+      "rank": 7,
+      "chunk_id": "chk_9aaa05ce6ae2cb44",
+      "document_id": "msft_fy26_q4_earnings",
+      "source_file": "PressReleaseFY26Q4.pdf",
+      "page": 1,
+      "dense_rank": null,
+      "bm25_rank": 18,
+      "rrf_score": 0.017628205128205128,
+      "content_preview": "Operating income was $40.6 billion and increased 18%\n\nThe following table adjusts for the impact from investments in Ope"
+    },
+    {
+      "rank": 8,
+      "chunk_id": "chk_8364132394537e75",
+      "document_id": "msft_fy25_q4_earnings",
+      "source_file": "msft_fy25_q4_earnings",
+      "page": 1,
+      "dense_rank": null,
+      "bm25_rank": 3,
+      "rrf_score": 0.01746031746031746,
+      "content_preview": "\"Cloud and AI is the driving force of business transformation across every industry and sector, \" said Satya Nadella, ch"
+    },
+    {
+      "rank": 9,
+      "chunk_id": "chk_6a7ae04f9593dd85",
+      "document_id": "msft_fy25_q4_earnings",
+      "source_file": "msft_fy25_q4_earnings",
+      "page": 9,
+      "dense_rank": 7,
+      "bm25_rank": null,
+      "rrf_score": 0.01716417910447761,
+      "content_preview": "| Volume       | 17.82 Mil   |\n|--------------|-------------|\n| Market Cap   | 3842.94 Bil |\n| 52 Week High | 553.72    "
+    },
+    {
+      "rank": 10,
+      "chunk_id": "chk_175aeb226a5b2838",
+      "document_id": "msft_fy25_annual_annual",
+      "source_file": "msft_fy25_annual_annual",
+      "page": 59,
+      "dense_rank": 11,
+      "bm25_rank": null,
+      "rrf_score": 0.01619718309859155,
+      "content_preview": "| (In millions)        |    |        |\n|----------------------|----|--------|\n| Year Ending June 30, |    |        |\n| 2"
+    },
+    {
+      "rank": 11,
+      "chunk_id": "chk_ab9c7000aef708cb",
+      "document_id": "msft_fy25_annual_annual",
+      "source_file": "msft_fy25_annual_annual",
+      "page": 6,
+      "dense_rank": null,
+      "bm25_rank": 4,
+      "rrf_score": 0.015625,
+      "content_preview": "I asked our team: What are you working on today that, 15 years from now, you will look back on and say, \"we got it right"
+    },
+    {
+      "rank": 12,
+      "chunk_id": "chk_433c8148ea9bba96",
+      "document_id": "msft_fy25_annual_annual",
+      "source_file": "msft_fy25_annual_annual",
+      "page": 58,
+      "dense_rank": 15,
+      "bm25_rank": null,
+      "rrf_score": 0.015333333333333332,
+      "content_preview": "| Year Ended June Discussion & Analysis   |         |          |          |          |\n|--------------------------------"
+    },
+    {
+      "rank": 13,
+      "chunk_id": "chk_48dfa8488ec50446",
+      "document_id": "msft_fy25_q4_earnings",
+      "source_file": "msft_fy25_q4_earnings",
+      "page": 1,
+      "dense_rank": null,
+      "bm25_rank": 12,
+      "rrf_score": 0.015277777777777779,
+      "content_preview": "Revenue was $281.7 billion and increased 15%\n\nDiluted earnings per share was $3.65 and increased 24% (up 22% in constant"
+    },
+    {
+      "rank": 14,
+      "chunk_id": "chk_42c43ad98425d120",
+      "document_id": "msft_fy26_q3_earnings",
+      "source_file": "PressReleaseFY26Q3.pdf",
+      "page": 3,
+      "dense_rank": 4,
+      "bm25_rank": null,
+      "rrf_score": 0.015273437499999999,
+      "content_preview": "| Three Months Ended March 31,   | 2026               | 2025               | Percentage Change Y/Y   |                  "
+    },
+    {
+      "rank": 15,
+      "chunk_id": "chk_5b822da743e1e3cd",
+      "document_id": "msft_fy25_annual_annual",
+      "source_file": "msft_fy25_annual_annual",
+      "page": 63,
+      "dense_rank": 16,
+      "bm25_rank": null,
+      "rrf_score": 0.01513157894736842,
+      "content_preview": "| (In millions)       |      |      |      |\n|---------------------|------|------|------|\n| Year Ended June 30, | 2025 |"
+    },
+    {
+      "rank": 16,
+      "chunk_id": "chk_1f784cd278939fa3",
+      "document_id": "msft_fy26_q2_earnings",
+      "source_file": "PressReleaseFY26Q2.pdf",
+      "page": 1,
+      "dense_rank": null,
+      "bm25_rank": 2,
+      "rrf_score": 0.015080645161290323,
+      "content_preview": "REDMOND, Wash. - January 28, 2026 - Microsoft Corp. today announced the following results for the quarter ended December"
+    },
+    {
+      "rank": 17,
+      "chunk_id": "chk_cb72c0e5ee2c0489",
+      "document_id": "msft_fy25_q4_earnings",
+      "source_file": "msft_fy25_q4_earnings",
+      "page": 9,
+      "dense_rank": null,
+      "bm25_rank": 14,
+      "rrf_score": 0.014864864864864867,
+      "content_preview": "# What's new"
+    },
+    {
+      "rank": 18,
+      "chunk_id": "chk_5ef62f13a8eeb3b0",
+      "document_id": "msft_fy25_annual_annual",
+      "source_file": "msft_fy25_annual_annual",
+      "page": 28,
+      "dense_rank": null,
+      "bm25_rank": 8,
+      "rrf_score": 0.014705882352941176,
+      "content_preview": "Interest and dividends income decreased primarily due to lower portfolio balances. Interest expense decreased primarily "
+    },
+    {
+      "rank": 19,
+      "chunk_id": "chk_ed20260e3cc00795",
+      "document_id": "msft_fy25_annual_annual",
+      "source_file": "msft_fy25_annual_annual",
+      "page": 63,
+      "dense_rank": 19,
+      "bm25_rank": null,
+      "rrf_score": 0.014556962025316455,
+      "content_preview": "| (In millions)                                         |           |\n|-------------------------------------------------"
+    },
+    {
+      "rank": 20,
+      "chunk_id": "chk_d4bc06211c765347",
+      "document_id": "msft_fy25_q1_earnings",
+      "source_file": "msft_fy25_q1_earnings",
+      "page": 1,
+      "dense_rank": null,
+      "bm25_rank": 5,
+      "rrf_score": 0.014384615384615386,
+      "content_preview": "Search and news advertising revenue excluding traffic acquisition costs increased 18% (up 19% in constant currency)\n\n# F"
+    }
+  ],
+  "reranked_chunks": [
+    {
+      "rank": 1,
+      "chunk_id": "chk_3356c308ff83b80e",
+      "document_id": "msft_fy26_q4_earnings",
+      "source_file": "PressReleaseFY26Q4.pdf",
+      "page": 1,
+      "cross_encoder_score": null,
+      "content_preview": "Net income was $35.8 billion and increased 31% on a GAAP basis, and was $35.3 billion and increased 22% on a non-GAAP ba"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "chk_a03a06cf277c8d6a",
+      "document_id": "msft_fy26_q4_earnings",
+      "source_file": "PressReleaseFY26Q4.pdf",
+      "page": 5,
+      "cross_encoder_score": null,
+      "content_preview": "|                                     | 2026               | 2025               | Percentage Change Y/Y   |             "
+    },
+    {
+      "rank": 3,
+      "chunk_id": "chk_a723d8e855c44074",
+      "document_id": "msft_fy26_q4_investor",
+      "source_file": "msft_fy26_q4_investor",
+      "page": 18,
+      "cross_encoder_score": null,
+      "content_preview": "|                                     | 2026               | 2025               | Percentage Change Y/Y   |             "
+    },
+    {
+      "rank": 4,
+      "chunk_id": "chk_435a360b303a6f78",
+      "document_id": "msft_fy25_annual_annual",
+      "source_file": "msft_fy25_annual_annual",
+      "page": 66,
+      "cross_encoder_score": null,
+      "content_preview": "| (In millions) Year Ended June 30, Discussion & Analysis   | 2025   | 2024   | 2023   |\n|------------------------------"
+    }
+  ],
+  "expanded_context": "SOURCE 1 [Directly Retrieved | Type: Audited Report / Press Release]\nEvidence IDs: ev_fcfa2a91, ev_00a8b5fb, ev_044997d8, ev_127dbbbe, ev_1b070a42, ev_24b0fe00, ev_335ff22d, ev_37eedb0b, ev_4fc638ea\nDocument: msft_fy26_q4_earnings\nPage: 1\nSection: None\nContent:\nNet income was $35.8 billion and increased 31% on a GAAP basis, and was $35.3 billion and increased 22% on a non-GAAP basis\n\nNon-GAAP results exclude the impact from investments in OpenAI, explained in the Non-GAAP Definition section below\n\nRevenue in More Personal Computing was $12.9 billion and decreased 4% (down 5% in constant currency), with the following business highlights:\n\nThe following table adjusts for the impact from investments in OpenAI and reconciles our financial results reported in accordance with GAAP to non-GAAP financial results. Additional information regarding our non-GAAP definition is provided below. All growth comparisons relate to the corresponding period in the last fiscal year.\n\nRevenue in Productivity and Business Processes was $37.8 billion and increased 14%, with the following business highlights:\n\nRevenue was $331.8 billion and increased 18% (up 16% in constant currency)\n\nXBOX content and services revenue decreased 10%\n\nLinkedIn revenue increased 12% (up 10% in constant currency)\n\nRevenue in Intelligent Cloud was $39.3 billion and increased 32% (up 31% in constant currency), with the following business highlights:\n\nSOURCE 2 [Directly Retrieved | Type: Primary Financial Table]\nEvidence IDs: ev_40b54bcf\nDocument: msft_fy26_q4_earnings\nPage: 5\nSection: None\nContent:\n|                                     | 2026               | 2025               | Percentage Change Y/Y   |                          | Percentage Change Y/Y   |\n|-------------------------------------|--------------------|--------------------|-------------------------|--------------------------|-------------------------|\n| ($ in millions)                     | As Reported (GAAP) | As Reported (GAAP) | GAAP                    | Constant Currency Impact | Constant Currency       |\n| Productivity and Business Processes | $37,847            | $33,112            | 14%                     | $244                     | 14%                     |\n| Intelligent Cloud                   | $39,306            | $29,878            | 32%                     | $80                      | 31%                     |\n| More Personal Computing             | $12,854            | $13,451            | (4)%                    | $67                      | (5)%                    |\n\nSOURCE 3 [Directly Retrieved | Type: Primary Financial Table]\nEvidence IDs: ev_428d64e2\nDocument: msft_fy25_annual_annual\nPage: 66\nSection: None\nContent:\n| (In millions) Year Ended June 30, Discussion & Analysis   | 2025   | 2024   | 2023   |\n|-----------------------------------------------------------|--------|--------|--------|\n| Balance, beginning of year                                | 7,434  | 7,432  | 7,464  |\n| Issued                                                    | 31     | 34     | 37     |\n| Repurchased                                               | (31)   | (32)   | (69)   |\n| Balance, end of year                                      | 7,434  | 7,434  | 7,432  |\n",
+  "sources": [
+    {
+      "chunk_id": "chk_3356c308ff83b80e",
+      "document_id": "msft_fy26_q4_earnings",
+      "file": "PressReleaseFY26Q4.pdf",
+      "page": 1,
+      "section": null,
+      "content": "Net income was $35.8 billion and increased 31% on a GAAP basis, and was $35.3 billion and increased 22% on a non-GAAP basis\n\nNon-GAAP results exclude the impact from investments in OpenAI, explained in the Non-GAAP Definition section below\n\nRevenue in More Personal Computing was $12.9 billion and decreased 4% (down 5% in constant currency), with the following business highlights:\n\nThe following table adjusts for the impact from investments in OpenAI and reconciles our financial results reported in accordance with GAAP to non-GAAP financial results. Additional information regarding our non-GAAP definition is provided below. All growth comparisons relate to the corresponding period in the last fiscal year.\n\nRevenue in Productivity and Business Processes was $37.8 billion and increased 14%, with the following business highlights:\n\nRevenue was $331.8 billion and increased 18% (up 16% in constant currency)\n\nXBOX content and services revenue decreased 10%\n\nLinkedIn revenue increased 12% (up 10% in constant currency)\n\nRevenue in Intelligent Cloud was $39.3 billion and increased 32% (up 31% in constant currency), with the following business highlights:",
+      "evidence_ids": [
+        "ev_fcfa2a91",
+        "ev_00a8b5fb",
+        "ev_044997d8",
+        "ev_127dbbbe",
+        "ev_1b070a42",
+        "ev_24b0fe00",
+        "ev_335ff22d",
+        "ev_37eedb0b",
+        "ev_4fc638ea"
+      ]
+    },
+    {
+      "chunk_id": "chk_a03a06cf277c8d6a",
+      "document_id": "msft_fy26_q4_earnings",
+      "file": "PressReleaseFY26Q4.pdf",
+      "page": 5,
+      "section": null,
+      "content": "|                                     | 2026               | 2025               | Percentage Change Y/Y   |                          | Percentage Change Y/Y   |\n|-------------------------------------|--------------------|--------------------|-------------------------|--------------------------|-------------------------|\n| ($ in millions)                     | As Reported (GAAP) | As Reported (GAAP) | GAAP                    | Constant Currency Impact | Constant Currency       |\n| Productivity and Business Processes | $37,847            | $33,112            | 14%                     | $244                     | 14%                     |\n| Intelligent Cloud                   | $39,306            | $29,878            | 32%                     | $80                      | 31%                     |\n| More Personal Computing             | $12,854            | $13,451            | (4)%                    | $67                      | (5)%                    |",
+      "evidence_ids": [
+        "ev_40b54bcf"
+      ]
+    },
+    {
+      "chunk_id": "chk_a723d8e855c44074",
+      "document_id": "msft_fy26_q4_investor",
+      "file": "msft_fy26_q4_investor.pdf",
+      "page": 18,
+      "section": null,
+      "content": "|                                     | 2026               | 2025               | Percentage Change Y/Y   |                          | Percentage Change Y/Y   |\n|-------------------------------------|--------------------|--------------------|-------------------------|--------------------------|-------------------------|\n| ($ in millions)                     | As Reported (GAAP) | As Reported (GAAP) | GAAP                    | Constant Currency Impact | Constant Currency       |\n| Productivity and Business Processes | $37,847            | $33,112            | 14%                     | $244                     | 14%                     |\n| Intelligent Cloud                   | $39,306            | $29,878            | 32%                     | $80                      | 31%                     |\n| More Personal Computing             | $12,854            | $13,451            | (4)%                    | $67                      | (5)%                    |",
+      "evidence_ids": [
+        "ev_69c6bae8"
+      ]
+    },
+    {
+      "chunk_id": "chk_435a360b303a6f78",
+      "document_id": "msft_fy25_annual_annual",
+      "file": "msft_fy25_annual_annual.pdf",
+      "page": 66,
+      "section": null,
+      "content": "| (In millions) Year Ended June 30, Discussion & Analysis   | 2025   | 2024   | 2023   |\n|-----------------------------------------------------------|--------|--------|--------|\n| Balance, beginning of year                                | 7,434  | 7,432  | 7,464  |\n| Issued                                                    | 31     | 34     | 37     |\n| Repurchased                                               | (31)   | (32)   | (69)   |\n| Balance, end of year                                      | 7,434  | 7,434  | 7,432  |",
+      "evidence_ids": [
+        "ev_428d64e2"
+      ]
+    }
+  ],
+  "calculation_plan": {
+    "operation": "none",
+    "inputs": {}
+  },
+  "generated_answer": "Based on the provided context, the latest period is **Fiscal Year 2026, Quarter 4 (FY26 Q4)**.\n\nAccording to **Source 1** (Audited Report / Press Release) and **Source 2** (Primary Financial Table), the growth figures for this period are:\n\n*   **Total Revenue:** Increased **18%** year-over-year (up 16% in constant currency).\n*   **Net Income:**\n    *   Increased **31%** on a GAAP basis.\n    *   Increased **22%** on a non-GAAP basis.\n*   **Segment Revenue Growth:**\n    *   **Intelligent Cloud:** Increased **32%** (up 31% in constant currency).\n    *   **Productivity and Business Processes:** Increased **14%**.\n    *   **More Personal Computing:** Decreased **4%** (down 5% in constant currency).\n\nThese figures are explicitly stated for the FY26 Q4 period in the provided documents.",
+  "citations": [
+    {
+      "chunk_id": "chk_3356c308ff83b80e",
+      "document_id": "msft_fy26_q4_earnings",
+      "file": "PressReleaseFY26Q4.pdf",
+      "page": 1,
+      "section": null,
+      "content": "Net income was $35.8 billion and increased 31% on a GAAP basis, and was $35.3 billion and increased 22% on a non-GAAP basis\n\nNon-GAAP results exclude the impact from investments in OpenAI, explained in the Non-GAAP Definition section below\n\nRevenue in More Personal Computing was $12.9 billion and decreased 4% (down 5% in constant currency), with the following business highlights:\n\nThe following table adjusts for the impact from investments in OpenAI and reconciles our financial results reported in accordance with GAAP to non-GAAP financial results. Additional information regarding our non-GAAP definition is provided below. All growth comparisons relate to the corresponding period in the last fiscal year.\n\nRevenue in Productivity and Business Processes was $37.8 billion and increased 14%, with the following business highlights:\n\nRevenue was $331.8 billion and increased 18% (up 16% in constant currency)\n\nXBOX content and services revenue decreased 10%\n\nLinkedIn revenue increased 12% (up 10% in constant currency)\n\nRevenue in Intelligent Cloud was $39.3 billion and increased 32% (up 31% in constant currency), with the following business highlights:",
+      "evidence_ids": [
+        "ev_fcfa2a91",
+        "ev_00a8b5fb",
+        "ev_044997d8",
+        "ev_127dbbbe",
+        "ev_1b070a42",
+        "ev_24b0fe00",
+        "ev_335ff22d",
+        "ev_37eedb0b",
+        "ev_4fc638ea"
+      ]
+    },
+    {
+      "chunk_id": "chk_a03a06cf277c8d6a",
+      "document_id": "msft_fy26_q4_earnings",
+      "file": "PressReleaseFY26Q4.pdf",
+      "page": 5,
+      "section": null,
+      "content": "|                                     | 2026               | 2025               | Percentage Change Y/Y   |                          | Percentage Change Y/Y   |\n|-------------------------------------|--------------------|--------------------|-------------------------|--------------------------|-------------------------|\n| ($ in millions)                     | As Reported (GAAP) | As Reported (GAAP) | GAAP                    | Constant Currency Impact | Constant Currency       |\n| Productivity and Business Processes | $37,847            | $33,112            | 14%                     | $244                     | 14%                     |\n| Intelligent Cloud                   | $39,306            | $29,878            | 32%                     | $80                      | 31%                     |\n| More Personal Computing             | $12,854            | $13,451            | (4)%                    | $67                      | (5)%                    |",
+      "evidence_ids": [
+        "ev_40b54bcf"
+      ]
+    },
+    {
+      "chunk_id": "chk_a723d8e855c44074",
+      "document_id": "msft_fy26_q4_investor",
+      "file": "msft_fy26_q4_investor.pdf",
+      "page": 18,
+      "section": null,
+      "content": "|                                     | 2026               | 2025               | Percentage Change Y/Y   |                          | Percentage Change Y/Y   |\n|-------------------------------------|--------------------|--------------------|-------------------------|--------------------------|-------------------------|\n| ($ in millions)                     | As Reported (GAAP) | As Reported (GAAP) | GAAP                    | Constant Currency Impact | Constant Currency       |\n| Productivity and Business Processes | $37,847            | $33,112            | 14%                     | $244                     | 14%                     |\n| Intelligent Cloud                   | $39,306            | $29,878            | 32%                     | $80                      | 31%                     |\n| More Personal Computing             | $12,854            | $13,451            | (4)%                    | $67                      | (5)%                    |",
+      "evidence_ids": [
+        "ev_69c6bae8"
+      ]
+    },
+    {
+      "chunk_id": "chk_435a360b303a6f78",
+      "document_id": "msft_fy25_annual_annual",
+      "file": "msft_fy25_annual_annual.pdf",
+      "page": 66,
+      "section": null,
+      "content": "| (In millions) Year Ended June 30, Discussion & Analysis   | 2025   | 2024   | 2023   |\n|-----------------------------------------------------------|--------|--------|--------|\n| Balance, beginning of year                                | 7,434  | 7,432  | 7,464  |\n| Issued                                                    | 31     | 34     | 37     |\n| Repurchased                                               | (31)   | (32)   | (69)   |\n| Balance, end of year                                      | 7,434  | 7,434  | 7,432  |",
+      "evidence_ids": [
+        "ev_428d64e2"
+      ]
+    }
+  ],
+  "validation": {
+    "status": "PASS",
+    "question": "What was the growth in the latest period?",
+    "citation_results": [],
+    "numerical_validation": {
+      "status": "PASS",
+      "issues": []
+    },
+    "period_validation": {
+      "status": "PASS",
+      "issues": []
+    },
+    "evidence_grounding": "PASS",
+    "issues": [],
+    "validated_evidence_ids": [
+      "ev_24b0fe00",
+      "ev_4fc638ea",
+      "ev_69c6bae8",
+      "ev_044997d8",
+      "ev_428d64e2",
+      "ev_37eedb0b",
+      "ev_127dbbbe",
+      "ev_00a8b5fb",
+      "ev_1b070a42",
+      "ev_fcfa2a91",
+      "ev_335ff22d",
+      "ev_40b54bcf"
+    ]
+  },
+  "retry_count": 0,
+  "abstention": {
+    "abstained": false,
+    "reason": "NONE",
+    "message": "",
+    "final_validation_status": "PASS",
+    "original_answer": "Based on the provided context, the latest period is **Fiscal Year 2026, Quarter 4 (FY26 Q4)**.\n\nAccording to **Source 1** (Audited Report / Press Release) and **Source 2** (Primary Financial Table), the growth figures for this period are:\n\n*   **Total Revenue:** Increased **18%** year-over-year (up 16% in constant currency).\n*   **Net Income:**\n    *   Increased **31%** on a GAAP basis.\n    *   Increased **22%** on a non-GAAP basis.\n*   **Segment Revenue Growth:**\n    *   **Intelligent Cloud:** Increased **32%** (up 31% in constant currency).\n    *   **Productivity and Business Processes:** Increased **14%**.\n    *   **More Personal Computing:** Decreased **4%** (down 5% in constant currency).\n\nThese figures are explicitly stated for the FY26 Q4 period in the provided documents."
+  },
+  "is_abstained": false,
+  "latency": {
+    "retrieval": 2.5152459144592285,
+    "reranking": 0.0,
+    "expansion": 1.0792961120605469,
+    "generation": 15.101972818374634,
+    "validation": 0.0,
+    "total": 18.69651484489441
+  },
+  "id": "Q19",
+  "answer": "Based on the provided context, the latest period is **Fiscal Year 2026, Quarter 4 (FY26 Q4)**.\n\nAccording to **Source 1** (Audited Report / Press Release) and **Source 2** (Primary Financial Table), the growth figures for this period are:\n\n*   **Total Revenue:** Increased **18%** year-over-year (up 16% in constant currency).\n*   **Net Income:**\n    *   Increased **31%** on a GAAP basis.\n    *   Increased **22%** on a non-GAAP basis.\n*   **Segment Revenue Growth:**\n    *   **Intelligent Cloud:** Increased **32%** (up 31% in constant currency).\n    *   **Productivity and Business Processes:** Increased **14%**.\n    *   **More Personal Computing:** Decreased **4%** (down 5% in constant currency).\n\nThese figures are explicitly stated for the FY26 Q4 period in the provided documents.",
+  "full_context_unavailable": false,
+  "original_trace_sha256": "9e81e20d8d27e90f4366d7ba4045011598c662475c6afc91f56a8f1e53086644",
+  "original_trace": "eval_artifacts\\raw\\v1_graph_end_to_end\\run_1\\Q19.json"
+}

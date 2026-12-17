@@ -1,0 +1,52 @@
+{
+  "id": "Q02",
+  "system": "v1_graph_fixed",
+  "metric": "factual_correctness",
+  "trace_sha256": "a81ef3aa77aebba328dedc516e26bdcfcef145936a634c0ace9099726bfd7256",
+  "score": 0.0,
+  "status": "scored",
+  "judge_calls": [
+    {
+      "status": "success",
+      "input_tokens": 399,
+      "output_tokens": 82,
+      "seconds": 2.0469999999995707,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "41df41be9481c26fde7bc7a6639175a2c23cce74e0c609634cf8060d7307a0c1",
+      "completion": "{\n  \"claims\": [\n    \"$38.458 billion equals $38,458 million.\"\n  ]\n}",
+      "finish_reason": "stop"
+    },
+    {
+      "status": "success",
+      "input_tokens": 651,
+      "output_tokens": 202,
+      "seconds": 3.532000000000153,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "17460c5baf86864e380247efecf47719198c9b2dd090f09804c593804d7cf385",
+      "completion": "{\"claims\":[\"The GAAP net income for Q2 FY26 was $38,458 million (approximately $38.5\u202fbillion).\",\"Microsoft\u2019s fiscal calendar defines Q2 FY26 as the quarter ending September\u202f2025, which is labeled as \\\"2025\\\" in comparative tables.\",\"Source\u202f1 and Source\u202f2 list the \\\"2025 As Reported (GAAP)\\\" net income as $38,458\u202fmillion.\",\"Source\u202f4 lists FY26 Q2 GAAP net income as $38.5\u202fbillion.\",\"Source\u202f3 notes that net gains from investments in OpenAI increased net income by $7.6\u202fbillion in the second quarter of fiscal year\u202f2026.\"]}",
+      "finish_reason": "stop"
+    },
+    {
+      "status": "success",
+      "input_tokens": 1149,
+      "output_tokens": 334,
+      "seconds": 1.1570000000001528,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "a72fb410421cfcd06f2c67adc9eebd527ee0377b7fcc5ac3113ad5abbaf813bb",
+      "completion": "{\n  \"statements\": [\n    {\n      \"statement\": \"$38.458 billion equals $38,458 million.\",\n      \"reason\": \"The context provides the figures $38,458 million and $38.5 billion, but it does not explicitly state the equivalence of $38.458 billion to $38,458 million. While the conversion is mathematically correct, the statement is not directly mentioned in the context.\",\n      \"verdict\": 0\n    }\n  ]\n}",
+      "finish_reason": "stop"
+    },
+    {
+      "status": "success",
+      "input_tokens": 1036,
+      "output_tokens": 637,
+      "seconds": 2.092999999999847,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "13ae1663954fd29bb2206a4ddfee6ec701cb1c0a73da90df0a12a336d863d36e",
+      "completion": "{\n  \"statements\": [\n    {\n      \"statement\": \"The GAAP net income for Q2 FY26 was $38,458 million (approximately $38.5\u202fbillion).\",\n      \"reason\": \"The context only provides the amount $38.458\u202fbillion ($38,458\u202fmillion) without specifying that it is GAAP net income for Q2 FY26, so the statement cannot be directly inferred.\",\n      \"verdict\": 0\n    },\n    {\n      \"statement\": \"Microsoft\u2019s fiscal calendar defines Q2 FY26 as the quarter ending September\u202f2025, which is labeled as \\\"2025\\\" in comparative tables.\",\n      \"reason\": \"The context contains no information about Microsoft\u2019s fiscal calendar or quarter definitions.\",\n      \"verdict\": 0\n    },\n    {\n      \"statement\": \"Source\u202f1 and Source\u202f2 list the \\\"2025 As Reported (GAAP)\\\" net income as $38,458\u202fmillion.\",\n      \"reason\": \"The context does not mention any sources or the labeling of the net income figure.\",\n      \"verdict\": 0\n    },\n    {\n      \"statement\": \"Source\u202f4 lists FY26 Q2 GAAP net income as $38.5\u202fbillion.\",\n      \"reason\": \"The context provides only the numeric amount and does not reference any source or attribution.\",\n      \"verdict\": 0\n    },\n    {\n      \"statement\": \"Source\u202f3 notes that net gains from investments in OpenAI increased net income by $7.6\u202fbillion in the second quarter of fiscal year\u202f2026.\",\n      \"reason\": \"The context contains no information about OpenAI investments or any net gain figures.\",\n      \"verdict\": 0\n    }\n  ]\n}",
+      "finish_reason": "stop"
+    }
+  ],
+  "human_review": false,
+  "wall_seconds": 29.60900000000038
+}

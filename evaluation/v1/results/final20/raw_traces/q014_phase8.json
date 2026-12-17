@@ -1,0 +1,336 @@
+{
+  "question_id": "q014",
+  "phase": "phase8",
+  "retrieval_mode": "dense_only",
+  "expected_evidence_ids": [
+    "ev_2c449d4c"
+  ],
+  "ranked_chunks": [
+    {
+      "rank": 1,
+      "chunk_id": "chk_74be168b13df3605",
+      "document_id": "msft_fy25_annual_annual",
+      "evidence_ids": [
+        "ev_bbacdc6f",
+        "ev_c28b59b6",
+        "ev_c7c4af9a",
+        "ev_07326b0b",
+        "ev_1c77a8f2"
+      ],
+      "similarity": 0.771062135696411,
+      "dense_rank": 1,
+      "bm25_rank": null,
+      "rrf_score": null,
+      "cross_encoder_score": null,
+      "content_preview": "# Effective Tax Rate\n\nThe items accounting for the difference between income taxes computed at the U.S. federal statutory rate and our effective rate were as follows:\n\n# Annual Report 2025\n\n17.6% 18.2"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "chk_6b15d84ae6124dcc",
+      "document_id": "msft_fy26_q4_investor",
+      "evidence_ids": [
+        "ev_1f696bae"
+      ],
+      "similarity": 0.751147866249084,
+      "dense_rank": 2,
+      "bm25_rank": null,
+      "rrf_score": null,
+      "cross_encoder_score": null,
+      "content_preview": "# FY26 Q4 Financial Summary"
+    },
+    {
+      "rank": 3,
+      "chunk_id": "chk_99a153a6df32119a",
+      "document_id": "msft_fy25_annual_annual",
+      "evidence_ids": [
+        "ev_789e7818",
+        "ev_945b7608"
+      ],
+      "similarity": 0.748414233421432,
+      "dense_rank": 3,
+      "bm25_rank": null,
+      "rrf_score": null,
+      "cross_encoder_score": null,
+      "content_preview": "# NOTE 11 - INCOME TAXES\n\n2043 3.75%-4.88% 3.83%-4.92%"
+    },
+    {
+      "rank": 4,
+      "chunk_id": "chk_a5b7772dddd33916",
+      "document_id": "msft_fy26_q3_investor",
+      "evidence_ids": [
+        "ev_e0c074cc"
+      ],
+      "similarity": 0.748089790344238,
+      "dense_rank": 4,
+      "bm25_rank": null,
+      "rrf_score": null,
+      "cross_encoder_score": null,
+      "content_preview": "# Third Quarter r 2026 F Fiscal Year 2 Results"
+    },
+    {
+      "rank": 5,
+      "chunk_id": "chk_7f8035142cb06801",
+      "document_id": "msft_fy25_annual_annual",
+      "evidence_ids": [
+        "ev_ab29a57d",
+        "ev_b396626b",
+        "ev_cdea8b1a",
+        "ev_d7521a70",
+        "ev_e8aff6d3"
+      ],
+      "similarity": 0.745428875361153,
+      "dense_rank": 5,
+      "bm25_rank": null,
+      "rrf_score": null,
+      "cross_encoder_score": null,
+      "content_preview": "Our effective tax rate for both fiscal years 2025 and 2024 was 18%. Our effective tax rate for the fiscal year ended June 30, 2025 was primarily impacted by changes in the mix of our earnings and tax "
+    },
+    {
+      "rank": 6,
+      "chunk_id": "chk_3b84e55e7971157b",
+      "document_id": "msft_fy25_annual_annual",
+      "evidence_ids": [
+        "ev_33ea51df",
+        "ev_59372c3e",
+        "ev_7736dd4b",
+        "ev_88da807b",
+        "ev_923cbba7",
+        "ev_9d61e06d"
+      ],
+      "similarity": 0.737003803253174,
+      "dense_rank": 6,
+      "bm25_rank": null,
+      "rrf_score": null,
+      "cross_encoder_score": null,
+      "content_preview": "# Effective Tax Rate\n\n# Annual Report 2025\n\nOur effective tax rate was lower than the U.S. federal statutory rate, primarily due to earnings taxed at lower rates in foreign jurisdictions resulting fro"
+    },
+    {
+      "rank": 7,
+      "chunk_id": "chk_d098d86a8dc7400a",
+      "document_id": "msft_fy25_annual_annual",
+      "evidence_ids": [
+        "ev_9f13566e",
+        "ev_a6be3247",
+        "ev_e3a514d1",
+        "ev_eace182a",
+        "ev_12d57c72",
+        "ev_259cea29",
+        "ev_3f1bfa11",
+        "ev_5ee0ffa5",
+        "ev_66f75e50",
+        "ev_931dfd53",
+        "ev_9bb9e9f9"
+      ],
+      "similarity": 0.728340923786163,
+      "dense_rank": 7,
+      "bm25_rank": null,
+      "rrf_score": null,
+      "cross_encoder_score": null,
+      "content_preview": "The components of the deferred income tax assets and liabilities were as follows:\n\nReported As\n\nThe decrease in our effective tax rate for fiscal year 2025 compared to fiscal year 2024 was due to chan"
+    },
+    {
+      "rank": 8,
+      "chunk_id": "chk_0168848020f40d36",
+      "document_id": "msft_fy26_q3_investor",
+      "evidence_ids": [
+        "ev_81a4c963"
+      ],
+      "similarity": 0.708437621593475,
+      "dense_rank": 8,
+      "bm25_rank": null,
+      "rrf_score": null,
+      "cross_encoder_score": null,
+      "content_preview": "# FY26 Q3 Segment Overview: More Personal Computing"
+    },
+    {
+      "rank": 9,
+      "chunk_id": "chk_ffbd084d422bcc0c",
+      "document_id": "msft_fy26_q2_investor",
+      "evidence_ids": [
+        "ev_263d70b2",
+        "ev_5f8cf9a0",
+        "ev_7dc91d7d",
+        "ev_a6c1870f"
+      ],
+      "similarity": 0.708433151245117,
+      "dense_rank": 9,
+      "bm25_rank": null,
+      "rrf_score": null,
+      "cross_encoder_score": null,
+      "content_preview": "# FY26 Q2 Segment Overview: More Personal Computing\n\n# Results\n\nGross margin dollars grew 2% (increased 1% CC) and gross margin percentage increased driven by sales mix shift to higher margin business"
+    },
+    {
+      "rank": 10,
+      "chunk_id": "chk_9f380a7319bba345",
+      "document_id": "msft_fy26_q4_investor",
+      "evidence_ids": [
+        "ev_8eeefe96"
+      ],
+      "similarity": 0.708056053759338,
+      "dense_rank": 10,
+      "bm25_rank": null,
+      "rrf_score": null,
+      "cross_encoder_score": null,
+      "content_preview": "| Trended Financial Highlights                       | FY25 Q4   | FY26 Q1   | FY26 Q2   | FY26 Q3   | FY26 Q4   |\n|----------------------------------------------------|-----------|-----------|-------"
+    },
+    {
+      "rank": 11,
+      "chunk_id": "chk_03c0acea9451acdb",
+      "document_id": "msft_fy25_annual_annual",
+      "evidence_ids": [
+        "ev_a368d44a"
+      ],
+      "similarity": 0.707909643650055,
+      "dense_rank": 11,
+      "bm25_rank": null,
+      "rrf_score": null,
+      "cross_encoder_score": null,
+      "content_preview": "| Year Ended June 30, Discussion & Analysis   | 2025      | 2024      | 2023      |\n|---------------------------------------------|-----------|-----------|-----------|\n| Current Taxes                 "
+    },
+    {
+      "rank": 12,
+      "chunk_id": "chk_66329f29b6921bdd",
+      "document_id": "msft_fy25_annual_annual",
+      "evidence_ids": [
+        "ev_bfc7367c"
+      ],
+      "similarity": 0.7072514295578,
+      "dense_rank": 12,
+      "bm25_rank": null,
+      "rrf_score": null,
+      "cross_encoder_score": null,
+      "content_preview": "Gross unrecognized tax benefits related to uncertain tax positions as of June 30, 2025, 2024, and 2023, were $24.7 billion, $22.8 billion, and $17.1 billion, respectively, which were primarily include"
+    },
+    {
+      "rank": 13,
+      "chunk_id": "chk_b37fa71b42422713",
+      "document_id": "msft_fy25_annual_annual",
+      "evidence_ids": [
+        "ev_1a50952b"
+      ],
+      "similarity": 0.70617663860321,
+      "dense_rank": 13,
+      "bm25_rank": null,
+      "rrf_score": null,
+      "cross_encoder_score": null,
+      "content_preview": "| Year Ended June 30,                                      | 2025   | 2024   | 2023   |\n|----------------------------------------------------------|--------|--------|--------|\n| Federal statutory rate"
+    },
+    {
+      "rank": 14,
+      "chunk_id": "chk_42c43ad98425d120",
+      "document_id": "msft_fy26_q3_earnings",
+      "evidence_ids": [
+        "ev_2070c679"
+      ],
+      "similarity": 0.704060631748401,
+      "dense_rank": 14,
+      "bm25_rank": null,
+      "rrf_score": null,
+      "cross_encoder_score": null,
+      "content_preview": "| Three Months Ended March 31,   | 2026               | 2025               | Percentage Change Y/Y   |                          | Percentage Change Y/Y   |\n|--------------------------------|----------"
+    },
+    {
+      "rank": 15,
+      "chunk_id": "chk_1afc82233c0bfa0d",
+      "document_id": "msft_fy25_annual_annual",
+      "evidence_ids": [
+        "ev_331a31c2",
+        "ev_4f120af1",
+        "ev_61e36d89"
+      ],
+      "similarity": 0.703216135501862,
+      "dense_rank": 15,
+      "bm25_rank": null,
+      "rrf_score": null,
+      "cross_encoder_score": null,
+      "content_preview": "Cash, Cash Equivalents, and Investments\n\n# Valuation\n\nWe are currently assessing the One Big Beautiful Bill Act (\"OBBBA\") which was enacted on July 4, 2025. The OBBBA provides a U.S. global intangible"
+    },
+    {
+      "rank": 16,
+      "chunk_id": "chk_c95d8361e2462aec",
+      "document_id": "msft_fy26_q1_earnings",
+      "evidence_ids": [
+        "ev_01475939"
+      ],
+      "similarity": 0.699933171272278,
+      "dense_rank": 16,
+      "bm25_rank": null,
+      "rrf_score": null,
+      "cross_encoder_score": null,
+      "content_preview": "|                                                | Three Months Ended September 30,   | Three Months Ended September 30,   |\n|------------------------------------------------|-------------------------"
+    },
+    {
+      "rank": 17,
+      "chunk_id": "chk_5e1ea560b98d87d5",
+      "document_id": "msft_fy26_q1_investor",
+      "evidence_ids": [
+        "ev_43f165f0",
+        "ev_6d0f598f",
+        "ev_79ab6e83",
+        "ev_981352dc",
+        "ev_9e6c8f04"
+      ],
+      "similarity": 0.699058949947357,
+      "dense_rank": 17,
+      "bm25_rank": null,
+      "rrf_score": null,
+      "cross_encoder_score": null,
+      "content_preview": "# FY26 Q1 Financial Highlights\n\nCash flow from operations was $45.1 billion, up 32% driven by strong cloud billings and collections, partially offset by higher supplier payments\n\nFree cash flow was $2"
+    },
+    {
+      "rank": 18,
+      "chunk_id": "chk_ebc7739a89e3aefb",
+      "document_id": "msft_fy26_q4_investor",
+      "evidence_ids": [
+        "ev_eeed4671"
+      ],
+      "similarity": 0.698656457742665,
+      "dense_rank": 18,
+      "bm25_rank": null,
+      "rrf_score": null,
+      "cross_encoder_score": null,
+      "content_preview": "| ($ in billions, except per share amounts)   | FY26 Q4   | Growth   | CC Growth*   |\n|---------------------------------------------|-----------|----------|--------------|\n| Productivity and Business "
+    },
+    {
+      "rank": 19,
+      "chunk_id": "chk_89b71dd3eb997034",
+      "document_id": "msft_fy25_annual_annual",
+      "evidence_ids": [
+        "ev_1704995e",
+        "ev_1872c52e",
+        "ev_1f29cf7c",
+        "ev_26e02d3c"
+      ],
+      "similarity": 0.696989834308624,
+      "dense_rank": 19,
+      "bm25_rank": null,
+      "rrf_score": null,
+      "cross_encoder_score": null,
+      "content_preview": "We remain under audit by the IRS for tax years 2014 to 2017. With respect to the audit for tax years 2004 to 2013, on September 26, 2023, we received Notices of Proposed Adjustment (\"NOPAs\") from the "
+    },
+    {
+      "rank": 20,
+      "chunk_id": "chk_df7c2346eae060cd",
+      "document_id": "msft_fy26_q4_investor",
+      "evidence_ids": [
+        "ev_7f064f08",
+        "ev_a6211a18",
+        "ev_b276d032",
+        "ev_faa35559",
+        "ev_357528af"
+      ],
+      "similarity": 0.696926951408386,
+      "dense_rank": 20,
+      "bm25_rank": null,
+      "rrf_score": null,
+      "cross_encoder_score": null,
+      "content_preview": "# Three Months Ended June 30,\n\nWe present constant currency information to provide a framework for assessing how our underlying businesses performed excluding the effect of foreign currency rate fluct"
+    }
+  ],
+  "latency": 0.9716041088104248,
+  "recall_at_1": 0,
+  "recall_at_5": 0,
+  "recall_at_10": 0,
+  "mrr": 0.0,
+  "first_relevant_chunk_rank": null
+}

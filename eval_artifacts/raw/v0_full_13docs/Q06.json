@@ -1,0 +1,261 @@
+{
+  "question_id": "Q06",
+  "question": "What was the operating margin in each quarter of FY26, and is the trend rising or falling?",
+  "category": "numerical_reasoning",
+  "answerable": true,
+  "expected_answer": "Requires calculation: Operating Income / Revenue for each quarter",
+  "acceptable_keywords": [],
+  "relevant_sources": [
+    "PressReleaseFY26Q1.pdf",
+    "PressReleaseFY26Q2.pdf",
+    "PressReleaseFY26Q3.pdf",
+    "PressReleaseFY26Q4.pdf"
+  ],
+  "relevant_pages": [
+    1,
+    2
+  ],
+  "required_quarters": [
+    "Q1",
+    "Q2",
+    "Q3",
+    "Q4"
+  ],
+  "generated_answer": "The information is not available in the uploaded documents.\n\nThe provided context contains the **Fiscal Year 2026** total operating income ($155.2 billion) and revenue ($331.8 billion) from the FY26 Q4 Press Release, but it does not provide the **quarterly** operating income or revenue figures required to calculate the operating margin for each individual quarter of FY26. Additionally, the FY25 Annual Report provides data for FY25, not FY26. Therefore, the quarterly operating margins and their trend cannot be determined from the provided text.",
+  "citations": [
+    {
+      "file": "FY25_Annual_Report.pdf",
+      "page": 52,
+      "year": 2025,
+      "quarter": "Annual"
+    },
+    {
+      "file": "FY25_Annual_Report.pdf",
+      "page": 22,
+      "year": 2025,
+      "quarter": "Annual"
+    },
+    {
+      "file": "FY26_Q4_PressRelease.pdf",
+      "page": 2,
+      "year": 2026,
+      "quarter": "Q4"
+    }
+  ],
+  "retrieved_top20": [
+    {
+      "rank": 1,
+      "source": "FY25_Q3_PressRelease.pdf",
+      "page": 5,
+      "quarter": "Q3",
+      "year": 2025,
+      "score": 0.5314,
+      "snippet": "March 31, 2025 June 30, \u00a02024 Total stockholders' equity 321,891 268,477 Total liabilities and stockholders' equity \u00a0$56"
+    },
+    {
+      "rank": 2,
+      "source": "FY25_Q1_PressRelease.pdf",
+      "page": 4,
+      "quarter": "Q1",
+      "year": 2025,
+      "score": 0.5259,
+      "snippet": "September 30, 2024 June 30, \u00a02024 Operating lease right-of-use assets 20,528 18,961 Equity and other investments 15,778 "
+    },
+    {
+      "rank": 3,
+      "source": "FY25_Annual_Report.pdf",
+      "page": 6,
+      "quarter": "Annual",
+      "year": 2025,
+      "score": 0.5256,
+      "snippet": "Total 3.00 22,295 The dividend declared on June 10, 2025 was included in other current liabilities as of June 30, 2025. "
+    },
+    {
+      "rank": 4,
+      "source": "FY25_Annual_Report.pdf",
+      "page": 29,
+      "quarter": "Annual",
+      "year": 2025,
+      "score": 0.5253,
+      "snippet": "include model validation, review of key model inputs, analysis of period-over-period fluctuations, and independent recal"
+    },
+    {
+      "rank": 5,
+      "source": "FY25_Annual_Report.pdf",
+      "page": 34,
+      "quarter": "Annual",
+      "year": 2025,
+      "score": 0.5192,
+      "snippet": "derivatives, resulting from hypothetical changes in relevant market rates or prices: (In millions) Risk Categories \u00a0\u00a0\u00a0\u00a0\u00a0"
+    },
+    {
+      "rank": 6,
+      "source": "FY25_Q3_PressRelease.pdf",
+      "page": 6,
+      "quarter": "Q3",
+      "year": 2025,
+      "score": 0.517,
+      "snippet": "Three Months Ended \u00a0March 31, Nine Months Ended \u00a0March 31, \u00a0 2025 \u00a0 2024 \u00a0 2025 \u00a0 2024 Purchases of investments (4,474) "
+    },
+    {
+      "rank": 7,
+      "source": "FY25_Q2_PressRelease.pdf",
+      "page": 6,
+      "quarter": "Q2",
+      "year": 2025,
+      "score": 0.5143,
+      "snippet": "Total \u00a0$31,653 \u00a0 \u00a0$27,032 \u00a0 \u00a0$62,205 \u00a0 \u00a0$53,927 We have recast certain prior period amounts to conform to the way we int"
+    },
+    {
+      "rank": 8,
+      "source": "FY25_Q2_PressRelease.pdf",
+      "page": 5,
+      "quarter": "Q2",
+      "year": 2025,
+      "score": 0.5143,
+      "snippet": "December 31, 2024 June 30, \u00a02024 Accumulated other comprehensive loss (5,616) (5,590) Total stockholders' equity 302,695"
+    },
+    {
+      "rank": 9,
+      "source": "FY25_Annual_Report.pdf",
+      "page": 21,
+      "quarter": "Annual",
+      "year": 2025,
+      "score": 0.5103,
+      "snippet": "Our international operations provide a significant portion of our total revenue and expenses. Many of these revenue and "
+    },
+    {
+      "rank": 10,
+      "source": "FY25_Q4_PressRelease.pdf",
+      "page": 5,
+      "quarter": "Q4",
+      "year": 2025,
+      "score": 0.5088,
+      "snippet": "June 30, 2025 June 30, \u00a02024 Short-term income taxes 7,211 5,017 Short-term unearned revenue 64,555 57,582 Other current"
+    },
+    {
+      "rank": 11,
+      "source": "FY25_Q3_PressRelease.pdf",
+      "page": 1,
+      "quarter": "Q3",
+      "year": 2025,
+      "score": 0.5076,
+      "snippet": "Three Months Ended March 31, \u00a0($ in millions, except per share amounts) Revenue Operating Income Net Income Diluted Earn"
+    },
+    {
+      "rank": 12,
+      "source": "FY25_Q4_PressRelease.pdf",
+      "page": 7,
+      "quarter": "Q4",
+      "year": 2025,
+      "score": 0.5073,
+      "snippet": "Three Months Ended \u00a0June 30, \u00a0 Twelve Months Ended \u00a0June 30,\u00a0 \u00a0 \u00a0 2025 \u00a0 2024 \u00a0 2025 \u00a0 2024 More Personal Computing 3,19"
+    },
+    {
+      "rank": 13,
+      "source": "FY26_Q4_PressRelease.pdf",
+      "page": 1,
+      "quarter": "Q4",
+      "year": 2026,
+      "score": 0.5071,
+      "snippet": "currency), with the following business highlights:  \u2022 Windows OEM and Devices revenue decreased 7%   \u2022 XBOX content and "
+    },
+    {
+      "rank": 14,
+      "source": "FY25_Annual_Report.pdf",
+      "page": 65,
+      "quarter": "Annual",
+      "year": 2025,
+      "score": 0.5064,
+      "snippet": "March 11, 2025 May 15, 2025 June 12, 2025 0.83 6,169 Annual Report 2025 Discussion & Analysis   05/10/2026, 01:04 Micros"
+    },
+    {
+      "rank": 15,
+      "source": "FY25_Annual_Report.pdf",
+      "page": 51,
+      "quarter": "Annual",
+      "year": 2025,
+      "score": 0.5061,
+      "snippet": "$ $ $ $ The following table outlines maturities of our debt investments as of June 30, 2025: (In millions) Adjusted Cost"
+    },
+    {
+      "rank": 16,
+      "source": "FY25_Annual_Report.pdf",
+      "page": 28,
+      "quarter": "Annual",
+      "year": 2025,
+      "score": 0.5053,
+      "snippet": "investing and financing activities, such as dividends, share repurchases, debt maturities, material capital expenditures"
+    },
+    {
+      "rank": 17,
+      "source": "FY25_Annual_Report.pdf",
+      "page": 53,
+      "quarter": "Annual",
+      "year": 2025,
+      "score": 0.5045,
+      "snippet": "$ $ $ $ $ $ $ $ $ $ $ $ $ $ $ Reported as Short-term investments 10 0 12 0 Other current assets 201 0 149 0 Equity and o"
+    },
+    {
+      "rank": 18,
+      "source": "FY25_Q2_PressRelease.pdf",
+      "page": 1,
+      "quarter": "Q2",
+      "year": 2025,
+      "score": 0.5029,
+      "snippet": "Three Months Ended December 31, 2024 Percentage Change Y/Y (GAAP) Constant Currency Impact Percentage Change Y/Y Constan"
+    },
+    {
+      "rank": 19,
+      "source": "FY25_Annual_Report.pdf",
+      "page": 21,
+      "quarter": "Annual",
+      "year": 2025,
+      "score": 0.5026,
+      "snippet": "quarter revenue is driven by a higher volume of multi-year contracts executed during the period. Reportable Segments We "
+    },
+    {
+      "rank": 20,
+      "source": "FY25_Q1_PressRelease.pdf",
+      "page": 5,
+      "quarter": "Q1",
+      "year": 2025,
+      "score": 0.5026,
+      "snippet": "Three Months Ended \u00a0September 30, \u00a0 2024 2023 Deferred income taxes (1,433) (568) Changes in operating assets and liabil"
+    }
+  ],
+  "reranked_top4": [
+    {
+      "source": "FY25_Annual_Report.pdf",
+      "page": 51,
+      "quarter": "Annual",
+      "snippet": "$ $ $ $ The following table outlines maturities of our debt investments as of June 30, 2025: (In millions) Adjusted Cost"
+    },
+    {
+      "source": "FY25_Annual_Report.pdf",
+      "page": 21,
+      "quarter": "Annual",
+      "snippet": "Our international operations provide a significant portion of our total revenue and expenses. Many of these revenue and "
+    },
+    {
+      "source": "FY25_Annual_Report.pdf",
+      "page": 21,
+      "quarter": "Annual",
+      "snippet": "quarter revenue is driven by a higher volume of multi-year contracts executed during the period. Reportable Segments We "
+    },
+    {
+      "source": "FY26_Q4_PressRelease.pdf",
+      "page": 1,
+      "quarter": "Q4",
+      "snippet": "currency), with the following business highlights:  \u2022 Windows OEM and Devices revenue decreased 7%   \u2022 XBOX content and "
+    }
+  ],
+  "latency": {
+    "retrieval": 0.07899880409240723,
+    "reranking": 3.8422741889953613,
+    "generation": 0.5821442604064941,
+    "total": 4.503417253494263
+  },
+  "git_commit_hash": "1891c9a7395451dc8c686f5b110f49be8fa81d6e",
+  "config": "v0_baseline_13docs"
+}

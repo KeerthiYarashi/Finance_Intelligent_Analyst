@@ -1,0 +1,52 @@
+{
+  "id": "Q03",
+  "system": "v1",
+  "metric": "context_precision",
+  "trace_sha256": "71086c8746e56156a1821475b77e1bcca0b65dc4cee80297a343b0906533ab3e",
+  "score": 0.0,
+  "status": "scored",
+  "judge_calls": [
+    {
+      "status": "success",
+      "input_tokens": 1236,
+      "output_tokens": 114,
+      "seconds": 0.9849999999996726,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "f0abe34c8018c5bad0578662415ba7b2a23ac7ea3705200754cdbb82ee543929",
+      "completion": "{\n    \"reason\": \"The provided context contains only investor metrics related to bookings, performance obligations, cloud revenue, and margins, and does not mention any information about dividends or share repurchases. Therefore it does not help answer the question about how much Microsoft returned to shareholders in Q2 FY26.\",\n    \"verdict\": 0\n}",
+      "finish_reason": "stop"
+    },
+    {
+      "status": "success",
+      "input_tokens": 1277,
+      "output_tokens": 109,
+      "seconds": 2.4840000000003783,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "930e9742b48faa3cc76d5c0fc3895e1b55a9773ed526e4f7bdf3f8bfe91a4064",
+      "completion": "{\n  \"reason\": \"The provided context only contains a table of investor metrics such as revenue growth and seat growth, and does not mention any information about Microsoft returning $12.7 billion in dividends and share repurchases, so it is not useful for answering the question.\",\n  \"verdict\": 0\n}",
+      "finish_reason": "stop"
+    },
+    {
+      "status": "success",
+      "input_tokens": 1183,
+      "output_tokens": 125,
+      "seconds": 0.9219999999995707,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "5f7e4193e6deef25b48c79babad55d4cbcf99838d84f9fdf529dc7e4915a6025",
+      "completion": "{\n  \"reason\": \"The provided context contains only a table of revenue growth metrics for various segments and does not mention any figures related to shareholder returns, dividends, or share repurchases, so it is not useful for answering the question about how much Microsoft returned to shareholders in Q2 FY26.\",\n  \"verdict\": 0\n}",
+      "finish_reason": "stop"
+    },
+    {
+      "status": "success",
+      "input_tokens": 1237,
+      "output_tokens": 117,
+      "seconds": 1.014999999999418,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "dde3959c75255080b9f52e001abbb35aa2cfefc6dd5fad88fc2882da2e320e36",
+      "completion": "{\n  \"reason\": \"The provided context contains a table of investor metrics focusing on bookings, performance obligations, and cloud revenue, but it does not include any information about dividends or share repurchases, so it does not help answer the question about how much Microsoft returned to shareholders in Q2 FY26.\",\n  \"verdict\": 0\n}",
+      "finish_reason": "stop"
+    }
+  ],
+  "human_review": false,
+  "wall_seconds": 53.40599999999995
+}

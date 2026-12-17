@@ -1,0 +1,43 @@
+{
+  "id": "Q10",
+  "system": "hirec_adaptation",
+  "metric": "faithfulness",
+  "trace_sha256": "3d65a557a32de3c2f9f6e2aa1c08452bdc90fc85f8cf6864d8797f5380627f1e",
+  "score": null,
+  "status": "error",
+  "judge_calls": [
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    },
+    {
+      "status": "success",
+      "input_tokens": 684,
+      "output_tokens": 420,
+      "seconds": 61.45299999999952,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "dec4f558304f54ff58203b9317001ec0460e988baabbd6903cb3fb3f63d2070b",
+      "completion": "{\n  \"statements\": [\n    \"Total company revenue increased from $76.4 billion in Q4 FY25 to $90.0 billion in Q4 FY26.\",\n    \"The increase represents an 18 percent year-over-year increase (17 percent in constant currency).\",\n    \"Microsoft Cloud revenue grew from $46.7 billion in Q4 FY25 to $59.3 billion in Q4 FY26.\",\n    \"Both periods reported 27 percent year-over-year growth for Microsoft Cloud revenue.\",\n    \"The context does not provide specific year-over-year growth rates for Azure and other cloud services for these periods.\",\n    \"Microsoft achieved strong top-line growth in Q4 FY26.\",\n    \"The growth was driven by continued double-digit expansion in total revenue.\",\n    \"The growth was driven by continued double-digit expansion in Microsoft Cloud services.\"\n  ]\n}",
+      "finish_reason": "stop"
+    },
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    },
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    },
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    }
+  ],
+  "human_review": false,
+  "error_class": "RateLimitError",
+  "wall_seconds": 193.8119999999999
+}

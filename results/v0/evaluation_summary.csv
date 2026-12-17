@@ -1,0 +1,21 @@
+ID,Category,Answerable,Answer,Numerical,Temporal,Retrieval,Coverage,Citation,Abstention,Errors,Latency(s)
+Q01,direct_factual,Y,Partial,Partial,Correct,Hit,100%,Correct,N/A,PARTIAL_ANSWER,3
+Q02,direct_factual,Y,Abstention-Incorrect,Incorrect,Incorrect,Hit,100%,Incorrect,False Abstention,"RERANKING_MISS, FALSE_ABSTENTION, TEMPORAL_SCOPE_ERROR, CITATION_ERROR",4
+Q03,direct_factual,Y,Correct,Correct,Correct,Hit,100%,Correct,N/A,NO_ERROR,3
+Q04,numerical_extraction,Y,Abstention-Incorrect,Incorrect,Correct,Hit,100%,Correct,False Abstention,FALSE_ABSTENTION,3
+Q05,numerical_extraction,Y,Abstention-Incorrect,Incorrect,N/A,Hit,100%,Correct,False Abstention,FALSE_ABSTENTION,3
+Q06,numerical_reasoning,Y,Abstention-Incorrect,N/A,Correct,Hit,100%,Partially Correct,False Abstention,"FALSE_ABSTENTION, CITATION_NOISE",5
+Q07,numerical_reasoning,Y,Partial,Partial,Correct,Hit,100%,Correct,N/A,PARTIAL_ANSWER,8
+Q08,cross_quarter_comparison,Y,Abstention-Incorrect,N/A,Correct,Hit,100%,Partially Correct,False Abstention,"FALSE_ABSTENTION, CITATION_NOISE",19
+Q09,temporal,Y,Correct,N/A,Correct,Hit,100%,Correct,N/A,NO_ERROR,12
+Q10,temporal,Y,Partial,N/A,Correct,Hit,100%,Correct,N/A,PARTIAL_ANSWER,19
+Q11,segment_analysis,Y,Partial,N/A,Correct,Hit,100%,Correct,N/A,PARTIAL_ANSWER,17
+Q12,segment_analysis,Y,Incorrect,N/A,Correct,Hit,100%,Correct,N/A,PARTIAL_ANSWER,10
+Q13,management_commentary,Y,Correct,N/A,N/A,Hit,100%,Partially Correct,N/A,CITATION_NOISE,12
+Q14,risk,Y,Partial,N/A,N/A,Hit,100%,Correct,N/A,PARTIAL_ANSWER,9
+Q15,summary,Y,Partial,N/A,Correct,Hit,100%,Incorrect,N/A,"RERANKING_MISS, PARTIAL_ANSWER, CITATION_ERROR",19
+Q16,abstention,N,Abstention-Correct,N/A,N/A,N/A,100%,N/A,Correct,NO_ERROR,18
+Q17,trap,N,Abstention-Correct,N/A,N/A,N/A,100%,N/A,Correct,NO_ERROR,10
+Q18,trap,N,Abstention-Correct,N/A,N/A,N/A,100%,N/A,Correct,NO_ERROR,19
+Q19,ambiguous,Y,Correct,N/A,Correct,Hit,100%,Correct,N/A,NO_ERROR,13
+Q20,temporal,Y,Partial,N/A,Correct,Hit,100%,Correct,N/A,PARTIAL_ANSWER,16

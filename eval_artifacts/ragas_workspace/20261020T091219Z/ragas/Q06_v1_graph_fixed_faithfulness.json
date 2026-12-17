@@ -1,0 +1,48 @@
+{
+  "id": "Q06",
+  "system": "v1_graph_fixed",
+  "metric": "faithfulness",
+  "trace_sha256": "2268ecbc06a4b5027c5b63ae2a26c155e497da9e452f590211bef798706fbfeb",
+  "score": null,
+  "status": "error",
+  "judge_calls": [
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    },
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    },
+    {
+      "status": "success",
+      "input_tokens": 828,
+      "output_tokens": 203,
+      "seconds": 121.1869999999999,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "9fd5d660c4065d1577580680b81eff7b8301a09fc61a6454abb67854bfb4f79d",
+      "completion": "{\"statements\":[\"FY26 Q2 operating margin was 47.1%.\",\"FY26 Q3 operating margin could not be calculated because total company revenue and operating income figures were not provided.\",\"FY26 Q4 operating margin was 45.1% according to the calculation of $40.6\u202fbillion operating income divided by $90.0\u202fbillion revenue.\",\"Source 6 lists the operating income percentage for FY26 Q4 as 45%.\",\"The operating margin decreased from 47.1% in FY26 Q2 to 45.1% in FY26 Q4, indicating a falling trend.\"]}",
+      "finish_reason": "stop"
+    },
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    },
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    },
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    }
+  ],
+  "human_review": false,
+  "error_class": "RateLimitError",
+  "wall_seconds": 253.5
+}

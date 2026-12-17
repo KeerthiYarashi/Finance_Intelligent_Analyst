@@ -1,0 +1,52 @@
+{
+  "id": "Q03",
+  "system": "v1_graph_fixed",
+  "metric": "context_precision",
+  "trace_sha256": "98a5515de7cb304705df7a476d14f5cd465653733fc9704c312923c35704ae2b",
+  "score": 0.9999999999,
+  "status": "scored",
+  "judge_calls": [
+    {
+      "status": "success",
+      "input_tokens": 1255,
+      "output_tokens": 92,
+      "seconds": 1.1719999999986612,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "8ac39e545eec503be2c7c6639accdef003db71b46257a15ae4acd888aa4d9d63",
+      "completion": "{\n  \"reason\": \"The context explicitly states that Microsoft returned $12.7 billion to shareholders in dividends and share repurchases in the second quarter of fiscal year 2026, which directly answers the question.\",\n  \"verdict\": 1\n}",
+      "finish_reason": "stop"
+    },
+    {
+      "status": "success",
+      "input_tokens": 1235,
+      "output_tokens": 121,
+      "seconds": 0.625,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "2edea5710f2c97334f2b2e99bb046808c3b231b093f461b586b951ec49cfab86",
+      "completion": "{\n    \"reason\": \"The provided context discusses Microsoft\u2019s Q2 FY26 financial summary, including revenue, earnings, and margins, but it does not mention the amount returned to shareholders through dividends or share repurchases. Therefore, the context does not support the answer of $12.7 billion.\",\n    \"verdict\": 0\n}",
+      "finish_reason": "stop"
+    },
+    {
+      "status": "success",
+      "input_tokens": 1069,
+      "output_tokens": 134,
+      "seconds": 0.8119999999998981,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "1c0789e764343a8b17995f374f703181fd7de1681bf2c1f4879aac25d761c734",
+      "completion": "{\n    \"reason\": \"The provided context discusses financial metrics such as cost of revenue, gross margin, and mentions the FY26 Q2 Intelligent Cloud segment, but it does not contain any information about the amount Microsoft returned to shareholders, such as dividends or share repurchases. Therefore, it is not useful for deriving the answer.\",\n    \"verdict\": 0\n}",
+      "finish_reason": "stop"
+    },
+    {
+      "status": "success",
+      "input_tokens": 1236,
+      "output_tokens": 107,
+      "seconds": 0.8130000000001019,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "f0abe34c8018c5bad0578662415ba7b2a23ac7ea3705200754cdbb82ee543929",
+      "completion": "{\"reason\":\"The provided context only contains financial metrics such as bookings growth, revenue, and margins, and does not mention any information about dividends, share repurchases, or total shareholder returns for Q2 FY26, so it is not useful for answering the question.\",\"verdict\":0}",
+      "finish_reason": "stop"
+    }
+  ],
+  "human_review": false,
+  "wall_seconds": 51.39099999999962
+}

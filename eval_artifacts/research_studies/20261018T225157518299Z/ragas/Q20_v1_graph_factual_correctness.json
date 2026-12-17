@@ -1,0 +1,12 @@
+{
+  "id": "Q20",
+  "system": "v1_graph",
+  "metric": "factual_correctness",
+  "trace_sha256": "2390214a50ae18a7e237b4750010f3e3faa5232b0d32fe4b093d360c348c8e47",
+  "score": null,
+  "status": "execution_error",
+  "judge_calls": [],
+  "human_review": false,
+  "reason": "Generator execution failed",
+  "wall_seconds": 0.0
+}

@@ -1,0 +1,52 @@
+{
+  "id": "Q02",
+  "system": "hirec_adaptation",
+  "metric": "factual_correctness",
+  "trace_sha256": "e23a540d9ac3d2886e6449f972523838e348762c335d9611710db1275c068895",
+  "score": 0.0,
+  "status": "scored",
+  "judge_calls": [
+    {
+      "status": "success",
+      "input_tokens": 755,
+      "output_tokens": 209,
+      "seconds": 0.7970000000004802,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "a20c637e6af2838380194015705fab4033975150b779552d790328b4afa1110d",
+      "completion": "{\n  \"claims\": [\n    \"The GAAP net income for Q2 FY26 was $38,458 million.\",\n    \"Source 1 lists the \\\"2025 As Reported (GAAP)\\\" net income as $38,458 million, which corresponds to Q2 FY26.\",\n    \"Source 3 confirms that the second quarter of fiscal year 2026 had a GAAP net income of $38,458 million.\",\n    \"In Microsoft's fiscal calendar, the quarter ending in September 2025 is Q2 of Fiscal Year 2026.\"\n  ]\n}",
+      "finish_reason": "stop"
+    },
+    {
+      "status": "success",
+      "input_tokens": 399,
+      "output_tokens": 82,
+      "seconds": 1.7349999999996726,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "41df41be9481c26fde7bc7a6639175a2c23cce74e0c609634cf8060d7307a0c1",
+      "completion": "{\"claims\":[\"$38.458\u202fbillion equals $38,458\u202fmillion.\"]}",
+      "finish_reason": "stop"
+    },
+    {
+      "status": "success",
+      "input_tokens": 992,
+      "output_tokens": 402,
+      "seconds": 1.4839999999994689,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "80a0d3c176029dd509039011fc9194a4882344c1ca5f3e47247dfaee9a5f4fcb",
+      "completion": "{\n  \"statements\": [\n    {\n      \"statement\": \"The GAAP net income for Q2 FY26 was $38,458 million.\",\n      \"reason\": \"The context only provides the amount $38.458 billion ($38,458 million) without any reference to GAAP net income, fiscal year, or quarter, so this cannot be inferred.\",\n      \"verdict\": 0\n    },\n    {\n      \"statement\": \"Source 1 lists the \\\"2025 As Reported (GAAP)\\\" net income as $38,458 million, which corresponds to Q2 FY26.\",\n      \"reason\": \"The context does not mention any source, reporting period, or GAAP classification, therefore this statement cannot be inferred.\",\n      \"verdict\": 0\n    },\n    {\n      \"statement\": \"Source 3 confirms that the second quarter of fiscal year 2026 had a GAAP net income of $38,458 million.\",\n      \"reason\": \"The context provides only a monetary figure and lacks any information about sources, fiscal quarters, or GAAP net income, so this cannot be inferred.\",\n      \"verdict\": 0\n    },\n    {\n      \"statement\": \"In Microsoft's fiscal calendar, the quarter ending in September 2025 is Q2 of Fiscal Year 2026.\",\n      \"reason\": \"The context does not contain any information about Microsoft's fiscal calendar or quarter definitions, thus this statement cannot be inferred.\",\n      \"verdict\": 0\n    }\n  ]\n}",
+      "finish_reason": "stop"
+    },
+    {
+      "status": "success",
+      "input_tokens": 1256,
+      "output_tokens": 161,
+      "seconds": 0.9369999999998981,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "e8f0da9e21309b6f90f151b5e27344e9582e5fd603a06087bab3f90da31fc22f",
+      "completion": "{\n  \"statements\": [\n    {\n      \"statement\": \"$38.458\u202fbillion equals $38,458\u202fmillion.\",\n      \"reason\": \"The context explicitly states the net income as $38,458 million (or $38.458 billion), confirming that $38.458\u202fbillion is equivalent to $38,458\u202fmillion.\",\n      \"verdict\": 1\n    }\n  ]\n}",
+      "finish_reason": "stop"
+    }
+  ],
+  "human_review": false,
+  "wall_seconds": 26.688000000000102
+}

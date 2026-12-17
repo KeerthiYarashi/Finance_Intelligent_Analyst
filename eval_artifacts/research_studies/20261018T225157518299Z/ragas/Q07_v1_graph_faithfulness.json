@@ -1,0 +1,32 @@
+{
+  "id": "Q07",
+  "system": "v1_graph",
+  "metric": "faithfulness",
+  "trace_sha256": "4d68c25bec894adc4faf580c53fdbd1c07f03f1e253386c45656bde0e29812e4",
+  "score": 0.3333333333333333,
+  "status": "scored",
+  "judge_calls": [
+    {
+      "status": "success",
+      "input_tokens": 558,
+      "output_tokens": 223,
+      "seconds": 1.389999999999418,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "daef380648b9d109c21bf807ca85b1045d6392bb6d443bed293bcf7599f298b7",
+      "completion": "{\"statements\":[\"The year-over-year revenue growth rate for Microsoft Q4 FY26 was 18%.\",\"Source 1, an audited report or press release, states that revenue was $90.0 billion and increased 18% (up 17% in constant currency).\",\"Source 6, a primary financial table, lists the revenue for FY26 Q4 as $90.0 billion with a growth of 18%.\"]}",
+      "finish_reason": "stop"
+    },
+    {
+      "status": "success",
+      "input_tokens": 2813,
+      "output_tokens": 364,
+      "seconds": 1.610000000000582,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "50d5dca75ca9e991cf9d1865690009c835129fd2d0ad5c4f50ceedc1dc66870f",
+      "completion": "{\n  \"statements\": [\n    {\n      \"statement\": \"The year-over-year revenue growth rate for Microsoft Q4 FY26 was 18%.\",\n      \"reason\": \"The context explicitly states that revenue was $90.0 billion and increased 18%, which refers to the FY26 Q4 period.\",\n      \"verdict\": 1\n    },\n    {\n      \"statement\": \"Source 1, an audited report or press release, states that revenue was $90.0 billion and increased 18% (up 17% in constant currency).\",\n      \"reason\": \"The context provides the revenue figure and growth rate, but it does not mention any source labeled \\\"Source 1\\\" or specify that the information comes from an audited report or press release.\",\n      \"verdict\": 0\n    },\n    {\n      \"statement\": \"Source 6, a primary financial table, lists the revenue for FY26 Q4 as $90.0 billion with a growth of 18%.\",\n      \"reason\": \"While the revenue and growth figures are present in the context, there is no reference to a \\\"Source 6\\\" or a specific primary financial table identified as such.\",\n      \"verdict\": 0\n    }\n  ]\n}",
+      "finish_reason": "stop"
+    }
+  ],
+  "human_review": false,
+  "wall_seconds": 26.95300000000043
+}

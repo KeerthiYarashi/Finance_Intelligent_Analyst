@@ -1,0 +1,38 @@
+{
+  "id": "Q16",
+  "system": "v1_graph",
+  "metric": "faithfulness",
+  "trace_sha256": "f78bfba74facb22a8adf465dda609343c7afc0ef550b6d190a2605527f1bde4f",
+  "score": null,
+  "status": "error",
+  "judge_calls": [
+    {
+      "status": "success",
+      "input_tokens": 463,
+      "output_tokens": 152,
+      "seconds": 0.7809999999990396,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "8bee8c2eae4ba0b93256bfc5acb0f2f3437a98b8bde5066b56f0812d0b7f8be4",
+      "completion": "{\"statements\":[\"The responder cannot provide a reliable answer because the generated answer could not be sufficiently validated against the retrieved evidence.\"]}",
+      "finish_reason": "stop"
+    },
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    },
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    },
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    }
+  ],
+  "human_review": false,
+  "error_class": "RateLimitError",
+  "wall_seconds": 133.21799999999712
+}

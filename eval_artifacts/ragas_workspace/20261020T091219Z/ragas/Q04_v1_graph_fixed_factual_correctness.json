@@ -1,0 +1,48 @@
+{
+  "id": "Q04",
+  "system": "v1_graph_fixed",
+  "metric": "factual_correctness",
+  "trace_sha256": "72ab0c20c498bf5da45a2aa2a3df941dfb45757dc76a4dcc15c6dece0a459aba",
+  "score": null,
+  "status": "error",
+  "judge_calls": [
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    },
+    {
+      "status": "success",
+      "input_tokens": 608,
+      "output_tokens": 344,
+      "seconds": 1.25,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "aafd160f7e12c02779381ef27c36eff5b11e87c0648e68c6627673f1ca816d4d",
+      "completion": "{\n  \"claims\": [\n    \"There is insufficient evidence to determine Microsoft's full-year FY26 revenue.\",\n    \"Source 1 states Microsoft announced results for the fiscal year ended June 30, 2026 but does not explicitly state the total full-year revenue figure.\",\n    \"Source 2 provides revenue for the second quarter of FY26 ($81.3 billion) but does not provide the full-year revenue.\",\n    \"Source 3 provides quarterly highlights, such as revenue increasing 18% in Q4, but does not provide the cumulative full-year total.\",\n    \"Because the specific full-year FY26 revenue figure is not present in the provided text, a verified number cannot be given.\"\n  ]\n}",
+      "finish_reason": "stop"
+    },
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    },
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    },
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    },
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    }
+  ],
+  "human_review": false,
+  "error_class": "RateLimitError",
+  "wall_seconds": 120.40699999999924
+}

@@ -1,0 +1,32 @@
+{
+  "id": "Q04",
+  "system": "hirec_adaptation",
+  "metric": "faithfulness",
+  "trace_sha256": "a7fd3eb2669f324cbeb99615621129c90aadf84c7e2793f4c7b9291861ee6331",
+  "score": 1.0,
+  "status": "scored",
+  "judge_calls": [
+    {
+      "status": "success",
+      "input_tokens": 792,
+      "output_tokens": 756,
+      "seconds": 2.438000000000102,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "ec6242009ab38714651e1757fb79cf47d77af42b27eec2f4645e253332828118",
+      "completion": "{\n  \"statements\": [\n    \"The provided context does not contain sufficient evidence to determine Microsoft's full-year FY26 revenue.\",\n    \"The provided documents contain data for FY25 Q1, which covers the quarter ended September 30, 2024.\",\n    \"The provided documents contain data for FY25 Q2, which covers the quarter ended December 31, 2024.\",\n    \"The provided documents contain data for FY25 Q4, which covers the quarter ended June 30, 2025.\",\n    \"The provided documents contain data for FY26 Q2, which covers the quarter ended December 31, 2025.\",\n    \"The provided documents contain data for FY26 Q3, which covers the quarter ended March 31, 2026.\",\n    \"Calculating full-year FY26 revenue (July 1, 2025 \u2013 June 30, 2026) requires revenue data for FY26 Q1 (quarter ended September 30, 2025) and FY26 Q4 (quarter ended June 30, 2026).\",\n    \"Source 3 and Source 6 refer to \\\"Fiscal Year 2025 Results\\\" and the quarter ended June 30, 2025, which is FY25 Q4, not FY26 Q4.\",\n    \"No document provides revenue data for the quarter ended September 30, 2025 (FY26 Q1).\",\n    \"No document provides revenue data for the quarter ended June 30, 2026 (FY26 Q4).\"\n  ]\n}",
+      "finish_reason": "stop"
+    },
+    {
+      "status": "success",
+      "input_tokens": 3034,
+      "output_tokens": 1503,
+      "seconds": 3.733999999999469,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "3485685ad379539cd4fb98f187e41334de5bc50fa45518844270423597d61ec2",
+      "completion": "{\n  \"statements\": [\n    {\n      \"statement\": \"The provided context does not contain sufficient evidence to determine Microsoft's full-year FY26 revenue.\",\n      \"reason\": \"The context includes several quarterly revenue figures for FY26 but never gives a total full\u2011year FY26 revenue figure, so the full\u2011year amount cannot be inferred.\",\n      \"verdict\": 1\n    },\n    {\n      \"statement\": \"The provided documents contain data for FY25 Q1, which covers the quarter ended September 30, 2024.\",\n      \"reason\": \"The context contains a section dated October 30, 2024 that reports results for the quarter ended September 30, 2024, which is FY25 Q1.\",\n      \"verdict\": 1\n    },\n    {\n      \"statement\": \"The provided documents contain data for FY25 Q2, which covers the quarter ended December 31, 2024.\",\n      \"reason\": \"Multiple entries (e.g., revenue $65.6\u202fbillion, operating income $38.3\u202fbillion) are explicitly tied to the quarter ended December 31, 2024, which is FY25 Q2.\",\n      \"verdict\": 1\n    },\n    {\n      \"statement\": \"The provided documents contain data for FY25 Q4, which covers the quarter ended June 30, 2025.\",\n      \"reason\": \"The July 30, 2025 press release reports results for the quarter ended June 30, 2025, identified as FY25 Q4.\",\n      \"verdict\": 1\n    },\n    {\n      \"statement\": \"The provided documents contain data for FY26 Q2, which covers the quarter ended December 31, 2025.\",\n      \"reason\": \"The January 28, 2026 release gives results for the quarter ended December 31, 2025, which is FY26 Q2.\",\n      \"verdict\": 1\n    },\n    {\n      \"statement\": \"The provided documents contain data for FY26 Q3, which covers the quarter ended March 31, 2026.\",\n      \"reason\": \"The April 29, 2026 announcement provides results for the quarter ended March 31, 2026, which is FY26 Q3.\",\n      \"verdict\": 1\n    },\n    {\n      \"statement\": \"Calculating full-year FY26 revenue (July 1, 2025 \u2013 June 30, 2026) requires revenue data for FY26 Q1 (quarter ended September 30, 2025) and FY26 Q4 (quarter ended June 30, 2026).\",\n      \"reason\": \"To compute a full\u2011year total you need all four quarters; the missing Q1 and Q4 data are required for FY26.\",\n      \"verdict\": 1\n    },\n    {\n      \"statement\": \"Source 3 and Source 6 refer to \\\"Fiscal Year 2025 Results\\\" and the quarter ended June 30, 2025, which is FY25 Q4, not FY26 Q4.\",\n      \"reason\": \"The context labels those sections as \\\"Fiscal Year 2025 Results\\\" and ties them to the quarter ended June 30, 2025, confirming they are FY25 Q4.\",\n      \"verdict\": 1\n    },\n    {\n      \"statement\": \"No document provides revenue data for the quarter ended September 30, 2025 (FY26 Q1).\",\n      \"reason\": \"The supplied excerpts contain FY26 data for Q2 and Q3 but none for the quarter ended September 30, 2025.\",\n      \"verdict\": 1\n    },\n    {\n      \"statement\": \"No document provides revenue data for the quarter ended June 30, 2026 (FY26 Q4).\",\n      \"reason\": \"The context stops at the March 31, 2026 quarter; there is no mention of results for the quarter ended June 30, 2026.\",\n      \"verdict\": 1\n    }\n  ]\n}",
+      "finish_reason": "stop"
+    }
+  ],
+  "human_review": false,
+  "wall_seconds": 30.139999999999418
+}

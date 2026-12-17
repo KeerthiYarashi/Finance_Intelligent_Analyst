@@ -1,0 +1,36 @@
+{
+  "study": "eval_artifacts\\ragas_workspace\\20261020T091219Z",
+  "systems": [
+    {
+      "workspace_id": "4e2baeb532ca2be6",
+      "system": "v0_full_13docs",
+      "name": "V0 \u00b7 13 documents"
+    },
+    {
+      "workspace_id": "386aa67425f0e75d",
+      "system": "v1",
+      "name": "V1 \u00b7 Hybrid + CE (historical)"
+    },
+    {
+      "workspace_id": "1c2d79094ea28f5c",
+      "system": "v1_no_ce",
+      "name": "V1 \u00b7 Hybrid, no CE"
+    },
+    {
+      "workspace_id": "46743ea675523530",
+      "system": "v1_graph_end_to_end",
+      "name": "V1 \u00b7 Hybrid + Graph, before fixes"
+    },
+    {
+      "workspace_id": "fe7ed92f7c6e5510",
+      "system": "v1_graph_fixed",
+      "name": "V1-R \u00b7 Hybrid + Graph, no CE"
+    },
+    {
+      "workspace_id": "08cba4de757dd54e",
+      "system": "latest_source_bound",
+      "name": "Latest V1 \u00b7 source verification + recovery"
+    }
+  ],
+  "reference_limitations": "Proposed references; Q13 wording and alternative evidence mappings need review. Short references may penalize extra supported claims in factual correctness."
+}

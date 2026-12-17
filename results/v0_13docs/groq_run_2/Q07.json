@@ -1,0 +1,243 @@
+{
+  "question_id": "Q07",
+  "question": "What was the YoY revenue growth rate for Q4 FY26?",
+  "answerable": true,
+  "expected_answer": "18% ($90,007M vs $76,441M)",
+  "acceptable_keywords": [
+    "18%",
+    "18 percent"
+  ],
+  "generated_answer": "The information is not available in the uploaded documents.\n\n**Reasoning:**\nThe provided context contains a snippet from `FY26_Q4_PressRelease.pdf` (Page 0) that mentions the headline \"Microsoft Cloud and AI Strength Fuels Fourth Quarter Results\" and the date \"July 29, 2026,\" but it does not provide the specific revenue figures or the year-over-year (YoY) growth rate for Q4 FY26. The other sources provided are for FY25 (Q4 and Q2) and do not contain FY26 data.",
+  "citations": [
+    {
+      "file": "FY25_Q4_PressRelease.pdf",
+      "page": 1,
+      "quarter": "Q4"
+    },
+    {
+      "file": "FY26_Q4_PressRelease.pdf",
+      "page": 1,
+      "quarter": "Q4"
+    },
+    {
+      "file": "FY25_Q2_PressRelease.pdf",
+      "page": 4,
+      "quarter": "Q2"
+    }
+  ],
+  "retrieved_top20": [
+    {
+      "rank": 1,
+      "source": "FY25_Q4_PressRelease.pdf",
+      "page": 1,
+      "quarter": "Q4",
+      "year": 2025,
+      "score": 0.6005,
+      "snippet": "Twelve Months Ended June 30, \u00a0 \u00a0($ in millions, except per share amounts) Revenue Operating Income Net Income Diluted Ea"
+    },
+    {
+      "rank": 2,
+      "source": "FY25_Q3_PressRelease.pdf",
+      "page": 3,
+      "quarter": "Q3",
+      "year": 2025,
+      "score": 0.5998,
+      "snippet": "Three Months Ended \u00a0March 31, Nine Months Ended \u00a0March 31, \u00a0 2025 \u00a0 2024 \u00a0 2025 \u00a0 2024 Revenue: Product \u00a0$15,319 \u00a0$17,08"
+    },
+    {
+      "rank": 3,
+      "source": "FY25_Annual_Report.pdf",
+      "page": 35,
+      "quarter": "Annual",
+      "year": 2025,
+      "score": 0.5975,
+      "snippet": "$ $ $ $ $ $ $ $ $ $ $ $ $ $ $ Total revenue 281,724 245,122 211,915 Cost of revenue: Product 13,501 15,272 17,804 Servic"
+    },
+    {
+      "rank": 4,
+      "source": "FY25_Q3_PressRelease.pdf",
+      "page": 1,
+      "quarter": "Q3",
+      "year": 2025,
+      "score": 0.5936,
+      "snippet": "Three Months Ended March 31, \u00a0($ in millions, except per share amounts) Revenue Operating Income Net Income Diluted Earn"
+    },
+    {
+      "rank": 5,
+      "source": "FY25_Q4_PressRelease.pdf",
+      "page": 0,
+      "quarter": "Q4",
+      "year": 2025,
+      "score": 0.5851,
+      "snippet": "\u00b7        LinkedIn revenue increased 9% (up 8% in constant currency) \u00b7        Dynamics products and cloud services revenu"
+    },
+    {
+      "rank": 6,
+      "source": "FY25_Q1_PressRelease.pdf",
+      "page": 1,
+      "quarter": "Q1",
+      "year": 2025,
+      "score": 0.5841,
+      "snippet": "Three Months Ended September 30, \u00a0($ in millions, except per share amounts) Revenue Operating Income Net Income Diluted "
+    },
+    {
+      "rank": 7,
+      "source": "FY25_Q2_PressRelease.pdf",
+      "page": 1,
+      "quarter": "Q2",
+      "year": 2025,
+      "score": 0.5828,
+      "snippet": "Three Months Ended December 31, \u00a0($ in millions, except per share amounts) Revenue Operating Income Net Income Diluted E"
+    },
+    {
+      "rank": 8,
+      "source": "FY25_Q3_PressRelease.pdf",
+      "page": 0,
+      "quarter": "Q3",
+      "year": 2025,
+      "score": 0.5827,
+      "snippet": "10% (up 12% in constant currency) \u00b7        LinkedIn revenue increased 7% (up 8% in constant currency) \u00b7        Dynamics "
+    },
+    {
+      "rank": 9,
+      "source": "FY25_Q2_PressRelease.pdf",
+      "page": 3,
+      "quarter": "Q2",
+      "year": 2025,
+      "score": 0.5798,
+      "snippet": "Three Months Ended \u00a0December 31, Six Months Ended \u00a0December 31, \u00a0 2024 \u00a0 2023 \u00a0 2024 \u00a0 2023 Revenue: Product \u00a0$16,219 \u00a0$"
+    },
+    {
+      "rank": 10,
+      "source": "FY25_Q4_PressRelease.pdf",
+      "page": 3,
+      "quarter": "Q4",
+      "year": 2025,
+      "score": 0.5743,
+      "snippet": "(In millions, except per share amounts) (Unaudited) Three Months Ended \u00a0June 30, Twelve Months Ended \u00a0June 30, \u00a0 2025 \u00a0 "
+    },
+    {
+      "rank": 11,
+      "source": "FY25_Annual_Report.pdf",
+      "page": 24,
+      "quarter": "Annual",
+      "year": 2025,
+      "score": 0.5742,
+      "snippet": "$ $ $ $ $ $ $ $ $ $ $ $ $ $ $ $ Revenue 120,810 106,820 13% Cost of revenue 22,422 19,611 14% Operating expenses 28,615 "
+    },
+    {
+      "rank": 12,
+      "source": "FY26_Q1_PressRelease.pdf",
+      "page": 10,
+      "quarter": "Q1",
+      "year": 2026,
+      "score": 0.5709,
+      "snippet": "SEGMENT RESULTS  (In millions) (Unaudited)           Three Months Ended  September 30,      2025 2024  Productivity and "
+    },
+    {
+      "rank": 13,
+      "source": "FY25_Q1_PressRelease.pdf",
+      "page": 0,
+      "quarter": "Q1",
+      "year": 2025,
+      "score": 0.5699,
+      "snippet": "Revenue in Intelligent Cloud was $24.1\u00a0billion and increased 20% (up 21% in constant currency), with the following busin"
+    },
+    {
+      "rank": 14,
+      "source": "FY26_Q4_PressRelease.pdf",
+      "page": 1,
+      "quarter": "Q4",
+      "year": 2026,
+      "score": 0.5676,
+      "snippet": "currency), with the following business highlights:  \u2022 Windows OEM and Devices revenue decreased 7%   \u2022 XBOX content and "
+    },
+    {
+      "rank": 15,
+      "source": "FY25_Q4_PressRelease.pdf",
+      "page": 0,
+      "quarter": "Q4",
+      "year": 2025,
+      "score": 0.5639,
+      "snippet": "Microsoft returned $9.4 billion to shareholders in the form of dividends and share repurchases in the fourth quarter of "
+    },
+    {
+      "rank": 16,
+      "source": "FY26_Q2_PressRelease.pdf",
+      "page": 10,
+      "quarter": "Q2",
+      "year": 2026,
+      "score": 0.5635,
+      "snippet": "SEGMENT RESULTS  (In millions) (Unaudited)                     Three Months Ended  December 31,    Six Months Ended  Dec"
+    },
+    {
+      "rank": 17,
+      "source": "FY25_Q4_PressRelease.pdf",
+      "page": 0,
+      "quarter": "Q4",
+      "year": 2025,
+      "score": 0.5635,
+      "snippet": "\ue700 Investor Relations Browse Prior Earnings Releases: Fiscal Year 2025 Quarter Q4 GO RESET FILTER \ue721 \ue70d Press Release & Web"
+    },
+    {
+      "rank": 18,
+      "source": "FY26_Q3_PressRelease.pdf",
+      "page": 10,
+      "quarter": "Q3",
+      "year": 2026,
+      "score": 0.5605,
+      "snippet": "Total                Revenue  $82,886     $70,066     $241,832     $205,283   Cost of revenue  26,828    21,919    76,84"
+    },
+    {
+      "rank": 19,
+      "source": "FY25_Annual_Report.pdf",
+      "page": 19,
+      "quarter": "Annual",
+      "year": 2025,
+      "score": 0.5598,
+      "snippet": "related to compensating employees; supporting and investing in our cloud-based services, including datacenter operations"
+    },
+    {
+      "rank": 20,
+      "source": "FY26_Q4_PressRelease.pdf",
+      "page": 0,
+      "quarter": "Q4",
+      "year": 2026,
+      "score": 0.5596,
+      "snippet": "Microsoft Cloud and AI Strength Fuels Fourth Quarter Results  REDMOND, Wash. \u2014 July 29, 2026 \u2014 Microsoft Corp. today ann"
+    }
+  ],
+  "reranked_top4": [
+    {
+      "source": "FY25_Q4_PressRelease.pdf",
+      "page": 0,
+      "quarter": "Q4",
+      "snippet": "\ue700 Investor Relations Browse Prior Earnings Releases: Fiscal Year 2025 Quarter Q4 GO RESET FILTER \ue721 \ue70d Press Release & Web"
+    },
+    {
+      "source": "FY26_Q4_PressRelease.pdf",
+      "page": 0,
+      "quarter": "Q4",
+      "snippet": "Microsoft Cloud and AI Strength Fuels Fourth Quarter Results  REDMOND, Wash. \u2014 July 29, 2026 \u2014 Microsoft Corp. today ann"
+    },
+    {
+      "source": "FY25_Q4_PressRelease.pdf",
+      "page": 0,
+      "quarter": "Q4",
+      "snippet": "Microsoft returned $9.4 billion to shareholders in the form of dividends and share repurchases in the fourth quarter of "
+    },
+    {
+      "source": "FY25_Q2_PressRelease.pdf",
+      "page": 3,
+      "quarter": "Q2",
+      "snippet": "Three Months Ended \u00a0December 31, Six Months Ended \u00a0December 31, \u00a0 2024 \u00a0 2023 \u00a0 2024 \u00a0 2023 Revenue: Product \u00a0$16,219 \u00a0$"
+    }
+  ],
+  "latency": {
+    "retrieval": 0.04420614242553711,
+    "reranking": 3.7122199535369873,
+    "generation": 0.3345193862915039,
+    "total": 4.090945482254028
+  },
+  "llm_model": "qwen/qwen3.8-27b (Groq)"
+}

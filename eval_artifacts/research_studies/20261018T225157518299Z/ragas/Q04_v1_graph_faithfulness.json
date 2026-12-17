@@ -1,0 +1,32 @@
+{
+  "id": "Q04",
+  "system": "v1_graph",
+  "metric": "faithfulness",
+  "trace_sha256": "d7eb84772fc748f94f0be3ab9fa461c0af9065b63292b7ee53c54c5a29184a59",
+  "score": 1.0,
+  "status": "scored",
+  "judge_calls": [
+    {
+      "status": "success",
+      "input_tokens": 824,
+      "output_tokens": 374,
+      "seconds": 2.719000000000051,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "dc14a7a7a291d9ff31db95d5005fe0f9a549d35421b468f81525b1f442ca8d07",
+      "completion": "{\n  \"statements\": [\n    \"The provided context does not contain sufficient evidence to determine Microsoft Corporation full-year fiscal year 2026 revenue.\",\n    \"Source 1 (Audited Report/Press Release) announces results for the fiscal year ended June 30, 2026 but does not include the total revenue figure for the full year.\",\n    \"Source 1 lists net income of $133.7 billion, Microsoft Cloud revenue of $59.3 billion for Q4, and shareholder returns, but omits total company revenue for the full year.\",\n    \"Source 3 (Investor Presentation) provides Q4 FY26 revenue growth of 18 percent and operating expenses, but does not provide the full-year total revenue.\",\n    \"Source 6 (Primary Financial Table) provides quarterly Microsoft Cloud revenue for FY26 Q1 through Q4, but does not provide total company revenue.\",\n    \"Source 4 (Investor Presentation) provides Q2 FY26 revenue growth of 17 percent, but does not provide the absolute dollar amount for the quarter or the full year.\",\n    \"Source 2 (Audited Report/Press Release) provides Q2 FY26 segment revenues such as More Personal Computing $14.3 billion, Productivity and Business Processes $34.1 billion, and Intelligent Cloud $32.9 billion, but does not provide total company revenue for Q2 or the full year.\"\n  ]\n}",
+      "finish_reason": "stop"
+    },
+    {
+      "status": "success",
+      "input_tokens": 2976,
+      "output_tokens": 680,
+      "seconds": 6.155999999999949,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "341604e8717879e9f2816027f8e528b309008211a56912692e885f8c7e3477d9",
+      "completion": "{\n  \"statements\": [\n    {\n      \"statement\": \"The provided context does not contain sufficient evidence to determine Microsoft Corporation full-year fiscal year 2026 revenue.\",\n      \"reason\": \"The context only provides quarterly and segment revenue figures and growth percentages, but no single figure for total full-year FY2026 revenue, so the claim of insufficient evidence is directly supported.\",\n      \"verdict\": 1\n    },\n    {\n      \"statement\": \"Source 1 (Audited Report/Press Release) announces results for the fiscal year ended June 30, 2026 but does not include the total revenue figure for the full year.\",\n      \"reason\": \"The context excerpt labeled as the press release mentions many metrics but never states an overall FY2026 revenue number, confirming the statement.\",\n      \"verdict\": 1\n    },\n    {\n      \"statement\": \"Source 1 lists net income of $133.7 billion, Microsoft Cloud revenue of $59.3 billion for Q4, and shareholder returns, but omits total company revenue for the full year.\",\n      \"reason\": \"The provided text includes net income and Q4 cloud revenue but no aggregate full\u2011year revenue figure, matching the statement.\",\n      \"verdict\": 1\n    },\n    {\n      \"statement\": \"Source 3 (Investor Presentation) provides Q4 FY26 revenue growth of 18 percent and operating expenses, but does not provide the full-year total revenue.\",\n      \"reason\": \"The excerpt from the investor presentation shows growth percentages and expense numbers but never gives a dollar amount for total FY26 revenue, so the statement is supported.\",\n      \"verdict\": 1\n    },\n    {\n      \"statement\": \"Source 6 (Primary Financial Table) provides quarterly Microsoft Cloud revenue for FY26 Q1 through Q4, but does not provide total company revenue.\",\n      \"reason\": \"The table lists only Microsoft Cloud revenue by quarter and does not include a consolidated total revenue figure for the company, confirming the claim.\",\n      \"verdict\": 1\n    },\n    {\n      \"statement\": \"Source 4 (Investor Presentation) provides Q2 FY26 revenue growth of 17 percent, but does not provide the absolute dollar amount for the quarter or the full year.\",\n      \"reason\": \"The context mentions a 17% growth rate for Q2 but no absolute revenue number for that quarter or the full year, so the statement is accurate.\",\n      \"verdict\": 1\n    },\n    {\n      \"statement\": \"Source 2 (Audited Report/Press Release) provides Q2 FY26 segment revenues such as More Personal Computing $14.3 billion, Productivity and Business Processes $34.1 billion, and Intelligent Cloud $32.9 billion, but does not provide total company revenue for Q2 or the full year.\",\n      \"reason\": \"The excerpt lists segment revenues but does not sum them to a total company revenue for Q2 or FY2026, matching the statement.\",\n      \"verdict\": 1\n    }\n  ]\n}",
+      "finish_reason": "stop"
+    }
+  ],
+  "human_review": false,
+  "wall_seconds": 32.84400000000005
+}

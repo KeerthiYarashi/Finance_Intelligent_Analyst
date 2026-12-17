@@ -1,0 +1,32 @@
+{
+  "id": "Q01",
+  "system": "v1_no_ce",
+  "metric": "faithfulness",
+  "trace_sha256": "a7228bf185ce057adddbe5d4b47e3e6f81269ad54f64a43f4fad3293fed4f5de",
+  "score": 0.5,
+  "status": "scored",
+  "judge_calls": [
+    {
+      "status": "success",
+      "input_tokens": 686,
+      "output_tokens": 214,
+      "seconds": 0.9219999999995707,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "4653605dab3711243b2473f4f9e9c96aa4d8f1a6b2a52faf55f4ca4fcf2c2a99",
+      "completion": "{\n  \"statements\": [\n    \"The provided context does not contain enough evidence to determine Microsoft's total revenue for Q4 FY26.\",\n    \"The question specifically requests the total revenue for Q4 FY26.\",\n    \"Sources 1, 2, and 3 include investor metrics such as Microsoft Cloud revenue, growth rates, and RPO for FY26 Q4, but they do not list the total company revenue for that period.\",\n    \"Source 4 provides the total revenue for FY25 Q4, which is $76.4 billion, and that figure pertains to the prior fiscal year's fourth quarter, not the requested FY26 Q4.\",\n    \"Using the FY25 Q4 figure would violate the strict temporal grounding guideline.\",\n    \"Therefore, the answer cannot be derived from the given context.\"\n  ]\n}",
+      "finish_reason": "stop"
+    },
+    {
+      "status": "success",
+      "input_tokens": 2002,
+      "output_tokens": 695,
+      "seconds": 3.469000000000051,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "b697508517ab59528cc00b1281f2a5509b5a379aa3378b8b82740c3b00b42698",
+      "completion": "{\n  \"statements\": [\n    {\n      \"statement\": \"The provided context does not contain enough evidence to determine Microsoft's total revenue for Q4 FY26.\",\n      \"reason\": \"The context includes detailed metrics for FY26 Q4 but never provides a total company revenue figure for that quarter.\",\n      \"verdict\": 1\n    },\n    {\n      \"statement\": \"The question specifically requests the total revenue for Q4 FY26.\",\n      \"reason\": \"The context does not contain any question; this statement refers to an external request not present in the provided text.\",\n      \"verdict\": 0\n    },\n    {\n      \"statement\": \"Sources 1, 2, and 3 include investor metrics such as Microsoft Cloud revenue, growth rates, and RPO for FY26 Q4, but they do not list the total company revenue for that period.\",\n      \"reason\": \"The context presents tables but does not label them as Sources 1, 2, 3, nor does it explicitly state that total company revenue is absent; this labeling cannot be directly inferred.\",\n      \"verdict\": 0\n    },\n    {\n      \"statement\": \"Source 4 provides the total revenue for FY25 Q4, which is $76.4 billion, and that figure pertains to the prior fiscal year's fourth quarter, not the requested FY26 Q4.\",\n      \"reason\": \"The context states \\\"Revenue was $76.4 billion and increased 18%...\\\" for FY25 Q4, matching the described figure and timeframe.\",\n      \"verdict\": 1\n    },\n    {\n      \"statement\": \"Using the FY25 Q4 figure would violate the strict temporal grounding guideline.\",\n      \"reason\": \"The context does not discuss any guideline about temporal grounding, so this claim cannot be directly inferred.\",\n      \"verdict\": 0\n    },\n    {\n      \"statement\": \"Therefore, the answer cannot be derived from the given context.\",\n      \"reason\": \"Since the context lacks a total revenue figure for FY26 Q4, it is impossible to answer that specific query.\",\n      \"verdict\": 1\n    }\n  ]\n}",
+      "finish_reason": "stop"
+    }
+  ],
+  "human_review": false,
+  "wall_seconds": 28.375
+}

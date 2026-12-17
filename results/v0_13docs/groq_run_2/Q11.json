@@ -1,0 +1,248 @@
+{
+  "question_id": "Q11",
+  "question": "Which business segment grew fastest in Q3 FY26, and by how much?",
+  "answerable": true,
+  "expected_answer": "Intelligent Cloud grew fastest at approximately 30%",
+  "acceptable_keywords": [
+    "Intelligent Cloud",
+    "30%"
+  ],
+  "generated_answer": "The information is not available in the uploaded documents.\n\n**Reasoning:**\nThe provided context contains segment results for:\n*   **FY26 Q4** (Three Months Ended June 30) from `FY26_Q4_PressRelease.pdf`\n*   **FY26 Q1** (Three Months Ended September 30) from `FY26_Q1_PressRelease.pdf`\n*   **FY26 Q2** (Three Months Ended December 31) from `FY26_Q2_PressRelease.pdf`\n*   **FY25 Q3** (from `FY25_Q3_PressRelease.pdf`)\n\nThere is no document or data provided for **FY26 Q3** (which would typically correspond to the three months ended March 31, 2026). Therefore, it is impossible to determine which segment grew fastest in Q3 FY26 or by how much based solely on the provided context.",
+  "citations": [
+    {
+      "file": "FY26_Q4_PressRelease.pdf",
+      "page": 12,
+      "quarter": "Q4"
+    },
+    {
+      "file": "FY26_Q1_PressRelease.pdf",
+      "page": 11,
+      "quarter": "Q1"
+    },
+    {
+      "file": "FY26_Q2_PressRelease.pdf",
+      "page": 11,
+      "quarter": "Q2"
+    },
+    {
+      "file": "FY25_Q3_PressRelease.pdf",
+      "page": 1,
+      "quarter": "Q3"
+    }
+  ],
+  "retrieved_top20": [
+    {
+      "rank": 1,
+      "source": "FY25_Q3_PressRelease.pdf",
+      "page": 1,
+      "quarter": "Q3",
+      "year": 2025,
+      "score": 0.5331,
+      "snippet": "Three Months Ended March 31, 2025 Percentage Change Y/Y (GAAP) Constant Currency Impact Percentage Change Y/Y Constant C"
+    },
+    {
+      "rank": 2,
+      "source": "FY25_Q2_PressRelease.pdf",
+      "page": 1,
+      "quarter": "Q2",
+      "year": 2025,
+      "score": 0.533,
+      "snippet": "Three Months Ended December 31, 2024 Percentage Change Y/Y (GAAP) Constant Currency Impact Percentage Change Y/Y Constan"
+    },
+    {
+      "rank": 3,
+      "source": "FY26_Q1_PressRelease.pdf",
+      "page": 10,
+      "quarter": "Q1",
+      "year": 2026,
+      "score": 0.5272,
+      "snippet": "SEGMENT RESULTS  (In millions) (Unaudited)           Three Months Ended  September 30,      2025 2024  Productivity and "
+    },
+    {
+      "rank": 4,
+      "source": "FY26_Q2_PressRelease.pdf",
+      "page": 10,
+      "quarter": "Q2",
+      "year": 2026,
+      "score": 0.5252,
+      "snippet": "SEGMENT RESULTS  (In millions) (Unaudited)                     Three Months Ended  December 31,    Six Months Ended  Dec"
+    },
+    {
+      "rank": 5,
+      "source": "FY25_Q3_PressRelease.pdf",
+      "page": 1,
+      "quarter": "Q3",
+      "year": 2025,
+      "score": 0.5242,
+      "snippet": "Three Months Ended March 31, \u00a0($ in millions, except per share amounts) Revenue Operating Income Net Income Diluted Earn"
+    },
+    {
+      "rank": 6,
+      "source": "FY26_Q3_PressRelease.pdf",
+      "page": 10,
+      "quarter": "Q3",
+      "year": 2026,
+      "score": 0.5221,
+      "snippet": "SEGMENT RESULTS  (In millions) (Unaudited)                     Three Months Ended  March 31,    Nine Months Ended  March"
+    },
+    {
+      "rank": 7,
+      "source": "FY25_Q1_PressRelease.pdf",
+      "page": 1,
+      "quarter": "Q1",
+      "year": 2025,
+      "score": 0.517,
+      "snippet": "Three Months Ended September 30, \u00a0($ in millions, except per share amounts) Revenue Operating Income Net Income Diluted "
+    },
+    {
+      "rank": 8,
+      "source": "FY25_Q2_PressRelease.pdf",
+      "page": 1,
+      "quarter": "Q2",
+      "year": 2025,
+      "score": 0.5151,
+      "snippet": "Three Months Ended December 31, \u00a0($ in millions, except per share amounts) Revenue Operating Income Net Income Diluted E"
+    },
+    {
+      "rank": 9,
+      "source": "FY26_Q3_PressRelease.pdf",
+      "page": 0,
+      "quarter": "Q3",
+      "year": 2026,
+      "score": 0.5148,
+      "snippet": "Microsoft Cloud and AI Strength Fuels Third Quarter Results  REDMOND, Wash. \u2014 April 29, 2026 \u2014 Microsoft Corp. today ann"
+    },
+    {
+      "rank": 10,
+      "source": "FY25_Q3_PressRelease.pdf",
+      "page": 0,
+      "quarter": "Q3",
+      "year": 2025,
+      "score": 0.5134,
+      "snippet": "\ue700 Investor Relations Browse Prior Earnings Releases: Fiscal Year 2025 Quarter Q3 GO RESET FILTER \ue721 \ue70d Press Release & Web"
+    },
+    {
+      "rank": 11,
+      "source": "FY26_Q4_PressRelease.pdf",
+      "page": 11,
+      "quarter": "Q4",
+      "year": 2026,
+      "score": 0.5123,
+      "snippet": "SEGMENT RESULTS  (In millions) (Unaudited)                     Three Months Ended  June 30,    Twelve Months Ended   Jun"
+    },
+    {
+      "rank": 12,
+      "source": "FY25_Q1_PressRelease.pdf",
+      "page": 1,
+      "quarter": "Q1",
+      "year": 2025,
+      "score": 0.5087,
+      "snippet": "Three Months Ended September 30, 2024 Percentage Change Y/Y (GAAP) Constant Currency Impact Percentage Change Y/Y Consta"
+    },
+    {
+      "rank": 13,
+      "source": "FY25_Q3_PressRelease.pdf",
+      "page": 0,
+      "quarter": "Q3",
+      "year": 2025,
+      "score": 0.5047,
+      "snippet": "10% (up 12% in constant currency) \u00b7        LinkedIn revenue increased 7% (up 8% in constant currency) \u00b7        Dynamics "
+    },
+    {
+      "rank": 14,
+      "source": "FY25_Q4_PressRelease.pdf",
+      "page": 2,
+      "quarter": "Q4",
+      "year": 2025,
+      "score": 0.5012,
+      "snippet": "Three Months Ended June 30, 2025 Percentage Change Y/Y (GAAP) Constant Currency Impact Percentage Change Y/Y Constant Cu"
+    },
+    {
+      "rank": 15,
+      "source": "FY25_Q3_PressRelease.pdf",
+      "page": 0,
+      "quarter": "Q3",
+      "year": 2025,
+      "score": 0.5,
+      "snippet": "Microsoft. \u201cFrom AI infra and platforms to apps, we are innovating across the stack to deliver for our customers.\u201d \u201cWe d"
+    },
+    {
+      "rank": 16,
+      "source": "FY26_Q3_PressRelease.pdf",
+      "page": 1,
+      "quarter": "Q3",
+      "year": 2026,
+      "score": 0.4987,
+      "snippet": "\u2022 Microsoft 365 Consumer cloud revenue increased 33% (up 29% in constant currency)   \u2022 LinkedIn revenue increased 12% (u"
+    },
+    {
+      "rank": 17,
+      "source": "FY25_Q1_PressRelease.pdf",
+      "page": 0,
+      "quarter": "Q1",
+      "year": 2025,
+      "score": 0.4921,
+      "snippet": "\ue700 Investor Relations Browse Prior Earnings Releases: Fiscal Year 2025 Quarter Q3 GO RESET FILTER \ue721 \ue70d Press Release & Web"
+    },
+    {
+      "rank": 18,
+      "source": "FY25_Q1_PressRelease.pdf",
+      "page": 0,
+      "quarter": "Q1",
+      "year": 2025,
+      "score": 0.4914,
+      "snippet": "Revenue in Intelligent Cloud was $24.1\u00a0billion and increased 20% (up 21% in constant currency), with the following busin"
+    },
+    {
+      "rank": 19,
+      "source": "FY25_Q4_PressRelease.pdf",
+      "page": 8,
+      "quarter": "Q4",
+      "year": 2025,
+      "score": 0.4906,
+      "snippet": "Sustainability $517.53 +$4.73\u00a0(+0.92%) Volume 17.82 Mil Market Cap 3842.94 Bil 52 Week High 553.72 52 Week Low 349.20 $5"
+    },
+    {
+      "rank": 20,
+      "source": "FY26_Q1_PressRelease.pdf",
+      "page": 1,
+      "quarter": "Q1",
+      "year": 2026,
+      "score": 0.4902,
+      "snippet": "highlights:  \u2022 Windows OEM and Devices revenue increased 6%  \u2022 Xbox content and services revenue increased 1% (relativel"
+    }
+  ],
+  "reranked_top4": [
+    {
+      "source": "FY26_Q4_PressRelease.pdf",
+      "page": 11,
+      "quarter": "Q4",
+      "snippet": "SEGMENT RESULTS  (In millions) (Unaudited)                     Three Months Ended  June 30,    Twelve Months Ended   Jun"
+    },
+    {
+      "source": "FY26_Q1_PressRelease.pdf",
+      "page": 10,
+      "quarter": "Q1",
+      "snippet": "SEGMENT RESULTS  (In millions) (Unaudited)           Three Months Ended  September 30,      2025 2024  Productivity and "
+    },
+    {
+      "source": "FY26_Q2_PressRelease.pdf",
+      "page": 10,
+      "quarter": "Q2",
+      "snippet": "SEGMENT RESULTS  (In millions) (Unaudited)                     Three Months Ended  December 31,    Six Months Ended  Dec"
+    },
+    {
+      "source": "FY25_Q3_PressRelease.pdf",
+      "page": 0,
+      "quarter": "Q3",
+      "snippet": "\ue700 Investor Relations Browse Prior Earnings Releases: Fiscal Year 2025 Quarter Q3 GO RESET FILTER \ue721 \ue70d Press Release & Web"
+    }
+  ],
+  "latency": {
+    "retrieval": 0.03798246383666992,
+    "reranking": 2.9518139362335205,
+    "generation": 14.648539304733276,
+    "total": 17.638335704803467
+  },
+  "llm_model": "qwen/qwen3.8-27b (Groq)"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "Q07",
+  "system": "hirec_adaptation",
+  "metric": "faithfulness",
+  "trace_sha256": "8b3a72904ae40eda79ce4f901e55e515020598f03998051c88bf21c1a865ad75",
+  "score": 1.0,
+  "status": "scored",
+  "judge_calls": [
+    {
+      "status": "success",
+      "input_tokens": 521,
+      "output_tokens": 116,
+      "seconds": 0.5940000000000509,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "9baf6a30d92d9fc1172135814a4147356cab05d6c0131a558f1dfea184aea4a5",
+      "completion": "{\n  \"statements\": [\n    \"The Microsoft FY26 Q4 earnings report states that the year-over-year revenue growth rate for the quarter ended June 30, 2026 was 18 percent.\",\n    \"The report indicates that revenue was $90.0 billion and increased 18 percent, which is a 17 percent increase in constant currency.\"\n  ]\n}",
+      "finish_reason": "stop"
+    },
+    {
+      "status": "success",
+      "input_tokens": 1297,
+      "output_tokens": 321,
+      "seconds": 1.4530000000004293,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "125be6e8cc9326ba7f9babef778193b34edb86df1a38e76268b10c3c2bec7916",
+      "completion": "{\n  \"statements\": [\n    {\n      \"statement\": \"The Microsoft FY26 Q4 earnings report states that the year-over-year revenue growth rate for the quarter ended June 30, 2026 was 18 percent.\",\n      \"reason\": \"The context explicitly says \\\"Revenue was $90.0 billion and increased 18%\\\" for the quarter, confirming an 18% year\u2011over\u2011year revenue growth rate.\",\n      \"verdict\": 1\n    },\n    {\n      \"statement\": \"The report indicates that revenue was $90.0 billion and increased 18 percent, which is a 17 percent increase in constant currency.\",\n      \"reason\": \"The context contains the exact phrasing \\\"Revenue was $90.0 billion and increased 18% (up 17% in constant currency)\\\", matching the statement.\",\n      \"verdict\": 1\n    }\n  ]\n}",
+      "finish_reason": "stop"
+    }
+  ],
+  "human_review": false,
+  "wall_seconds": 26.015000000000327
+}

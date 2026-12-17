@@ -1,0 +1,337 @@
+{
+  "phase": 9,
+  "question_id": "q001",
+  "rrf_results": [
+    {
+      "rank": 0,
+      "chunk_id": "chk_846b1420fe38db0f",
+      "document_id": "msft_fy26_q2_investor",
+      "evidence_ids": [
+        "ev_2e44d744"
+      ],
+      "score": null,
+      "rrf_score": 0.030886196246139225,
+      "cross_encoder_score": null,
+      "reranked_rank": null,
+      "content_preview": "| Investor Metrics                                    | FY25 Q2   | FY25 Q3   | FY25 Q4   | FY26 Q1   | FY26 Q2   |\n|---"
+    },
+    {
+      "rank": 1,
+      "chunk_id": "chk_6162dbb1c80fff90",
+      "document_id": "msft_fy26_q4_investor",
+      "evidence_ids": [
+        "ev_537fc293"
+      ],
+      "score": null,
+      "rrf_score": 0.03021353930031804,
+      "cross_encoder_score": null,
+      "reranked_rank": null,
+      "content_preview": "| Investor Metrics                                    | FY25 Q4   | FY26 Q1   | FY26 Q2   | FY26 Q3   | FY26 Q4   |\n|---"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "chk_b9143d619961b5bd",
+      "document_id": "msft_fy26_q2_investor",
+      "evidence_ids": [
+        "ev_01513d57",
+        "ev_18620951",
+        "ev_1a97d15a"
+      ],
+      "score": null,
+      "rrf_score": 0.029827662395050816,
+      "cross_encoder_score": null,
+      "reranked_rank": null,
+      "content_preview": "Linkedln revenue grew 11% (up 10% CC) driven by growth in Marketing Solutions\n\n# FY26 Q2 Segment Highlights: Productivit"
+    },
+    {
+      "rank": 3,
+      "chunk_id": "chk_2fa29b96c7eb3c41",
+      "document_id": "msft_fy26_q3_investor",
+      "evidence_ids": [
+        "ev_10f8a057"
+      ],
+      "score": null,
+      "rrf_score": 0.029206349206349208,
+      "cross_encoder_score": null,
+      "reranked_rank": null,
+      "content_preview": "| Investor Metrics                                    | FY25 Q3   | FY25 Q4   | FY26 Q1   | FY26 Q2   | FY26 Q3   |\n|---"
+    },
+    {
+      "rank": 4,
+      "chunk_id": "chk_132b9a70637713dc",
+      "document_id": "msft_fy26_q1_investor",
+      "evidence_ids": [
+        "ev_41338030"
+      ],
+      "score": null,
+      "rrf_score": 0.028612012987012988,
+      "cross_encoder_score": null,
+      "reranked_rank": null,
+      "content_preview": "| Investor Metrics                                    | FY25 Q1   | FY25 Q2   | FY25 Q3   | FY25 Q4   | FY26 Q1   |\n|---"
+    },
+    {
+      "rank": 5,
+      "chunk_id": "chk_82e3d285349e024d",
+      "document_id": "msft_fy26_q2_investor",
+      "evidence_ids": [
+        "ev_5eddc808",
+        "ev_66e07489",
+        "ev_866f7e0f",
+        "ev_8ed8e9e0",
+        "ev_9d4f6c8e",
+        "ev_9ebbab0e"
+      ],
+      "score": null,
+      "rrf_score": 0.01639344262295082,
+      "cross_encoder_score": null,
+      "reranked_rank": null,
+      "content_preview": "# Commercial Business\n\n# FY26 Q2 Commercial Highlights\n\nMicrosoft6\n\nMicrosoft Cloud revenue of $51.5 billion, up 26% (up"
+    },
+    {
+      "rank": 6,
+      "chunk_id": "chk_1f9d39e1a45b0dc5",
+      "document_id": "msft_fy26_q4_earnings",
+      "evidence_ids": [
+        "ev_74349d74",
+        "ev_7616eb66",
+        "ev_894937c3",
+        "ev_a3784530",
+        "ev_a8b74020",
+        "ev_aea79c68",
+        "ev_b98f940c",
+        "ev_c94b8652",
+        "ev_da02fa3f",
+        "ev_de43eecb"
+      ],
+      "score": null,
+      "rrf_score": 0.015873015873015872,
+      "cross_encoder_score": null,
+      "reranked_rank": null,
+      "content_preview": "Microsoft returned $10.2 billion to shareholders in the form of dividends and share repurchases in the fourth quarter of"
+    },
+    {
+      "rank": 7,
+      "chunk_id": "chk_a6febcd472f23195",
+      "document_id": "msft_fy26_q1_investor",
+      "evidence_ids": [
+        "ev_65f738d0",
+        "ev_9f7627da",
+        "ev_a13936f7",
+        "ev_c2f1f5b8",
+        "ev_d2bfb12e",
+        "ev_d4f18f77",
+        "ev_daf9d3bd",
+        "ev_e77ec1e6"
+      ],
+      "score": null,
+      "rrf_score": 0.015625,
+      "cross_encoder_score": null,
+      "reranked_rank": null,
+      "content_preview": "# Dynamics\n\nMicrosoft 365 Commercial cloud revenue grew 17% (up 15% CC) with growth in revenue per user driven by E5 and"
+    },
+    {
+      "rank": 8,
+      "chunk_id": "chk_2013fdd8ad971787",
+      "document_id": "msft_fy26_q2_investor",
+      "evidence_ids": [
+        "ev_48a997ab",
+        "ev_5d7d927d",
+        "ev_7155a370",
+        "ev_7fd41b34",
+        "ev_953453ee",
+        "ev_b87630fd"
+      ],
+      "score": null,
+      "rrf_score": 0.015384615384615385,
+      "cross_encoder_score": null,
+      "reranked_rank": null,
+      "content_preview": "# Results\n\nOperating income grew 22% (up 19% CC) and operating margins increased driven by operating leverage and higher"
+    },
+    {
+      "rank": 9,
+      "chunk_id": "chk_7131a2c0d8da7550",
+      "document_id": "msft_fy26_q2_investor",
+      "evidence_ids": [
+        "ev_9efb0e31"
+      ],
+      "score": null,
+      "rrf_score": 0.015384615384615385,
+      "cross_encoder_score": null,
+      "reranked_rank": null,
+      "content_preview": "| Investor Metrics                                          | FY25 Q2   | FY25 Q3   | FY25 Q4   | FY26 Q1    | FY26 Q2  "
+    }
+  ],
+  "final_results": [
+    {
+      "rank": 0,
+      "chunk_id": "chk_846b1420fe38db0f",
+      "document_id": "msft_fy26_q2_investor",
+      "evidence_ids": [
+        "ev_2e44d744"
+      ],
+      "score": null,
+      "rrf_score": 0.030886196246139225,
+      "cross_encoder_score": null,
+      "reranked_rank": null,
+      "content_preview": "| Investor Metrics                                    | FY25 Q2   | FY25 Q3   | FY25 Q4   | FY26 Q1   | FY26 Q2   |\n|---"
+    },
+    {
+      "rank": 1,
+      "chunk_id": "chk_6162dbb1c80fff90",
+      "document_id": "msft_fy26_q4_investor",
+      "evidence_ids": [
+        "ev_537fc293"
+      ],
+      "score": null,
+      "rrf_score": 0.03021353930031804,
+      "cross_encoder_score": null,
+      "reranked_rank": null,
+      "content_preview": "| Investor Metrics                                    | FY25 Q4   | FY26 Q1   | FY26 Q2   | FY26 Q3   | FY26 Q4   |\n|---"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "chk_b9143d619961b5bd",
+      "document_id": "msft_fy26_q2_investor",
+      "evidence_ids": [
+        "ev_01513d57",
+        "ev_18620951",
+        "ev_1a97d15a"
+      ],
+      "score": null,
+      "rrf_score": 0.029827662395050816,
+      "cross_encoder_score": null,
+      "reranked_rank": null,
+      "content_preview": "Linkedln revenue grew 11% (up 10% CC) driven by growth in Marketing Solutions\n\n# FY26 Q2 Segment Highlights: Productivit"
+    },
+    {
+      "rank": 3,
+      "chunk_id": "chk_2fa29b96c7eb3c41",
+      "document_id": "msft_fy26_q3_investor",
+      "evidence_ids": [
+        "ev_10f8a057"
+      ],
+      "score": null,
+      "rrf_score": 0.029206349206349208,
+      "cross_encoder_score": null,
+      "reranked_rank": null,
+      "content_preview": "| Investor Metrics                                    | FY25 Q3   | FY25 Q4   | FY26 Q1   | FY26 Q2   | FY26 Q3   |\n|---"
+    },
+    {
+      "rank": 4,
+      "chunk_id": "chk_132b9a70637713dc",
+      "document_id": "msft_fy26_q1_investor",
+      "evidence_ids": [
+        "ev_41338030"
+      ],
+      "score": null,
+      "rrf_score": 0.028612012987012988,
+      "cross_encoder_score": null,
+      "reranked_rank": null,
+      "content_preview": "| Investor Metrics                                    | FY25 Q1   | FY25 Q2   | FY25 Q3   | FY25 Q4   | FY26 Q1   |\n|---"
+    },
+    {
+      "rank": 5,
+      "chunk_id": "chk_82e3d285349e024d",
+      "document_id": "msft_fy26_q2_investor",
+      "evidence_ids": [
+        "ev_5eddc808",
+        "ev_66e07489",
+        "ev_866f7e0f",
+        "ev_8ed8e9e0",
+        "ev_9d4f6c8e",
+        "ev_9ebbab0e"
+      ],
+      "score": null,
+      "rrf_score": 0.01639344262295082,
+      "cross_encoder_score": null,
+      "reranked_rank": null,
+      "content_preview": "# Commercial Business\n\n# FY26 Q2 Commercial Highlights\n\nMicrosoft6\n\nMicrosoft Cloud revenue of $51.5 billion, up 26% (up"
+    },
+    {
+      "rank": 6,
+      "chunk_id": "chk_1f9d39e1a45b0dc5",
+      "document_id": "msft_fy26_q4_earnings",
+      "evidence_ids": [
+        "ev_74349d74",
+        "ev_7616eb66",
+        "ev_894937c3",
+        "ev_a3784530",
+        "ev_a8b74020",
+        "ev_aea79c68",
+        "ev_b98f940c",
+        "ev_c94b8652",
+        "ev_da02fa3f",
+        "ev_de43eecb"
+      ],
+      "score": null,
+      "rrf_score": 0.015873015873015872,
+      "cross_encoder_score": null,
+      "reranked_rank": null,
+      "content_preview": "Microsoft returned $10.2 billion to shareholders in the form of dividends and share repurchases in the fourth quarter of"
+    },
+    {
+      "rank": 7,
+      "chunk_id": "chk_a6febcd472f23195",
+      "document_id": "msft_fy26_q1_investor",
+      "evidence_ids": [
+        "ev_65f738d0",
+        "ev_9f7627da",
+        "ev_a13936f7",
+        "ev_c2f1f5b8",
+        "ev_d2bfb12e",
+        "ev_d4f18f77",
+        "ev_daf9d3bd",
+        "ev_e77ec1e6"
+      ],
+      "score": null,
+      "rrf_score": 0.015625,
+      "cross_encoder_score": null,
+      "reranked_rank": null,
+      "content_preview": "# Dynamics\n\nMicrosoft 365 Commercial cloud revenue grew 17% (up 15% CC) with growth in revenue per user driven by E5 and"
+    },
+    {
+      "rank": 8,
+      "chunk_id": "chk_2013fdd8ad971787",
+      "document_id": "msft_fy26_q2_investor",
+      "evidence_ids": [
+        "ev_48a997ab",
+        "ev_5d7d927d",
+        "ev_7155a370",
+        "ev_7fd41b34",
+        "ev_953453ee",
+        "ev_b87630fd"
+      ],
+      "score": null,
+      "rrf_score": 0.015384615384615385,
+      "cross_encoder_score": null,
+      "reranked_rank": null,
+      "content_preview": "# Results\n\nOperating income grew 22% (up 19% CC) and operating margins increased driven by operating leverage and higher"
+    },
+    {
+      "rank": 9,
+      "chunk_id": "chk_7131a2c0d8da7550",
+      "document_id": "msft_fy26_q2_investor",
+      "evidence_ids": [
+        "ev_9efb0e31"
+      ],
+      "score": null,
+      "rrf_score": 0.015384615384615385,
+      "cross_encoder_score": null,
+      "reranked_rank": null,
+      "content_preview": "| Investor Metrics                                          | FY25 Q2   | FY25 Q3   | FY25 Q4   | FY26 Q1    | FY26 Q2  "
+    }
+  ],
+  "generated_answer": "Based on the provided context, the Microsoft 365 Commercial cloud revenue growth (y/y) in FY26 Q2 was **17%** (GAAP) or **14%** (constant currency).\n\nThis is supported by the following sources:\n*   **SOURCE 1** (Table): Lists \"Microsoft 365 Commercial cloud revenue growth (y/y)\" for FY26 Q2 as \"17%/14%\".\n*   **SOURCE 3** (Text): States, \"Microsoft 365 Commercial cloud revenue grew 17% (up 14% CC)...\"\n*   **SOURCE 4** (Table): Lists \"Microsoft 365 Commercial cloud revenue growth (y/y)\" for FY26 Q2 as \"17% /14%\".",
+  "metrics": {
+    "r1": 1,
+    "r5": 1,
+    "r10": 1,
+    "mrr": 1.0
+  },
+  "latency": {
+    "retrieval": 2.3187096118927,
+    "context_build": 0.0,
+    "llm": 0.6821935176849365,
+    "total": 3.0009031295776367
+  }
+}

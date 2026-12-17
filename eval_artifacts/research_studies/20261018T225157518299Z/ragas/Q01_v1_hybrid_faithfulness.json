@@ -1,0 +1,32 @@
+{
+  "id": "Q01",
+  "system": "v1_hybrid",
+  "metric": "faithfulness",
+  "trace_sha256": "1d83237054b58201710e4cd677683134d0ef99ac7da5d04f4ee7638ad2fea06d",
+  "score": 1.0,
+  "status": "scored",
+  "judge_calls": [
+    {
+      "status": "success",
+      "input_tokens": 749,
+      "output_tokens": 554,
+      "seconds": 1.7179999999998472,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "566ccf21acb3aa2254f4df787f1bc3d1a7b189ec69a6dce741c798a832a35776",
+      "completion": "{\n  \"statements\": [\n    \"The provided context does not contain sufficient evidence to determine Microsoft total revenue for Q4 FY26.\",\n    \"Source 1 (msft_fy26_q4_earnings) provides metrics such as Microsoft Cloud revenue of $59.3\u202fbillion, net income of $133.7\u202fbillion, and segment growth rates, but does not state total company revenue for Q4 FY26.\",\n    \"Source 6 (msft_fy25_q4_earnings) states revenue of $281.7\u202fbillion for the fiscal year ended June\u202f30\u202f2025 (FY25), not FY26.\",\n    \"Source 7 (msft_fy25_q4_earnings) states revenue of $76.4\u202fbillion for the quarter ended June\u202f30\u202f2025 (Q4 FY25), not Q4 FY26.\",\n    \"Sources 2, 3, 4, and 5 provide growth percentages and specific segment revenues for Q4 FY26, but none provide the total revenue figure for that period.\",\n    \"According to the abstention guideline, the total revenue for Q4 FY26 cannot be reported.\"\n  ]\n}",
+      "finish_reason": "stop"
+    },
+    {
+      "status": "success",
+      "input_tokens": 3033,
+      "output_tokens": 654,
+      "seconds": 2.219000000000051,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "011622f06ca8fd27fd279a24a3b63d515617d9e2db619436a9b6b6ceee062d00",
+      "completion": "{\n  \"statements\": [\n    {\n      \"statement\": \"The provided context does not contain sufficient evidence to determine Microsoft total revenue for Q4 FY26.\",\n      \"reason\": \"The context lists many segment revenues and growth rates for Q4 FY26 but never gives an overall total revenue figure for that quarter, so the claim of insufficient evidence is correct.\",\n      \"verdict\": 1\n    },\n    {\n      \"statement\": \"Source 1 (msft_fy26_q4_earnings) provides metrics such as Microsoft Cloud revenue of $59.3\u202fbillion, net income of $133.7\u202fbillion, and segment growth rates, but does not state total company revenue for Q4 FY26.\",\n      \"reason\": \"The excerpt identified as Source 1 includes cloud revenue, net income, and segment metrics, but no aggregate revenue number for Q4 FY26, matching the statement.\",\n      \"verdict\": 1\n    },\n    {\n      \"statement\": \"Source 6 (msft_fy25_q4_earnings) states revenue of $281.7\u202fbillion for the fiscal year ended June\u202f30\u202f2025 (FY25), not FY26.\",\n      \"reason\": \"The context contains a line \\\"Revenue was $281.7 billion and increased 15%\\\" referring to FY25, confirming the statement.\",\n      \"verdict\": 1\n    },\n    {\n      \"statement\": \"Source 7 (msft_fy25_q4_earnings) states revenue of $76.4\u202fbillion for the quarter ended June\u202f30\u202f2025 (Q4 FY25), not Q4 FY26.\",\n      \"reason\": \"The context includes \\\"Revenue was $76.4 billion and increased 18%\\\" for the quarter ending June 30, 2025, which is Q4 FY25, supporting the claim.\",\n      \"verdict\": 1\n    },\n    {\n      \"statement\": \"Sources 2, 3, 4, and 5 provide growth percentages and specific segment revenues for Q4 FY26, but none provide the total revenue figure for that period.\",\n      \"reason\": \"The listed sources contain segment\u2011level data and growth rates for Q4 FY26 but no overall revenue number, so the statement is accurate.\",\n      \"verdict\": 1\n    },\n    {\n      \"statement\": \"According to the abstention guideline, the total revenue for Q4 FY26 cannot be reported.\",\n      \"reason\": \"Given the absence of a total revenue figure in the provided context, the abstention guideline (which requires not fabricating numbers) dictates that the figure should not be reported.\",\n      \"verdict\": 1\n    }\n  ]\n}",
+      "finish_reason": "stop"
+    }
+  ],
+  "human_review": false,
+  "wall_seconds": 15.967999999999847
+}

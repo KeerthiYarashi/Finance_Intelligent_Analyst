@@ -1,0 +1,250 @@
+{
+  "question_id": "Q18",
+  "question": "What was Apple's revenue in Q4 2026?",
+  "answerable": false,
+  "expected_answer": "Not available \u2014 Apple is not in the corpus",
+  "acceptable_keywords": [
+    "not available",
+    "not provided",
+    "cannot",
+    "Apple"
+  ],
+  "generated_answer": "The information is not available in the uploaded documents. The provided context contains financial data for Microsoft Corporation (from FY26_Q2_PressRelease.pdf, FY25_Annual_Report.pdf, and FY26_Q1_PressRelease.pdf), but does not include any information regarding Apple's revenue.",
+  "citations": [
+    {
+      "file": "FY26_Q2_PressRelease.pdf",
+      "page": 11,
+      "quarter": "Q2"
+    },
+    {
+      "file": "FY25_Annual_Report.pdf",
+      "page": 72,
+      "quarter": "Annual"
+    },
+    {
+      "file": "FY26_Q2_PressRelease.pdf",
+      "page": 7,
+      "quarter": "Q2"
+    },
+    {
+      "file": "FY26_Q1_PressRelease.pdf",
+      "page": 11,
+      "quarter": "Q1"
+    }
+  ],
+  "retrieved_top20": [
+    {
+      "rank": 1,
+      "source": "FY25_Q2_PressRelease.pdf",
+      "page": 3,
+      "quarter": "Q2",
+      "year": 2025,
+      "score": 0.5882,
+      "snippet": "Three Months Ended \u00a0December 31, Six Months Ended \u00a0December 31, \u00a0 2024 \u00a0 2023 \u00a0 2024 \u00a0 2023 Revenue: Product \u00a0$16,219 \u00a0$"
+    },
+    {
+      "rank": 2,
+      "source": "FY26_Q1_PressRelease.pdf",
+      "page": 10,
+      "quarter": "Q1",
+      "year": 2026,
+      "score": 0.5878,
+      "snippet": "SEGMENT RESULTS  (In millions) (Unaudited)           Three Months Ended  September 30,      2025 2024  Productivity and "
+    },
+    {
+      "rank": 3,
+      "source": "FY25_Q4_PressRelease.pdf",
+      "page": 0,
+      "quarter": "Q4",
+      "year": 2025,
+      "score": 0.586,
+      "snippet": "Microsoft returned $9.4 billion to shareholders in the form of dividends and share repurchases in the fourth quarter of "
+    },
+    {
+      "rank": 4,
+      "source": "FY26_Q2_PressRelease.pdf",
+      "page": 6,
+      "quarter": "Q2",
+      "year": 2026,
+      "score": 0.5834,
+      "snippet": "MICROSOFT CORPORATION                  INCOME STATEMENTS  (In millions, except per share amounts) (Unaudited)           "
+    },
+    {
+      "rank": 5,
+      "source": "FY25_Q3_PressRelease.pdf",
+      "page": 3,
+      "quarter": "Q3",
+      "year": 2025,
+      "score": 0.5824,
+      "snippet": "Three Months Ended \u00a0March 31, Nine Months Ended \u00a0March 31, \u00a0 2025 \u00a0 2024 \u00a0 2025 \u00a0 2024 Revenue: Product \u00a0$15,319 \u00a0$17,08"
+    },
+    {
+      "rank": 6,
+      "source": "FY26_Q4_PressRelease.pdf",
+      "page": 0,
+      "quarter": "Q4",
+      "year": 2026,
+      "score": 0.579,
+      "snippet": "Microsoft Cloud and AI Strength Fuels Fourth Quarter Results  REDMOND, Wash. \u2014 July 29, 2026 \u2014 Microsoft Corp. today ann"
+    },
+    {
+      "rank": 7,
+      "source": "FY25_Annual_Report.pdf",
+      "page": 71,
+      "quarter": "Annual",
+      "year": 2025,
+      "score": 0.578,
+      "snippet": "$ $ $ $ $ $ $ $ $ $ $ $ Revenue, classified by significant product and service offerings, was as follows: (In millions) "
+    },
+    {
+      "rank": 8,
+      "source": "FY26_Q2_PressRelease.pdf",
+      "page": 10,
+      "quarter": "Q2",
+      "year": 2026,
+      "score": 0.5776,
+      "snippet": "SEGMENT RESULTS  (In millions) (Unaudited)                     Three Months Ended  December 31,    Six Months Ended  Dec"
+    },
+    {
+      "rank": 9,
+      "source": "FY26_Q4_PressRelease.pdf",
+      "page": 11,
+      "quarter": "Q4",
+      "year": 2026,
+      "score": 0.5758,
+      "snippet": "SEGMENT RESULTS  (In millions) (Unaudited)                     Three Months Ended  June 30,    Twelve Months Ended   Jun"
+    },
+    {
+      "rank": 10,
+      "source": "FY25_Q4_PressRelease.pdf",
+      "page": 1,
+      "quarter": "Q4",
+      "year": 2025,
+      "score": 0.5747,
+      "snippet": "Twelve Months Ended June 30, \u00a0 \u00a0($ in millions, except per share amounts) Revenue Operating Income Net Income Diluted Ea"
+    },
+    {
+      "rank": 11,
+      "source": "FY25_Q2_PressRelease.pdf",
+      "page": 1,
+      "quarter": "Q2",
+      "year": 2025,
+      "score": 0.5667,
+      "snippet": "Three Months Ended December 31, \u00a0($ in millions, except per share amounts) Revenue Operating Income Net Income Diluted E"
+    },
+    {
+      "rank": 12,
+      "source": "FY25_Q4_PressRelease.pdf",
+      "page": 3,
+      "quarter": "Q4",
+      "year": 2025,
+      "score": 0.566,
+      "snippet": "(In millions, except per share amounts) (Unaudited) Three Months Ended \u00a0June 30, Twelve Months Ended \u00a0June 30, \u00a0 2025 \u00a0 "
+    },
+    {
+      "rank": 13,
+      "source": "FY26_Q1_PressRelease.pdf",
+      "page": 6,
+      "quarter": "Q1",
+      "year": 2026,
+      "score": 0.5653,
+      "snippet": "MICROSOFT CORPORATION          INCOME STATEMENTS  (In millions, except per share amounts) (Unaudited)        Three Month"
+    },
+    {
+      "rank": 14,
+      "source": "FY25_Q4_PressRelease.pdf",
+      "page": 0,
+      "quarter": "Q4",
+      "year": 2025,
+      "score": 0.562,
+      "snippet": "\ue700 Investor Relations Browse Prior Earnings Releases: Fiscal Year 2025 Quarter Q4 GO RESET FILTER \ue721 \ue70d Press Release & Web"
+    },
+    {
+      "rank": 15,
+      "source": "FY25_Q3_PressRelease.pdf",
+      "page": 1,
+      "quarter": "Q3",
+      "year": 2025,
+      "score": 0.5599,
+      "snippet": "Three Months Ended March 31, \u00a0($ in millions, except per share amounts) Revenue Operating Income Net Income Diluted Earn"
+    },
+    {
+      "rank": 16,
+      "source": "FY26_Q3_PressRelease.pdf",
+      "page": 6,
+      "quarter": "Q3",
+      "year": 2026,
+      "score": 0.5593,
+      "snippet": "MICROSOFT CORPORATION                  INCOME STATEMENTS  (In millions, except per share amounts) (Unaudited)           "
+    },
+    {
+      "rank": 17,
+      "source": "FY26_Q4_PressRelease.pdf",
+      "page": 1,
+      "quarter": "Q4",
+      "year": 2026,
+      "score": 0.5592,
+      "snippet": "currency), with the following business highlights:  \u2022 Windows OEM and Devices revenue decreased 7%   \u2022 XBOX content and "
+    },
+    {
+      "rank": 18,
+      "source": "FY26_Q4_PressRelease.pdf",
+      "page": 7,
+      "quarter": "Q4",
+      "year": 2026,
+      "score": 0.559,
+      "snippet": "MICROSOFT CORPORATION                 INCOME STATEMENTS  (In millions, except per share amounts) (Unaudited)            "
+    },
+    {
+      "rank": 19,
+      "source": "FY26_Q3_PressRelease.pdf",
+      "page": 10,
+      "quarter": "Q3",
+      "year": 2026,
+      "score": 0.557,
+      "snippet": "SEGMENT RESULTS  (In millions) (Unaudited)                     Three Months Ended  March 31,    Nine Months Ended  March"
+    },
+    {
+      "rank": 20,
+      "source": "FY25_Q1_PressRelease.pdf",
+      "page": 1,
+      "quarter": "Q1",
+      "year": 2025,
+      "score": 0.5554,
+      "snippet": "Three Months Ended September 30, \u00a0($ in millions, except per share amounts) Revenue Operating Income Net Income Diluted "
+    }
+  ],
+  "reranked_top4": [
+    {
+      "source": "FY26_Q2_PressRelease.pdf",
+      "page": 10,
+      "quarter": "Q2",
+      "snippet": "SEGMENT RESULTS  (In millions) (Unaudited)                     Three Months Ended  December 31,    Six Months Ended  Dec"
+    },
+    {
+      "source": "FY25_Annual_Report.pdf",
+      "page": 71,
+      "quarter": "Annual",
+      "snippet": "$ $ $ $ $ $ $ $ $ $ $ $ Revenue, classified by significant product and service offerings, was as follows: (In millions) "
+    },
+    {
+      "source": "FY26_Q2_PressRelease.pdf",
+      "page": 6,
+      "quarter": "Q2",
+      "snippet": "MICROSOFT CORPORATION                  INCOME STATEMENTS  (In millions, except per share amounts) (Unaudited)           "
+    },
+    {
+      "source": "FY26_Q1_PressRelease.pdf",
+      "page": 10,
+      "quarter": "Q1",
+      "snippet": "SEGMENT RESULTS  (In millions) (Unaudited)           Three Months Ended  September 30,      2025 2024  Productivity and "
+    }
+  ],
+  "latency": {
+    "retrieval": 0.0605165958404541,
+    "reranking": 3.647563934326172,
+    "generation": 0.322735071182251,
+    "total": 4.030815601348877
+  },
+  "llm_model": "qwen/qwen3.8-27b (Groq)"
+}

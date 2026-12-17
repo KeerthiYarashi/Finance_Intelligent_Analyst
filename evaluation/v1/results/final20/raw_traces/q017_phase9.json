@@ -1,0 +1,375 @@
+{
+  "question_id": "q017",
+  "phase": "phase9",
+  "retrieval_mode": "hybrid",
+  "expected_evidence_ids": [
+    "ev_230513ea"
+  ],
+  "ranked_chunks": [
+    {
+      "rank": 1,
+      "chunk_id": "chk_83e315328f94690b",
+      "document_id": "msft_fy26_q4_investor",
+      "evidence_ids": [
+        "ev_8034e5ef",
+        "ev_fb5e06bc",
+        "ev_01bc9b5f",
+        "ev_230513ea",
+        "ev_58b08973",
+        "ev_7881f3f6"
+      ],
+      "similarity": 0.774273826225184,
+      "dense_rank": 2,
+      "bm25_rank": 1,
+      "rrf_score": 0.03252247488101534,
+      "cross_encoder_score": null,
+      "content_preview": "# Impact from Investmentsin OpenAl\n\n# Impact from Discrete Items\n\n# Capital Expenditures\n\nReturned $10.2 billion to shareholders with $6.8 billion in dividends and $3.4 billion in share repurchases\n\na"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "chk_9da0220014992458",
+      "document_id": "msft_fy26_q1_investor",
+      "evidence_ids": [
+        "ev_24222c23",
+        "ev_2f7f3d4f",
+        "ev_36154eec"
+      ],
+      "similarity": 0.768626359864913,
+      "dense_rank": 4,
+      "bm25_rank": 5,
+      "rrf_score": 0.031009615384615385,
+      "cross_encoder_score": null,
+      "content_preview": "Returned $10.7 billion to shareholders with $6.8 billion in dividends and $4.0 billion in share repurchases\n\nCapital expenditures including assets acquired under finance leases were $34.9 billion, up "
+    },
+    {
+      "rank": 3,
+      "chunk_id": "chk_6b15d84ae6124dcc",
+      "document_id": "msft_fy26_q4_investor",
+      "evidence_ids": [
+        "ev_1f696bae"
+      ],
+      "similarity": 0.872486844958449,
+      "dense_rank": 1,
+      "bm25_rank": 13,
+      "rrf_score": 0.03009207275993712,
+      "cross_encoder_score": null,
+      "content_preview": "# FY26 Q4 Financial Summary"
+    },
+    {
+      "rank": 4,
+      "chunk_id": "chk_0475650e2f285da5",
+      "document_id": "msft_fy26_q3_investor",
+      "evidence_ids": [
+        "ev_ce9e8967",
+        "ev_dbbfd474",
+        "ev_eb4c2373",
+        "ev_fef3f30a",
+        "ev_140adc75",
+        "ev_4c4efe02",
+        "ev_55cdeabc",
+        "ev_5b1e9f3a",
+        "ev_638bc4f2",
+        "ev_6dd907f4",
+        "ev_8a77a960",
+        "ev_d5d94c00",
+        "ev_f6afe947"
+      ],
+      "similarity": 0.742848747117938,
+      "dense_rank": 16,
+      "bm25_rank": 2,
+      "rrf_score": 0.02928692699490662,
+      "cross_encoder_score": null,
+      "content_preview": "Other income and expense was $0.9 billion. On a nonGAAP basis, results were $1.0 billion as gains from investments and interest income were partially offset by losses on foreign currency remeasurement"
+    },
+    {
+      "rank": 5,
+      "chunk_id": "chk_1ff055032ee6916b",
+      "document_id": "msft_fy26_q4_investor",
+      "evidence_ids": [
+        "ev_f601d653"
+      ],
+      "similarity": 0.74813955293839,
+      "dense_rank": 10,
+      "bm25_rank": 9,
+      "rrf_score": 0.02877846790890269,
+      "cross_encoder_score": null,
+      "content_preview": "| Investor Metrics                                          | FY25 Q4   | FY26 Q1   | FY26 Q2    | FY26 Q3     | FY26 Q4   |\n|-----------------------------------------------------------|-----------|--"
+    },
+    {
+      "rank": 6,
+      "chunk_id": "chk_af55eb0ea5ff2163",
+      "document_id": "msft_fy26_q4_investor",
+      "evidence_ids": [
+        "ev_d51df7c7"
+      ],
+      "similarity": 0.754818006488443,
+      "dense_rank": 8,
+      "bm25_rank": 15,
+      "rrf_score": 0.02803921568627451,
+      "cross_encoder_score": null,
+      "content_preview": "| Investor Metrics                                 | FY25 Q4   | FY26 Q1   | FY26 Q2     | FY26 Q3     | FY26 Q4   |\n|--------------------------------------------------|-----------|-----------|-------"
+    },
+    {
+      "rank": 7,
+      "chunk_id": "chk_dc24a837076d61c1",
+      "document_id": "msft_fy26_q4_investor",
+      "evidence_ids": [
+        "ev_08b88cb3"
+      ],
+      "similarity": 0.754526167568431,
+      "dense_rank": 9,
+      "bm25_rank": 17,
+      "rrf_score": 0.027479766610201392,
+      "cross_encoder_score": null,
+      "content_preview": "| Investor Metrics                                     | FY25 Q4     | FY26 Q1   | FY26 Q2   | FY26 Q3   | FY26 Q4   |\n|------------------------------------------------------|-------------|-----------"
+    },
+    {
+      "rank": 8,
+      "chunk_id": "chk_990f72efc8d0772a",
+      "document_id": "msft_fy25_annual_annual",
+      "evidence_ids": [
+        "ev_e562d42e",
+        "ev_eb075c8d",
+        "ev_083cf7cb",
+        "ev_1de67653"
+      ],
+      "similarity": 0.772075084200497,
+      "dense_rank": 3,
+      "bm25_rank": null,
+      "rrf_score": 0.015873015873015872,
+      "cross_encoder_score": null,
+      "content_preview": "During fiscal years 2025 and 2024, our Board of Directors declared dividends totaling $24.7 billion and $22.3 billion, respectively. We intend to continue returning capital to shareholders in the form"
+    },
+    {
+      "rank": 9,
+      "chunk_id": "chk_40bdc511abf71880",
+      "document_id": "msft_fy25_q4_earnings",
+      "evidence_ids": [
+        "ev_69a49a52",
+        "ev_6c4a12e2",
+        "ev_7466b2ba",
+        "ev_75d5b25f",
+        "ev_7af2efb7",
+        "ev_832245db",
+        "ev_8755cb02",
+        "ev_97c3708a",
+        "ev_9c522a98"
+      ],
+      "similarity": null,
+      "dense_rank": null,
+      "bm25_rank": 3,
+      "rrf_score": 0.015873015873015872,
+      "cross_encoder_score": null,
+      "content_preview": "# Fiscal Year 2025 Results\n\nDynamics products and cloud services revenue increased 18% (up 17% in constant currency) driven by Dynamics 365 revenue growth of 23% (up 21% in constant currency)\n\nRevenue"
+    },
+    {
+      "rank": 10,
+      "chunk_id": "chk_737161f7c414d679",
+      "document_id": "msft_fy26_q4_investor",
+      "evidence_ids": [
+        "ev_34e2a024",
+        "ev_478285c7"
+      ],
+      "similarity": null,
+      "dense_rank": null,
+      "bm25_rank": 4,
+      "rrf_score": 0.015625,
+      "cross_encoder_score": null,
+      "content_preview": "The following table adjusts for the impact from investments in OpenAl and reconciles our financial results reported in accordance with generally accepted accounting principles (GAAP) to non-GAAP finan"
+    },
+    {
+      "rank": 11,
+      "chunk_id": "chk_ebc7739a89e3aefb",
+      "document_id": "msft_fy26_q4_investor",
+      "evidence_ids": [
+        "ev_eeed4671"
+      ],
+      "similarity": 0.761013967809565,
+      "dense_rank": 5,
+      "bm25_rank": null,
+      "rrf_score": 0.015384615384615385,
+      "cross_encoder_score": null,
+      "content_preview": "| ($ in billions, except per share amounts)   | FY26 Q4   | Growth   | CC Growth*   |\n|---------------------------------------------|-----------|----------|--------------|\n| Productivity and Business "
+    },
+    {
+      "rank": 12,
+      "chunk_id": "chk_9f45af261f729298",
+      "document_id": "msft_fy25_annual_annual",
+      "evidence_ids": [
+        "ev_a6aa96f8"
+      ],
+      "similarity": 0.759791893996259,
+      "dense_rank": 6,
+      "bm25_rank": null,
+      "rrf_score": 0.015151515151515152,
+      "cross_encoder_score": null,
+      "content_preview": "| (In millions)       |   Shares | Amount   |   Shares | Amount   |   Shares | Amount   |\n|---------------------|----------|----------|----------|----------|----------|----------|\n| Year Ended June 30"
+    },
+    {
+      "rank": 13,
+      "chunk_id": "chk_77cf4a19ddad51b7",
+      "document_id": "msft_fy26_q4_investor",
+      "evidence_ids": [
+        "ev_932c87c4",
+        "ev_dc183a4b",
+        "ev_de92a8c0",
+        "ev_e2d6834c",
+        "ev_f1f0a1d6",
+        "ev_f4369c35",
+        "ev_02148fab",
+        "ev_10e9dbae",
+        "ev_74634a55",
+        "ev_749ee0fd"
+      ],
+      "similarity": null,
+      "dense_rank": null,
+      "bm25_rank": 6,
+      "rrf_score": 0.015151515151515152,
+      "cross_encoder_score": null,
+      "content_preview": "# Cash Flow\n\nFinance leases, primarily for large datacenter sites, were $5.6 billion and are recognized at the time of lease commencement\n\n# Cash Returned to Shareholders\n\nrr rs     sd a rg  nn r 'r  "
+    },
+    {
+      "rank": 14,
+      "chunk_id": "chk_16d9dc9619a3c542",
+      "document_id": "msft_fy25_annual_annual",
+      "evidence_ids": [
+        "ev_ec99221c"
+      ],
+      "similarity": 0.759791893996259,
+      "dense_rank": 7,
+      "bm25_rank": null,
+      "rrf_score": 0.014925373134328358,
+      "cross_encoder_score": null,
+      "content_preview": "| (In millions)       |   Shares | Amount   |   Shares | Amount   |   Shares | Amount   |\n|---------------------|----------|----------|----------|----------|----------|----------|\n| Year Ended June 30"
+    },
+    {
+      "rank": 15,
+      "chunk_id": "chk_cadf5075da1747ce",
+      "document_id": "msft_fy26_q2_earnings",
+      "evidence_ids": [
+        "ev_6550fd6b",
+        "ev_6d88958a",
+        "ev_72cb72e0",
+        "ev_7661eaec",
+        "ev_8a1e2a68",
+        "ev_9dad65f5",
+        "ev_b3e6ace3",
+        "ev_b3f7cf36",
+        "ev_b45ff33e",
+        "ev_b9b61a6d",
+        "ev_eeb6297e",
+        "ev_0c526fb7"
+      ],
+      "similarity": null,
+      "dense_rank": null,
+      "bm25_rank": 7,
+      "rrf_score": 0.014925373134328358,
+      "cross_encoder_score": null,
+      "content_preview": "Revenue in More Personal Computing was $14.3 billion and decreased 3%, with the following business highlights:\n\nRevenue in Productivity and Business Processes was $34.1 billion and increased 16% (up 1"
+    },
+    {
+      "rank": 16,
+      "chunk_id": "chk_9f380a7319bba345",
+      "document_id": "msft_fy26_q4_investor",
+      "evidence_ids": [
+        "ev_8eeefe96"
+      ],
+      "similarity": null,
+      "dense_rank": null,
+      "bm25_rank": 8,
+      "rrf_score": 0.014705882352941176,
+      "cross_encoder_score": null,
+      "content_preview": "| Trended Financial Highlights                       | FY25 Q4   | FY26 Q1   | FY26 Q2   | FY26 Q3   | FY26 Q4   |\n|----------------------------------------------------|-----------|-----------|-------"
+    },
+    {
+      "rank": 17,
+      "chunk_id": "chk_7a135a2eaeb4cd48",
+      "document_id": "msft_fy25_q2_earnings",
+      "evidence_ids": [
+        "ev_8fb74920",
+        "ev_9d6e3731",
+        "ev_a7c906c6",
+        "ev_ae1b11f7",
+        "ev_af01b45c",
+        "ev_af8a2658",
+        "ev_b396d152",
+        "ev_b4438c0c",
+        "ev_bcaffef6",
+        "ev_c663d0f7",
+        "ev_cb8f2f70",
+        "ev_d32d6cce",
+        "ev_e18ca8db",
+        "ev_ef2576c3",
+        "ev_fe8c90c9"
+      ],
+      "similarity": null,
+      "dense_rank": null,
+      "bm25_rank": 10,
+      "rrf_score": 0.014285714285714285,
+      "cross_encoder_score": null,
+      "content_preview": "Microsoft 365 Consumer products and cloud services revenue increased 8% driven by Microsoft 365 Consumer cloud revenue growth of 8%\n\n# Earnings Release FY25 Q2\n\nDynamics products and cloud services re"
+    },
+    {
+      "rank": 18,
+      "chunk_id": "chk_ffbd084d422bcc0c",
+      "document_id": "msft_fy26_q2_investor",
+      "evidence_ids": [
+        "ev_263d70b2",
+        "ev_5f8cf9a0",
+        "ev_7dc91d7d",
+        "ev_a6c1870f"
+      ],
+      "similarity": 0.748119026646735,
+      "dense_rank": 11,
+      "bm25_rank": null,
+      "rrf_score": 0.014084507042253521,
+      "cross_encoder_score": null,
+      "content_preview": "# FY26 Q2 Segment Overview: More Personal Computing\n\n# Results\n\nGross margin dollars grew 2% (increased 1% CC) and gross margin percentage increased driven by sales mix shift to higher margin business"
+    },
+    {
+      "rank": 19,
+      "chunk_id": "chk_6a5c6413dcdf28e0",
+      "document_id": "msft_fy26_q1_earnings",
+      "evidence_ids": [
+        "ev_a6f57d79",
+        "ev_ab8977f5",
+        "ev_b2090aa0",
+        "ev_b71d7fd9",
+        "ev_e0d00210",
+        "ev_e920d1f3",
+        "ev_ed1031e0",
+        "ev_fbf1936f",
+        "ev_ffc49b9f",
+        "ev_331a83c9",
+        "ev_37cf8d06",
+        "ev_77ba5c52"
+      ],
+      "similarity": null,
+      "dense_rank": null,
+      "bm25_rank": 11,
+      "rrf_score": 0.014084507042253521,
+      "cross_encoder_score": null,
+      "content_preview": "Dynamics 365 revenue increased 18% (up 16% in constant currency)\n\nRevenue in Intelligent Cloud was $30.9 billion and increased 28% (up 27% in constant currency), with the following business highlights"
+    },
+    {
+      "rank": 20,
+      "chunk_id": "chk_26a0615694e0d15a",
+      "document_id": "msft_fy25_q4_earnings",
+      "evidence_ids": [
+        "ev_a5127c11"
+      ],
+      "similarity": 0.747571111304495,
+      "dense_rank": 12,
+      "bm25_rank": null,
+      "rrf_score": 0.013888888888888888,
+      "cross_encoder_score": null,
+      "content_preview": "| ($ in millions, except per share amounts)   | Revenue   | Operating Income   | Net Income   | Diluted Earnings per Share   |\n|---------------------------------------------|-----------|--------------"
+    }
+  ],
+  "latency": 2.216907024383545,
+  "recall_at_1": 1,
+  "recall_at_5": 1,
+  "recall_at_10": 1,
+  "mrr": 1.0,
+  "first_relevant_chunk_rank": 1
+}

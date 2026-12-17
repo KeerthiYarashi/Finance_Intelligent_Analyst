@@ -1,0 +1,25 @@
+{
+  "kind": "user_submitted_generated_answer_review_Q01_Q20_partial",
+  "new_recommendations": [
+    "Q04 Response 2",
+    "Q05 Response 1",
+    "Q05 Response 2",
+    "Q05 Response 3",
+    "Q06 Response 1",
+    "Q06 Response 2",
+    "Q06 Response 3",
+    "Q07 Response 1",
+    "Q07 Response 2",
+    "Q07 Response 3",
+    "Q08 Response 1",
+    "Q08 Response 3"
+  ],
+  "unmatched": [],
+  "pending": [
+    "Q01 Response 3 disputed period verdict",
+    "Q03 Response 3 support uncertain",
+    "Q08 Response 2 all fields blank",
+    "Q09-Q20 no verdicts provided"
+  ],
+  "status": "AI-assisted recommendations, not independent human certification"
+}

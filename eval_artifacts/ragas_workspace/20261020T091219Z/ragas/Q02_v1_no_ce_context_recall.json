@@ -1,0 +1,22 @@
+{
+  "id": "Q02",
+  "system": "v1_no_ce",
+  "metric": "context_recall",
+  "trace_sha256": "0f94e299fc6711576f37362c73dd7d1c23dd808e5f652d42ecb403a373dc8c01",
+  "score": 0.0,
+  "status": "scored",
+  "judge_calls": [
+    {
+      "status": "success",
+      "input_tokens": 1863,
+      "output_tokens": 152,
+      "seconds": 1.0780000000004293,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "a3211cc3dc16e93178f701e3fb941ba20b287fceed30d6ee9946810e6d0c5dda",
+      "completion": "{\n  \"classifications\": [\n    {\n      \"statement\": \"$38.458 billion ($38,458 million)\",\n      \"reason\": \"The context provides revenue, earnings per share, and other metrics, but does not mention a net income figure of $38.458\u202fbillion, so the statement cannot be supported by the given context.\",\n      \"attributed\": 0\n    }\n  ]\n}",
+      "finish_reason": "stop"
+    }
+  ],
+  "human_review": false,
+  "wall_seconds": 13.04700000000048
+}

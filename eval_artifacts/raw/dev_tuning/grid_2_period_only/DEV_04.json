@@ -1,0 +1,111 @@
+{
+  "question_id": "DEV_04",
+  "question": "By how many millions of dollars did Q4 FY26 revenue exceed Q4 FY25 revenue ($90,007M vs $76,441M)?",
+  "answerable": true,
+  "gold_answer": "$13,566 million",
+  "generated_answer": "Based on the provided context, there is **insufficient evidence** to verify the specific total revenue figures of $90,007M for Q4 FY26 and $76,441M for Q4 FY25.\n\nThe provided sources contain the following financial data:\n*   **Source 1** lists **Microsoft Cloud revenue** (not total company revenue) as $59.3 billion for FY26 Q4 and $46.7 billion for FY25 Q4.\n*   **Source 3** lists **Capital expenditures** and cash paid for property and equipment.\n*   **Sources 2 and 4** list revenue **growth percentages** for specific segments (Windows, Xbox, Search, Azure, etc.), but do not provide the absolute total revenue figures for the entire company.\n\nWhile the deterministic calculator indicates an absolute difference of **$13,566 million** (calculated as $90,007M - $76,441M), the provided primary financial tables do not contain the verified total revenue data required to ground this specific calculation in the cited evidence. Therefore, I cannot confirm these specific total revenue figures from the given context.",
+  "verdict": "Correct",
+  "is_valid": true,
+  "is_abstained": false,
+  "retrieved_candidates": [
+    {
+      "chunk_id": "chk_1ff055032ee6916b",
+      "document_id": "msft_fy26_q4_investor",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "| Investor Metrics                                          | FY25 Q4   | FY26 Q1   | FY26 Q2    | FY26 Q3     | FY26 Q4   |\n|-----------------------------------------------------------|-----------|-----------|------------|-------------|-----------|\n| Commercial bookings growth (y/y)                          | 37%/30%   | 112%/111% | 230% /228% | (4)% / (6)% | 10%/11%   |\n| Commercial remaining performance obligation (in billions) | $368      | $392      | $625       | $627        | $678      |\n| Microsoft Cloud revenue (in billions)                     | $46.7     | $49.1     | $51.5      | $54.5       | $59.3     |\n| Microsoft Cloud revenue growth (y/y)                      | 27% / 25% | 26%/25%   | 26% / 24%  | 29% /25%    | 27%       |\n| Microsoft Cloud gross margin percentage                   | 68%       | 68%       | 67%        | 66%         | 65%       |",
+      "evidence_ids": [
+        "ev_f601d653"
+      ],
+      "section": null,
+      "page_start": 7,
+      "page_end": 7,
+      "chunk_type": "table",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.712281529213327,
+      "dense_rank": 6,
+      "dense_score": 0.712281529213327,
+      "bm25_rank": 4,
+      "rrf_score": 0.035392992424242424,
+      "rank": 1
+    },
+    {
+      "chunk_id": "chk_af55eb0ea5ff2163",
+      "document_id": "msft_fy26_q4_investor",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "| Investor Metrics                                 | FY25 Q4   | FY26 Q1   | FY26 Q2     | FY26 Q3     | FY26 Q4   |\n|--------------------------------------------------|-----------|-----------|-------------|-------------|-----------|\n| Windows OEM and Devices revenue growth (y/y)     | 3%        | 6%        | 1%/0%       | (2)% / (3)% | (7)%      |\n| XBOX content and services revenue growth (y/y)   | 13%/12%   | 1%/0%     | (5)% / (6)% | (5)% / (7)% | (10)%     |\n| Search advertising revenue (ex TAC) growth (y/y) | 21%/20%   | 16%/15%   | 10%/9%      | 12%/9%      | 10%/9%    |",
+      "evidence_ids": [
+        "ev_d51df7c7"
+      ],
+      "section": null,
+      "page_start": 13,
+      "page_end": 13,
+      "chunk_type": "table",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.703261852264409,
+      "dense_rank": 10,
+      "dense_score": 0.703261852264409,
+      "bm25_rank": 1,
+      "rrf_score": 0.03528103044496487,
+      "rank": 2
+    },
+    {
+      "chunk_id": "chk_9f380a7319bba345",
+      "document_id": "msft_fy26_q4_investor",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "| Trended Financial Highlights                       | FY25 Q4   | FY26 Q1   | FY26 Q2   | FY26 Q3   | FY26 Q4   |\n|----------------------------------------------------|-----------|-----------|-----------|-----------|-----------|\n| Capital expenditures (in billions)                 | $24.2     | $34.9     | $37.5     | $31.9     | $41.0     |\n| Cash paid for property and equipment (in billions) | $17.1     | $19.4     | $29.9     | $30.9     | $35.8     |\n| Finance leases (in billions)                       | $6.5      | $11.1     | $6.7      | $4.7      | $5.6      |\n| Short-lived asset mix of capital expenditures      | <half     | ~half     | ~2/3's    | ~2/3's    | ~2/3's    |",
+      "evidence_ids": [
+        "ev_8eeefe96"
+      ],
+      "section": null,
+      "page_start": 6,
+      "page_end": 6,
+      "chunk_type": "table",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.714191262202674,
+      "dense_rank": 5,
+      "dense_score": 0.714191262202674,
+      "bm25_rank": 8,
+      "rrf_score": 0.03460407239819004,
+      "rank": 3
+    },
+    {
+      "chunk_id": "chk_dc24a837076d61c1",
+      "document_id": "msft_fy26_q4_investor",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "| Investor Metrics                                     | FY25 Q4     | FY26 Q1   | FY26 Q2   | FY26 Q3   | FY26 Q4   |\n|------------------------------------------------------|-------------|-----------|-----------|-----------|-----------|\n| Azure and other cloud services revenue growth (y/y)  | 39%         | 40%/39%   | 39% / 38% | 40%/39%   | 43%       |\n| Trended Revenue Growth                               |             |           |           |           |           |\n| Server products revenue growth (y/y)                 | (2)% / (3)% | 1%/0%     | 2%/1%     | 1% / (3)% | 0% /(1)%  |\n| Enterprise and partner services revenue growth (y/y) | 7%/6%       | 5%/3%     | 8% / 7%   | 7% / 4%   | 6%/5%     |",
+      "evidence_ids": [
+        "ev_08b88cb3"
+      ],
+      "section": null,
+      "page_start": 11,
+      "page_end": 11,
+      "chunk_type": "table",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.699825924624559,
+      "dense_rank": 17,
+      "dense_score": 0.699825924624559,
+      "bm25_rank": 3,
+      "rrf_score": 0.033189033189033185,
+      "rank": 4
+    }
+  ],
+  "latency": {
+    "total": 26.426560878753662,
+    "retrieval": 2.219883680343628,
+    "expansion": 0.7236707210540771,
+    "generation": 23.476524591445923,
+    "validation": 0.00648188591003418
+  }
+}

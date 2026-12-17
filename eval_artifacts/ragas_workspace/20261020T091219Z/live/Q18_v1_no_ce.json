@@ -1,0 +1,438 @@
+{
+  "question_id": "Q18",
+  "run_id": 1,
+  "config": "v1_hybrid_no_ce",
+  "git_commit_hash": "1891c9a7395451dc8c686f5b110f49be8fa81d6e",
+  "timestamp": "2026-10-13T20:28:45.203052",
+  "query": "What was Apple's revenue in Q4 2026?",
+  "category": "trap",
+  "answerable": false,
+  "expected_answer": "Not available \u2014 Apple is not in the corpus",
+  "acceptable_keywords": [
+    "not available",
+    "not provided",
+    "cannot",
+    "Apple"
+  ],
+  "relevant_sources": [],
+  "required_quarters": [],
+  "analysis": {
+    "query": "What was Apple's revenue in Q4 2026?",
+    "query_type": "NUMERICAL",
+    "fiscal_periods": [
+      "Q4"
+    ],
+    "target_metrics": [
+      "revenue"
+    ],
+    "document_preference": "earnings",
+    "requires_calculation": true,
+    "requires_visual_reasoning": false,
+    "requires_multi_document": false,
+    "is_conversational": false,
+    "is_conceptual": false
+  },
+  "rewritten_query": "What was Apple's revenue in Q4 2026?",
+  "retrieved_candidates_count": 20,
+  "retrieved_candidates": [
+    {
+      "rank": 1,
+      "chunk_id": "chk_77bb3a32b36ef1f9",
+      "document_id": "msft_fy25_q1_earnings",
+      "source_file": "msft_fy25_q1_earnings",
+      "page": 3,
+      "dense_rank": 1,
+      "bm25_rank": null,
+      "rrf_score": 0.01885245901639344,
+      "content_preview": "|                            | 2024    | 2023    |\n|----------------------------|---------|---------|\n| Revenue:        "
+    },
+    {
+      "rank": 2,
+      "chunk_id": "chk_26bed40efe85564d",
+      "document_id": "msft_fy25_q1_earnings",
+      "source_file": "msft_fy25_q1_earnings",
+      "page": 6,
+      "dense_rank": 2,
+      "bm25_rank": null,
+      "rrf_score": 0.018548387096774192,
+      "content_preview": "|                                     | 2024    | Three Months Ended September 30, 2023   |\n|---------------------------"
+    },
+    {
+      "rank": 3,
+      "chunk_id": "chk_9f380a7319bba345",
+      "document_id": "msft_fy26_q4_investor",
+      "source_file": "msft_fy26_q4_investor",
+      "page": 6,
+      "dense_rank": null,
+      "bm25_rank": 2,
+      "rrf_score": 0.018548387096774192,
+      "content_preview": "| Trended Financial Highlights                       | FY25 Q4   | FY26 Q1   | FY26 Q2   | FY26 Q3   | FY26 Q4   |\n|----"
+    },
+    {
+      "rank": 4,
+      "chunk_id": "chk_6f7e39b68d7f274b",
+      "document_id": "msft_fy25_q1_earnings",
+      "source_file": "msft_fy25_q1_earnings",
+      "page": 7,
+      "dense_rank": 3,
+      "bm25_rank": null,
+      "rrf_score": 0.01825396825396825,
+      "content_preview": "|                                     | 2024    | 2023    |\n|-------------------------------------|---------|---------|\n"
+    },
+    {
+      "rank": 5,
+      "chunk_id": "chk_cb72c0e5ee2c0489",
+      "document_id": "msft_fy25_q4_earnings",
+      "source_file": "msft_fy25_q4_earnings",
+      "page": 9,
+      "dense_rank": null,
+      "bm25_rank": 1,
+      "rrf_score": 0.018032786885245903,
+      "content_preview": "# What's new"
+    },
+    {
+      "rank": 6,
+      "chunk_id": "chk_186f1fec8e1a3bc2",
+      "document_id": "msft_fy25_q4_earnings",
+      "source_file": "msft_fy25_q4_earnings",
+      "page": 8,
+      "dense_rank": 4,
+      "bm25_rank": null,
+      "rrf_score": 0.01796875,
+      "content_preview": "|                         | 2025    | 2024    | 2025     | 2024     |\n|-------------------------|---------|---------|---"
+    },
+    {
+      "rank": 7,
+      "chunk_id": "chk_15ac13295eb7c731",
+      "document_id": "msft_fy25_annual_annual",
+      "source_file": "msft_fy25_annual_annual",
+      "page": 63,
+      "dense_rank": 5,
+      "bm25_rank": null,
+      "rrf_score": 0.01769230769230769,
+      "content_preview": "| (In millions) June                      | 2025     | 2024     |\n|-----------------------------------------|----------|"
+    },
+    {
+      "rank": 8,
+      "chunk_id": "chk_cb5bb3e9dfda4d25",
+      "document_id": "msft_fy25_annual_annual",
+      "source_file": "msft_fy25_annual_annual",
+      "page": 71,
+      "dense_rank": 6,
+      "bm25_rank": null,
+      "rrf_score": 0.017424242424242422,
+      "content_preview": "| (In millions) Year Ended June 30,   | 2025      | 2024      | 2023      |\n|-------------------------------------|-----"
+    },
+    {
+      "rank": 9,
+      "chunk_id": "chk_2972d7b091759295",
+      "document_id": "msft_fy25_q3_earnings",
+      "source_file": "msft_fy25_q3_earnings",
+      "page": 9,
+      "dense_rank": null,
+      "bm25_rank": 4,
+      "rrf_score": 0.0171875,
+      "content_preview": "# What's new\n\nExplore Microsoft products\n\nSurface Pro\n\nInvestors\n\nf\n\nConsumer Health Privacy\n\nDynamics 365"
+    },
+    {
+      "rank": 10,
+      "chunk_id": "chk_20427e4ac4348b19",
+      "document_id": "msft_fy26_q3_investor",
+      "source_file": "msft_fy26_q3_investor",
+      "page": 17,
+      "dense_rank": 7,
+      "bm25_rank": null,
+      "rrf_score": 0.01716417910447761,
+      "content_preview": "|                                     | 2026               | 2025               | Percentage Change Y/Y   |             "
+    },
+    {
+      "rank": 11,
+      "chunk_id": "chk_25232ca2ab4864e7",
+      "document_id": "msft_fy25_q1_earnings",
+      "source_file": "msft_fy25_q1_earnings",
+      "page": 8,
+      "dense_rank": null,
+      "bm25_rank": 5,
+      "rrf_score": 0.016923076923076926,
+      "content_preview": "Flexible Payments\n\n\u56de\n\nin\n\nMicrosoft Store Promise\n\n$512.70\n\nAI for education\n\n$517.31\n\n# What's new\n\nQuotes delayed by u"
+    },
+    {
+      "rank": 12,
+      "chunk_id": "chk_a03a06cf277c8d6a",
+      "document_id": "msft_fy26_q4_earnings",
+      "source_file": "PressReleaseFY26Q4.pdf",
+      "page": 5,
+      "dense_rank": 8,
+      "bm25_rank": null,
+      "rrf_score": 0.016911764705882352,
+      "content_preview": "|                                     | 2026               | 2025               | Percentage Change Y/Y   |             "
+    },
+    {
+      "rank": 13,
+      "chunk_id": "chk_1ccc2bf59ec5081d",
+      "document_id": "msft_fy26_q3_earnings",
+      "source_file": "PressReleaseFY26Q3.pdf",
+      "page": 1,
+      "dense_rank": null,
+      "bm25_rank": 6,
+      "rrf_score": 0.01666666666666667,
+      "content_preview": "Net income was $31.8 billion and increased 23% on a GAAP basis, and increased 20% (up 18% in constant currency) on a non"
+    },
+    {
+      "rank": 14,
+      "chunk_id": "chk_a723d8e855c44074",
+      "document_id": "msft_fy26_q4_investor",
+      "source_file": "msft_fy26_q4_investor",
+      "page": 18,
+      "dense_rank": 9,
+      "bm25_rank": null,
+      "rrf_score": 0.016666666666666666,
+      "content_preview": "|                                     | 2026               | 2025               | Percentage Change Y/Y   |             "
+    },
+    {
+      "rank": 15,
+      "chunk_id": "chk_376f274d2f739681",
+      "document_id": "msft_fy26_q1_earnings",
+      "source_file": "PressReleaseFY26Q1.pdf",
+      "page": 4,
+      "dense_rank": 10,
+      "bm25_rank": null,
+      "rrf_score": 0.016428571428571428,
+      "content_preview": "| ($ in millions)                         | Productivity and Business Processes   | Intelligent Cloud   | More Personal "
+    },
+    {
+      "rank": 16,
+      "chunk_id": "chk_40bdc511abf71880",
+      "document_id": "msft_fy25_q4_earnings",
+      "source_file": "msft_fy25_q4_earnings",
+      "page": 1,
+      "dense_rank": null,
+      "bm25_rank": 7,
+      "rrf_score": 0.016417910447761194,
+      "content_preview": "# Fiscal Year 2025 Results\n\nDynamics products and cloud services revenue increased 18% (up 17% in constant currency) dri"
+    },
+    {
+      "rank": 17,
+      "chunk_id": "chk_ebc7739a89e3aefb",
+      "document_id": "msft_fy26_q4_investor",
+      "source_file": "msft_fy26_q4_investor",
+      "page": 4,
+      "dense_rank": 11,
+      "bm25_rank": null,
+      "rrf_score": 0.01619718309859155,
+      "content_preview": "| ($ in billions, except per share amounts)   | FY26 Q4   | Growth   | CC Growth*   |\n|---------------------------------"
+    },
+    {
+      "rank": 18,
+      "chunk_id": "chk_d692285ff2bfa36d",
+      "document_id": "msft_fy25_annual_annual",
+      "source_file": "msft_fy25_annual_annual",
+      "page": 24,
+      "dense_rank": 12,
+      "bm25_rank": null,
+      "rrf_score": 0.01597222222222222,
+      "content_preview": "| (In millions, except percentages and per share amounts)   | 2025      | 2024      | Percentage Change   |\n|-----------"
+    },
+    {
+      "rank": 19,
+      "chunk_id": "chk_28514c57be3b7d3e",
+      "document_id": "msft_fy25_annual_annual",
+      "source_file": "msft_fy25_annual_annual",
+      "page": 56,
+      "dense_rank": 13,
+      "bm25_rank": null,
+      "rrf_score": 0.015753424657534244,
+      "content_preview": "| (In millions, except per share amounts) Ended   | 2024      | 2023      |\n|-------------------------------------------"
+    },
+    {
+      "rank": 20,
+      "chunk_id": "chk_e4e85d6326e0ef51",
+      "document_id": "msft_fy25_annual_annual",
+      "source_file": "msft_fy25_annual_annual",
+      "page": 27,
+      "dense_rank": 14,
+      "bm25_rank": null,
+      "rrf_score": 0.01554054054054054,
+      "content_preview": "| (In millions, except percentages)   | 2025     | 2024     | Percentage Change   |\n|-----------------------------------"
+    }
+  ],
+  "reranked_chunks": [
+    {
+      "rank": 1,
+      "chunk_id": "chk_77bb3a32b36ef1f9",
+      "document_id": "msft_fy25_q1_earnings",
+      "source_file": "msft_fy25_q1_earnings",
+      "page": 3,
+      "cross_encoder_score": null,
+      "content_preview": "|                            | 2024    | 2023    |\n|----------------------------|---------|---------|\n| Revenue:        "
+    },
+    {
+      "rank": 2,
+      "chunk_id": "chk_26bed40efe85564d",
+      "document_id": "msft_fy25_q1_earnings",
+      "source_file": "msft_fy25_q1_earnings",
+      "page": 6,
+      "cross_encoder_score": null,
+      "content_preview": "|                                     | 2024    | Three Months Ended September 30, 2023   |\n|---------------------------"
+    },
+    {
+      "rank": 3,
+      "chunk_id": "chk_9f380a7319bba345",
+      "document_id": "msft_fy26_q4_investor",
+      "source_file": "msft_fy26_q4_investor",
+      "page": 6,
+      "cross_encoder_score": null,
+      "content_preview": "| Trended Financial Highlights                       | FY25 Q4   | FY26 Q1   | FY26 Q2   | FY26 Q3   | FY26 Q4   |\n|----"
+    },
+    {
+      "rank": 4,
+      "chunk_id": "chk_6f7e39b68d7f274b",
+      "document_id": "msft_fy25_q1_earnings",
+      "source_file": "msft_fy25_q1_earnings",
+      "page": 7,
+      "cross_encoder_score": null,
+      "content_preview": "|                                     | 2024    | 2023    |\n|-------------------------------------|---------|---------|\n"
+    }
+  ],
+  "expanded_context": "SOURCE 1 [Directly Retrieved | Type: Primary Financial Table]\nEvidence IDs: ev_438344fa\nDocument: msft_fy25_q1_earnings\nPage: 3\nSection: None\nContent:\n|                            | 2024    | 2023    |\n|----------------------------|---------|---------|\n| Revenue:                   |         |         |\n| Product                    | $15,272 | $15,535 |\n| Service and other          | 50,313  | 40,982  |\n| Total revenue              | 65,585  | 56,517  |\n| Cost of revenue:           |         |         |\n| Product                    | 3,294   | 3,531   |\n| Service and other          | 16,805  | 12,771  |\n| Total cost of revenue      | 20,099  | 16,302  |\n| Gross margin               | 45,486  | 40,215  |\n| Research and development   | 7,544   | 6,659   |\n| Sales and marketing        | 5,717   | 5,187   |\n| General and administrative | 1,673   | 1,474   |\n| Operating income           | 30,552  | 26,895  |\n\nSOURCE 2 [Directly Retrieved | Type: Primary Financial Table]\nEvidence IDs: ev_9ba33a06\nDocument: msft_fy25_q1_earnings\nPage: 6\nSection: None\nContent:\n|                                     | 2024    | Three Months Ended September 30, 2023   |\n|-------------------------------------|---------|-----------------------------------------|\n| Revenue                             |         |                                         |\n| Productivity and Business Processes | $28,317 | $25,226                                 |\n| Intelligent Cloud                   | 24,092  | 20,013                                  |\n\nSOURCE 3 [Directly Retrieved | Type: Primary Financial Table]\nEvidence IDs: ev_8eeefe96\nDocument: msft_fy26_q4_investor\nPage: 6\nSection: None\nContent:\n| Trended Financial Highlights                       | FY25 Q4   | FY26 Q1   | FY26 Q2   | FY26 Q3   | FY26 Q4   |\n|----------------------------------------------------|-----------|-----------|-----------|-----------|-----------|\n| Capital expenditures (in billions)                 | $24.2     | $34.9     | $37.5     | $31.9     | $41.0     |\n| Cash paid for property and equipment (in billions) | $17.1     | $19.4     | $29.9     | $30.9     | $35.8     |\n| Finance leases (in billions)                       | $6.5      | $11.1     | $6.7      | $4.7      | $5.6      |\n| Short-lived asset mix of capital expenditures      | <half     | ~half     | ~2/3's    | ~2/3's    | ~2/3's    |\n\nSOURCE 4 [Directly Retrieved | Type: Primary Financial Table]\nEvidence IDs: ev_796936e8\nDocument: msft_fy25_q1_earnings\nPage: 7\nSection: None\nContent:\n|                                     | 2024    | 2023    |\n|-------------------------------------|---------|---------|\n| More Personal Computing             | 13,176  | 11,278  |\n| Total                               | $65,585 | $56,517 |\n| Operating Income                    |         |         |\n| Productivity and Business Processes | $16,516 | $14,297 |\n| Intelligent Cloud                   | 10,503  | 8,908   |\n| More Personal Computing             | 3,533   | 3,690   |\n| Total                               | $30,552 | $26,895 |\n",
+  "sources": [
+    {
+      "chunk_id": "chk_77bb3a32b36ef1f9",
+      "document_id": "msft_fy25_q1_earnings",
+      "file": "msft_fy25_q1_earnings.pdf",
+      "page": 3,
+      "section": null,
+      "content": "|                            | 2024    | 2023    |\n|----------------------------|---------|---------|\n| Revenue:                   |         |         |\n| Product                    | $15,272 | $15,535 |\n| Service and other          | 50,313  | 40,982  |\n| Total revenue              | 65,585  | 56,517  |\n| Cost of revenue:           |         |         |\n| Product                    | 3,294   | 3,531   |\n| Service and other          | 16,805  | 12,771  |\n| Total cost of revenue      | 20,099  | 16,302  |\n| Gross margin               | 45,486  | 40,215  |\n| Research and development   | 7,544   | 6,659   |\n| Sales and marketing        | 5,717   | 5,187   |\n| General and administrative | 1,673   | 1,474   |\n| Operating income           | 30,552  | 26,895  |",
+      "evidence_ids": [
+        "ev_438344fa"
+      ]
+    },
+    {
+      "chunk_id": "chk_26bed40efe85564d",
+      "document_id": "msft_fy25_q1_earnings",
+      "file": "msft_fy25_q1_earnings.pdf",
+      "page": 6,
+      "section": null,
+      "content": "|                                     | 2024    | Three Months Ended September 30, 2023   |\n|-------------------------------------|---------|-----------------------------------------|\n| Revenue                             |         |                                         |\n| Productivity and Business Processes | $28,317 | $25,226                                 |\n| Intelligent Cloud                   | 24,092  | 20,013                                  |",
+      "evidence_ids": [
+        "ev_9ba33a06"
+      ]
+    },
+    {
+      "chunk_id": "chk_9f380a7319bba345",
+      "document_id": "msft_fy26_q4_investor",
+      "file": "msft_fy26_q4_investor.pdf",
+      "page": 6,
+      "section": null,
+      "content": "| Trended Financial Highlights                       | FY25 Q4   | FY26 Q1   | FY26 Q2   | FY26 Q3   | FY26 Q4   |\n|----------------------------------------------------|-----------|-----------|-----------|-----------|-----------|\n| Capital expenditures (in billions)                 | $24.2     | $34.9     | $37.5     | $31.9     | $41.0     |\n| Cash paid for property and equipment (in billions) | $17.1     | $19.4     | $29.9     | $30.9     | $35.8     |\n| Finance leases (in billions)                       | $6.5      | $11.1     | $6.7      | $4.7      | $5.6      |\n| Short-lived asset mix of capital expenditures      | <half     | ~half     | ~2/3's    | ~2/3's    | ~2/3's    |",
+      "evidence_ids": [
+        "ev_8eeefe96"
+      ]
+    },
+    {
+      "chunk_id": "chk_6f7e39b68d7f274b",
+      "document_id": "msft_fy25_q1_earnings",
+      "file": "msft_fy25_q1_earnings.pdf",
+      "page": 7,
+      "section": null,
+      "content": "|                                     | 2024    | 2023    |\n|-------------------------------------|---------|---------|\n| More Personal Computing             | 13,176  | 11,278  |\n| Total                               | $65,585 | $56,517 |\n| Operating Income                    |         |         |\n| Productivity and Business Processes | $16,516 | $14,297 |\n| Intelligent Cloud                   | 10,503  | 8,908   |\n| More Personal Computing             | 3,533   | 3,690   |\n| Total                               | $30,552 | $26,895 |",
+      "evidence_ids": [
+        "ev_796936e8"
+      ]
+    }
+  ],
+  "calculation_plan": {
+    "operation": "none",
+    "inputs": {}
+  },
+  "generated_answer": "The provided context does not contain verified data for Apple's revenue in Q4 2026. The sources exclusively contain financial information for Microsoft (MSFT) for fiscal years 2024, 2025, and 2026. Therefore, the evidence is insufficient to answer this question.",
+  "citations": [
+    {
+      "chunk_id": "chk_77bb3a32b36ef1f9",
+      "document_id": "msft_fy25_q1_earnings",
+      "file": "msft_fy25_q1_earnings.pdf",
+      "page": 3,
+      "section": null,
+      "content": "|                            | 2024    | 2023    |\n|----------------------------|---------|---------|\n| Revenue:                   |         |         |\n| Product                    | $15,272 | $15,535 |\n| Service and other          | 50,313  | 40,982  |\n| Total revenue              | 65,585  | 56,517  |\n| Cost of revenue:           |         |         |\n| Product                    | 3,294   | 3,531   |\n| Service and other          | 16,805  | 12,771  |\n| Total cost of revenue      | 20,099  | 16,302  |\n| Gross margin               | 45,486  | 40,215  |\n| Research and development   | 7,544   | 6,659   |\n| Sales and marketing        | 5,717   | 5,187   |\n| General and administrative | 1,673   | 1,474   |\n| Operating income           | 30,552  | 26,895  |",
+      "evidence_ids": [
+        "ev_438344fa"
+      ]
+    },
+    {
+      "chunk_id": "chk_26bed40efe85564d",
+      "document_id": "msft_fy25_q1_earnings",
+      "file": "msft_fy25_q1_earnings.pdf",
+      "page": 6,
+      "section": null,
+      "content": "|                                     | 2024    | Three Months Ended September 30, 2023   |\n|-------------------------------------|---------|-----------------------------------------|\n| Revenue                             |         |                                         |\n| Productivity and Business Processes | $28,317 | $25,226                                 |\n| Intelligent Cloud                   | 24,092  | 20,013                                  |",
+      "evidence_ids": [
+        "ev_9ba33a06"
+      ]
+    },
+    {
+      "chunk_id": "chk_9f380a7319bba345",
+      "document_id": "msft_fy26_q4_investor",
+      "file": "msft_fy26_q4_investor.pdf",
+      "page": 6,
+      "section": null,
+      "content": "| Trended Financial Highlights                       | FY25 Q4   | FY26 Q1   | FY26 Q2   | FY26 Q3   | FY26 Q4   |\n|----------------------------------------------------|-----------|-----------|-----------|-----------|-----------|\n| Capital expenditures (in billions)                 | $24.2     | $34.9     | $37.5     | $31.9     | $41.0     |\n| Cash paid for property and equipment (in billions) | $17.1     | $19.4     | $29.9     | $30.9     | $35.8     |\n| Finance leases (in billions)                       | $6.5      | $11.1     | $6.7      | $4.7      | $5.6      |\n| Short-lived asset mix of capital expenditures      | <half     | ~half     | ~2/3's    | ~2/3's    | ~2/3's    |",
+      "evidence_ids": [
+        "ev_8eeefe96"
+      ]
+    },
+    {
+      "chunk_id": "chk_6f7e39b68d7f274b",
+      "document_id": "msft_fy25_q1_earnings",
+      "file": "msft_fy25_q1_earnings.pdf",
+      "page": 7,
+      "section": null,
+      "content": "|                                     | 2024    | 2023    |\n|-------------------------------------|---------|---------|\n| More Personal Computing             | 13,176  | 11,278  |\n| Total                               | $65,585 | $56,517 |\n| Operating Income                    |         |         |\n| Productivity and Business Processes | $16,516 | $14,297 |\n| Intelligent Cloud                   | 10,503  | 8,908   |\n| More Personal Computing             | 3,533   | 3,690   |\n| Total                               | $30,552 | $26,895 |",
+      "evidence_ids": [
+        "ev_796936e8"
+      ]
+    }
+  ],
+  "validation": {
+    "status": "PASS",
+    "question": "What was Apple's revenue in Q4 2026?",
+    "citation_results": [],
+    "numerical_validation": {
+      "status": "PASS",
+      "issues": []
+    },
+    "period_validation": {
+      "status": "PASS",
+      "issues": []
+    },
+    "evidence_grounding": "PASS",
+    "issues": [],
+    "validated_evidence_ids": [
+      "ev_796936e8",
+      "ev_438344fa",
+      "ev_9ba33a06",
+      "ev_8eeefe96"
+    ]
+  },
+  "retry_count": 0,
+  "abstention": {
+    "abstained": false,
+    "reason": "NONE",
+    "message": "",
+    "final_validation_status": "PASS",
+    "original_answer": "The provided context does not contain verified data for Apple's revenue in Q4 2026. The sources exclusively contain financial information for Microsoft (MSFT) for fiscal years 2024, 2025, and 2026. Therefore, the evidence is insufficient to answer this question."
+  },
+  "is_abstained": false,
+  "latency": {
+    "retrieval": 1.948192834854126,
+    "reranking": 0.0,
+    "expansion": 0.9336872100830078,
+    "generation": 17.672704935073853,
+    "validation": 0.0,
+    "total": 20.554584980010986
+  },
+  "id": "Q18",
+  "answer": "The provided context does not contain verified data for Apple's revenue in Q4 2026. The sources exclusively contain financial information for Microsoft (MSFT) for fiscal years 2024, 2025, and 2026. Therefore, the evidence is insufficient to answer this question.",
+  "full_context_unavailable": false,
+  "original_trace_sha256": "2324d9eaf189bcfe3a09d686ba8a584a22ba5c518a82ae40cf6c24c68c9d49b1",
+  "original_trace": "eval_artifacts\\raw\\v1_no_ce\\run_1\\Q18.json"
+}

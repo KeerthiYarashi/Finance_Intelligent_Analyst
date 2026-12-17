@@ -1,0 +1,32 @@
+{
+  "query": "Compare Microsoft revenue and cloud growth between FY26 Q3 and FY26 Q4",
+  "generation_run": false,
+  "all_required_values_present": true,
+  "selected_chunks": [
+    {
+      "chunk_id": "chk_1ccc2bf59ec5081d",
+      "document_id": "msft_fy26_q3_earnings",
+      "page": 1
+    },
+    {
+      "chunk_id": "chk_3356c308ff83b80e",
+      "document_id": "msft_fy26_q4_earnings",
+      "page": 1
+    },
+    {
+      "chunk_id": "chk_9aaa05ce6ae2cb44",
+      "document_id": "msft_fy26_q4_earnings",
+      "page": 1
+    },
+    {
+      "chunk_id": "chk_646ebf48e45dcc8c",
+      "document_id": "msft_fy26_q3_earnings",
+      "page": 1
+    },
+    {
+      "chunk_id": "chk_1f9d39e1a45b0dc5",
+      "document_id": "msft_fy26_q4_earnings",
+      "page": 2
+    }
+  ]
+}

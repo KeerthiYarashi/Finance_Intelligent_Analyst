@@ -1,0 +1,1246 @@
+{
+  "id": "Q13",
+  "question": "What did management say about AI strategy or investment?",
+  "query": "What did management say about AI strategy or investment?",
+  "analysis": {
+    "query": "What did management say about AI strategy or investment?",
+    "query_type": "FACTUAL",
+    "fiscal_periods": [],
+    "fiscal_periods_inferred": false,
+    "target_metrics": [],
+    "document_preference": "any",
+    "requires_calculation": false,
+    "direct_fact_lookup": false,
+    "requires_visual_reasoning": false,
+    "requires_multi_document": false,
+    "is_conversational": false,
+    "is_conceptual": false,
+    "is_summary": false
+  },
+  "sources": [
+    {
+      "chunk_id": "chk_f494b30b570c1c08",
+      "document_id": "msft_fy25_q4_earnings",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "abuse of our advertising, professional, marketplace, or gaming platforms that may harm our reputation or user engagement;\n\ncatastrophic events or geopolitical conditions, such as the COVID-19 pandemic, that could disrupt our business;\n\nacquisitions, joint ventures, and strategic alliances that could have an adverse effect on our business;\n\nsupply or quality problems;\n\nissues about the use of AI in our offerings that may result in reputational or competitive harm, or liability;\n\nadverse economic or market conditions that could harm our business;\n\ndisclosure and misuse of personal data that could cause liability and harm to our reputation;\n\nFor more information about risks and uncertainties associated with Microsoft's business, please refer to the \"Management's Discussion and Analysis of Financial Condition and Results of Operations\" and \"Risk Factors\" sections of Microsoft's SEC filings, including, but not limited to, its annual report on Form 10-K and quarterly reports on Form 10-Q, copies of which may be obtained by contacting Microsoft's Investor Relations department at (800) 285-7772 or at Microsoft's Investor Relations website at http://www.microsoft.com/enus/investor.",
+      "evidence_ids": [
+        "ev_1cf785bc",
+        "ev_2fe00b74",
+        "ev_3a98d3fa",
+        "ev_4ce00e5a",
+        "ev_4fe09083",
+        "ev_51175d1d",
+        "ev_5fecbb1c",
+        "ev_600d2405"
+      ],
+      "page_start": 3,
+      "page_end": 3,
+      "section": null,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "bm25_score": 8.588581708766238,
+      "bm25_rank": 5,
+      "rrf_score": 0.016923076923076926,
+      "rank": 1,
+      "dense_rank": null,
+      "evidence_selection_score": 1.3178571428571426,
+      "expansion_type": "retrieved",
+      "expansion_sources": [
+        "retrieved"
+      ],
+      "page": 3
+    },
+    {
+      "chunk_id": "chk_349fb57c25eb614a",
+      "document_id": "msft_fy26_q4_earnings",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "Microsoft (Nasdaq \"MSFT\" @microsoft) creates platforms and tools powered by AI to deliver innovative solutions that meet the evolving needs of our customers. The technology company is committed to making AI available broadly and doing so responsibly, with a mission to empower every person and every organization on the planet to achieve more.\n\n# Selected Product and Service Information Constant Currency Reconciliation\n\ndevelopment, delivery, and maintenance of competitive cloud-based and AI products and services that achieve broad customer adoption and sustainable revenue growth;\n\n# About Microsoft\n\nsignificant investments in products and services that may not achieve expected returns;\n\nsubstantial investments in cloud and AI strategy that depend on customer demand, technological developments, competitive dynamics, and regulatory condition;\n\n# Forward-Looking Statements\n\nThree Months Ended June 30,\n\nintense competition in all of our markets that could adversely affect our results of operations;",
+      "evidence_ids": [
+        "ev_50f39a19",
+        "ev_5a889d56",
+        "ev_736d06ba",
+        "ev_95f9d605",
+        "ev_ac8ed071",
+        "ev_c51fae3c",
+        "ev_c9559c10",
+        "ev_cdf88c0f",
+        "ev_d3e410cb"
+      ],
+      "section": null,
+      "page_start": 5,
+      "page_end": 5,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.665424764156346,
+      "dense_rank": 10,
+      "dense_score": 0.665424764156346,
+      "bm25_rank": 2,
+      "rrf_score": 0.03345622119815668,
+      "rank": 2,
+      "evidence_selection_score": 1.1071428571428572,
+      "expansion_type": "retrieved",
+      "expansion_sources": [
+        "retrieved"
+      ],
+      "page": 5
+    },
+    {
+      "chunk_id": "chk_580c28de531445de",
+      "document_id": "msft_fy26_q3_earnings",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "damage to our reputation or our brands that may harm our business and results of operations;\n\nissues about the use of AI in our offerings that may result in reputational or competitive harm, or liability;\n\nsupply or quality problems;\n\nexposure to increased economic and operational uncertainties from operating a global business, including the effects of foreign currency exchange; and\n\nclaims that Microsoft has infringed the intellectual property rights of others;",
+      "evidence_ids": [
+        "ev_38b4a419",
+        "ev_403961ac",
+        "ev_4ac1f616",
+        "ev_541da0ad",
+        "ev_6335ff31"
+      ],
+      "page_start": 5,
+      "page_end": 5,
+      "section": null,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "bm25_score": 7.657710965257952,
+      "bm25_rank": 7,
+      "rrf_score": 0.016417910447761194,
+      "rank": 3,
+      "dense_rank": null,
+      "evidence_selection_score": 1.0214285714285714,
+      "expansion_type": "retrieved",
+      "expansion_sources": [
+        "retrieved"
+      ],
+      "page": 5
+    },
+    {
+      "chunk_id": "chk_67cfdcc685885613",
+      "document_id": "msft_fy25_annual_annual",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "Our consolidated financial statements and accompanying notes are prepared in accordance with GAAP. Preparing consolidated financial statements requires management to make estimates and assumptions that affect the reported amounts of assets, liabilities, revenue, and expenses. Critical accounting estimates are those estimates that involve a significant level of estimation uncertainty and could have a material impact on our financial condition or results of operations. We have critical accounting estimates in the areas of revenue recognition, impairment of investment securities, goodwill, research and development costs, legal and other contingencies, and income taxes.\n\nRefer to Note 1 - Accounting Policies of the Notes to Financial Statements.\n\nImpairment of Investment Securities",
+      "evidence_ids": [
+        "ev_1f3645f8",
+        "ev_2dc6bbc3",
+        "ev_2e17ce97"
+      ],
+      "page_start": 32,
+      "page_end": 32,
+      "section": null,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "bm25_score": 8.747236551686074,
+      "bm25_rank": 4,
+      "rrf_score": 0.015625,
+      "rank": 4,
+      "dense_rank": null,
+      "evidence_selection_score": 1.0142857142857142,
+      "expansion_type": "retrieved",
+      "expansion_sources": [
+        "retrieved"
+      ],
+      "page": 32
+    },
+    {
+      "chunk_id": "chk_25232ca2ab4864e7",
+      "document_id": "msft_fy25_q1_earnings",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "Flexible Payments\n\n\u56de\n\nin\n\nMicrosoft Store Promise\n\n$512.70\n\nAI for education\n\n$517.31\n\n# What's new\n\nQuotes delayed by up to 15 minutes.\n\nSEC Filings\ue76c\n\nMicrosoft 365 Education\n\nShare this page\n\nDevices for education\n\nHow to buy for your school\n\nSurface Pro\n\nAbout Microsoft",
+      "evidence_ids": [
+        "ev_49c8f093",
+        "ev_4adbb0b6",
+        "ev_4ea06d19",
+        "ev_4f772875",
+        "ev_524db0e5",
+        "ev_5467bfa9",
+        "ev_54bcd313",
+        "ev_564f8923",
+        "ev_5ad23c59",
+        "ev_5aed7968",
+        "ev_60ca7e33",
+        "ev_636458b5",
+        "ev_6509d8ac",
+        "ev_6cec2223",
+        "ev_85336fd8",
+        "ev_94436309"
+      ],
+      "page_start": 8,
+      "page_end": 8,
+      "section": null,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "bm25_score": 12.059298265928268,
+      "bm25_rank": 1,
+      "rrf_score": 0.018032786885245903,
+      "rank": 5,
+      "dense_rank": null,
+      "evidence_selection_score": 0.7714285714285715,
+      "expansion_type": "retrieved",
+      "expansion_sources": [
+        "retrieved"
+      ],
+      "page": 8
+    },
+    {
+      "chunk_id": "chk_7fa20b808a2462a7",
+      "document_id": "msft_fy26_q3_earnings",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "Microsoft (Nasdaq \"MSFT\" @microsoft) creates platforms and tools powered by AI to deliver innovative solutions that meet the evolving needs of our customers. The technology company is committed to making AI available broadly and doing so responsibly, with a mission to empower every person and every organization on the planet to achieve more.\n\nStatements in this release that are \"forward-looking statements\" are based on current expectations and assumptions that are subject to risks and uncertainties. Actual results could differ materially because of factors such as:\n\nintense competition in all of our markets that could adversely affect our results of operations;\n\nsignificant investments in products and services that may not achieve expected returns;\n\nacquisitions, joint ventures, and strategic alliances that could have an adverse effect on our business;\n\nabuse of our advertising, professional, marketplace, or gaming platforms that may harm our reputation or user engagement;\n\nthe dependence of our business on our ability to attract and retain talented employees.\n\nclaims against us that could result in adverse outcomes in legal disputes;",
+      "evidence_ids": [
+        "ev_83a62e9c",
+        "ev_8e2247c4",
+        "ev_91174eb2",
+        "ev_c4437208",
+        "ev_d8afc0ed",
+        "ev_08462084",
+        "ev_22614145",
+        "ev_2afc94ef"
+      ],
+      "section": null,
+      "page_start": 4,
+      "page_end": 5,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.677243392303193,
+      "dense_rank": 6,
+      "dense_score": 0.677243392303193,
+      "rrf_score": 0.01666666666666667,
+      "rank": 6,
+      "bm25_rank": null,
+      "evidence_selection_score": 0.7414285714285714,
+      "expansion_type": "retrieved",
+      "expansion_sources": [
+        "retrieved"
+      ],
+      "page": 4
+    },
+    {
+      "chunk_id": "chk_023f3eb47596f2bd",
+      "document_id": "msft_fy25_q1_earnings",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "significant investments in products and services that may not achieve expected returns;\n\nabuse of our advertising, professional, marketplace, or gaming platforms that may harm our reputation or user engagement;\n\nMicrosoft (Nasdaq \"MSFT\" @microsoft) creates platforms and tools powered by AI to deliver innovative solutions that meet the evolving needs of our customers. The technology company is committed to making AI available broadly and doing so responsibly, with a mission to empower every person and every organization on the planet to achieve more.\n\nfocus on cloud-based and AI services presenting execution and competitive risks;\n\ncyberattacks and security vulnerabilities that could lead to reduced revenue, increased costs, liability claims, or harm to our reputation or competitive position;\n\nWe have recast certain prior period amounts to conform to the way we internally manage and monitor our business.",
+      "evidence_ids": [
+        "ev_91a1c0ba",
+        "ev_a9966998",
+        "ev_aabd53d8",
+        "ev_b5836d8c",
+        "ev_c25c2eab",
+        "ev_d1847181"
+      ],
+      "section": null,
+      "page_start": 2,
+      "page_end": 2,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.673074345175884,
+      "dense_rank": 7,
+      "dense_score": 0.673074345175884,
+      "rrf_score": 0.016417910447761194,
+      "rank": 7,
+      "bm25_rank": null,
+      "evidence_selection_score": 0.7380952380952381,
+      "expansion_type": "retrieved",
+      "expansion_sources": [
+        "retrieved"
+      ],
+      "page": 2
+    },
+    {
+      "chunk_id": "chk_9e5246b619153a7c",
+      "document_id": "msft_fy25_annual_annual",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "In July, after we reported our earnings results-including surpassing $75 billion in annual Azure revenue for the first time-I shared a reflection with all employees. Fifteen years ago, when we set out on our cloud journey, we had a bold vision, and we persisted through all the ups and downs.\n\nWe're also embracing a new way of working-one that expands job scopes, reduces handoffs, and gives teams tools to scale productivity in nonlinear ways. This isn't just about driving efficiency. It's about empowering our people to dream bigger and get to \"job complete\" faster, with less friction and greater impact than ever before.\n\nWe are learning how to make AI more sustainable by design and improve AI-powered solutions. Platforms like our Planetary Computer and our AI for Good Lab are helping us find new ways to address the world's most pressing challenges.",
+      "evidence_ids": [
+        "ev_b11e21ed",
+        "ev_c6129479",
+        "ev_dc6980e9"
+      ],
+      "section": null,
+      "page_start": 5,
+      "page_end": 5,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.682302158016096,
+      "dense_rank": 4,
+      "dense_score": 0.682302158016096,
+      "rrf_score": 0.015625,
+      "rank": 8,
+      "bm25_rank": null,
+      "evidence_selection_score": 0.7291208791208791,
+      "expansion_type": "retrieved",
+      "expansion_sources": [
+        "retrieved"
+      ],
+      "page": 5
+    }
+  ],
+  "answer_origin": "model_generation",
+  "retrieved_chunks": 8,
+  "validation": {
+    "status": "PASS",
+    "question": "What did management say about AI strategy or investment?",
+    "citation_results": [],
+    "numerical_validation": {
+      "status": "NOT_APPLICABLE"
+    },
+    "period_validation": {
+      "status": "PASS",
+      "issues": []
+    },
+    "fact_validation": {
+      "status": "PASS",
+      "issues": [],
+      "checked_claims": 0
+    },
+    "evidence_grounding": "PASS",
+    "issues": [],
+    "validated_evidence_ids": [
+      "ev_5a889d56",
+      "ev_2afc94ef",
+      "ev_50f39a19",
+      "ev_c51fae3c",
+      "ev_08462084",
+      "ev_564f8923",
+      "ev_736d06ba",
+      "ev_c9559c10",
+      "ev_c25c2eab",
+      "ev_95f9d605",
+      "ev_600d2405",
+      "ev_2e17ce97",
+      "ev_5fecbb1c",
+      "ev_85336fd8",
+      "ev_d3e410cb",
+      "ev_636458b5",
+      "ev_8e2247c4",
+      "ev_aabd53d8",
+      "ev_4ce00e5a",
+      "ev_dc6980e9",
+      "ev_c6129479",
+      "ev_5467bfa9",
+      "ev_4adbb0b6",
+      "ev_d8afc0ed",
+      "ev_60ca7e33",
+      "ev_d1847181",
+      "ev_6cec2223",
+      "ev_a9966998",
+      "ev_c4437208",
+      "ev_2dc6bbc3",
+      "ev_4ea06d19",
+      "ev_4f772875",
+      "ev_3a98d3fa",
+      "ev_54bcd313",
+      "ev_94436309",
+      "ev_6335ff31",
+      "ev_1cf785bc",
+      "ev_91174eb2",
+      "ev_1f3645f8",
+      "ev_5aed7968",
+      "ev_91a1c0ba",
+      "ev_2fe00b74",
+      "ev_cdf88c0f",
+      "ev_403961ac",
+      "ev_ac8ed071",
+      "ev_49c8f093",
+      "ev_83a62e9c",
+      "ev_22614145",
+      "ev_38b4a419",
+      "ev_5ad23c59",
+      "ev_524db0e5",
+      "ev_51175d1d",
+      "ev_6509d8ac",
+      "ev_4ac1f616",
+      "ev_541da0ad",
+      "ev_4fe09083",
+      "ev_b11e21ed",
+      "ev_b5836d8c"
+    ]
+  },
+  "answer": "Based on the provided context, management and the company's official descriptions highlight the following regarding their AI strategy and investment:\n\n1.  **Core Mission and Strategy:** Microsoft states that it \"creates platforms and tools powered by AI to deliver innovative solutions that meet the evolving needs of our customers.\" The company is \"committed to making AI available broadly and doing so responsibly\" (Source 2, Source 6).\n2.  **Investment Risks:** Management identifies \"significant investments in products and services that may not achieve expected returns\" and \"substantial investments in cloud and AI strategy that depend on customer demand, technological developments, competitive dynamics, and regulatory condition\" as key risks and uncertainties (Source 2, Source 6, Source 7).\n3.  **Sustainability and Innovation:** The company mentions it is \"learning how to make AI more sustainable by design and improve AI-powered solutions,\" citing platforms like the Planetary Computer and AI for Good Lab as examples of addressing global challenges (Source 8).\n4.  **Execution Risks:** There is a noted \"focus on cloud-based and AI services presenting execution and competitive risks\" (Source 7).\n\nThe context does not provide specific dollar amounts for AI investments, but rather outlines the strategic focus, risks associated with these investments, and the goal of broad, responsible availability.",
+  "abstained": false,
+  "abstention": {
+    "abstained": false,
+    "reason": "NONE",
+    "message": "",
+    "final_validation_status": "PASS",
+    "original_answer": "Based on the provided context, management and the company's official descriptions highlight the following regarding their AI strategy and investment:\n\n1.  **Core Mission and Strategy:** Microsoft states that it \"creates platforms and tools powered by AI to deliver innovative solutions that meet the evolving needs of our customers.\" The company is \"committed to making AI available broadly and doing so responsibly\" (Source 2, Source 6).\n2.  **Investment Risks:** Management identifies \"significant investments in products and services that may not achieve expected returns\" and \"substantial investments in cloud and AI strategy that depend on customer demand, technological developments, competitive dynamics, and regulatory condition\" as key risks and uncertainties (Source 2, Source 6, Source 7).\n3.  **Sustainability and Innovation:** The company mentions it is \"learning how to make AI more sustainable by design and improve AI-powered solutions,\" citing platforms like the Planetary Computer and AI for Good Lab as examples of addressing global challenges (Source 8).\n4.  **Execution Risks:** There is a noted \"focus on cloud-based and AI services presenting execution and competitive risks\" (Source 7).\n\nThe context does not provide specific dollar amounts for AI investments, but rather outlines the strategic focus, risks associated with these investments, and the goal of broad, responsible availability."
+  },
+  "cache": {
+    "hit": false
+  },
+  "conversation_id": "conv_e352a17359b0",
+  "usage": {
+    "calls": [
+      {
+        "stage": "generate",
+        "provider": "groq",
+        "model": "qwen/qwen3.8-27b",
+        "status": "success",
+        "seconds": 1.6181335999972362,
+        "input_tokens": 2355,
+        "output_tokens": 274,
+        "cached_input_tokens": null
+      }
+    ],
+    "api_attempts": 1,
+    "token_usage_complete": true,
+    "cached_input_tokens": null,
+    "input_tokens": 2355,
+    "output_tokens": 274,
+    "wall_seconds": 2.4213898000016343,
+    "cost_usd": null,
+    "cost_status": "requires_versioned_price_schedule"
+  },
+  "workflow": {
+    "engine": "langgraph",
+    "version": "v1-source-bound-3",
+    "request_id": "1c16ec6f36544a0198907eef6c71a634",
+    "route": "rag",
+    "nodes": [
+      "load_memory",
+      "analyze",
+      "cag",
+      "answer_cache",
+      "rewrite",
+      "hybrid_retrieve",
+      "knowledge_retrieve",
+      "select_context",
+      "prepare_context",
+      "calculate",
+      "generate",
+      "validate",
+      "finalize",
+      "persist_memory"
+    ],
+    "stage_seconds": {
+      "load_memory": 0.00011169999925186858,
+      "analyze": 0.00013190000026952475,
+      "cag": 1.4199998986441642e-05,
+      "answer_cache": 1.4199998986441642e-05,
+      "rewrite": 1.0699997801566496e-05,
+      "hybrid_retrieve": 0.7767486000011559,
+      "knowledge_retrieve": 0.004452699999092147,
+      "select_context": 0.0011269000024185516,
+      "prepare_context": 0.001147899998613866,
+      "calculate": 3.139999898849055e-05,
+      "generate": 1.6185512999982166,
+      "validate": 0.006265200001507765,
+      "finalize": 6.539999958476983e-05
+    },
+    "knowledge_diagnostics": {
+      "company_memory": {
+        "evidence_ids": [],
+        "rehydrated_chunks": 0,
+        "new_candidates": 0
+      },
+      "graph": {
+        "evidence_ids": [],
+        "rehydrated_chunks": 0,
+        "new_candidates": 0
+      },
+      "selected_sources_with_graph_evidence": 0
+    }
+  },
+  "retrieved_candidates": [
+    {
+      "chunk_id": "chk_349fb57c25eb614a",
+      "document_id": "msft_fy26_q4_earnings",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "Microsoft (Nasdaq \"MSFT\" @microsoft) creates platforms and tools powered by AI to deliver innovative solutions that meet the evolving needs of our customers. The technology company is committed to making AI available broadly and doing so responsibly, with a mission to empower every person and every organization on the planet to achieve more.\n\n# Selected Product and Service Information Constant Currency Reconciliation\n\ndevelopment, delivery, and maintenance of competitive cloud-based and AI products and services that achieve broad customer adoption and sustainable revenue growth;\n\n# About Microsoft\n\nsignificant investments in products and services that may not achieve expected returns;\n\nsubstantial investments in cloud and AI strategy that depend on customer demand, technological developments, competitive dynamics, and regulatory condition;\n\n# Forward-Looking Statements\n\nThree Months Ended June 30,\n\nintense competition in all of our markets that could adversely affect our results of operations;",
+      "evidence_ids": [
+        "ev_50f39a19",
+        "ev_5a889d56",
+        "ev_736d06ba",
+        "ev_95f9d605",
+        "ev_ac8ed071",
+        "ev_c51fae3c",
+        "ev_c9559c10",
+        "ev_cdf88c0f",
+        "ev_d3e410cb"
+      ],
+      "section": null,
+      "page_start": 5,
+      "page_end": 5,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.665424764156346,
+      "dense_rank": 10,
+      "dense_score": 0.665424764156346,
+      "bm25_rank": 2,
+      "rrf_score": 0.03345622119815668,
+      "rank": 1
+    },
+    {
+      "chunk_id": "chk_25232ca2ab4864e7",
+      "document_id": "msft_fy25_q1_earnings",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "Flexible Payments\n\n\u56de\n\nin\n\nMicrosoft Store Promise\n\n$512.70\n\nAI for education\n\n$517.31\n\n# What's new\n\nQuotes delayed by up to 15 minutes.\n\nSEC Filings\ue76c\n\nMicrosoft 365 Education\n\nShare this page\n\nDevices for education\n\nHow to buy for your school\n\nSurface Pro\n\nAbout Microsoft",
+      "evidence_ids": [
+        "ev_49c8f093",
+        "ev_4adbb0b6",
+        "ev_4ea06d19",
+        "ev_4f772875",
+        "ev_524db0e5",
+        "ev_5467bfa9",
+        "ev_54bcd313",
+        "ev_564f8923",
+        "ev_5ad23c59",
+        "ev_5aed7968",
+        "ev_60ca7e33",
+        "ev_636458b5",
+        "ev_6509d8ac",
+        "ev_6cec2223",
+        "ev_85336fd8",
+        "ev_94436309"
+      ],
+      "page_start": 8,
+      "page_end": 8,
+      "section": null,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "bm25_score": 12.059298265928268,
+      "bm25_rank": 1,
+      "rrf_score": 0.018032786885245903,
+      "rank": 2,
+      "dense_rank": null
+    },
+    {
+      "chunk_id": "chk_b7514c8ae7f27c7b",
+      "document_id": "msft_fy26_q3_earnings",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "\"We are focused on delivering cloud and AI infrastructure and solutions that empower every business to eval-max their outcomes in the agentic computing era,\" said Satya Nadella, chairman and chief executive officer of Microsoft. \"Our AI business surpassed an annual revenue run rate of $37 billion, up 123% yearover-year.\"\n\nRevenue in Productivity and Business Processes was $35.0 billion and increased 17% (up 13% in constant currency), with the following business highlights:\n\nOperating income was $38.4 billion and increased 20% (up 16% in constant currency)\n\nNon-GAAP results exclude the impact from investments in OpenAI, explained in the Non-GAAP Definition section below\n\nThe following table reconciles our financial results reported in accordance with generally accepted accounting principles (GAAP) to non-GAAP financial results. Additional information regarding our nonGAAP definition is provided below. All growth comparisons relate to the corresponding period in the last fiscal year.",
+      "evidence_ids": [
+        "ev_a442f32b",
+        "ev_a68a47a2",
+        "ev_ad119e1e",
+        "ev_bbe218d4",
+        "ev_d1c2320b"
+      ],
+      "section": null,
+      "page_start": 1,
+      "page_end": 1,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.681105136871343,
+      "dense_rank": 5,
+      "dense_score": 0.681105136871343,
+      "rrf_score": 0.016923076923076926,
+      "rank": 3,
+      "bm25_rank": null
+    },
+    {
+      "chunk_id": "chk_f494b30b570c1c08",
+      "document_id": "msft_fy25_q4_earnings",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "abuse of our advertising, professional, marketplace, or gaming platforms that may harm our reputation or user engagement;\n\ncatastrophic events or geopolitical conditions, such as the COVID-19 pandemic, that could disrupt our business;\n\nacquisitions, joint ventures, and strategic alliances that could have an adverse effect on our business;\n\nsupply or quality problems;\n\nissues about the use of AI in our offerings that may result in reputational or competitive harm, or liability;\n\nadverse economic or market conditions that could harm our business;\n\ndisclosure and misuse of personal data that could cause liability and harm to our reputation;\n\nFor more information about risks and uncertainties associated with Microsoft's business, please refer to the \"Management's Discussion and Analysis of Financial Condition and Results of Operations\" and \"Risk Factors\" sections of Microsoft's SEC filings, including, but not limited to, its annual report on Form 10-K and quarterly reports on Form 10-Q, copies of which may be obtained by contacting Microsoft's Investor Relations department at (800) 285-7772 or at Microsoft's Investor Relations website at http://www.microsoft.com/enus/investor.",
+      "evidence_ids": [
+        "ev_1cf785bc",
+        "ev_2fe00b74",
+        "ev_3a98d3fa",
+        "ev_4ce00e5a",
+        "ev_4fe09083",
+        "ev_51175d1d",
+        "ev_5fecbb1c",
+        "ev_600d2405"
+      ],
+      "page_start": 3,
+      "page_end": 3,
+      "section": null,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "bm25_score": 8.588581708766238,
+      "bm25_rank": 5,
+      "rrf_score": 0.016923076923076926,
+      "rank": 4,
+      "dense_rank": null
+    },
+    {
+      "chunk_id": "chk_7fa20b808a2462a7",
+      "document_id": "msft_fy26_q3_earnings",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "Microsoft (Nasdaq \"MSFT\" @microsoft) creates platforms and tools powered by AI to deliver innovative solutions that meet the evolving needs of our customers. The technology company is committed to making AI available broadly and doing so responsibly, with a mission to empower every person and every organization on the planet to achieve more.\n\nStatements in this release that are \"forward-looking statements\" are based on current expectations and assumptions that are subject to risks and uncertainties. Actual results could differ materially because of factors such as:\n\nintense competition in all of our markets that could adversely affect our results of operations;\n\nsignificant investments in products and services that may not achieve expected returns;\n\nacquisitions, joint ventures, and strategic alliances that could have an adverse effect on our business;\n\nabuse of our advertising, professional, marketplace, or gaming platforms that may harm our reputation or user engagement;\n\nthe dependence of our business on our ability to attract and retain talented employees.\n\nclaims against us that could result in adverse outcomes in legal disputes;",
+      "evidence_ids": [
+        "ev_83a62e9c",
+        "ev_8e2247c4",
+        "ev_91174eb2",
+        "ev_c4437208",
+        "ev_d8afc0ed",
+        "ev_08462084",
+        "ev_22614145",
+        "ev_2afc94ef"
+      ],
+      "section": null,
+      "page_start": 4,
+      "page_end": 5,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.677243392303193,
+      "dense_rank": 6,
+      "dense_score": 0.677243392303193,
+      "rrf_score": 0.01666666666666667,
+      "rank": 5,
+      "bm25_rank": null
+    },
+    {
+      "chunk_id": "chk_023f3eb47596f2bd",
+      "document_id": "msft_fy25_q1_earnings",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "significant investments in products and services that may not achieve expected returns;\n\nabuse of our advertising, professional, marketplace, or gaming platforms that may harm our reputation or user engagement;\n\nMicrosoft (Nasdaq \"MSFT\" @microsoft) creates platforms and tools powered by AI to deliver innovative solutions that meet the evolving needs of our customers. The technology company is committed to making AI available broadly and doing so responsibly, with a mission to empower every person and every organization on the planet to achieve more.\n\nfocus on cloud-based and AI services presenting execution and competitive risks;\n\ncyberattacks and security vulnerabilities that could lead to reduced revenue, increased costs, liability claims, or harm to our reputation or competitive position;\n\nWe have recast certain prior period amounts to conform to the way we internally manage and monitor our business.",
+      "evidence_ids": [
+        "ev_91a1c0ba",
+        "ev_a9966998",
+        "ev_aabd53d8",
+        "ev_b5836d8c",
+        "ev_c25c2eab",
+        "ev_d1847181"
+      ],
+      "section": null,
+      "page_start": 2,
+      "page_end": 2,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.673074345175884,
+      "dense_rank": 7,
+      "dense_score": 0.673074345175884,
+      "rrf_score": 0.016417910447761194,
+      "rank": 6,
+      "bm25_rank": null
+    },
+    {
+      "chunk_id": "chk_580c28de531445de",
+      "document_id": "msft_fy26_q3_earnings",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "damage to our reputation or our brands that may harm our business and results of operations;\n\nissues about the use of AI in our offerings that may result in reputational or competitive harm, or liability;\n\nsupply or quality problems;\n\nexposure to increased economic and operational uncertainties from operating a global business, including the effects of foreign currency exchange; and\n\nclaims that Microsoft has infringed the intellectual property rights of others;",
+      "evidence_ids": [
+        "ev_38b4a419",
+        "ev_403961ac",
+        "ev_4ac1f616",
+        "ev_541da0ad",
+        "ev_6335ff31"
+      ],
+      "page_start": 5,
+      "page_end": 5,
+      "section": null,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "bm25_score": 7.657710965257952,
+      "bm25_rank": 7,
+      "rrf_score": 0.016417910447761194,
+      "rank": 7,
+      "dense_rank": null
+    },
+    {
+      "chunk_id": "chk_817ccd2ed5ee5da3",
+      "document_id": "msft_fy25_annual_annual",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "Striking this balance is hard work, and few companies over the years have been able to do it. To succeed, we must continue to think in decades but execute in quarters, approaching each day with the humility and curiosity required to continuously improve, while being guided by our bold vision for the future.\n\nBut it is not some far off vision-we are already seeing what's possible when AI reaches the frontlines of human potential, helping small businesses become more productive, multinationals more competitive, nonprofits more effective, governments more efficient, and improving healthcare and education outcomes.",
+      "evidence_ids": [
+        "ev_d4fb6ce1",
+        "ev_e1ce7150"
+      ],
+      "section": null,
+      "page_start": 2,
+      "page_end": 2,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.718039035797124,
+      "dense_rank": 1,
+      "dense_score": 0.718039035797124,
+      "rrf_score": 0.01639344262295082,
+      "rank": 8,
+      "bm25_rank": null
+    },
+    {
+      "chunk_id": "chk_cb72c0e5ee2c0489",
+      "document_id": "msft_fy25_q4_earnings",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "# What's new",
+      "evidence_ids": [
+        "ev_910e47f3"
+      ],
+      "page_start": 9,
+      "page_end": 9,
+      "section": null,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "bm25_score": 7.621826707141729,
+      "bm25_rank": 8,
+      "rrf_score": 0.016176470588235296,
+      "rank": 9,
+      "dense_rank": null
+    },
+    {
+      "chunk_id": "chk_810ea47997385d14",
+      "document_id": "msft_fy25_annual_annual",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "# MARKET AND STOCKHOLDERS\n\n\"We helped billions become skilled in AI\"\n\nSatya Nadella Chairman and Chief Executive Officer October 15, 2025\n\nOur common stock is traded on the NASDAQ Stock Market under the symbol MSFT. On July 24, 2025, there were 77,014 registered holders of record of our common stock.\n\n# Share Repurchases\n\n\"We changed the way people learn\"\n\n\"Speech is now a standard human-machine interface\"\n\n\"Access to millions of agents powered by orders of magnitude larger models\"\n\n\"Using AI to improve the lived experience for people with disabilities\"\n\n# ISSUER PURCHASES OF EQUITY SECURITIES, DIVIDENDS, AND STOCK PERFORMANCE",
+      "evidence_ids": [
+        "ev_5aac557f",
+        "ev_7d866368",
+        "ev_80f2b9a9",
+        "ev_86f45732",
+        "ev_882eb013",
+        "ev_927b5a61",
+        "ev_b5caa673",
+        "ev_bd067126",
+        "ev_d74bcd52",
+        "ev_db79af02"
+      ],
+      "section": null,
+      "page_start": 6,
+      "page_end": 6,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.698272052252774,
+      "dense_rank": 2,
+      "dense_score": 0.698272052252774,
+      "rrf_score": 0.016129032258064516,
+      "rank": 10,
+      "bm25_rank": null
+    },
+    {
+      "chunk_id": "chk_ea706a6cbf82cbad",
+      "document_id": "msft_fy25_annual_annual",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "Our growth mindset is essential to our ability to continue leading this AI era. It enables us to innovate both within Microsoft and with those we serve. We must be learn-it-alls, willing to experiment, guided by evaluations, and committed to continuous improvement. I am continually impressed by how our people do just that.\n\nWe are focused on being Customer Zero, applying AI to reduce toil and improve flow in our own work while creating a playbook we can share with the world.\n\n**\n\nMaking progress on these commitments takes time. But here, too-we are guided by a bold vision, thinking in decades and executing in quarters.\n\nAnother key component of earning trust is contributing to a safer online ecosystem, including protecting those who use our services from illegal and harmful content and conduct. We continue to take new steps to advance safety, especially for children, while balancing our commitments to free expression and privacy. Over the past year, we've focused on addressing risks related to abusive AI-generated content and partnered with StopNCII.org to detect victim-reported imagery in Bing. Discussion & Analysis",
+      "evidence_ids": [
+        "ev_4ad7383c",
+        "ev_5e5b302c",
+        "ev_646e4f5b",
+        "ev_89ef3733",
+        "ev_9fc27768"
+      ],
+      "section": null,
+      "page_start": 5,
+      "page_end": 5,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.689922649268957,
+      "dense_rank": 3,
+      "dense_score": 0.689922649268957,
+      "rrf_score": 0.015873015873015872,
+      "rank": 11,
+      "bm25_rank": null
+    },
+    {
+      "chunk_id": "chk_ab9c7000aef708cb",
+      "document_id": "msft_fy25_annual_annual",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "I asked our team: What are you working on today that, 15 years from now, you will look back on and say, \"we got it right\"? Hundreds of answers poured in spanning near-term priorities and long-term ambitions alike: Discussion & Analysis\n\nOn September 14, 2021, our Board of Directors approved a share repurchase program authorizing up to $60.0 billion in share repurchases. This share repurchase program commenced in November 2021 and was completed in April 2025.\n\n# SHARE REPURCHASES AND DIVIDENDS\n\n# Dividends\n\n# $60.0 billion in share repurchases. This share repurchase program commenced in April 2025, following Annual Report 2025\n\nWe repurchased the following shares of common stock under the share repurchase programs:",
+      "evidence_ids": [
+        "ev_e8b7ccf4",
+        "ev_ec5da34c",
+        "ev_f6407f1d",
+        "ev_2187b4d9",
+        "ev_4021f946",
+        "ev_54b75d7f"
+      ],
+      "page_start": 6,
+      "page_end": 7,
+      "section": null,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "bm25_score": 9.859454817405995,
+      "bm25_rank": 3,
+      "rrf_score": 0.015873015873015872,
+      "rank": 12,
+      "dense_rank": null
+    },
+    {
+      "chunk_id": "chk_9e5246b619153a7c",
+      "document_id": "msft_fy25_annual_annual",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "In July, after we reported our earnings results-including surpassing $75 billion in annual Azure revenue for the first time-I shared a reflection with all employees. Fifteen years ago, when we set out on our cloud journey, we had a bold vision, and we persisted through all the ups and downs.\n\nWe're also embracing a new way of working-one that expands job scopes, reduces handoffs, and gives teams tools to scale productivity in nonlinear ways. This isn't just about driving efficiency. It's about empowering our people to dream bigger and get to \"job complete\" faster, with less friction and greater impact than ever before.\n\nWe are learning how to make AI more sustainable by design and improve AI-powered solutions. Platforms like our Planetary Computer and our AI for Good Lab are helping us find new ways to address the world's most pressing challenges.",
+      "evidence_ids": [
+        "ev_b11e21ed",
+        "ev_c6129479",
+        "ev_dc6980e9"
+      ],
+      "section": null,
+      "page_start": 5,
+      "page_end": 5,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.682302158016096,
+      "dense_rank": 4,
+      "dense_score": 0.682302158016096,
+      "rrf_score": 0.015625,
+      "rank": 13,
+      "bm25_rank": null
+    },
+    {
+      "chunk_id": "chk_67cfdcc685885613",
+      "document_id": "msft_fy25_annual_annual",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "Our consolidated financial statements and accompanying notes are prepared in accordance with GAAP. Preparing consolidated financial statements requires management to make estimates and assumptions that affect the reported amounts of assets, liabilities, revenue, and expenses. Critical accounting estimates are those estimates that involve a significant level of estimation uncertainty and could have a material impact on our financial condition or results of operations. We have critical accounting estimates in the areas of revenue recognition, impairment of investment securities, goodwill, research and development costs, legal and other contingencies, and income taxes.\n\nRefer to Note 1 - Accounting Policies of the Notes to Financial Statements.\n\nImpairment of Investment Securities",
+      "evidence_ids": [
+        "ev_1f3645f8",
+        "ev_2dc6bbc3",
+        "ev_2e17ce97"
+      ],
+      "page_start": 32,
+      "page_end": 32,
+      "section": null,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "bm25_score": 8.747236551686074,
+      "bm25_rank": 4,
+      "rrf_score": 0.015625,
+      "rank": 14,
+      "dense_rank": null
+    },
+    {
+      "chunk_id": "chk_7e65a2ec21e37d06",
+      "document_id": "msft_fy25_q1_earnings",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "\"AI-driven transformation is changing work, work artifacts, and workflow across every role, function, and business process, \" said Satya Nadella, chairman and chief executive officer of Microsoft. \"We are expanding our opportunity and winning new customers as we help them apply our AI platforms and tools to drive new growth and operating leverage. \"\n\nWindows OEM and Devices revenue increased 2%\n\nHere are the major product releases and other highlights for the quarter, organized by product categories, to help illustrate how we are accelerating innovation across our businesses while expanding our market opportunities.",
+      "evidence_ids": [
+        "ev_41b7b495",
+        "ev_432c3635",
+        "ev_49b4f4df"
+      ],
+      "section": null,
+      "page_start": 1,
+      "page_end": 1,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.66324108808408,
+      "dense_rank": 11,
+      "dense_score": 0.66324108808408,
+      "rrf_score": 0.015492957746478875,
+      "rank": 15,
+      "bm25_rank": null
+    }
+  ],
+  "context_candidates": [
+    {
+      "chunk_id": "chk_f494b30b570c1c08",
+      "document_id": "msft_fy25_q4_earnings",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "abuse of our advertising, professional, marketplace, or gaming platforms that may harm our reputation or user engagement;\n\ncatastrophic events or geopolitical conditions, such as the COVID-19 pandemic, that could disrupt our business;\n\nacquisitions, joint ventures, and strategic alliances that could have an adverse effect on our business;\n\nsupply or quality problems;\n\nissues about the use of AI in our offerings that may result in reputational or competitive harm, or liability;\n\nadverse economic or market conditions that could harm our business;\n\ndisclosure and misuse of personal data that could cause liability and harm to our reputation;\n\nFor more information about risks and uncertainties associated with Microsoft's business, please refer to the \"Management's Discussion and Analysis of Financial Condition and Results of Operations\" and \"Risk Factors\" sections of Microsoft's SEC filings, including, but not limited to, its annual report on Form 10-K and quarterly reports on Form 10-Q, copies of which may be obtained by contacting Microsoft's Investor Relations department at (800) 285-7772 or at Microsoft's Investor Relations website at http://www.microsoft.com/enus/investor.",
+      "evidence_ids": [
+        "ev_1cf785bc",
+        "ev_2fe00b74",
+        "ev_3a98d3fa",
+        "ev_4ce00e5a",
+        "ev_4fe09083",
+        "ev_51175d1d",
+        "ev_5fecbb1c",
+        "ev_600d2405"
+      ],
+      "page_start": 3,
+      "page_end": 3,
+      "section": null,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "bm25_score": 8.588581708766238,
+      "bm25_rank": 5,
+      "rrf_score": 0.016923076923076926,
+      "rank": 4,
+      "dense_rank": null,
+      "evidence_selection_score": 1.3178571428571426,
+      "expansion_type": "retrieved",
+      "expansion_sources": [
+        "retrieved"
+      ]
+    },
+    {
+      "chunk_id": "chk_349fb57c25eb614a",
+      "document_id": "msft_fy26_q4_earnings",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "Microsoft (Nasdaq \"MSFT\" @microsoft) creates platforms and tools powered by AI to deliver innovative solutions that meet the evolving needs of our customers. The technology company is committed to making AI available broadly and doing so responsibly, with a mission to empower every person and every organization on the planet to achieve more.\n\n# Selected Product and Service Information Constant Currency Reconciliation\n\ndevelopment, delivery, and maintenance of competitive cloud-based and AI products and services that achieve broad customer adoption and sustainable revenue growth;\n\n# About Microsoft\n\nsignificant investments in products and services that may not achieve expected returns;\n\nsubstantial investments in cloud and AI strategy that depend on customer demand, technological developments, competitive dynamics, and regulatory condition;\n\n# Forward-Looking Statements\n\nThree Months Ended June 30,\n\nintense competition in all of our markets that could adversely affect our results of operations;",
+      "evidence_ids": [
+        "ev_50f39a19",
+        "ev_5a889d56",
+        "ev_736d06ba",
+        "ev_95f9d605",
+        "ev_ac8ed071",
+        "ev_c51fae3c",
+        "ev_c9559c10",
+        "ev_cdf88c0f",
+        "ev_d3e410cb"
+      ],
+      "section": null,
+      "page_start": 5,
+      "page_end": 5,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.665424764156346,
+      "dense_rank": 10,
+      "dense_score": 0.665424764156346,
+      "bm25_rank": 2,
+      "rrf_score": 0.03345622119815668,
+      "rank": 1,
+      "evidence_selection_score": 1.1071428571428572,
+      "expansion_type": "retrieved",
+      "expansion_sources": [
+        "retrieved"
+      ]
+    },
+    {
+      "chunk_id": "chk_580c28de531445de",
+      "document_id": "msft_fy26_q3_earnings",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "damage to our reputation or our brands that may harm our business and results of operations;\n\nissues about the use of AI in our offerings that may result in reputational or competitive harm, or liability;\n\nsupply or quality problems;\n\nexposure to increased economic and operational uncertainties from operating a global business, including the effects of foreign currency exchange; and\n\nclaims that Microsoft has infringed the intellectual property rights of others;",
+      "evidence_ids": [
+        "ev_38b4a419",
+        "ev_403961ac",
+        "ev_4ac1f616",
+        "ev_541da0ad",
+        "ev_6335ff31"
+      ],
+      "page_start": 5,
+      "page_end": 5,
+      "section": null,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "bm25_score": 7.657710965257952,
+      "bm25_rank": 7,
+      "rrf_score": 0.016417910447761194,
+      "rank": 7,
+      "dense_rank": null,
+      "evidence_selection_score": 1.0214285714285714,
+      "expansion_type": "retrieved",
+      "expansion_sources": [
+        "retrieved"
+      ]
+    },
+    {
+      "chunk_id": "chk_67cfdcc685885613",
+      "document_id": "msft_fy25_annual_annual",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "Our consolidated financial statements and accompanying notes are prepared in accordance with GAAP. Preparing consolidated financial statements requires management to make estimates and assumptions that affect the reported amounts of assets, liabilities, revenue, and expenses. Critical accounting estimates are those estimates that involve a significant level of estimation uncertainty and could have a material impact on our financial condition or results of operations. We have critical accounting estimates in the areas of revenue recognition, impairment of investment securities, goodwill, research and development costs, legal and other contingencies, and income taxes.\n\nRefer to Note 1 - Accounting Policies of the Notes to Financial Statements.\n\nImpairment of Investment Securities",
+      "evidence_ids": [
+        "ev_1f3645f8",
+        "ev_2dc6bbc3",
+        "ev_2e17ce97"
+      ],
+      "page_start": 32,
+      "page_end": 32,
+      "section": null,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "bm25_score": 8.747236551686074,
+      "bm25_rank": 4,
+      "rrf_score": 0.015625,
+      "rank": 14,
+      "dense_rank": null,
+      "evidence_selection_score": 1.0142857142857142,
+      "expansion_type": "retrieved",
+      "expansion_sources": [
+        "retrieved"
+      ]
+    },
+    {
+      "chunk_id": "chk_25232ca2ab4864e7",
+      "document_id": "msft_fy25_q1_earnings",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "Flexible Payments\n\n\u56de\n\nin\n\nMicrosoft Store Promise\n\n$512.70\n\nAI for education\n\n$517.31\n\n# What's new\n\nQuotes delayed by up to 15 minutes.\n\nSEC Filings\ue76c\n\nMicrosoft 365 Education\n\nShare this page\n\nDevices for education\n\nHow to buy for your school\n\nSurface Pro\n\nAbout Microsoft",
+      "evidence_ids": [
+        "ev_49c8f093",
+        "ev_4adbb0b6",
+        "ev_4ea06d19",
+        "ev_4f772875",
+        "ev_524db0e5",
+        "ev_5467bfa9",
+        "ev_54bcd313",
+        "ev_564f8923",
+        "ev_5ad23c59",
+        "ev_5aed7968",
+        "ev_60ca7e33",
+        "ev_636458b5",
+        "ev_6509d8ac",
+        "ev_6cec2223",
+        "ev_85336fd8",
+        "ev_94436309"
+      ],
+      "page_start": 8,
+      "page_end": 8,
+      "section": null,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "bm25_score": 12.059298265928268,
+      "bm25_rank": 1,
+      "rrf_score": 0.018032786885245903,
+      "rank": 2,
+      "dense_rank": null,
+      "evidence_selection_score": 0.7714285714285715,
+      "expansion_type": "retrieved",
+      "expansion_sources": [
+        "retrieved"
+      ]
+    },
+    {
+      "chunk_id": "chk_7fa20b808a2462a7",
+      "document_id": "msft_fy26_q3_earnings",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "Microsoft (Nasdaq \"MSFT\" @microsoft) creates platforms and tools powered by AI to deliver innovative solutions that meet the evolving needs of our customers. The technology company is committed to making AI available broadly and doing so responsibly, with a mission to empower every person and every organization on the planet to achieve more.\n\nStatements in this release that are \"forward-looking statements\" are based on current expectations and assumptions that are subject to risks and uncertainties. Actual results could differ materially because of factors such as:\n\nintense competition in all of our markets that could adversely affect our results of operations;\n\nsignificant investments in products and services that may not achieve expected returns;\n\nacquisitions, joint ventures, and strategic alliances that could have an adverse effect on our business;\n\nabuse of our advertising, professional, marketplace, or gaming platforms that may harm our reputation or user engagement;\n\nthe dependence of our business on our ability to attract and retain talented employees.\n\nclaims against us that could result in adverse outcomes in legal disputes;",
+      "evidence_ids": [
+        "ev_83a62e9c",
+        "ev_8e2247c4",
+        "ev_91174eb2",
+        "ev_c4437208",
+        "ev_d8afc0ed",
+        "ev_08462084",
+        "ev_22614145",
+        "ev_2afc94ef"
+      ],
+      "section": null,
+      "page_start": 4,
+      "page_end": 5,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.677243392303193,
+      "dense_rank": 6,
+      "dense_score": 0.677243392303193,
+      "rrf_score": 0.01666666666666667,
+      "rank": 5,
+      "bm25_rank": null,
+      "evidence_selection_score": 0.7414285714285714,
+      "expansion_type": "retrieved",
+      "expansion_sources": [
+        "retrieved"
+      ]
+    },
+    {
+      "chunk_id": "chk_023f3eb47596f2bd",
+      "document_id": "msft_fy25_q1_earnings",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "significant investments in products and services that may not achieve expected returns;\n\nabuse of our advertising, professional, marketplace, or gaming platforms that may harm our reputation or user engagement;\n\nMicrosoft (Nasdaq \"MSFT\" @microsoft) creates platforms and tools powered by AI to deliver innovative solutions that meet the evolving needs of our customers. The technology company is committed to making AI available broadly and doing so responsibly, with a mission to empower every person and every organization on the planet to achieve more.\n\nfocus on cloud-based and AI services presenting execution and competitive risks;\n\ncyberattacks and security vulnerabilities that could lead to reduced revenue, increased costs, liability claims, or harm to our reputation or competitive position;\n\nWe have recast certain prior period amounts to conform to the way we internally manage and monitor our business.",
+      "evidence_ids": [
+        "ev_91a1c0ba",
+        "ev_a9966998",
+        "ev_aabd53d8",
+        "ev_b5836d8c",
+        "ev_c25c2eab",
+        "ev_d1847181"
+      ],
+      "section": null,
+      "page_start": 2,
+      "page_end": 2,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.673074345175884,
+      "dense_rank": 7,
+      "dense_score": 0.673074345175884,
+      "rrf_score": 0.016417910447761194,
+      "rank": 6,
+      "bm25_rank": null,
+      "evidence_selection_score": 0.7380952380952381,
+      "expansion_type": "retrieved",
+      "expansion_sources": [
+        "retrieved"
+      ]
+    },
+    {
+      "chunk_id": "chk_9e5246b619153a7c",
+      "document_id": "msft_fy25_annual_annual",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "In July, after we reported our earnings results-including surpassing $75 billion in annual Azure revenue for the first time-I shared a reflection with all employees. Fifteen years ago, when we set out on our cloud journey, we had a bold vision, and we persisted through all the ups and downs.\n\nWe're also embracing a new way of working-one that expands job scopes, reduces handoffs, and gives teams tools to scale productivity in nonlinear ways. This isn't just about driving efficiency. It's about empowering our people to dream bigger and get to \"job complete\" faster, with less friction and greater impact than ever before.\n\nWe are learning how to make AI more sustainable by design and improve AI-powered solutions. Platforms like our Planetary Computer and our AI for Good Lab are helping us find new ways to address the world's most pressing challenges.",
+      "evidence_ids": [
+        "ev_b11e21ed",
+        "ev_c6129479",
+        "ev_dc6980e9"
+      ],
+      "section": null,
+      "page_start": 5,
+      "page_end": 5,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.682302158016096,
+      "dense_rank": 4,
+      "dense_score": 0.682302158016096,
+      "rrf_score": 0.015625,
+      "rank": 13,
+      "bm25_rank": null,
+      "evidence_selection_score": 0.7291208791208791,
+      "expansion_type": "retrieved",
+      "expansion_sources": [
+        "retrieved"
+      ]
+    }
+  ],
+  "model_settings": {
+    "model": "qwen/qwen3.8-27b",
+    "provider": "groq",
+    "temperature": 0,
+    "max_tokens": 1024,
+    "use_cross_encoder": false,
+    "memory_regime": "cold_no_memory_no_answer_cache",
+    "indexed_chunks": 782,
+    "documents": 13,
+    "corpus_sha256": "1c19ddac99a3206a16267c346b024bc18a1ca4328e9120312540bb6172b40e94",
+    "benchmark_sha256": "9ada95f637bf8ee5ef63369e3bd743bfb211ff06f29a350634cfad12059e14dd",
+    "code_hashes": {
+      "finance-rag\\orchestration\\abstention.py": "fc44f16f04af6889c3f50eeb5890b97d7b7d6d7706cf398004a3731c71bf6827",
+      "finance-rag\\orchestration\\cag.py": "290b30eacab48cd823b8104f11fc1afb983f36dcfb74192f882e36e034b0d984",
+      "finance-rag\\orchestration\\cag_api.py": "d72f7e9f3af168b93fb570037a44a6fa36b4c7c2afb16f71aff0ec9ffca18594",
+      "finance-rag\\orchestration\\calculator.py": "04b4b9738d37c44a34e85a76c5d9c32ac86eb70274ddeee87040f2426a0d0a35",
+      "finance-rag\\orchestration\\company_memory.py": "c38d4bc853ec2104b4d52c266f086b6a59f6c501f8cea62da678f1c6e1f7025a",
+      "finance-rag\\orchestration\\context_builder.py": "5dfdf2f80b3dbcf8ef8c9f4559b280b070ec445bc5fb8ed3b190c752aa649c2d",
+      "finance-rag\\orchestration\\context_expansion.py": "4d51dd2c414d81eaab653e3f9aafefdc8959387ba7e63c82dd9b5e5163ce671f",
+      "finance-rag\\orchestration\\conversation_memory.py": "1a00bc5cbe6bb1e818a1c8047e85b7c0c8ab3bfc8fbb70e56a089e3aebd43366",
+      "finance-rag\\orchestration\\direct_fact_answer.py": "52f2ef35c99eb4f7cc103cd59fad005503b3aeabd01f5267b33b94a2f6e95172",
+      "finance-rag\\orchestration\\document_scope.py": "4cf63e9bac85e3ac68054afef086a5bf2ed94c5b8c6447d1b4182c991fb5b457",
+      "finance-rag\\orchestration\\evidence_selection.py": "1b98e1ac1b297a65da4c199f79a1689cee7216c7d2ab8d53f220a653b4754054",
+      "finance-rag\\orchestration\\financial_facts.py": "b521212c7f06009eecf7c82ba177e4bdc23ab141add737a70dd15297dd30d050",
+      "finance-rag\\orchestration\\fiscal_periods.py": "5976c71a45c0ed5c636180b0266150c22f57a5b037380096dbf1b1ccace12c18",
+      "finance-rag\\orchestration\\llm_gateway.py": "46e7abe64f89ab732b198587815c21ae0dcc01b091a3061eaa121bb9ccd265be",
+      "finance-rag\\orchestration\\mmr.py": "cdaf32224884293c0061ce1d36b559c4b650efe4bead1574fc7e64e0324237d6",
+      "finance-rag\\orchestration\\query_analyzer.py": "bb3600bf83c8d6c191a56f4611af3d8aa5cbb879ab3573449dbd26cd2ad9b820",
+      "finance-rag\\orchestration\\query_orchestrator.py": "950fa8805b6ef065550896e43c49f2d77001abc4025bf944cf52ec2e34f42037",
+      "finance-rag\\orchestration\\query_rewrite.py": "59ba34e22305818028c0205949bb3f5e7a781bf33cedec4ee77feb24e20e647e",
+      "finance-rag\\orchestration\\self_correction.py": "2d22c444a9e95018c787d65293d19551b2c6ba070aeba6a0a746e04673499db7",
+      "finance-rag\\orchestration\\semantic_cache.py": "5e9fb9078da3cdfb34ebbc45e04dc905b68c90f0543b624f12484ddf3efd195c",
+      "finance-rag\\orchestration\\targeted_retry.py": "d9c3b0c46b06940445df06748333054d7e1a9af9b2a31598980fabb4e6330c31",
+      "finance-rag\\orchestration\\usage_tracking.py": "42ce60d221b9e1a50694b251050549c555401fb1c33cbd3317ee8b819a0bc32f",
+      "finance-rag\\orchestration\\validator.py": "366b721d57cfa4decfee937199685e43789623e566fa2a14a98e23d62395ca3a",
+      "finance-rag\\orchestration\\workflow.py": "cf6761281f2869a4fe663d504dcddc167a49de9b0b80feac0a9baa3cfd0c7e74",
+      "finance-rag\\retrieval\\bm25_retriever.py": "729e73889439c72afa4e70eea77c26a88994ac84aa338687e8265767ff3106b3",
+      "finance-rag\\retrieval\\chunker.py": "f3b50b1fd34fd2b48af7b67f0ab2e6cc700ef2059033fc0be7127626fedef714",
+      "finance-rag\\retrieval\\cross_encoder_reranker.py": "78d666b94ea090d3f0bb7634c6380d42ca587084717da3eb52e691f87ef4d64a",
+      "finance-rag\\retrieval\\hybrid_retriever.py": "769a38cb9ff56740fb1d087347828feb8dab16f17334c2b3b3f1aff6eda99637",
+      "finance-rag\\retrieval\\rrf.py": "bee31118cf77acb6319b68fc666d8b03346b9adbfdb4c4f7e8995a74952216d3",
+      "finance-rag\\verification\\financial_calculation.py": "4becf05c2dc0aa911542daf7926759cf16fe0c6a025c58a8240c97499a81a4c0",
+      "finance-rag\\verification\\operand_binding.py": "7b345287d76c99078f8b079d340e727c153770266c3c45162daf7684ed4e10de",
+      "finance-rag\\verification\\statement_reader.py": "62fa3bca9bbfbbe41ae14931a41ca9728e62bec895333bd5d86947d5ed9e4853",
+      "finance-rag\\verification\\__init__.py": "0cde5bfda09a36436d55c8d5d6173ac1cc0d6618e58a1b47cf3b3602028c77f9",
+      "finance-rag\\graph\\graph_builder.py": "cf480b0a3b5ef1f90695a847f66875a9781d54ce33736c2d1d07cfc35fe14b2f",
+      "finance-rag\\graph\\graph_retriever.py": "8b33a724b7bba9a99992d6b26af4f93b4f53cbcc1e135a1b5fd112c017791e3b",
+      "finance-rag\\graph\\llm_experiment.py": "0cade437a916947cb7eaa00fa6ce6c3cf990063765297e581c5ff9606d3ba892",
+      "finance-rag\\graph\\neo4j_client.py": "396c97771a2aac8a8470bf9817b7d3d3d2647cb880627938d4229d3b6e0bedc8",
+      "finance-rag\\graph\\source_fact_backfill.py": "c3c2341c963deab76c5d282aa8de18376dffe3da46e06f21809b8556865c9d1d",
+      "finance-rag\\graph\\__init__.py": "c0b227fe42cd8468e02c0dc562c559aec0422790982182b85fb45d2fb97c5a64"
+    },
+    "status": "running",
+    "questions": 20,
+    "question_ids": null,
+    "not_held_out": true,
+    "quota_pacing": {
+      "input_tokens_per_window": 8000,
+      "window_seconds": 62,
+      "reservation": "conservative character estimate; observed receipts used after each call"
+    },
+    "statement_tool": "Explicit duration columns and unit captions; up to four statements read as tool evidence separately from the LLM context budget. Exact cells and hashes retained."
+  },
+  "latency_seconds": 2.4214661000005435,
+  "quota_wait_seconds": 0.0,
+  "service_latency_excluding_quota_wait_seconds": 2.4214661000005435,
+  "retrieval_telemetry": {
+    "indexed_chunks": 782,
+    "dense_count": 15,
+    "sparse_count": 15,
+    "hybrid_count": 15,
+    "selected_count": 8,
+    "retrieval_latency_ms": 776.5812873840332,
+    "retrieval_calls": [
+      {
+        "counts": {
+          "dense_candidates": 15,
+          "bm25_candidates": 15,
+          "fused_total": 15
+        },
+        "latency": {
+          "dense": 0.7605791091918945,
+          "bm25": 0.016002178192138672,
+          "rrf": 0.0,
+          "total": 0.7765812873840332
+        }
+      }
+    ],
+    "reranker_enabled": false
+  },
+  "review_status": "pending_human_review",
+  "standard_list_price_estimate_usd": 0.00298
+}

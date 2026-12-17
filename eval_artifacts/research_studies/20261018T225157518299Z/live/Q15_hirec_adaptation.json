@@ -1,0 +1,40 @@
+{
+  "id": "Q15",
+  "question": "Summarize the key financial highlights of Q4 FY26 in three sentences.",
+  "error": true,
+  "error_class": "RateLimitError",
+  "abstained": false,
+  "answer": "",
+  "sources": [],
+  "system": "hirec_adaptation",
+  "faithful_paper_reproduction": false,
+  "rounds": [],
+  "retrieved_candidates": [],
+  "usage": {
+    "calls": [
+      {
+        "stage": "hirec_retrieve",
+        "provider": "groq",
+        "model": "qwen/qwen3.8-27b",
+        "status": "error",
+        "seconds": 0.1175690999998551,
+        "input_tokens": null,
+        "output_tokens": null,
+        "cached_input_tokens": null
+      }
+    ],
+    "api_attempts": 1,
+    "token_usage_complete": false,
+    "input_tokens": null,
+    "output_tokens": null,
+    "wall_seconds": 0.11777320000055624,
+    "cost_usd": null,
+    "cost_status": "requires_versioned_price_schedule"
+  },
+  "latency_seconds": 0.11794000000008964,
+  "quota_wait_seconds": 0.0,
+  "service_latency_excluding_quota_wait_seconds": 0.11794000000008964,
+  "model_call_budget_used": 1,
+  "review_status": "pending_human_review",
+  "standard_list_price_estimate_usd": null
+}

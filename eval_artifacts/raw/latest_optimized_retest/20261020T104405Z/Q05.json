@@ -1,0 +1,1475 @@
+{
+  "id": "Q05",
+  "question": "What was the annual revenue run rate of Microsoft's AI business?",
+  "query": "What was the annual revenue run rate of Microsoft's AI business?",
+  "analysis": {
+    "query": "What was the annual revenue run rate of Microsoft's AI business?",
+    "query_type": "NUMERICAL",
+    "fiscal_periods": [],
+    "fiscal_periods_inferred": false,
+    "target_metrics": [
+      "revenue"
+    ],
+    "document_preference": "earnings",
+    "requires_calculation": true,
+    "direct_fact_lookup": false,
+    "requires_visual_reasoning": false,
+    "requires_multi_document": false,
+    "is_conversational": false,
+    "is_conceptual": false,
+    "is_summary": false
+  },
+  "sources": [
+    {
+      "chunk_id": "chk_409a0dda422040c0",
+      "document_id": "msft_fy25_q2_earnings",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "\"We are innovating across our tech stack and helping customers unlock the full ROI of AI to capture the massive opportunity ahead, \" said Satya Nadella, chairman and chief executive officer of Microsoft. \"Already, our AI business has surpassed an annual revenue run rate of $13 billion, up 175% year-over-year. \"\n\nREDMOND, Wash. - January 29, 2025 - Microsoft Corp. today announced the following results for the quarter ended December 31, 2024, as compared to the corresponding period of last fiscal year:\n\nMicrosoft 365 Commercial products and cloud services revenue increased 15% driven by Microsoft 365 Commercial cloud revenue growth of 16% (up 15% in constant currency)\n\nRevenue in Productivity and Business Processes was $29.4 billion and increased 14% (up 13% in constant currency), with the following business highlights:\n\nDiluted earnings per share was $3.23 and increased 10%\n\nSearch and news advertising revenue excluding traffic acquisition costs increased 21% (up 20% in constant currency)\n\n# Business Highlights\n\nXbox content and services revenue increased 2%\n\n# Microsoft Cloud and AI Strength Drives Second Quarter Results\n\n# Press Release & Webcast\n\nRevenue in More Personal Computing was $14.7 billion and was relatively unchanged, with the following business highlights:",
+      "evidence_ids": [
+        "ev_0b6e98d1",
+        "ev_0e367cf1",
+        "ev_0ff868b0",
+        "ev_1389e011",
+        "ev_1547a62f",
+        "ev_156ddd9a",
+        "ev_1a7a0990",
+        "ev_215591eb",
+        "ev_23b8397d",
+        "ev_292fa12b",
+        "ev_2f25ce03"
+      ],
+      "section": null,
+      "page_start": 1,
+      "page_end": 1,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.862493412197421,
+      "dense_rank": 1,
+      "dense_score": 0.862493412197421,
+      "bm25_rank": 1,
+      "rrf_score": 0.036065573770491806,
+      "rank": 1,
+      "evidence_selection_score": 2.25,
+      "expansion_type": "retrieved",
+      "expansion_sources": [
+        "retrieved"
+      ],
+      "page": 1
+    },
+    {
+      "chunk_id": "chk_b7514c8ae7f27c7b",
+      "document_id": "msft_fy26_q3_earnings",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "\"We are focused on delivering cloud and AI infrastructure and solutions that empower every business to eval-max their outcomes in the agentic computing era,\" said Satya Nadella, chairman and chief executive officer of Microsoft. \"Our AI business surpassed an annual revenue run rate of $37 billion, up 123% yearover-year.\"\n\nRevenue in Productivity and Business Processes was $35.0 billion and increased 17% (up 13% in constant currency), with the following business highlights:\n\nOperating income was $38.4 billion and increased 20% (up 16% in constant currency)\n\nNon-GAAP results exclude the impact from investments in OpenAI, explained in the Non-GAAP Definition section below\n\nThe following table reconciles our financial results reported in accordance with generally accepted accounting principles (GAAP) to non-GAAP financial results. Additional information regarding our nonGAAP definition is provided below. All growth comparisons relate to the corresponding period in the last fiscal year.",
+      "evidence_ids": [
+        "ev_a442f32b",
+        "ev_a68a47a2",
+        "ev_ad119e1e",
+        "ev_bbe218d4",
+        "ev_d1c2320b"
+      ],
+      "section": null,
+      "page_start": 1,
+      "page_end": 1,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.838570375612929,
+      "dense_rank": 2,
+      "dense_score": 0.838570375612929,
+      "bm25_rank": 3,
+      "rrf_score": 0.03520225294418843,
+      "rank": 2,
+      "evidence_selection_score": 2.1999999999999997,
+      "expansion_type": "retrieved",
+      "expansion_sources": [
+        "retrieved"
+      ],
+      "page": 1
+    },
+    {
+      "chunk_id": "chk_5061cfff58f1ad94",
+      "document_id": "msft_fy26_q3_investor",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "# Al Annual Revenue Run Rate\n\n# Microsoft Cloud",
+      "evidence_ids": [
+        "ev_b24e080a",
+        "ev_bc622add"
+      ],
+      "section": null,
+      "page_start": 6,
+      "page_end": 6,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.809846436683943,
+      "dense_rank": 5,
+      "dense_score": 0.809846436683943,
+      "bm25_rank": 2,
+      "rrf_score": 0.029937965260545905,
+      "rank": 3,
+      "evidence_selection_score": 1.3499999999999999,
+      "expansion_type": "retrieved",
+      "expansion_sources": [
+        "retrieved"
+      ],
+      "page": 6
+    },
+    {
+      "chunk_id": "chk_7d51d94d0795d580",
+      "document_id": "msft_fy26_q2_earnings",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "Revenue was $81.3 billion and increased 17% (up 15% in constant currency)\n\n\"Microsoft Cloud revenue crossed $50 billion this quarter, reflecting the strong demand for our portfolio of services,\" said Amy Hood, executive vice president and chief financial officer of Microsoft. \"We exceeded expectations across revenue, operating income, and earnings per share.\"\n\nMicrosoft Cloud revenue was $51.5 billion and increased 26% (up 24% in constant currency), and commercial remaining performance obligation increased 110% to $625 billion.\n\n# Microsoft Cloud and AI Strength Drives Second Quarter Results\n\n\"We are only at the beginning phases of AI diffusion and already Microsoft has built an AI business that is larger than some of our biggest franchises,\" said Satya Nadella, chairman and chief executive officer of Microsoft. \"We are pushing the frontier across our entire AI stack to drive new value for our customers and partners.\"\n\nNet income on a GAAP basis was $38.5 billion and increased 60%, and on a non-GAAP basis was $30.9 billion and increased 23% (up 21% in constant currency)\n\nThree Months Ended December 31,",
+      "evidence_ids": [
+        "ev_4f65f9ca",
+        "ev_679c4217",
+        "ev_9347af95",
+        "ev_94eca393",
+        "ev_a6bce325",
+        "ev_b14cbee5",
+        "ev_bdaad839"
+      ],
+      "section": null,
+      "page_start": 1,
+      "page_end": 1,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.811894726044255,
+      "dense_rank": 3,
+      "dense_score": 0.811894726044255,
+      "bm25_rank": 5,
+      "rrf_score": 0.03438339438339438,
+      "rank": 4,
+      "evidence_selection_score": 1.1833333333333333,
+      "expansion_type": "retrieved",
+      "expansion_sources": [
+        "retrieved"
+      ],
+      "page": 1
+    },
+    {
+      "chunk_id": "chk_8364132394537e75",
+      "document_id": "msft_fy25_q4_earnings",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "\"Cloud and AI is the driving force of business transformation across every industry and sector, \" said Satya Nadella, chairman and chief executive officer of Microsoft. \"We're innovating across the tech stack to help customers adapt and grow in this new era, and this year, Azure surpassed $75 billion in revenue, up 34 percent, driven by growth across all workloads. \"\n\nRevenue in More Personal Computing was $13.5 billion and increased 9%, with the following business highlights:\n\nMicrosoft Corp. today announced the following results for the fiscal year ended June 30, 2025, as compared to the corresponding period of last fiscal year:\n\nMicrosoft 365 Commercial products and cloud services revenue increased 16% (up 15% in constant currency) driven by Microsoft 365 Commercial cloud revenue growth of 18% (up 16% in constant currency)\n\n# Microsoft Cloud and AI Strength Fuels Fourth Quarter Results\n\nLinkedIn revenue increased 9% (up 8% in constant currency)\n\nOperating income was $128.5 billion and increased 17% (up 18% in constant currency)\n\n# Webcast Details\n\nNet income was $27.2 billion and increased 24% (up 22% in constant currency)\n\nNet income was $101.8 billion and increased 16% (up 15% in constant currency)",
+      "evidence_ids": [
+        "ev_9f75d13c",
+        "ev_9fab7ccb",
+        "ev_a0904a5f",
+        "ev_a398242c",
+        "ev_b7a8fae8",
+        "ev_bcfe41cd",
+        "ev_be7430c6",
+        "ev_c15fa919",
+        "ev_c54dd833",
+        "ev_d1761f10"
+      ],
+      "section": null,
+      "page_start": 1,
+      "page_end": 1,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.811388731002813,
+      "dense_rank": 4,
+      "dense_score": 0.811388731002813,
+      "bm25_rank": 9,
+      "rrf_score": 0.03312952898550725,
+      "rank": 5,
+      "evidence_selection_score": 1.1749999999999998,
+      "expansion_type": "retrieved",
+      "expansion_sources": [
+        "retrieved"
+      ],
+      "page": 1
+    },
+    {
+      "chunk_id": "chk_8282b5dec1d09406",
+      "document_id": "msft_fy25_q3_earnings",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "Microsoft will provide forward-looking guidance in connection with this quarterly earnings announcement on its earnings conference call and webcast.\n\nOperating income was $32.0 billion and increased 16% (up 19% in constant currency)\n\nREDMOND, Wash. - April 30, 2025 - Microsoft Corp. today announced the following results for the quarter ended March 31, 2025, as compared to the corresponding period of last fiscal year:\n\n# Earnings Release FY25 Q3\n\n# Business Outlook\n\nRevenue in Productivity and Business Processes was $29.9 billion and increased 10% (up 13% in constant currency), with the following business highlights:\n\nRevenue was $70.1 billion and increased 13% (up 15% in constant currency)\n\n\"Cloud and AI are the essential inputs for every business to expand output, reduce costs, and accelerate growth, \" said Satya Nadella, chairman and chief executive officer of Microsoft. \"From AI infra and platforms to apps, we are innovating across the stack to deliver for our customers. \"",
+      "evidence_ids": [
+        "ev_b97d99fb",
+        "ev_ba186ab3",
+        "ev_c9d8b884",
+        "ev_d6453f32",
+        "ev_d6767e0f",
+        "ev_e41a9e40",
+        "ev_f043d057",
+        "ev_f1eb83d0"
+      ],
+      "section": null,
+      "page_start": 1,
+      "page_end": 1,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.776499225109863,
+      "dense_rank": 6,
+      "dense_score": 0.776499225109863,
+      "bm25_rank": 10,
+      "rrf_score": 0.03238095238095238,
+      "rank": 6,
+      "evidence_selection_score": 1.17,
+      "expansion_type": "retrieved",
+      "expansion_sources": [
+        "retrieved"
+      ],
+      "page": 1
+    },
+    {
+      "chunk_id": "chk_f494b30b570c1c08",
+      "document_id": "msft_fy25_q4_earnings",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "abuse of our advertising, professional, marketplace, or gaming platforms that may harm our reputation or user engagement;\n\ncatastrophic events or geopolitical conditions, such as the COVID-19 pandemic, that could disrupt our business;\n\nacquisitions, joint ventures, and strategic alliances that could have an adverse effect on our business;\n\nsupply or quality problems;\n\nissues about the use of AI in our offerings that may result in reputational or competitive harm, or liability;\n\nadverse economic or market conditions that could harm our business;\n\ndisclosure and misuse of personal data that could cause liability and harm to our reputation;\n\nFor more information about risks and uncertainties associated with Microsoft's business, please refer to the \"Management's Discussion and Analysis of Financial Condition and Results of Operations\" and \"Risk Factors\" sections of Microsoft's SEC filings, including, but not limited to, its annual report on Form 10-K and quarterly reports on Form 10-Q, copies of which may be obtained by contacting Microsoft's Investor Relations department at (800) 285-7772 or at Microsoft's Investor Relations website at http://www.microsoft.com/enus/investor.",
+      "evidence_ids": [
+        "ev_1cf785bc",
+        "ev_2fe00b74",
+        "ev_3a98d3fa",
+        "ev_4ce00e5a",
+        "ev_4fe09083",
+        "ev_51175d1d",
+        "ev_5fecbb1c",
+        "ev_600d2405"
+      ],
+      "page_start": 3,
+      "page_end": 3,
+      "section": null,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "bm25_score": 11.029075854152975,
+      "bm25_rank": 8,
+      "rrf_score": 0.016176470588235296,
+      "rank": 7,
+      "dense_rank": null,
+      "evidence_selection_score": 1.161111111111111,
+      "expansion_type": "retrieved",
+      "expansion_sources": [
+        "retrieved"
+      ],
+      "page": 3
+    },
+    {
+      "chunk_id": "chk_1ccc2bf59ec5081d",
+      "document_id": "msft_fy26_q3_earnings",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "Net income was $31.8 billion and increased 23% on a GAAP basis, and increased 20% (up 18% in constant currency) on a non-GAAP basis\n\n# Microsoft Cloud and AI Strength Fuels Third Quarter Results\n\n# Business Highlights\n\nMicrosoft Cloud revenue was $54.5 billion and increased 29% (up 25% in constant currency), and commercial remaining performance obligation increased 99% to $627 billion.\n\nREDMOND, Wash. - April 29, 2026 - Microsoft Corp. today announced the following results for the quarter ended March 31, 2026, as compared to the corresponding period of last fiscal year:\n\nMicrosoft 365 Commercial cloud revenue increased 19% (up 15% in constant currency)\n\nDiluted earnings per share was $4.27 and increased 23% on a GAAP basis, and increased 21% (up 18% in constant currency) on a non-GAAP basis\n\nRevenue was $82.9 billion and increased 18% (up 15% in constant currency)\n\n*Adjustment is the impact from investments in OpenAI",
+      "evidence_ids": [
+        "ev_07a89340",
+        "ev_14e4ee6f",
+        "ev_2582e149",
+        "ev_341f254c",
+        "ev_4229cac5",
+        "ev_42a3049d",
+        "ev_48b41467",
+        "ev_61ac3414",
+        "ev_9a361e4c"
+      ],
+      "section": null,
+      "page_start": 1,
+      "page_end": 1,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.764044977305982,
+      "dense_rank": 11,
+      "dense_score": 0.764044977305982,
+      "rrf_score": 0.015492957746478875,
+      "rank": 8,
+      "bm25_rank": null,
+      "evidence_selection_score": 1.159090909090909,
+      "expansion_type": "retrieved",
+      "expansion_sources": [
+        "retrieved"
+      ],
+      "page": 1
+    }
+  ],
+  "answer_origin": "model_generation",
+  "retrieved_chunks": 8,
+  "validation": {
+    "status": "PASS",
+    "question": "What was the annual revenue run rate of Microsoft's AI business?",
+    "citation_results": [],
+    "numerical_validation": {
+      "status": "PASS",
+      "issues": []
+    },
+    "period_validation": {
+      "status": "PASS",
+      "issues": []
+    },
+    "fact_validation": {
+      "status": "PASS",
+      "issues": [],
+      "checked_claims": 2
+    },
+    "evidence_grounding": "PASS",
+    "issues": [],
+    "validated_evidence_ids": [
+      "ev_a398242c",
+      "ev_07a89340",
+      "ev_b97d99fb",
+      "ev_f043d057",
+      "ev_215591eb",
+      "ev_d1c2320b",
+      "ev_c54dd833",
+      "ev_4229cac5",
+      "ev_341f254c",
+      "ev_156ddd9a",
+      "ev_9f75d13c",
+      "ev_600d2405",
+      "ev_b7a8fae8",
+      "ev_48b41467",
+      "ev_c9d8b884",
+      "ev_42a3049d",
+      "ev_bbe218d4",
+      "ev_a442f32b",
+      "ev_ba186ab3",
+      "ev_d1761f10",
+      "ev_9fab7ccb",
+      "ev_4fe09083",
+      "ev_e41a9e40",
+      "ev_1a7a0990",
+      "ev_bcfe41cd",
+      "ev_9347af95",
+      "ev_c15fa919",
+      "ev_2f25ce03",
+      "ev_d6767e0f",
+      "ev_4ce00e5a",
+      "ev_2fe00b74",
+      "ev_5fecbb1c",
+      "ev_a0904a5f",
+      "ev_1cf785bc",
+      "ev_0ff868b0",
+      "ev_d6453f32",
+      "ev_292fa12b",
+      "ev_4f65f9ca",
+      "ev_3a98d3fa",
+      "ev_61ac3414",
+      "ev_bc622add",
+      "ev_2582e149",
+      "ev_0e367cf1",
+      "ev_23b8397d",
+      "ev_a6bce325",
+      "ev_a68a47a2",
+      "ev_51175d1d",
+      "ev_1547a62f",
+      "ev_bdaad839",
+      "ev_1389e011",
+      "ev_94eca393",
+      "ev_14e4ee6f",
+      "ev_b14cbee5",
+      "ev_0b6e98d1",
+      "ev_ad119e1e",
+      "ev_679c4217",
+      "ev_f1eb83d0",
+      "ev_b24e080a",
+      "ev_be7430c6",
+      "ev_9a361e4c"
+    ]
+  },
+  "answer": "Based on the provided context, the annual revenue run rate of Microsoft's AI business varies by fiscal period:\n\n*   **For the quarter ended December 31, 2024 (FY25 Q2):** The AI business surpassed an annual revenue run rate of **$13 billion** (up 175% year-over-year). [Source 1]\n*   **For the quarter ended March 31, 2026 (FY26 Q3):** The AI business surpassed an annual revenue run rate of **$37 billion** (up 123% year-over-year). [Source 2]\n\nSince the question does not specify a fiscal period, both verified figures from the provided documents are reported above.",
+  "abstained": false,
+  "abstention": {
+    "abstained": false,
+    "reason": "NONE",
+    "message": "",
+    "final_validation_status": "PASS",
+    "original_answer": "Based on the provided context, the annual revenue run rate of Microsoft's AI business varies by fiscal period:\n\n*   **For the quarter ended December 31, 2024 (FY25 Q2):** The AI business surpassed an annual revenue run rate of **$13 billion** (up 175% year-over-year). [Source 1]\n*   **For the quarter ended March 31, 2026 (FY26 Q3):** The AI business surpassed an annual revenue run rate of **$37 billion** (up 123% year-over-year). [Source 2]\n\nSince the question does not specify a fiscal period, both verified figures from the provided documents are reported above."
+  },
+  "cache": {
+    "hit": false
+  },
+  "conversation_id": "conv_7e3912dba012",
+  "usage": {
+    "calls": [
+      {
+        "stage": "calculate",
+        "provider": "groq",
+        "model": "qwen/qwen3.8-27b",
+        "status": "success",
+        "seconds": 61.21468899999854,
+        "input_tokens": 3280,
+        "output_tokens": 18,
+        "cached_input_tokens": null
+      },
+      {
+        "stage": "generate",
+        "provider": "groq",
+        "model": "qwen/qwen3.8-27b",
+        "status": "success",
+        "seconds": 62.689591800000926,
+        "input_tokens": 2946,
+        "output_tokens": 158,
+        "cached_input_tokens": null
+      }
+    ],
+    "api_attempts": 2,
+    "token_usage_complete": true,
+    "cached_input_tokens": null,
+    "input_tokens": 6226,
+    "output_tokens": 176,
+    "wall_seconds": 125.17788629999995,
+    "cost_usd": null,
+    "cost_status": "requires_versioned_price_schedule"
+  },
+  "workflow": {
+    "engine": "langgraph",
+    "version": "v1-source-bound-2",
+    "request_id": "d2145d4426c6473a9d1279dfa4a74fd8",
+    "route": "rag",
+    "nodes": [
+      "load_memory",
+      "analyze",
+      "cag",
+      "answer_cache",
+      "rewrite",
+      "hybrid_retrieve",
+      "knowledge_retrieve",
+      "select_context",
+      "prepare_context",
+      "calculate",
+      "generate",
+      "validate",
+      "finalize",
+      "persist_memory"
+    ],
+    "stage_seconds": {
+      "load_memory": 8.569999954488594e-05,
+      "analyze": 0.00022480000006908085,
+      "cag": 1.3700000636163168e-05,
+      "answer_cache": 1.2900000001536682e-05,
+      "rewrite": 9.700001101009548e-06,
+      "hybrid_retrieve": 0.7873207000011462,
+      "knowledge_retrieve": 0.4520007999999507,
+      "select_context": 0.0017944999999599531,
+      "prepare_context": 0.0012710999999399064,
+      "calculate": 61.21526820000145,
+      "generate": 62.68991399999868,
+      "validate": 0.018792900000335067,
+      "finalize": 4.149999949731864e-05
+    },
+    "knowledge_diagnostics": {
+      "company_memory": {
+        "evidence_ids": [],
+        "rehydrated_chunks": 0,
+        "new_candidates": 0
+      },
+      "graph": {
+        "evidence_ids": [
+          "ev_3231a68f",
+          "ev_4f65f9ca",
+          "ev_537fc293",
+          "ev_58f1efd0",
+          "ev_61ac3414",
+          "ev_69a49a52",
+          "ev_6ac62576",
+          "ev_6c4a12e2",
+          "ev_7466b2ba",
+          "ev_75d5b25f",
+          "ev_7af2efb7",
+          "ev_832245db",
+          "ev_8755cb02",
+          "ev_8a1bcca5",
+          "ev_97c3708a",
+          "ev_9c522a98",
+          "ev_bcfbe922",
+          "ev_f043d057",
+          "ev_f601d653"
+        ],
+        "rehydrated_chunks": 11,
+        "new_candidates": 7
+      },
+      "selected_sources_with_graph_evidence": 3
+    }
+  },
+  "retrieved_candidates": [
+    {
+      "chunk_id": "chk_409a0dda422040c0",
+      "document_id": "msft_fy25_q2_earnings",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "\"We are innovating across our tech stack and helping customers unlock the full ROI of AI to capture the massive opportunity ahead, \" said Satya Nadella, chairman and chief executive officer of Microsoft. \"Already, our AI business has surpassed an annual revenue run rate of $13 billion, up 175% year-over-year. \"\n\nREDMOND, Wash. - January 29, 2025 - Microsoft Corp. today announced the following results for the quarter ended December 31, 2024, as compared to the corresponding period of last fiscal year:\n\nMicrosoft 365 Commercial products and cloud services revenue increased 15% driven by Microsoft 365 Commercial cloud revenue growth of 16% (up 15% in constant currency)\n\nRevenue in Productivity and Business Processes was $29.4 billion and increased 14% (up 13% in constant currency), with the following business highlights:\n\nDiluted earnings per share was $3.23 and increased 10%\n\nSearch and news advertising revenue excluding traffic acquisition costs increased 21% (up 20% in constant currency)\n\n# Business Highlights\n\nXbox content and services revenue increased 2%\n\n# Microsoft Cloud and AI Strength Drives Second Quarter Results\n\n# Press Release & Webcast\n\nRevenue in More Personal Computing was $14.7 billion and was relatively unchanged, with the following business highlights:",
+      "evidence_ids": [
+        "ev_0b6e98d1",
+        "ev_0e367cf1",
+        "ev_0ff868b0",
+        "ev_1389e011",
+        "ev_1547a62f",
+        "ev_156ddd9a",
+        "ev_1a7a0990",
+        "ev_215591eb",
+        "ev_23b8397d",
+        "ev_292fa12b",
+        "ev_2f25ce03"
+      ],
+      "section": null,
+      "page_start": 1,
+      "page_end": 1,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.862493412197421,
+      "dense_rank": 1,
+      "dense_score": 0.862493412197421,
+      "bm25_rank": 1,
+      "rrf_score": 0.036065573770491806,
+      "rank": 1
+    },
+    {
+      "chunk_id": "chk_b7514c8ae7f27c7b",
+      "document_id": "msft_fy26_q3_earnings",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "\"We are focused on delivering cloud and AI infrastructure and solutions that empower every business to eval-max their outcomes in the agentic computing era,\" said Satya Nadella, chairman and chief executive officer of Microsoft. \"Our AI business surpassed an annual revenue run rate of $37 billion, up 123% yearover-year.\"\n\nRevenue in Productivity and Business Processes was $35.0 billion and increased 17% (up 13% in constant currency), with the following business highlights:\n\nOperating income was $38.4 billion and increased 20% (up 16% in constant currency)\n\nNon-GAAP results exclude the impact from investments in OpenAI, explained in the Non-GAAP Definition section below\n\nThe following table reconciles our financial results reported in accordance with generally accepted accounting principles (GAAP) to non-GAAP financial results. Additional information regarding our nonGAAP definition is provided below. All growth comparisons relate to the corresponding period in the last fiscal year.",
+      "evidence_ids": [
+        "ev_a442f32b",
+        "ev_a68a47a2",
+        "ev_ad119e1e",
+        "ev_bbe218d4",
+        "ev_d1c2320b"
+      ],
+      "section": null,
+      "page_start": 1,
+      "page_end": 1,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.838570375612929,
+      "dense_rank": 2,
+      "dense_score": 0.838570375612929,
+      "bm25_rank": 3,
+      "rrf_score": 0.03520225294418843,
+      "rank": 2
+    },
+    {
+      "chunk_id": "chk_7d51d94d0795d580",
+      "document_id": "msft_fy26_q2_earnings",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "Revenue was $81.3 billion and increased 17% (up 15% in constant currency)\n\n\"Microsoft Cloud revenue crossed $50 billion this quarter, reflecting the strong demand for our portfolio of services,\" said Amy Hood, executive vice president and chief financial officer of Microsoft. \"We exceeded expectations across revenue, operating income, and earnings per share.\"\n\nMicrosoft Cloud revenue was $51.5 billion and increased 26% (up 24% in constant currency), and commercial remaining performance obligation increased 110% to $625 billion.\n\n# Microsoft Cloud and AI Strength Drives Second Quarter Results\n\n\"We are only at the beginning phases of AI diffusion and already Microsoft has built an AI business that is larger than some of our biggest franchises,\" said Satya Nadella, chairman and chief executive officer of Microsoft. \"We are pushing the frontier across our entire AI stack to drive new value for our customers and partners.\"\n\nNet income on a GAAP basis was $38.5 billion and increased 60%, and on a non-GAAP basis was $30.9 billion and increased 23% (up 21% in constant currency)\n\nThree Months Ended December 31,",
+      "evidence_ids": [
+        "ev_4f65f9ca",
+        "ev_679c4217",
+        "ev_9347af95",
+        "ev_94eca393",
+        "ev_a6bce325",
+        "ev_b14cbee5",
+        "ev_bdaad839"
+      ],
+      "section": null,
+      "page_start": 1,
+      "page_end": 1,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.811894726044255,
+      "dense_rank": 3,
+      "dense_score": 0.811894726044255,
+      "bm25_rank": 5,
+      "rrf_score": 0.03438339438339438,
+      "rank": 3
+    },
+    {
+      "chunk_id": "chk_8364132394537e75",
+      "document_id": "msft_fy25_q4_earnings",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "\"Cloud and AI is the driving force of business transformation across every industry and sector, \" said Satya Nadella, chairman and chief executive officer of Microsoft. \"We're innovating across the tech stack to help customers adapt and grow in this new era, and this year, Azure surpassed $75 billion in revenue, up 34 percent, driven by growth across all workloads. \"\n\nRevenue in More Personal Computing was $13.5 billion and increased 9%, with the following business highlights:\n\nMicrosoft Corp. today announced the following results for the fiscal year ended June 30, 2025, as compared to the corresponding period of last fiscal year:\n\nMicrosoft 365 Commercial products and cloud services revenue increased 16% (up 15% in constant currency) driven by Microsoft 365 Commercial cloud revenue growth of 18% (up 16% in constant currency)\n\n# Microsoft Cloud and AI Strength Fuels Fourth Quarter Results\n\nLinkedIn revenue increased 9% (up 8% in constant currency)\n\nOperating income was $128.5 billion and increased 17% (up 18% in constant currency)\n\n# Webcast Details\n\nNet income was $27.2 billion and increased 24% (up 22% in constant currency)\n\nNet income was $101.8 billion and increased 16% (up 15% in constant currency)",
+      "evidence_ids": [
+        "ev_9f75d13c",
+        "ev_9fab7ccb",
+        "ev_a0904a5f",
+        "ev_a398242c",
+        "ev_b7a8fae8",
+        "ev_bcfe41cd",
+        "ev_be7430c6",
+        "ev_c15fa919",
+        "ev_c54dd833",
+        "ev_d1761f10"
+      ],
+      "section": null,
+      "page_start": 1,
+      "page_end": 1,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.811388731002813,
+      "dense_rank": 4,
+      "dense_score": 0.811388731002813,
+      "bm25_rank": 9,
+      "rrf_score": 0.03312952898550725,
+      "rank": 4
+    },
+    {
+      "chunk_id": "chk_8282b5dec1d09406",
+      "document_id": "msft_fy25_q3_earnings",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "Microsoft will provide forward-looking guidance in connection with this quarterly earnings announcement on its earnings conference call and webcast.\n\nOperating income was $32.0 billion and increased 16% (up 19% in constant currency)\n\nREDMOND, Wash. - April 30, 2025 - Microsoft Corp. today announced the following results for the quarter ended March 31, 2025, as compared to the corresponding period of last fiscal year:\n\n# Earnings Release FY25 Q3\n\n# Business Outlook\n\nRevenue in Productivity and Business Processes was $29.9 billion and increased 10% (up 13% in constant currency), with the following business highlights:\n\nRevenue was $70.1 billion and increased 13% (up 15% in constant currency)\n\n\"Cloud and AI are the essential inputs for every business to expand output, reduce costs, and accelerate growth, \" said Satya Nadella, chairman and chief executive officer of Microsoft. \"From AI infra and platforms to apps, we are innovating across the stack to deliver for our customers. \"",
+      "evidence_ids": [
+        "ev_b97d99fb",
+        "ev_ba186ab3",
+        "ev_c9d8b884",
+        "ev_d6453f32",
+        "ev_d6767e0f",
+        "ev_e41a9e40",
+        "ev_f043d057",
+        "ev_f1eb83d0"
+      ],
+      "section": null,
+      "page_start": 1,
+      "page_end": 1,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.776499225109863,
+      "dense_rank": 6,
+      "dense_score": 0.776499225109863,
+      "bm25_rank": 10,
+      "rrf_score": 0.03238095238095238,
+      "rank": 5
+    },
+    {
+      "chunk_id": "chk_5061cfff58f1ad94",
+      "document_id": "msft_fy26_q3_investor",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "# Al Annual Revenue Run Rate\n\n# Microsoft Cloud",
+      "evidence_ids": [
+        "ev_b24e080a",
+        "ev_bc622add"
+      ],
+      "section": null,
+      "page_start": 6,
+      "page_end": 6,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.809846436683943,
+      "dense_rank": 5,
+      "dense_score": 0.809846436683943,
+      "bm25_rank": 2,
+      "rrf_score": 0.029937965260545905,
+      "rank": 6
+    },
+    {
+      "chunk_id": "chk_25232ca2ab4864e7",
+      "document_id": "msft_fy25_q1_earnings",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "Flexible Payments\n\n\u56de\n\nin\n\nMicrosoft Store Promise\n\n$512.70\n\nAI for education\n\n$517.31\n\n# What's new\n\nQuotes delayed by up to 15 minutes.\n\nSEC Filings\ue76c\n\nMicrosoft 365 Education\n\nShare this page\n\nDevices for education\n\nHow to buy for your school\n\nSurface Pro\n\nAbout Microsoft",
+      "evidence_ids": [
+        "ev_49c8f093",
+        "ev_4adbb0b6",
+        "ev_4ea06d19",
+        "ev_4f772875",
+        "ev_524db0e5",
+        "ev_5467bfa9",
+        "ev_54bcd313",
+        "ev_564f8923",
+        "ev_5ad23c59",
+        "ev_5aed7968",
+        "ev_60ca7e33",
+        "ev_636458b5",
+        "ev_6509d8ac",
+        "ev_6cec2223",
+        "ev_85336fd8",
+        "ev_94436309"
+      ],
+      "page_start": 8,
+      "page_end": 8,
+      "section": null,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "bm25_score": 12.225739400617176,
+      "bm25_rank": 4,
+      "rrf_score": 0.0171875,
+      "rank": 7,
+      "dense_rank": null
+    },
+    {
+      "chunk_id": "chk_650762f2cdf38d84",
+      "document_id": "msft_fy26_q1_earnings",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "\"Our planet-scale cloud and AI factory, together with Copilots across high value domains, is driving broad diffusion and real-world impact,\" said Satya Nadella, chairman and chief executive officer of Microsoft. \"It's why we continue to increase our investments in AI across both capital and talent to meet the massive opportunity ahead.\"\n\nREDMOND, Wash. - October 29, 2025 - Microsoft Corp. today announced the following results for the quarter ended September 30, 2025, as compared to the corresponding period of last fiscal year:\n\nThe following table reconciles our financial results reported in accordance with generally accepted accounting principles (GAAP) to non-GAAP financial results. Additional information regarding our nonGAAP definition is provided below. All growth comparisons relate to the corresponding period in the last fiscal year.\n\nOperating income was $38.0 billion and increased 24% (up 22% in constant currency)\n\nXbox content and services revenue increased 1% (relatively unchanged in constant currency)\n\n# Quarterly Highlights, Product Releases, and Customer Stories\n\nSearch and news advertising revenue excluding traffic acquisition costs increased 16% (up 15% in constant currency)",
+      "evidence_ids": [
+        "ev_a527e349",
+        "ev_bbc7c24f",
+        "ev_f8907959",
+        "ev_f9830647",
+        "ev_0f694435",
+        "ev_1ac1be4b",
+        "ev_1cd1fd3e"
+      ],
+      "section": null,
+      "page_start": 1,
+      "page_end": 2,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.769396080410715,
+      "dense_rank": 8,
+      "dense_score": 0.769396080410715,
+      "rrf_score": 0.016176470588235296,
+      "rank": 8,
+      "bm25_rank": null
+    },
+    {
+      "chunk_id": "chk_f494b30b570c1c08",
+      "document_id": "msft_fy25_q4_earnings",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "abuse of our advertising, professional, marketplace, or gaming platforms that may harm our reputation or user engagement;\n\ncatastrophic events or geopolitical conditions, such as the COVID-19 pandemic, that could disrupt our business;\n\nacquisitions, joint ventures, and strategic alliances that could have an adverse effect on our business;\n\nsupply or quality problems;\n\nissues about the use of AI in our offerings that may result in reputational or competitive harm, or liability;\n\nadverse economic or market conditions that could harm our business;\n\ndisclosure and misuse of personal data that could cause liability and harm to our reputation;\n\nFor more information about risks and uncertainties associated with Microsoft's business, please refer to the \"Management's Discussion and Analysis of Financial Condition and Results of Operations\" and \"Risk Factors\" sections of Microsoft's SEC filings, including, but not limited to, its annual report on Form 10-K and quarterly reports on Form 10-Q, copies of which may be obtained by contacting Microsoft's Investor Relations department at (800) 285-7772 or at Microsoft's Investor Relations website at http://www.microsoft.com/enus/investor.",
+      "evidence_ids": [
+        "ev_1cf785bc",
+        "ev_2fe00b74",
+        "ev_3a98d3fa",
+        "ev_4ce00e5a",
+        "ev_4fe09083",
+        "ev_51175d1d",
+        "ev_5fecbb1c",
+        "ev_600d2405"
+      ],
+      "page_start": 3,
+      "page_end": 3,
+      "section": null,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "bm25_score": 11.029075854152975,
+      "bm25_rank": 8,
+      "rrf_score": 0.016176470588235296,
+      "rank": 9,
+      "dense_rank": null
+    },
+    {
+      "chunk_id": "chk_cadf5075da1747ce",
+      "document_id": "msft_fy26_q2_earnings",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "Revenue in More Personal Computing was $14.3 billion and decreased 3%, with the following business highlights:\n\nRevenue in Productivity and Business Processes was $34.1 billion and increased 16% (up 14% in constant currency), with the following business highlights:\n\nLinkedIn revenue increased 11% (up 10% in constant currency)\n\n# Webcast Details\n\n# Business Outlook\n\nThis momentum is reflected in stories that showcase how our technology is shaping industries and driving customer success. We share innovation updates on our product blogs across Azure, Microsoft 365, and more on our Official Microsoft blog.\n\nMicrosoft returned $12.7 billion to shareholders in the form of dividends and share repurchases in the second quarter of fiscal year 2026, an increase of 32% compared to the second quarter of fiscal year 2025.\n\nMicrosoft 365 Commercial cloud revenue increased 17% (up 14% in constant currency)\n\nRevenue in Intelligent Cloud was $32.9 billion and increased 29% (up 28% in constant currency), with the following business highlights:\n\n# Quarterly Highlights, Product Releases, and Customer Stories\n\nWindows OEM and Devices revenue increased 1% (relatively unchanged in constant currency)\n\nThree Months Ended December 31,",
+      "evidence_ids": [
+        "ev_6550fd6b",
+        "ev_6d88958a",
+        "ev_72cb72e0",
+        "ev_7661eaec",
+        "ev_8a1e2a68",
+        "ev_9dad65f5",
+        "ev_b3e6ace3",
+        "ev_b3f7cf36",
+        "ev_b45ff33e",
+        "ev_b9b61a6d",
+        "ev_eeb6297e",
+        "ev_0c526fb7"
+      ],
+      "section": null,
+      "page_start": 2,
+      "page_end": 3,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.767690314788205,
+      "dense_rank": 9,
+      "dense_score": 0.767690314788205,
+      "rrf_score": 0.01594202898550725,
+      "rank": 10,
+      "bm25_rank": null
+    },
+    {
+      "chunk_id": "chk_1ccc2bf59ec5081d",
+      "document_id": "msft_fy26_q3_earnings",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "Net income was $31.8 billion and increased 23% on a GAAP basis, and increased 20% (up 18% in constant currency) on a non-GAAP basis\n\n# Microsoft Cloud and AI Strength Fuels Third Quarter Results\n\n# Business Highlights\n\nMicrosoft Cloud revenue was $54.5 billion and increased 29% (up 25% in constant currency), and commercial remaining performance obligation increased 99% to $627 billion.\n\nREDMOND, Wash. - April 29, 2026 - Microsoft Corp. today announced the following results for the quarter ended March 31, 2026, as compared to the corresponding period of last fiscal year:\n\nMicrosoft 365 Commercial cloud revenue increased 19% (up 15% in constant currency)\n\nDiluted earnings per share was $4.27 and increased 23% on a GAAP basis, and increased 21% (up 18% in constant currency) on a non-GAAP basis\n\nRevenue was $82.9 billion and increased 18% (up 15% in constant currency)\n\n*Adjustment is the impact from investments in OpenAI",
+      "evidence_ids": [
+        "ev_07a89340",
+        "ev_14e4ee6f",
+        "ev_2582e149",
+        "ev_341f254c",
+        "ev_4229cac5",
+        "ev_42a3049d",
+        "ev_48b41467",
+        "ev_61ac3414",
+        "ev_9a361e4c"
+      ],
+      "section": null,
+      "page_start": 1,
+      "page_end": 1,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.764044977305982,
+      "dense_rank": 11,
+      "dense_score": 0.764044977305982,
+      "rrf_score": 0.015492957746478875,
+      "rank": 11,
+      "bm25_rank": null
+    },
+    {
+      "chunk_id": "chk_2972d7b091759295",
+      "document_id": "msft_fy25_q3_earnings",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "# What's new\n\nExplore Microsoft products\n\nSurface Pro\n\nInvestors\n\nf\n\nConsumer Health Privacy\n\nDynamics 365",
+      "evidence_ids": [
+        "ev_b12c7eef",
+        "ev_b284b0ae",
+        "ev_b312bb44",
+        "ev_b341583b",
+        "ev_c0383002",
+        "ev_c4e0e842",
+        "ev_cb987b13"
+      ],
+      "page_start": 9,
+      "page_end": 9,
+      "section": null,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "bm25_score": 10.890761002315774,
+      "bm25_rank": 11,
+      "rrf_score": 0.015492957746478875,
+      "rank": 12,
+      "dense_rank": null
+    },
+    {
+      "chunk_id": "chk_9aaa05ce6ae2cb44",
+      "document_id": "msft_fy26_q4_earnings",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "Operating income was $40.6 billion and increased 18%\n\nThe following table adjusts for the impact from investments in OpenAI and reconciles our financial results reported in accordance with generally accepted accounting principles (GAAP) to non-GAAP financial results. Additional information regarding our non-GAAP definition is provided below. All growth comparisons relate to the corresponding period in the last fiscal year.\n\nRevenue was $90.0 billion and increased 18% (up 17% in constant currency)\n\nREDMOND, Wash. - July 29, 2026 - Microsoft Corp. today announced the following results for the quarter ended June 30, 2026, as compared to the corresponding period of last fiscal year:\n\n\"We delivered a strong quarter to close out the fiscal year, highlighted by Microsoft Cloud revenue of $59.3 billion, up 27% year-over-year,\" said Amy Hood, executive vice president and chief financial officer of Microsoft.\n\nThree Months Ended June 30,\n\nNon-GAAP results exclude the impact from investments in OpenAI, explained in the Non-GAAP Definition section below\n\n# Microsoft Cloud and AI Strength Fuels Fourth Quarter Results\n\n# Business Highlights\n\nSeveral discrete items impacted our financial results in the quarter when compared to our forwardlooking guidance provided on April 29, 2026, resulting in a benefit of $0.27 on diluted earnings per share. These include a $3.2 billion gain from our investment in Anthropic and lower-than-expected expenses related to the Voluntary Retirement Program which were partially offset by severance expense and impairment charges in XBOX. When adjusting for these items, we exceeded expectations across revenue, operating income, and diluted earnings per share.",
+      "evidence_ids": [
+        "ev_2d23db3e",
+        "ev_4b0cff89",
+        "ev_58f1efd0",
+        "ev_7036240b",
+        "ev_8650476d",
+        "ev_8efdaf6c",
+        "ev_938b55ae",
+        "ev_b72e28d8",
+        "ev_e9937e8d",
+        "ev_f2e69855"
+      ],
+      "section": null,
+      "page_start": 1,
+      "page_end": 1,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.763109116183625,
+      "dense_rank": 12,
+      "dense_score": 0.763109116183625,
+      "rrf_score": 0.015277777777777779,
+      "rank": 13,
+      "bm25_rank": null
+    },
+    {
+      "chunk_id": "chk_578e0ab76cd35f06",
+      "document_id": "msft_fy25_annual_annual",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "Our solutions, partnerships, and programs reach people and organizations of all abilities to help them thrive. More than 5 million people have participated in our AI Skilling programs focused on accessibility. We launched new technology to help people with disabilities play, work, and live-through an Adaptive Joystick for Xbox, sign language detection in Teams, low-vision keyboards for Surface, and AI-powered visual descriptions in Windows.\n\n2025 also marked the midpoint in our journey to become a carbon negative, water positive, zero waste company, and to protect more land than we use. We are on track to meet many of our targets and continue to accelerate progress for others.\n\nThese responses and so many others reflected a deep sense of purpose and belief in what's possible. And that is precisely what is needed for us to succeed.\n\n\"Helping the world be safe from cybercrime\"\n\n\"Medical knowledge has become ambient, embedded in clinical workflows\"\n\n# Annual Report 2025\n\n# Financial Review\n\nMicrosoft has an immense opportunity and responsibility-not just in building these futures, but in helping shape the world's future. And I'm confident that together, we can continue to think in decades and execute in quarters on this journey to empower us all.",
+      "evidence_ids": [
+        "ev_eea579a5",
+        "ev_f74cb32d",
+        "ev_2305cc07",
+        "ev_25f55fa8",
+        "ev_31b82c80",
+        "ev_35d7fb1f",
+        "ev_481587f6",
+        "ev_55ff24c5"
+      ],
+      "page_start": 5,
+      "page_end": 6,
+      "section": null,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "bm25_score": 11.330103783673124,
+      "bm25_rank": 6,
+      "rrf_score": 0.015151515151515152,
+      "rank": 14,
+      "dense_rank": null
+    },
+    {
+      "chunk_id": "chk_cfb8f133e3c57010",
+      "document_id": "msft_fy26_q2_earnings",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "# Selected Product and Service Revenue Constant Currency Reconciliation\n\nMicrosoft (Nasdaq \"MSFT\" @microsoft) creates platforms and tools powered by AI to deliver innovative solutions that meet the evolving needs of our customers. The technology company is committed to making AI available broadly and doing so responsibly, with a mission to empower every person and every organization on the planet to achieve more.\n\n# About Microsoft",
+      "evidence_ids": [
+        "ev_3fe7a81b",
+        "ev_3ff97c4e",
+        "ev_5852100f"
+      ],
+      "section": null,
+      "page_start": 4,
+      "page_end": 4,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.762933089558299,
+      "dense_rank": 13,
+      "dense_score": 0.762933089558299,
+      "rrf_score": 0.015068493150684932,
+      "rank": 15,
+      "bm25_rank": null
+    },
+    {
+      "chunk_id": "chk_c10e5e5e3a1e62bb",
+      "document_id": "msft_fy26_q3_investor",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "| Investor Metrics                                          | FY25 Q3   | FY25 Q4   | FY26 Q1   | FY26 Q2   | FY26 Q3     |\n|-----------------------------------------------------------|-----------|-----------|-----------|-----------|-------------|\n| Commercial bookings growth (y/y)                          | 18%/17%   | 37% / 30% | 112%/111% | 230%/228% | (4)% / (6)% |\n| Commercial remaining performance obligation (in billions) | $315      | $368      | $392      | $625      | $627        |\n| Microsoft Cloud revenue (in billions)                     | $42.4     | $46.7     | $49.1     | $51.5     | $54.5       |\n| Microsoft Cloud revenue growth (y/y)                      | 20%/22%   | 27% /25%  | 26%/25%   | 26% /24%  | 29%/25%     |\n| Microsoft Cloud gross margin percentage                   | %69       | 68%       | 68%       | 67%       | 66%         |",
+      "evidence_ids": [
+        "ev_bcfbe922"
+      ],
+      "page_start": 6,
+      "page_end": 6,
+      "section": null,
+      "chunk_type": "table",
+      "metadata": {
+        "version": "v1"
+      },
+      "retrieval_source": "graph"
+    },
+    {
+      "chunk_id": "chk_1ff055032ee6916b",
+      "document_id": "msft_fy26_q4_investor",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "| Investor Metrics                                          | FY25 Q4   | FY26 Q1   | FY26 Q2    | FY26 Q3     | FY26 Q4   |\n|-----------------------------------------------------------|-----------|-----------|------------|-------------|-----------|\n| Commercial bookings growth (y/y)                          | 37%/30%   | 112%/111% | 230% /228% | (4)% / (6)% | 10%/11%   |\n| Commercial remaining performance obligation (in billions) | $368      | $392      | $625       | $627        | $678      |\n| Microsoft Cloud revenue (in billions)                     | $46.7     | $49.1     | $51.5      | $54.5       | $59.3     |\n| Microsoft Cloud revenue growth (y/y)                      | 27% / 25% | 26%/25%   | 26% / 24%  | 29% /25%    | 27%       |\n| Microsoft Cloud gross margin percentage                   | 68%       | 68%       | 67%        | 66%         | 65%       |",
+      "evidence_ids": [
+        "ev_f601d653"
+      ],
+      "page_start": 7,
+      "page_end": 7,
+      "section": null,
+      "chunk_type": "table",
+      "metadata": {
+        "version": "v1"
+      },
+      "retrieval_source": "graph"
+    },
+    {
+      "chunk_id": "chk_6162dbb1c80fff90",
+      "document_id": "msft_fy26_q4_investor",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "| Investor Metrics                                    | FY25 Q4   | FY26 Q1   | FY26 Q2   | FY26 Q3   | FY26 Q4   |\n|-----------------------------------------------------|-----------|-----------|-----------|-----------|-----------|\n| Microsoft 365 Commercial cloud revenue growth (y/y) | 18%/16%   | 17%/15%   | 17%/14%   | 19%/15%   | 14%       |\n| Microsoft 365 Commercial seat growth (y/y)          | 6%        | 6%        | 6%        | 6%        | 6%        |\n| Microsoft 365 Consumer cloud revenue growth (y/y)   | 20%       | 26%/25%   | 29%/27%   | 33%/29%   | 24%/22%   |\n| LinkedIn revenue growth (y/y)                       | 9% / 8%   | 10%/9%    | 11%/10%   | 12%/9%    | 12%/10%   |\n| Dynamics 365 revenue growth (y/y)                   | 23%/21%   | 18%/16%   | 19%/17%   | 22%/17%   | 13%/12%   |",
+      "evidence_ids": [
+        "ev_537fc293"
+      ],
+      "page_start": 9,
+      "page_end": 9,
+      "section": null,
+      "chunk_type": "table",
+      "metadata": {
+        "version": "v1"
+      },
+      "retrieval_source": "graph"
+    },
+    {
+      "chunk_id": "chk_d4bc06211c765347",
+      "document_id": "msft_fy25_q1_earnings",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "Search and news advertising revenue excluding traffic acquisition costs increased 18% (up 19% in constant currency)\n\n# Financial Performance Constant Currency Reconciliation\n\nREDMOND, Wash. - October 30, 2024 - Microsoft Corp. today announced the following results for the quarter ended September 30, 2024, as compared to the corresponding period of last fiscal year:\n\n# Quarterly Highlights, Product Releases, and Enhancements\n\nRevenue in Productivity and Business Processes was $28.3 billion and increased 12% (up 13% in constant currency), with the following business highlights:\n\nRESET FILTER\n\nRevenue was $65.6 billion and increased 16%\n\nServer products and cloud services revenue increased 23% driven by Azure and other cloud services revenue growth of 33% (up 34% in constant currency)",
+      "evidence_ids": [
+        "ev_652b268c",
+        "ev_66b22053",
+        "ev_6c1554ef",
+        "ev_701d8342",
+        "ev_7b521597",
+        "ev_7c14bcc5",
+        "ev_8a1bcca5",
+        "ev_8ca23e96"
+      ],
+      "page_start": 1,
+      "page_end": 1,
+      "section": null,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "retrieval_source": "graph"
+    },
+    {
+      "chunk_id": "chk_3bb638e036e321e0",
+      "document_id": "msft_fy26_q1_earnings",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "\"We delivered a strong start to the fiscal year, exceeding expectations across revenue, operating income, and earnings per share,\" said Amy Hood, executive vice president and chief financial officer of Microsoft. \"Continued strength in the Microsoft Cloud reflects the growing customer demand for our differentiated platform.\"\n\nNon-GAAP results exclude the impact from investments in OpenAI, explained in the Non-GAAP Definition section below\n\nRevenue was $77.7 billion and increased 18% (up 17% in constant currency)\n\nNet income, on a GAAP basis, was $27.7 billion and increased 12%, and on a non-GAAP basis was $30.8 billion and increased 22% (up 21% in constant currency)\n\n# Microsoft Cloud and AI Strength Drives First Quarter Results\n\nThree Months Ended September 30,\n\nBusiness Highlights Microsoft Cloud revenue was $49.1 billion and increased 26% (up 25% in constant currency), and commercial remaining performance obligation increased 51% to $392 billion.\n\nDiluted earnings per share, on a GAAP basis, was $3.72 and increased 13%, and on a non-GAAP basis was $4.13 and increased 23% (up 21% in constant currency)",
+      "evidence_ids": [
+        "ev_0e8beb96",
+        "ev_10d5a23c",
+        "ev_3231a68f",
+        "ev_3aaa83f9",
+        "ev_64dc9c43",
+        "ev_82139aa4",
+        "ev_884ecf93",
+        "ev_8a4778f2"
+      ],
+      "page_start": 1,
+      "page_end": 1,
+      "section": null,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "retrieval_source": "graph"
+    },
+    {
+      "chunk_id": "chk_bc8bfe1f5ae42f75",
+      "document_id": "msft_fy25_q2_earnings",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "Revenue was $69.6 billion and increased 12%\n\n# Webcast Details\n\n# Quarterly Highlights, Product Releases, and Enhancements\n\nHere are the major product releases and other highlights for the quarter, organized by product categories, to help illustrate how we are accelerating innovation across our businesses while expanding our market opportunities.",
+      "evidence_ids": [
+        "ev_6ac62576",
+        "ev_71217867",
+        "ev_743964b5",
+        "ev_7c31e7ad"
+      ],
+      "page_start": 1,
+      "page_end": 1,
+      "section": null,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "retrieval_source": "graph"
+    },
+    {
+      "chunk_id": "chk_40bdc511abf71880",
+      "document_id": "msft_fy25_q4_earnings",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "# Fiscal Year 2025 Results\n\nDynamics products and cloud services revenue increased 18% (up 17% in constant currency) driven by Dynamics 365 revenue growth of 23% (up 21% in constant currency)\n\nRevenue in Intelligent Cloud was $29.9 billion and increased 26% (up 25% in constant currency), with the following business highlights:\n\nMicrosoft returned $9.4 billion to shareholders in the form of dividends and share repurchases in the fourth quarter of fiscal year 2025.\n\n# Earnings Release FY25 Q4\n\nRevenue was $76.4 billion and increased 18% (up 17% in constant currency)\n\nGO\n\n\"We closed out the fiscal year with a strong quarter, highlighted by Microsoft Cloud revenue reaching $46.7 billion, up 27% (up 25% in constant currency) year-over-year, \" said Amy Hood, executive vice president and chief financial officer of Microsoft.\n\nWindows OEM and Devices revenue increased 3%",
+      "evidence_ids": [
+        "ev_69a49a52",
+        "ev_6c4a12e2",
+        "ev_7466b2ba",
+        "ev_75d5b25f",
+        "ev_7af2efb7",
+        "ev_832245db",
+        "ev_8755cb02",
+        "ev_97c3708a",
+        "ev_9c522a98"
+      ],
+      "page_start": 1,
+      "page_end": 1,
+      "section": null,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "retrieval_source": "graph"
+    }
+  ],
+  "context_candidates": [
+    {
+      "chunk_id": "chk_409a0dda422040c0",
+      "document_id": "msft_fy25_q2_earnings",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "\"We are innovating across our tech stack and helping customers unlock the full ROI of AI to capture the massive opportunity ahead, \" said Satya Nadella, chairman and chief executive officer of Microsoft. \"Already, our AI business has surpassed an annual revenue run rate of $13 billion, up 175% year-over-year. \"\n\nREDMOND, Wash. - January 29, 2025 - Microsoft Corp. today announced the following results for the quarter ended December 31, 2024, as compared to the corresponding period of last fiscal year:\n\nMicrosoft 365 Commercial products and cloud services revenue increased 15% driven by Microsoft 365 Commercial cloud revenue growth of 16% (up 15% in constant currency)\n\nRevenue in Productivity and Business Processes was $29.4 billion and increased 14% (up 13% in constant currency), with the following business highlights:\n\nDiluted earnings per share was $3.23 and increased 10%\n\nSearch and news advertising revenue excluding traffic acquisition costs increased 21% (up 20% in constant currency)\n\n# Business Highlights\n\nXbox content and services revenue increased 2%\n\n# Microsoft Cloud and AI Strength Drives Second Quarter Results\n\n# Press Release & Webcast\n\nRevenue in More Personal Computing was $14.7 billion and was relatively unchanged, with the following business highlights:",
+      "evidence_ids": [
+        "ev_0b6e98d1",
+        "ev_0e367cf1",
+        "ev_0ff868b0",
+        "ev_1389e011",
+        "ev_1547a62f",
+        "ev_156ddd9a",
+        "ev_1a7a0990",
+        "ev_215591eb",
+        "ev_23b8397d",
+        "ev_292fa12b",
+        "ev_2f25ce03"
+      ],
+      "section": null,
+      "page_start": 1,
+      "page_end": 1,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.862493412197421,
+      "dense_rank": 1,
+      "dense_score": 0.862493412197421,
+      "bm25_rank": 1,
+      "rrf_score": 0.036065573770491806,
+      "rank": 1,
+      "evidence_selection_score": 2.25,
+      "expansion_type": "retrieved",
+      "expansion_sources": [
+        "retrieved"
+      ]
+    },
+    {
+      "chunk_id": "chk_b7514c8ae7f27c7b",
+      "document_id": "msft_fy26_q3_earnings",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "\"We are focused on delivering cloud and AI infrastructure and solutions that empower every business to eval-max their outcomes in the agentic computing era,\" said Satya Nadella, chairman and chief executive officer of Microsoft. \"Our AI business surpassed an annual revenue run rate of $37 billion, up 123% yearover-year.\"\n\nRevenue in Productivity and Business Processes was $35.0 billion and increased 17% (up 13% in constant currency), with the following business highlights:\n\nOperating income was $38.4 billion and increased 20% (up 16% in constant currency)\n\nNon-GAAP results exclude the impact from investments in OpenAI, explained in the Non-GAAP Definition section below\n\nThe following table reconciles our financial results reported in accordance with generally accepted accounting principles (GAAP) to non-GAAP financial results. Additional information regarding our nonGAAP definition is provided below. All growth comparisons relate to the corresponding period in the last fiscal year.",
+      "evidence_ids": [
+        "ev_a442f32b",
+        "ev_a68a47a2",
+        "ev_ad119e1e",
+        "ev_bbe218d4",
+        "ev_d1c2320b"
+      ],
+      "section": null,
+      "page_start": 1,
+      "page_end": 1,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.838570375612929,
+      "dense_rank": 2,
+      "dense_score": 0.838570375612929,
+      "bm25_rank": 3,
+      "rrf_score": 0.03520225294418843,
+      "rank": 2,
+      "evidence_selection_score": 2.1999999999999997,
+      "expansion_type": "retrieved",
+      "expansion_sources": [
+        "retrieved"
+      ]
+    },
+    {
+      "chunk_id": "chk_5061cfff58f1ad94",
+      "document_id": "msft_fy26_q3_investor",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "# Al Annual Revenue Run Rate\n\n# Microsoft Cloud",
+      "evidence_ids": [
+        "ev_b24e080a",
+        "ev_bc622add"
+      ],
+      "section": null,
+      "page_start": 6,
+      "page_end": 6,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.809846436683943,
+      "dense_rank": 5,
+      "dense_score": 0.809846436683943,
+      "bm25_rank": 2,
+      "rrf_score": 0.029937965260545905,
+      "rank": 6,
+      "evidence_selection_score": 1.3499999999999999,
+      "expansion_type": "retrieved",
+      "expansion_sources": [
+        "retrieved"
+      ]
+    },
+    {
+      "chunk_id": "chk_7d51d94d0795d580",
+      "document_id": "msft_fy26_q2_earnings",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "Revenue was $81.3 billion and increased 17% (up 15% in constant currency)\n\n\"Microsoft Cloud revenue crossed $50 billion this quarter, reflecting the strong demand for our portfolio of services,\" said Amy Hood, executive vice president and chief financial officer of Microsoft. \"We exceeded expectations across revenue, operating income, and earnings per share.\"\n\nMicrosoft Cloud revenue was $51.5 billion and increased 26% (up 24% in constant currency), and commercial remaining performance obligation increased 110% to $625 billion.\n\n# Microsoft Cloud and AI Strength Drives Second Quarter Results\n\n\"We are only at the beginning phases of AI diffusion and already Microsoft has built an AI business that is larger than some of our biggest franchises,\" said Satya Nadella, chairman and chief executive officer of Microsoft. \"We are pushing the frontier across our entire AI stack to drive new value for our customers and partners.\"\n\nNet income on a GAAP basis was $38.5 billion and increased 60%, and on a non-GAAP basis was $30.9 billion and increased 23% (up 21% in constant currency)\n\nThree Months Ended December 31,",
+      "evidence_ids": [
+        "ev_4f65f9ca",
+        "ev_679c4217",
+        "ev_9347af95",
+        "ev_94eca393",
+        "ev_a6bce325",
+        "ev_b14cbee5",
+        "ev_bdaad839"
+      ],
+      "section": null,
+      "page_start": 1,
+      "page_end": 1,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.811894726044255,
+      "dense_rank": 3,
+      "dense_score": 0.811894726044255,
+      "bm25_rank": 5,
+      "rrf_score": 0.03438339438339438,
+      "rank": 3,
+      "evidence_selection_score": 1.1833333333333333,
+      "expansion_type": "retrieved",
+      "expansion_sources": [
+        "retrieved"
+      ]
+    },
+    {
+      "chunk_id": "chk_8364132394537e75",
+      "document_id": "msft_fy25_q4_earnings",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "\"Cloud and AI is the driving force of business transformation across every industry and sector, \" said Satya Nadella, chairman and chief executive officer of Microsoft. \"We're innovating across the tech stack to help customers adapt and grow in this new era, and this year, Azure surpassed $75 billion in revenue, up 34 percent, driven by growth across all workloads. \"\n\nRevenue in More Personal Computing was $13.5 billion and increased 9%, with the following business highlights:\n\nMicrosoft Corp. today announced the following results for the fiscal year ended June 30, 2025, as compared to the corresponding period of last fiscal year:\n\nMicrosoft 365 Commercial products and cloud services revenue increased 16% (up 15% in constant currency) driven by Microsoft 365 Commercial cloud revenue growth of 18% (up 16% in constant currency)\n\n# Microsoft Cloud and AI Strength Fuels Fourth Quarter Results\n\nLinkedIn revenue increased 9% (up 8% in constant currency)\n\nOperating income was $128.5 billion and increased 17% (up 18% in constant currency)\n\n# Webcast Details\n\nNet income was $27.2 billion and increased 24% (up 22% in constant currency)\n\nNet income was $101.8 billion and increased 16% (up 15% in constant currency)",
+      "evidence_ids": [
+        "ev_9f75d13c",
+        "ev_9fab7ccb",
+        "ev_a0904a5f",
+        "ev_a398242c",
+        "ev_b7a8fae8",
+        "ev_bcfe41cd",
+        "ev_be7430c6",
+        "ev_c15fa919",
+        "ev_c54dd833",
+        "ev_d1761f10"
+      ],
+      "section": null,
+      "page_start": 1,
+      "page_end": 1,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.811388731002813,
+      "dense_rank": 4,
+      "dense_score": 0.811388731002813,
+      "bm25_rank": 9,
+      "rrf_score": 0.03312952898550725,
+      "rank": 4,
+      "evidence_selection_score": 1.1749999999999998,
+      "expansion_type": "retrieved",
+      "expansion_sources": [
+        "retrieved"
+      ]
+    },
+    {
+      "chunk_id": "chk_8282b5dec1d09406",
+      "document_id": "msft_fy25_q3_earnings",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "Microsoft will provide forward-looking guidance in connection with this quarterly earnings announcement on its earnings conference call and webcast.\n\nOperating income was $32.0 billion and increased 16% (up 19% in constant currency)\n\nREDMOND, Wash. - April 30, 2025 - Microsoft Corp. today announced the following results for the quarter ended March 31, 2025, as compared to the corresponding period of last fiscal year:\n\n# Earnings Release FY25 Q3\n\n# Business Outlook\n\nRevenue in Productivity and Business Processes was $29.9 billion and increased 10% (up 13% in constant currency), with the following business highlights:\n\nRevenue was $70.1 billion and increased 13% (up 15% in constant currency)\n\n\"Cloud and AI are the essential inputs for every business to expand output, reduce costs, and accelerate growth, \" said Satya Nadella, chairman and chief executive officer of Microsoft. \"From AI infra and platforms to apps, we are innovating across the stack to deliver for our customers. \"",
+      "evidence_ids": [
+        "ev_b97d99fb",
+        "ev_ba186ab3",
+        "ev_c9d8b884",
+        "ev_d6453f32",
+        "ev_d6767e0f",
+        "ev_e41a9e40",
+        "ev_f043d057",
+        "ev_f1eb83d0"
+      ],
+      "section": null,
+      "page_start": 1,
+      "page_end": 1,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.776499225109863,
+      "dense_rank": 6,
+      "dense_score": 0.776499225109863,
+      "bm25_rank": 10,
+      "rrf_score": 0.03238095238095238,
+      "rank": 5,
+      "evidence_selection_score": 1.17,
+      "expansion_type": "retrieved",
+      "expansion_sources": [
+        "retrieved"
+      ]
+    },
+    {
+      "chunk_id": "chk_f494b30b570c1c08",
+      "document_id": "msft_fy25_q4_earnings",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "abuse of our advertising, professional, marketplace, or gaming platforms that may harm our reputation or user engagement;\n\ncatastrophic events or geopolitical conditions, such as the COVID-19 pandemic, that could disrupt our business;\n\nacquisitions, joint ventures, and strategic alliances that could have an adverse effect on our business;\n\nsupply or quality problems;\n\nissues about the use of AI in our offerings that may result in reputational or competitive harm, or liability;\n\nadverse economic or market conditions that could harm our business;\n\ndisclosure and misuse of personal data that could cause liability and harm to our reputation;\n\nFor more information about risks and uncertainties associated with Microsoft's business, please refer to the \"Management's Discussion and Analysis of Financial Condition and Results of Operations\" and \"Risk Factors\" sections of Microsoft's SEC filings, including, but not limited to, its annual report on Form 10-K and quarterly reports on Form 10-Q, copies of which may be obtained by contacting Microsoft's Investor Relations department at (800) 285-7772 or at Microsoft's Investor Relations website at http://www.microsoft.com/enus/investor.",
+      "evidence_ids": [
+        "ev_1cf785bc",
+        "ev_2fe00b74",
+        "ev_3a98d3fa",
+        "ev_4ce00e5a",
+        "ev_4fe09083",
+        "ev_51175d1d",
+        "ev_5fecbb1c",
+        "ev_600d2405"
+      ],
+      "page_start": 3,
+      "page_end": 3,
+      "section": null,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "bm25_score": 11.029075854152975,
+      "bm25_rank": 8,
+      "rrf_score": 0.016176470588235296,
+      "rank": 9,
+      "dense_rank": null,
+      "evidence_selection_score": 1.161111111111111,
+      "expansion_type": "retrieved",
+      "expansion_sources": [
+        "retrieved"
+      ]
+    },
+    {
+      "chunk_id": "chk_1ccc2bf59ec5081d",
+      "document_id": "msft_fy26_q3_earnings",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "Net income was $31.8 billion and increased 23% on a GAAP basis, and increased 20% (up 18% in constant currency) on a non-GAAP basis\n\n# Microsoft Cloud and AI Strength Fuels Third Quarter Results\n\n# Business Highlights\n\nMicrosoft Cloud revenue was $54.5 billion and increased 29% (up 25% in constant currency), and commercial remaining performance obligation increased 99% to $627 billion.\n\nREDMOND, Wash. - April 29, 2026 - Microsoft Corp. today announced the following results for the quarter ended March 31, 2026, as compared to the corresponding period of last fiscal year:\n\nMicrosoft 365 Commercial cloud revenue increased 19% (up 15% in constant currency)\n\nDiluted earnings per share was $4.27 and increased 23% on a GAAP basis, and increased 21% (up 18% in constant currency) on a non-GAAP basis\n\nRevenue was $82.9 billion and increased 18% (up 15% in constant currency)\n\n*Adjustment is the impact from investments in OpenAI",
+      "evidence_ids": [
+        "ev_07a89340",
+        "ev_14e4ee6f",
+        "ev_2582e149",
+        "ev_341f254c",
+        "ev_4229cac5",
+        "ev_42a3049d",
+        "ev_48b41467",
+        "ev_61ac3414",
+        "ev_9a361e4c"
+      ],
+      "section": null,
+      "page_start": 1,
+      "page_end": 1,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.764044977305982,
+      "dense_rank": 11,
+      "dense_score": 0.764044977305982,
+      "rrf_score": 0.015492957746478875,
+      "rank": 11,
+      "bm25_rank": null,
+      "evidence_selection_score": 1.159090909090909,
+      "expansion_type": "retrieved",
+      "expansion_sources": [
+        "retrieved"
+      ]
+    }
+  ],
+  "model_settings": {
+    "model": "qwen/qwen3.8-27b",
+    "provider": "groq",
+    "temperature": 0,
+    "max_tokens": 1024,
+    "use_cross_encoder": false,
+    "memory_regime": "cold_no_memory_no_answer_cache",
+    "indexed_chunks": 782,
+    "documents": 13,
+    "corpus_sha256": "1c19ddac99a3206a16267c346b024bc18a1ca4328e9120312540bb6172b40e94",
+    "benchmark_sha256": "9ada95f637bf8ee5ef63369e3bd743bfb211ff06f29a350634cfad12059e14dd",
+    "code_hashes": {
+      "finance-rag\\orchestration\\abstention.py": "fc44f16f04af6889c3f50eeb5890b97d7b7d6d7706cf398004a3731c71bf6827",
+      "finance-rag\\orchestration\\cag.py": "290b30eacab48cd823b8104f11fc1afb983f36dcfb74192f882e36e034b0d984",
+      "finance-rag\\orchestration\\cag_api.py": "d72f7e9f3af168b93fb570037a44a6fa36b4c7c2afb16f71aff0ec9ffca18594",
+      "finance-rag\\orchestration\\calculator.py": "04b4b9738d37c44a34e85a76c5d9c32ac86eb70274ddeee87040f2426a0d0a35",
+      "finance-rag\\orchestration\\company_memory.py": "c38d4bc853ec2104b4d52c266f086b6a59f6c501f8cea62da678f1c6e1f7025a",
+      "finance-rag\\orchestration\\context_builder.py": "5dfdf2f80b3dbcf8ef8c9f4559b280b070ec445bc5fb8ed3b190c752aa649c2d",
+      "finance-rag\\orchestration\\context_expansion.py": "4d51dd2c414d81eaab653e3f9aafefdc8959387ba7e63c82dd9b5e5163ce671f",
+      "finance-rag\\orchestration\\conversation_memory.py": "1a00bc5cbe6bb1e818a1c8047e85b7c0c8ab3bfc8fbb70e56a089e3aebd43366",
+      "finance-rag\\orchestration\\direct_fact_answer.py": "fd13888e1a0aaea9f2086df6466fd8adff9405f8ba591002ec30491ff9eeb492",
+      "finance-rag\\orchestration\\document_scope.py": "4cf63e9bac85e3ac68054afef086a5bf2ed94c5b8c6447d1b4182c991fb5b457",
+      "finance-rag\\orchestration\\evidence_selection.py": "1b98e1ac1b297a65da4c199f79a1689cee7216c7d2ab8d53f220a653b4754054",
+      "finance-rag\\orchestration\\financial_facts.py": "865025fd1f2f392e404279e02377892025ad99562a9ac7a2afe6bad7bfa931db",
+      "finance-rag\\orchestration\\fiscal_periods.py": "5976c71a45c0ed5c636180b0266150c22f57a5b037380096dbf1b1ccace12c18",
+      "finance-rag\\orchestration\\llm_gateway.py": "46e7abe64f89ab732b198587815c21ae0dcc01b091a3061eaa121bb9ccd265be",
+      "finance-rag\\orchestration\\mmr.py": "cdaf32224884293c0061ce1d36b559c4b650efe4bead1574fc7e64e0324237d6",
+      "finance-rag\\orchestration\\query_analyzer.py": "a811d16acbe8a03dea2997253f6e3b9e59eb893b332943804f9257ecf457ed5f",
+      "finance-rag\\orchestration\\query_orchestrator.py": "950fa8805b6ef065550896e43c49f2d77001abc4025bf944cf52ec2e34f42037",
+      "finance-rag\\orchestration\\query_rewrite.py": "59ba34e22305818028c0205949bb3f5e7a781bf33cedec4ee77feb24e20e647e",
+      "finance-rag\\orchestration\\self_correction.py": "2d22c444a9e95018c787d65293d19551b2c6ba070aeba6a0a746e04673499db7",
+      "finance-rag\\orchestration\\semantic_cache.py": "012f8c5cb36d04e66ac49f67b5500d0c48eea90ac1e50fd0ccc3064ae69e070f",
+      "finance-rag\\orchestration\\targeted_retry.py": "d9c3b0c46b06940445df06748333054d7e1a9af9b2a31598980fabb4e6330c31",
+      "finance-rag\\orchestration\\usage_tracking.py": "42ce60d221b9e1a50694b251050549c555401fb1c33cbd3317ee8b819a0bc32f",
+      "finance-rag\\orchestration\\validator.py": "2a0d2fddbc5bf9d91564a6087857475aca43615a3b1743c4c4dd97ddee25f455",
+      "finance-rag\\orchestration\\workflow.py": "cefcf77e1aeb7d21bf46301c6e5fbfa307d42b49b3e5fd70bc303591345f60ef",
+      "finance-rag\\retrieval\\bm25_retriever.py": "729e73889439c72afa4e70eea77c26a88994ac84aa338687e8265767ff3106b3",
+      "finance-rag\\retrieval\\chunker.py": "f3b50b1fd34fd2b48af7b67f0ab2e6cc700ef2059033fc0be7127626fedef714",
+      "finance-rag\\retrieval\\cross_encoder_reranker.py": "78d666b94ea090d3f0bb7634c6380d42ca587084717da3eb52e691f87ef4d64a",
+      "finance-rag\\retrieval\\hybrid_retriever.py": "769a38cb9ff56740fb1d087347828feb8dab16f17334c2b3b3f1aff6eda99637",
+      "finance-rag\\retrieval\\rrf.py": "bee31118cf77acb6319b68fc666d8b03346b9adbfdb4c4f7e8995a74952216d3",
+      "finance-rag\\verification\\financial_calculation.py": "4becf05c2dc0aa911542daf7926759cf16fe0c6a025c58a8240c97499a81a4c0",
+      "finance-rag\\verification\\operand_binding.py": "7b345287d76c99078f8b079d340e727c153770266c3c45162daf7684ed4e10de",
+      "finance-rag\\verification\\__init__.py": "0cde5bfda09a36436d55c8d5d6173ac1cc0d6618e58a1b47cf3b3602028c77f9",
+      "finance-rag\\graph\\graph_builder.py": "cf480b0a3b5ef1f90695a847f66875a9781d54ce33736c2d1d07cfc35fe14b2f",
+      "finance-rag\\graph\\graph_retriever.py": "8b33a724b7bba9a99992d6b26af4f93b4f53cbcc1e135a1b5fd112c017791e3b",
+      "finance-rag\\graph\\llm_experiment.py": "0cade437a916947cb7eaa00fa6ce6c3cf990063765297e581c5ff9606d3ba892",
+      "finance-rag\\graph\\neo4j_client.py": "396c97771a2aac8a8470bf9817b7d3d3d2647cb880627938d4229d3b6e0bedc8",
+      "finance-rag\\graph\\source_fact_backfill.py": "c3c2341c963deab76c5d282aa8de18376dffe3da46e06f21809b8556865c9d1d",
+      "finance-rag\\graph\\__init__.py": "c0b227fe42cd8468e02c0dc562c559aec0422790982182b85fb45d2fb97c5a64"
+    },
+    "status": "running",
+    "questions": 20,
+    "question_ids": null,
+    "not_held_out": true,
+    "quota_pacing": {
+      "input_tokens_per_window": 8000,
+      "window_seconds": 62,
+      "reservation": "conservative character estimate; observed receipts used after each call"
+    }
+  },
+  "latency_seconds": 125.1779332999995,
+  "quota_wait_seconds": 122.73400000000038,
+  "service_latency_excluding_quota_wait_seconds": 2.4439332999991166,
+  "retrieval_telemetry": {
+    "indexed_chunks": 782,
+    "dense_count": 15,
+    "sparse_count": 15,
+    "hybrid_count": 15,
+    "selected_count": 8,
+    "retrieval_latency_ms": 786.2365245819092,
+    "retrieval_calls": [
+      {
+        "counts": {
+          "dense_candidates": 15,
+          "bm25_candidates": 15,
+          "fused_total": 15
+        },
+        "latency": {
+          "dense": 0.7716021537780762,
+          "bm25": 0.014634370803833008,
+          "rrf": 0.0,
+          "total": 0.7862365245819092
+        }
+      }
+    ],
+    "reranker_enabled": false
+  },
+  "review_status": "pending_human_review",
+  "standard_list_price_estimate_usd": 0.0056848
+}

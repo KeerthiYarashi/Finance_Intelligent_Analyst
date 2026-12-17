@@ -1,0 +1,52 @@
+[
+  {
+    "question_id": "q001",
+    "latency": 3.0793211460113525,
+    "r1": 0,
+    "r5": 0,
+    "r10": 0,
+    "mrr": 0.0,
+    "correctness": "CORRECT",
+    "generated_answer": "Based on the provided context, the Microsoft 365 Commercial cloud revenue growth (y/y) in FY26 Q2 was **17%** (GAAP) or **14%** (constant currency).\n\nThis is supported by the following sources:\n*   **SOURCE 1** (Table): Lists \"Microsoft 365 Commercial cloud revenue growth (y/y)\" for FY26 Q2 as \"17%/14%\".\n*   **SOURCE 3** (Text): States, \"Microsoft 365 Commercial cloud revenue grew 17% (up 14% CC)...\"\n*   **SOURCE 4** (Table): Lists \"Microsoft 365 Commercial cloud revenue growth (y/y)\" for FY26 Q2 as \"17% /14%\"."
+  },
+  {
+    "question_id": "q002",
+    "latency": 2.9310495853424072,
+    "r1": 0,
+    "r5": 0,
+    "r10": 0,
+    "mrr": 0.0,
+    "correctness": "PARTIAL",
+    "generated_answer": "Insufficient evidence to answer this question.\n\n**Reasoning:**\nThe provided context contains specific details about operating expense growth for **FY26 Q3** (Source 2 states: \"Operating expenses grew 11% (up 9% CC) driven by continued investments in R&D compute capacity, AI talent, and data...\"). However, the context does not provide the specific percentage growth or the drivers for operating expenses in **FY26 Q2**.\n\nWhile Source 1 (FY26 Q2 Segment Overview: More Personal Computing) mentions that \"higher operating expenses were mostly offset by higher gross margins,\" it does not quantify the growth rate of operating expenses for that segment or the company as a whole for FY26 Q2. Source 5 discusses FY26 Q2 results for the Productivity and Business Processes segment but focuses on revenue, cost of revenue, gross margin, and operating income, without explicitly stating the operating expense growth percentage or its specific drivers for that quarter."
+  },
+  {
+    "question_id": "q003",
+    "latency": 4.826230049133301,
+    "r1": 0,
+    "r5": 0,
+    "r10": 0,
+    "mrr": 0.0,
+    "correctness": "CORRECT",
+    "generated_answer": "Based on the provided context, Microsoft Cloud revenue in FY26 Q2 was **$51.5 billion**.\n\nRegarding growth:\n*   According to **Source 7** (Investor Metrics table), Microsoft Cloud revenue growth (y/y) for FY26 Q2 was **26%** (reported) and **24%** (constant currency).\n*   **Source 8** (Investor Metrics table) also lists the FY26 Q2 Microsoft Cloud revenue growth (y/y) as **26%** (reported) and **24%** (constant currency).\n\nTherefore, Microsoft Cloud revenue in FY26 Q2 was $51.5 billion, growing 26% year-over-year (or 24% in constant currency)."
+  },
+  {
+    "question_id": "q004",
+    "latency": 26.744112253189087,
+    "r1": 0,
+    "r5": 0,
+    "r10": 0,
+    "mrr": 0.0,
+    "correctness": "CORRECT",
+    "generated_answer": "Based on the provided context, the LinkedIn revenue growth (year-over-year) for the specified periods is as follows:\n\n*   **FY25 Q2:** 9% (Source 1, Page 8; Source 5, Page 8)\n*   **FY26 Q2:** 11%/10% (Source 1, Page 8; Source 9, Page 8; Source 10, Page 9)\n\n**Comparison:**\nLinkedIn revenue growth increased from **9%** in FY25 Q2 to **11%/10%** in FY26 Q2."
+  },
+  {
+    "question_id": "q005",
+    "latency": 15.559213876724243,
+    "r1": 0,
+    "r5": 0,
+    "r10": 0,
+    "mrr": 0.0,
+    "correctness": "CORRECT",
+    "generated_answer": "Insufficient evidence to answer this question."
+  }
+]

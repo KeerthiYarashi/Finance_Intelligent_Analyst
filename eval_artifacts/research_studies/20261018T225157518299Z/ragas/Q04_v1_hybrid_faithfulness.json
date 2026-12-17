@@ -1,0 +1,32 @@
+{
+  "id": "Q04",
+  "system": "v1_hybrid",
+  "metric": "faithfulness",
+  "trace_sha256": "bd1e02edd02b6a0ff338becaec8271bcc1e7ed7c36728ee686a413a31a6205dd",
+  "score": 1.0,
+  "status": "scored",
+  "judge_calls": [
+    {
+      "status": "success",
+      "input_tokens": 771,
+      "output_tokens": 536,
+      "seconds": 1.6719999999995707,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "d4196b11a045b8102773ad5d2b31450bdaecd4b8790bc4734ff612728f1e1cf2",
+      "completion": "{\"statements\":[\"The provided context does not contain sufficient evidence to determine Microsoft\u2019s full-year FY26 revenue.\",\"Guidelines require grounding facts in Primary Financial Tables or Audited Press Releases for the specific fiscal period requested.\",\"Source 1 states that Microsoft Corp. announced results for the fiscal year ended June 30, 2026.\",\"Source 1 does not contain the total revenue figure for the full year.\",\"Source 1 lists net income of $133.7\u202fbillion, Microsoft Cloud revenue of $59.3\u202fbillion for Q4, and shareholder returns.\",\"Source 3 provides Q4 FY26 revenue growth of 18% and operating expenses, but does not provide the full-year total revenue.\",\"Source 6 provides quarterly Microsoft Cloud revenue and RPO, but does not provide total company revenue for the full year.\",\"Source 4 and Source 2 provide Q2 FY26 specific data, not full-year totals.\",\"Because the specific numerical value for full-year FY26 total revenue is not present in the provided text snippets, a verified figure cannot be provided.\",\"The evidence is insufficient to answer the question.\"]}",
+      "finish_reason": "stop"
+    },
+    {
+      "status": "success",
+      "input_tokens": 2942,
+      "output_tokens": 837,
+      "seconds": 2.4840000000003783,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "8aa843804ec8e32fcb32cf3c9ae2a18047a04afeefcac4dfe8eb30ac1b61c415",
+      "completion": "{\n  \"statements\": [\n    {\n      \"statement\": \"The provided context does not contain sufficient evidence to determine Microsoft\u2019s full-year FY26 revenue.\",\n      \"reason\": \"The context includes many quarterly and segment figures but never states the total revenue for the full fiscal year 2026, so the claim is directly supported.\",\n      \"verdict\": 1\n    },\n    {\n      \"statement\": \"Guidelines require grounding facts in Primary Financial Tables or Audited Press Releases for the specific fiscal period requested.\",\n      \"reason\": \"The statement describes a procedural guideline, which is not contradicted by the context and can be inferred as a reasonable requirement for financial verification.\",\n      \"verdict\": 1\n    },\n    {\n      \"statement\": \"Source 1 states that Microsoft Corp. announced results for the fiscal year ended June 30, 2026.\",\n      \"reason\": \"The context begins with \\\"Microsoft Corp. today announced the following results for the fiscal year ended June 30, 2026,\\\" confirming the statement.\",\n      \"verdict\": 1\n    },\n    {\n      \"statement\": \"Source 1 does not contain the total revenue figure for the full year.\",\n      \"reason\": \"While Source 1 provides many quarterly and segment numbers, it never lists a single figure representing total FY26 revenue, matching the claim.\",\n      \"verdict\": 1\n    },\n    {\n      \"statement\": \"Source 1 lists net income of $133.7\u202fbillion, Microsoft Cloud revenue of $59.3\u202fbillion for Q4, and shareholder returns.\",\n      \"reason\": \"The context explicitly mentions net income of $133.7\u202fbillion, Microsoft Cloud revenue of $59.3\u202fbillion for Q4, and $10.2\u202fbillion returned to shareholders, confirming the statement.\",\n      \"verdict\": 1\n    },\n    {\n      \"statement\": \"Source 3 provides Q4 FY26 revenue growth of 18% and operating expenses, but does not provide the full-year total revenue.\",\n      \"reason\": \"The portion labeled \\\"Source 3\\\" includes Q4 growth and expense details but no full\u2011year revenue number, supporting the claim.\",\n      \"verdict\": 1\n    },\n    {\n      \"statement\": \"Source 6 provides quarterly Microsoft Cloud revenue and RPO, but does not provide total company revenue for the full year.\",\n      \"reason\": \"The table identified as Source 6 lists quarterly Microsoft Cloud revenue and remaining performance obligation, without a full\u2011year total revenue figure.\",\n      \"verdict\": 1\n    },\n    {\n      \"statement\": \"Source 4 and Source 2 provide Q2 FY26 specific data, not full-year totals.\",\n      \"reason\": \"Both Source 4 and Source 2 contain only Q2 FY26 metrics (e.g., cloud revenue growth, shareholder returns) and no full\u2011year revenue total, confirming the statement.\",\n      \"verdict\": 1\n    },\n    {\n      \"statement\": \"Because the specific numerical value for full-year FY26 total revenue is not present in the provided text snippets, a verified figure cannot be provided.\",\n      \"reason\": \"The context lacks any explicit full\u2011year FY26 revenue number, so the inability to provide a verified figure is accurate.\",\n      \"verdict\": 1\n    },\n    {\n      \"statement\": \"The evidence is insufficient to answer the question.\",\n      \"reason\": \"Given that no full\u2011year FY26 revenue figure appears in any of the provided excerpts, the evidence is indeed insufficient.\",\n      \"verdict\": 1\n    }\n  ]\n}",
+      "finish_reason": "stop"
+    }
+  ],
+  "human_review": false,
+  "wall_seconds": 28.125
+}

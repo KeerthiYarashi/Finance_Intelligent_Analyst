@@ -1,0 +1,124 @@
+{
+  "question_id": "DEV_02",
+  "question": "What was diluted earnings per share (EPS) in Q2 FY26?",
+  "answerable": true,
+  "gold_answer": "$5.16 per share",
+  "generated_answer": "Based on the provided context, the diluted earnings per share (EPS) in Q2 FY26 was **$5.16**.\n\n**Source:**\n*   **Source 2** (msft_fy26_q2_investor, Page 3) explicitly states: \"Diluted earnings per share was $5.16, up 60% (up 58% CC).\"\n\n**Note:**\n*   Source 1 mentions that net gains from investments in OpenAI increased diluted EPS by $1.02 in Q2 FY26, but the total reported diluted EPS figure is found in Source 2.\n*   Source 4 refers to Q4 FY26, which is not the requested period.\n*   Source 3 refers to Q4 FY25, which is not the requested period.",
+  "verdict": "Correct",
+  "is_valid": false,
+  "is_abstained": false,
+  "retrieved_candidates": [
+    {
+      "chunk_id": "chk_635e7054e432c559",
+      "document_id": "msft_fy26_q2_earnings",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "Impact from investments in OpenAI. In the second quarter of fiscal year 2026, net income and diluted earnings per share were impacted by net gains from investments in OpenAI, which resulted in an increase in net income and diluted earnings per share of $7.6 billion and $1.02, respectively. In the second quarter of fiscal year 2025, net income and diluted earnings per share were impacted by net losses from investments in OpenAI, which resulted in a decrease in net income and diluted earnings per share of $939 million and $0.12, respectively.",
+      "evidence_ids": [
+        "ev_f75106ca"
+      ],
+      "section": null,
+      "page_start": 3,
+      "page_end": 3,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.754782333685022,
+      "dense_rank": 10,
+      "dense_score": 0.754782333685022,
+      "bm25_rank": 3,
+      "rrf_score": 0.033174603174603176,
+      "rank": 1
+    },
+    {
+      "chunk_id": "chk_c41d3357de75cfd4",
+      "document_id": "msft_fy26_q2_investor",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "# Agenda\n\nOther income and expense was $10.0 billion driven by a gain as a result of the OpenAl recapitalization. On a nonGAAP basis, results were $(0.0) billion as interest income was offset by interest expense, losses on investments and derivatives, and foreign currency remeasurement.\n\n# Summary of Results\n\n# FY26 Q2 Financial Summary\n\nCost of revenue increased 19% (up 18% CC) driven by growth in Microsoft Cloud\n\nDiluted earnings per share was $5.16, up 60% (up 58% CC). On a non-GAAP basis, EPS was $4.14, up 24% (up 21% CC).\n\nOperating income grew 21% (up 19% CC)\n\nGross margin increased 16% (up 14% CC) with growth across all segments. Gross margin percentage decreased slightly driven by continued investments in Al infrastructure and growing Al product usage, partially offset by efficiency gains across the Microsoft Cloud and sales mix shift to higher margin businesses.\n\nRevenue increased 17% (up 15% CC) driven by Intelligent Cloud and Productivity and Business Processes, partially offset by More Personal Computing",
+      "evidence_ids": [
+        "ev_f7038bd2",
+        "ev_08808a4e",
+        "ev_262db1a6",
+        "ev_424dc3f9",
+        "ev_480a002c",
+        "ev_50f9463b",
+        "ev_602632f9",
+        "ev_62ea8c7f",
+        "ev_6435a909"
+      ],
+      "section": null,
+      "page_start": 3,
+      "page_end": 4,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.772903800010681,
+      "dense_rank": 3,
+      "dense_score": 0.772903800010681,
+      "bm25_rank": 2,
+      "rrf_score": 0.030401945724526366,
+      "rank": 2
+    },
+    {
+      "chunk_id": "chk_e093d5d8121f791c",
+      "document_id": "msft_fy25_q4_earnings",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "Investor Relations \ue70d\n\n# Quarterly Highlights, Product Releases, and Enhancements\n\nSearch and news advertising revenue excluding traffic acquisition costs increased 21% (up 20% in constant currency)\n\nMicrosoft will provide forward-looking guidance in connection with this quarterly earnings announcement on its earnings conference call and webcast.\n\n# Business Highlights\n\nDiluted earnings per share was $13.64 and increased 16%",
+      "evidence_ids": [
+        "ev_173c8877",
+        "ev_1b7e5b12",
+        "ev_1ff2bd72",
+        "ev_2701fcc8",
+        "ev_2a5f1bc3",
+        "ev_2cf8264c"
+      ],
+      "section": null,
+      "page_start": 1,
+      "page_end": 1,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.765100552731721,
+      "dense_rank": 7,
+      "dense_score": 0.765100552731721,
+      "bm25_rank": 5,
+      "rrf_score": 0.028339839265212403,
+      "rank": 3
+    },
+    {
+      "chunk_id": "chk_ebc7739a89e3aefb",
+      "document_id": "msft_fy26_q4_investor",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "| ($ in billions, except per share amounts)   | FY26 Q4   | Growth   | CC Growth*   |\n|---------------------------------------------|-----------|----------|--------------|\n| Productivity and Business Processes         | $37.8     | 14%      | 14%          |\n| Intelligent Cloud                           | $39.3     | 32%      | 31%          |\n| More Personal Computing                     | $12.9     | (4)%     | %(s)         |\n| Revenue                                     | $90.0     | 18%      | 17%          |\n| Cost of revenue                             | $29.5     | 23%      | 22%          |\n| Gross margin                                | $60.5     | 15%      | 15%          |\n| Gross margin percentage                     | %L9       | (1) pt   |              |\n| Operating expense                           | $19.9     | 10%      | 10%          |\n| Operating income                            | $40.6     | 18%      | 18%          |\n| Operating income percentage                 | 45%       | 0 pts    |              |\n| Other income and expense                    | $3.4      |          |              |\n| Net income                                  | $35.8     | 31%      | 31%          |\n| Diluted earnings per share                  | $4.81     | 32%      | 32%          |",
+      "evidence_ids": [
+        "ev_eeed4671"
+      ],
+      "section": null,
+      "page_start": 4,
+      "page_end": 4,
+      "chunk_type": "table",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.749098196679463,
+      "dense_rank": 17,
+      "dense_score": 0.749098196679463,
+      "bm25_rank": 14,
+      "rrf_score": 0.025904264654264653,
+      "rank": 4
+    }
+  ],
+  "latency": {
+    "total": 3.6737420558929443,
+    "retrieval": 1.9646415710449219,
+    "expansion": 0.818495512008667,
+    "generation": 0.8896050453186035,
+    "validation": 0.0009999275207519531
+  }
+}

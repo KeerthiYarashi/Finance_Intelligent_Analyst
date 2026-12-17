@@ -1,0 +1,22 @@
+{
+  "id": "Q06",
+  "system": "hirec_adaptation",
+  "metric": "context_recall",
+  "trace_sha256": "0f40f47e194065ab2fcfdd74b9a8553b8d7ebd39adc2532b9b91c226376a53fb",
+  "score": 0.0,
+  "status": "scored",
+  "judge_calls": [
+    {
+      "status": "success",
+      "input_tokens": 2543,
+      "output_tokens": 243,
+      "seconds": 1.1409999999996217,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "dc5607c334a70b43805c3a64986a161bc2e2e84b6ec62bab6c5744c742247591",
+      "completion": "{\n  \"classifications\": [\n    {\n      \"statement\": \"Q1: 48.87%; Q2: 47.09%; Q3: 46.33%; Q4: 45.11%.\",\n      \"reason\": \"The context provides operating income figures but does not include operating margin percentages for any quarter, so this statement cannot be attributed to the given context.\",\n      \"attributed\": 0\n    },\n    {\n      \"statement\": \"Decreasing each quarter.\",\n      \"reason\": \"The trend of operating margin decreasing is not supported by any margin data in the context, thus it cannot be attributed to the given context.\",\n      \"attributed\": 0\n    }\n  ]\n}",
+      "finish_reason": "stop"
+    }
+  ],
+  "human_review": false,
+  "wall_seconds": 13.094000000000051
+}

@@ -1,0 +1,52 @@
+{
+  "id": "Q01",
+  "system": "v1_hybrid",
+  "metric": "factual_correctness",
+  "trace_sha256": "1d83237054b58201710e4cd677683134d0ef99ac7da5d04f4ee7638ad2fea06d",
+  "score": 0.0,
+  "status": "scored",
+  "judge_calls": [
+    {
+      "status": "success",
+      "input_tokens": 399,
+      "output_tokens": 90,
+      "seconds": 0.7969999999995707,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "29e8cd2a082401b79b9a08dc5a37774370ea8ee32b5a6dbe277adbadf30f6d10",
+      "completion": "{\"claims\":[\"$90.0\u202fbillion equals $90,007\u202fmillion.\"]}",
+      "finish_reason": "stop"
+    },
+    {
+      "status": "success",
+      "input_tokens": 695,
+      "output_tokens": 271,
+      "seconds": 1.125,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "8a21c19e544c6bfb193719f0235b8a2a869a636819ff0ff1d9000fd51c32165a",
+      "completion": "{\n  \"claims\": [\n    \"There is insufficient evidence to determine Microsoft's total revenue for Q4 FY26.\",\n    \"Source 1 provides specific metrics for Q4 FY26 but does not state the total company revenue for that period.\",\n    \"Source 6 states revenue was $281.7 billion for fiscal year FY25, not FY26.\",\n    \"Source 7 states revenue was $76.4 billion for Q4 FY25, not Q4 FY26.\",\n    \"Other sources provide growth percentages and segment revenues for Q4 FY26 but none provide the total revenue figure.\",\n    \"Therefore, the total revenue for Q4 FY26 cannot be reported.\"\n  ]\n}",
+      "finish_reason": "stop"
+    },
+    {
+      "status": "success",
+      "input_tokens": 1196,
+      "output_tokens": 141,
+      "seconds": 0.6880000000001019,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "b32da2495ef3c091c38fbae5c7e8da079e86af8a7363d7e504fb25569f52be15",
+      "completion": "{\n  \"statements\": [\n    {\n      \"statement\": \"$90.0\u202fbillion equals $90,007\u202fmillion.\",\n      \"reason\": \"The context provides no information about a $90.0\u202fbillion figure or its conversion to millions, so the statement cannot be inferred.\",\n      \"verdict\": 0\n    }\n  ]\n}",
+      "finish_reason": "stop"
+    },
+    {
+      "status": "success",
+      "input_tokens": 1013,
+      "output_tokens": 458,
+      "seconds": 1.5150000000003274,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "3d3a8506e1f2074d5f4f26bb121f32c8a37d09a8de2d50a5c3f3a7202d287242",
+      "completion": "{\n  \"statements\": [\n    {\n      \"statement\": \"There is insufficient evidence to determine Microsoft's total revenue for Q4 FY26.\",\n      \"reason\": \"The context only provides a single monetary figure and does not mention Microsoft, fiscal periods, or revenue details, so this cannot be inferred.\",\n      \"verdict\": 0\n    },\n    {\n      \"statement\": \"Source 1 provides specific metrics for Q4 FY26 but does not state the total company revenue for that period.\",\n      \"reason\": \"The context contains no information about any sources or their content, thus this statement cannot be inferred.\",\n      \"verdict\": 0\n    },\n    {\n      \"statement\": \"Source 6 states revenue was $281.7 billion for fiscal year FY25, not FY26.\",\n      \"reason\": \"The context does not mention any source numbers or revenue figures beyond $90.0 billion, so this cannot be inferred.\",\n      \"verdict\": 0\n    },\n    {\n      \"statement\": \"Source 7 states revenue was $76.4 billion for Q4 FY25, not Q4 FY26.\",\n      \"reason\": \"The context provides no details about sources or revenue figures other than $90.0 billion, so this cannot be inferred.\",\n      \"verdict\": 0\n    },\n    {\n      \"statement\": \"Other sources provide growth percentages and segment revenues for Q4 FY26 but none provide the total revenue figure.\",\n      \"reason\": \"The context does not contain any information about other sources, growth percentages, or segment revenues, so this cannot be inferred.\",\n      \"verdict\": 0\n    },\n    {\n      \"statement\": \"Therefore, the total revenue for Q4 FY26 cannot be reported.\",\n      \"reason\": \"The context does not provide any data about Q4 FY26 revenue, so this conclusion cannot be directly inferred from the given context.\",\n      \"verdict\": 0\n    }\n  ]\n}",
+      "finish_reason": "stop"
+    }
+  ],
+  "human_review": false,
+  "wall_seconds": 26.60900000000038
+}

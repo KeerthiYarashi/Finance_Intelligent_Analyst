@@ -1,0 +1,235 @@
+{
+  "question_id": "Q14",
+  "question": "What risks or challenges are mentioned in the financial documents?",
+  "category": "risk",
+  "answerable": true,
+  "expected_answer": "Cybersecurity, IP, competition, AI risks, macro conditions, regulatory, etc.",
+  "generated_answer": "Based on the provided context from **PressReleaseFY26Q3.pdf, Page 4** and **PressReleaseFY26Q1.pdf, Page 4**, the following risks and challenges are mentioned:\n\n*   The possibility that Microsoft may not be able to protect information in its products and services from use by others.\n*   Abuse of advertising, professional, marketplace, or gaming platforms that may harm reputation or user engagement.\n*   Security, privacy, and execution risks related to products and services, their usage by customers, and interactions with third-party products and services.\n*   Issues regarding the use of AI in offerings that may result in reputational or competitive harm, or liability.\n*   Excessive outages, data losses, and disruptions of online services if adequate operations infrastructure is not maintained.\n*   Supply or quality problems.\n*   Potential consequences of new, existing, and evolving legal and regulatory requirements.\n*   Claims against Microsoft that could result in adverse outcomes in legal disputes.\n*   Uncertainties relating to business with government customers.\n*   Additional tax liabilities.\n*   An inability to protect and utilize intellectual property, which may harm business and operating results.\n*   Claims that Microsoft has infringed the intellectual property rights of others.\n*   Damage to reputation or brands that may harm business and results of operations.\n*   Adverse economic or market conditions that could harm the business.\n*   Catastrophic events or geopolitical conditions (such as the COVID-19 pandemic) that could disrupt the business.\n*   Exposure to increased economic and operational uncertainties from operating a global business, including the effects of foreign currency exchange.\n*   Dependence on the ability to attract and retain talented employees.\n\n*(Source: PressReleaseFY26Q3.pdf, Page 4; PressReleaseFY26Q1.pdf, Page 4)*",
+  "citations": [
+    {
+      "file": "PressReleaseFY26Q3.pdf",
+      "page": 3,
+      "year": 2026,
+      "quarter": "Q3"
+    },
+    {
+      "file": "PressReleaseFY26Q3.pdf",
+      "page": 5,
+      "year": 2026,
+      "quarter": "Q3"
+    },
+    {
+      "file": "PressReleaseFY26Q1.pdf",
+      "page": 5,
+      "year": 2026,
+      "quarter": "Q1"
+    }
+  ],
+  "retrieved_top20": [
+    {
+      "rank": 1,
+      "source": "PressReleaseFY26Q4.pdf",
+      "page": 5,
+      "quarter": "Q4",
+      "score": 0.6769,
+      "snippet": "including the effects of foreign currency exchange; and \n\u2022 the dependence of our business on our ability to attract and "
+    },
+    {
+      "rank": 2,
+      "source": "PressReleaseFY26Q3.pdf",
+      "page": 4,
+      "quarter": "Q3",
+      "score": 0.6522,
+      "snippet": "\u2022 an inability to protect and utilize our intellectual property may harm our business and operating \nresults; \n\u2022 claims "
+    },
+    {
+      "rank": 3,
+      "source": "PressReleaseFY26Q4.pdf",
+      "page": 5,
+      "quarter": "Q4",
+      "score": 0.6204,
+      "snippet": "\u2022 excessive outages, disruptions, or capacity constraints of our services if we fail to maintain an \nadequate operations"
+    },
+    {
+      "rank": 4,
+      "source": "PressReleaseFY26Q2.pdf",
+      "page": 4,
+      "quarter": "Q2",
+      "score": 0.6152,
+      "snippet": "liability;  \n\u2022 excessive outages, data losses, and disruptions of our online services if we fail to maintain an \nadequat"
+    },
+    {
+      "rank": 5,
+      "source": "PressReleaseFY26Q1.pdf",
+      "page": 4,
+      "quarter": "Q1",
+      "score": 0.6027,
+      "snippet": "\u2022 adverse economic or market conditions that could harm our business;  \n\u2022 catastrophic events or geopolitical conditions"
+    },
+    {
+      "rank": 6,
+      "source": "PressReleaseFY26Q1.pdf",
+      "page": 4,
+      "quarter": "Q1",
+      "score": 0.563,
+      "snippet": "services interact with them, presenting security, privacy, and execution risks; \n\u2022 issues about the use of AI in our off"
+    },
+    {
+      "rank": 7,
+      "source": "PressReleaseFY26Q1.pdf",
+      "page": 5,
+      "quarter": "Q1",
+      "score": 0.5616,
+      "snippet": "For more information about risks and uncertainties associated with Microsoft\u2019s business, please refer to \nthe \u201cManagemen"
+    },
+    {
+      "rank": 8,
+      "source": "PressReleaseFY26Q2.pdf",
+      "page": 5,
+      "quarter": "Q2",
+      "score": 0.5577,
+      "snippet": "For more information about risks and uncertainties associated with Microsoft\u2019s business, please refer to \nthe \u201cManagemen"
+    },
+    {
+      "rank": 9,
+      "source": "PressReleaseFY26Q3.pdf",
+      "page": 4,
+      "quarter": "Q3",
+      "score": 0.5496,
+      "snippet": "\u2022 the possibility that we may not be able to protect information in our products and services from \nuse by others; \n\u2022 ab"
+    },
+    {
+      "rank": 10,
+      "source": "PressReleaseFY26Q4.pdf",
+      "page": 5,
+      "quarter": "Q4",
+      "score": 0.5288,
+      "snippet": "\u2022 acquisitions, joint ventures, and strategic alliances that could have an adverse effect on our \nbusiness; \n\u2022 cyberatta"
+    },
+    {
+      "rank": 11,
+      "source": "PressReleaseFY26Q1.pdf",
+      "page": 2,
+      "quarter": "Q1",
+      "score": 0.5182,
+      "snippet": "affecting its business. For comparability of reporting, management considers non-GAAP measures in \nconjunction with GAAP"
+    },
+    {
+      "rank": 12,
+      "source": "PressReleaseFY26Q2.pdf",
+      "page": 2,
+      "quarter": "Q2",
+      "score": 0.5182,
+      "snippet": "affecting its business. For comparability of reporting, management considers non-GAAP measures in \nconjunction with GAAP"
+    },
+    {
+      "rank": 13,
+      "source": "PressReleaseFY26Q1.pdf",
+      "page": 8,
+      "quarter": "Q1",
+      "score": 0.5046,
+      "snippet": "BALANCE SHEETS \n(In millions) (Unaudited)    \n  \nSeptember 30, \n2025 \nJune 30, \n2025 \nAssets   \nCurrent assets:   \n   Ca"
+    },
+    {
+      "rank": 14,
+      "source": "PressReleaseFY26Q3.pdf",
+      "page": 3,
+      "quarter": "Q3",
+      "score": 0.5046,
+      "snippet": "business; \n\u2022 cyberattacks and security vulnerabilities that could lead to reduced revenue, increased costs, \nliability c"
+    },
+    {
+      "rank": 15,
+      "source": "PressReleaseFY26Q3.pdf",
+      "page": 2,
+      "quarter": "Q3",
+      "score": 0.503,
+      "snippet": "measures presented in this release should not be considered as a substitute for, or superior to, the \nmeasures of financ"
+    },
+    {
+      "rank": 16,
+      "source": "PressReleaseFY26Q4.pdf",
+      "page": 3,
+      "quarter": "Q4",
+      "score": 0.4968,
+      "snippet": "Microsoft has provided non-GAAP financial measures related to the impact from investments in OpenAI \nto aid investors in"
+    },
+    {
+      "rank": 17,
+      "source": "PressReleaseFY26Q1.pdf",
+      "page": 9,
+      "quarter": "Q1",
+      "score": 0.4955,
+      "snippet": "CASH FLOWS STATEMENTS \n(In millions) (Unaudited) \n   \n Three Months Ended \nSeptember 30,  \n  2025 2024 \nOperations   \nNe"
+    },
+    {
+      "rank": 18,
+      "source": "PressReleaseFY26Q1.pdf",
+      "page": 4,
+      "quarter": "Q1",
+      "score": 0.4932,
+      "snippet": "\u2022 intense competition in all of our markets that could adversely affect our results of operations; \n\u2022 focus on cloud-bas"
+    },
+    {
+      "rank": 19,
+      "source": "PressReleaseFY26Q2.pdf",
+      "page": 4,
+      "quarter": "Q2",
+      "score": 0.4922,
+      "snippet": "\u2022 focus on cloud-based and AI services presenting execution and competitive risks; \n\u2022 significant investments in product"
+    },
+    {
+      "rank": 20,
+      "source": "PressReleaseFY26Q3.pdf",
+      "page": 8,
+      "quarter": "Q3",
+      "score": 0.4903,
+      "snippet": "BALANCE SHEETS \n(In millions) (Unaudited)    \n  \nMarch 31, \n2026 \nJune 30, \n2025 \nAssets   \nCurrent assets:   \n   Cash a"
+    }
+  ],
+  "reranked_top4": [
+    {
+      "source": "PressReleaseFY26Q3.pdf",
+      "page": 2,
+      "quarter": "Q3",
+      "snippet": "measures presented in this release should not be considered as a substitute for, or superior to, the \nmeasures of financ"
+    },
+    {
+      "source": "PressReleaseFY26Q3.pdf",
+      "page": 4,
+      "quarter": "Q3",
+      "snippet": "\u2022 the possibility that we may not be able to protect information in our products and services from \nuse by others; \n\u2022 ab"
+    },
+    {
+      "source": "PressReleaseFY26Q1.pdf",
+      "page": 4,
+      "quarter": "Q1",
+      "snippet": "services interact with them, presenting security, privacy, and execution risks; \n\u2022 issues about the use of AI in our off"
+    },
+    {
+      "source": "PressReleaseFY26Q3.pdf",
+      "page": 4,
+      "quarter": "Q3",
+      "snippet": "\u2022 an inability to protect and utilize our intellectual property may harm our business and operating \nresults; \n\u2022 claims "
+    }
+  ],
+  "latency": {
+    "retrieval": 0.04203486442565918,
+    "reranking": 3.355018377304077,
+    "generation": 5.138424634933472,
+    "total": 8.535477876663208
+  },
+  "answer_status": "Partial",
+  "numerical_status": "N/A",
+  "temporal_status": "N/A",
+  "citation_status": "Correct",
+  "evidence_coverage": 1.0,
+  "retriever_found_gold": true,
+  "reranker_kept_gold": true,
+  "abstention_status": "N/A",
+  "error_types": [
+    "PARTIAL_ANSWER"
+  ],
+  "git_commit_hash": "1891c9a7395451dc8c686f5b110f49be8fa81d6e",
+  "config": "v0_baseline"
+}

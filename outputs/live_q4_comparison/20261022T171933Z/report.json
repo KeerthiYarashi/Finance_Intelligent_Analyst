@@ -1,0 +1,820 @@
+{
+  "question": "comapre of \"FY26_Q4_PressRelease.pdf and fy25 Q4",
+  "model": "qwen/qwen3.8-27b",
+  "elapsed_seconds": 15.214477999994415,
+  "result": {
+    "query": "comapre of \"FY26_Q4_PressRelease.pdf and fy25 Q4",
+    "analysis": {
+      "query": "comapre of \"FY26_Q4_PressRelease.pdf and fy25 Q4",
+      "query_type": "COMPARISON",
+      "fiscal_periods": [
+        "FY26 Q4",
+        "FY25 Q4"
+      ],
+      "fiscal_periods_inferred": false,
+      "target_metrics": [],
+      "document_preference": "earnings",
+      "requires_calculation": true,
+      "direct_fact_lookup": false,
+      "requires_visual_reasoning": false,
+      "requires_multi_document": true,
+      "is_conversational": false,
+      "is_conceptual": false,
+      "is_summary": false,
+      "document_ids": [
+        "msft_fy26_q4_earnings",
+        "msft_fy25_q4_earnings"
+      ]
+    },
+    "sources": [
+      {
+        "chunk_id": "chk_e24ffed545613ca1",
+        "document_id": "msft_fy26_q4_earnings",
+        "workspace_id": "workspace_default",
+        "company_id": "microsoft",
+        "content": "|                                      | Three Months Ended June 30,   | Three Months Ended June 30,   | Twelve Months Ended June 30,   | Twelve Months Ended June 30,   |\n|--------------------------------------|-------------------------------|-------------------------------|--------------------------------|--------------------------------|\n|                                      | 2026                          | 2025                          | 2026                           | 2025                           |\n| Revenue:                             |                               |                               |                                |                                |\n| Product                              | $17,234                       | $17,136                       | $64,696                        | $63,946                        |\n| Service and other                    | 72,773                        | 59,305                        | 267,143                        | 217,778                        |\n| Total revenue                        | 90,007                        | 76,441                        | 331,839                        | 281,724                        |\n| Cost of revenue:                     |                               |                               |                                |                                |\n| Product                              | 2,938                         | 3,314                         | 12,098                         | 13,501                         |\n| Service and other                    | 26,587                        | 20,700                        | 94,276                         | 74,330                         |\n| Total cost of revenue                | 29,525                        | 24,014                        | 106,374                        | 87,831                         |\n| Gross margin                         | 60,482                        | 52,427                        | 225,465                        | 193,893                        |\n| Research and development             | 9,997                         | 8,829                         | 35,562                         | 32,488                         |\n| Sales and marketing                  | 7,595                         | 7,285                         | 26,710                         | 25,654                         |\n| General and administrative           | 2,287                         | 1,990                         | 7,956                          | 7,223                          |\n| Operating income                     | 40,603                        | 34,323                        | 155,237                        | 128,528                        |\n| Other income (expense), net          | 3,444                         | (1,707)                       | 10,697                         | (4,901)                        |\n| Income before income taxes           | 44,047                        | 32,616                        | 165,934                        | 123,627                        |\n| Provision for income taxes           | 8,281                         | 5,383                         | 32,185                         | 21,795                         |\n| Net income                           | $35,766                       | $27,233                       | $133,749                       | $101,832                       |\n| Earnings per share:                  |                               |                               |                                |                                |\n| Basic                                | $4.82                         | $3.66                         | $18.00                         | $13.70                         |\n| Diluted                              | $4.81                         | $3.65                         | $17.95                         | $13.64                         |\n| Weighted average shares outstanding: |                               |                               |                                |                                |\n| Basic                                | 7,427                         | 7,432                         | 7,429                          | 7,433                          |\n| Diluted                              | 7,443                         | 7,461                         | 7,453                          | 7,465                          |",
+        "evidence_ids": [
+          "ev_cae2a69a"
+        ],
+        "page_start": 8,
+        "page_end": 8,
+        "section": null,
+        "chunk_type": "table",
+        "previous_chunk_id": "chk_2256cff63a7d12a9",
+        "next_chunk_id": "chk_30752801cdddebeb",
+        "retrieval_source": "comparison_statement_coverage",
+        "expansion_type": "retrieved",
+        "expansion_sources": [
+          "retrieved"
+        ],
+        "page": 8,
+        "metadata": {},
+        "rank": 1
+      },
+      {
+        "chunk_id": "chk_31003be36584e312",
+        "document_id": "msft_fy25_q4_earnings",
+        "workspace_id": "workspace_default",
+        "company_id": "microsoft",
+        "content": "|                                      | Three Months Ended   | Three Months Ended   | Twelve Months Ended   | Twelve Months Ended   |\n|--------------------------------------|----------------------|----------------------|-----------------------|-----------------------|\n|                                      | 2025                 | June 30, 2024        | 2025                  | June 30, 2024         |\n| Revenue:                             |                      |                      |                       |                       |\n| Product                              | $17,136              | $13,217              | $63,946               | $64,773               |\n| Service and other                    | 59,305               | 51,510               | 217,778               | 180,349               |\n| Total revenue                        | 76,441               | 64,727               | 281,724               | 245,122               |\n| Cost of revenue:                     |                      |                      |                       |                       |\n| Product                              | 3,314                | 1,438                | 13,501                | 15,272                |\n| Service and other                    | 20,700               | 18,246               | 74,330                | 58,842                |\n| Total cost of revenue                | 24,014               | 19,684               | 87,831                | 74,114                |\n| Gross margin                         | 52,427               | 45,043               | 193,893               | 171,008               |\n| Research and development             | 8,829                | 8,056                | 32,488                | 29,510                |\n| Sales and marketing                  | 7,285                | 6,816                | 25,654                | 24,456                |\n| General and administrative           | 1,990                | 2,246                | 7,223                 | 7,609                 |\n| Operating income                     | 34,323               | 27,925               | 128,528               | 109,433               |\n| Other expense, net                   | (1,707)              | (675)                | (4,901)               | (1,646)               |\n| Income before income taxes           | 32,616               | 27,250               | 123,627               | 107,787               |\n| Provision for income taxes           | 5,383                | 5,214                | 21,795                | 19,651                |\n| Net income                           | $27,233              | $22,036              | $101,832              | $88,136               |\n| Earnings per share:                  |                      |                      |                       |                       |\n| Basic                                | $3.66                | $2.96                | $13.70                | $11.86                |\n| Diluted                              | $3.65                | $2.95                | $13.64                | $11.80                |\n| Weighted average shares outstanding: |                      |                      |                       |                       |\n| Basic                                | 7,432                | 7,433                | 7,433                 | 7,431                 |\n| Diluted                              | 7,461                | 7,472                | 7,465                 | 7,469                 |",
+        "evidence_ids": [
+          "ev_cfd01f05"
+        ],
+        "page_start": 4,
+        "page_end": 4,
+        "section": null,
+        "chunk_type": "table",
+        "previous_chunk_id": "chk_654b2ca2f7aae28f",
+        "next_chunk_id": "chk_21c487fe7c8a7c8a",
+        "retrieval_source": "comparison_statement_coverage",
+        "expansion_type": "retrieved",
+        "expansion_sources": [
+          "retrieved"
+        ],
+        "page": 4,
+        "metadata": {},
+        "rank": 2
+      },
+      {
+        "chunk_id": "chk_8364132394537e75",
+        "document_id": "msft_fy25_q4_earnings",
+        "workspace_id": "workspace_default",
+        "company_id": "microsoft",
+        "content": "\"Cloud and AI is the driving force of business transformation across every industry and sector, \" said Satya Nadella, chairman and chief executive officer of Microsoft. \"We're innovating across the tech stack to help customers adapt and grow in this new era, and this year, Azure surpassed $75 billion in revenue, up 34 percent, driven by growth across all workloads. \"\n\nRevenue in More Personal Computing was $13.5 billion and increased 9%, with the following business highlights:\n\nMicrosoft Corp. today announced the following results for the fiscal year ended June 30, 2025, as compared to the corresponding period of last fiscal year:\n\nMicrosoft 365 Commercial products and cloud services revenue increased 16% (up 15% in constant currency) driven by Microsoft 365 Commercial cloud revenue growth of 18% (up 16% in constant currency)\n\n# Microsoft Cloud and AI Strength Fuels Fourth Quarter Results\n\nLinkedIn revenue increased 9% (up 8% in constant currency)\n\nOperating income was $128.5 billion and increased 17% (up 18% in constant currency)\n\n# Webcast Details\n\nNet income was $27.2 billion and increased 24% (up 22% in constant currency)\n\nNet income was $101.8 billion and increased 16% (up 15% in constant currency)",
+        "evidence_ids": [
+          "ev_9f75d13c",
+          "ev_9fab7ccb",
+          "ev_a0904a5f",
+          "ev_a398242c",
+          "ev_b7a8fae8",
+          "ev_bcfe41cd",
+          "ev_be7430c6",
+          "ev_c15fa919",
+          "ev_c54dd833",
+          "ev_d1761f10"
+        ],
+        "page_start": 1,
+        "page_end": 1,
+        "section": null,
+        "chunk_type": "text",
+        "previous_chunk_id": "chk_40bdc511abf71880",
+        "next_chunk_id": "chk_2eed269032b79abf",
+        "evidence_selection_score": 4.0,
+        "mmr_relevance": 0.8,
+        "mmr_score": 0.22339505141201677,
+        "mmr_relevance_component": 0.8,
+        "mmr_redundancy_component": 0.641512371469958,
+        "selection_method": "mmr",
+        "mmr_rank": 2,
+        "cross_encoder_rank": null,
+        "rank": 3,
+        "expansion_type": "retrieved",
+        "expansion_sources": [
+          "retrieved"
+        ],
+        "page": 1,
+        "metadata": {}
+      },
+      {
+        "chunk_id": "chk_2c641d21eba4826f",
+        "document_id": "msft_fy25_q4_earnings",
+        "workspace_id": "workspace_default",
+        "company_id": "microsoft",
+        "content": "| ($ in millions, except per share amounts)   | Revenue   | Operating Income   | Net Income   | Diluted Earnings per Share   |\n|---------------------------------------------|-----------|--------------------|--------------|------------------------------|\n| 2024 As Reported (GAAP)                     | $245,122  | $109,433           | $88,136      | $11.80                       |\n| 2025 As Reported (GAAP)                     | $281,724  | $128,528           | $101,832     | $13.64                       |\n| Percentage Change Y/Y (GAAP)                | 15%       | 17%                | 16%          | 16%                          |\n| Constant Currency Impact                    | $(485)    | $(351)             | $56          | $0.01                        |\n| Percentage Change Y/Y Constant Currency     | 15%       | 18%                | 15%          | 16%                          |",
+        "evidence_ids": [
+          "ev_e26dfc36"
+        ],
+        "page_start": 2,
+        "page_end": 2,
+        "section": null,
+        "chunk_type": "table",
+        "previous_chunk_id": "chk_a15bca70b74bf7b8",
+        "next_chunk_id": "chk_df2af6af83a733c6",
+        "evidence_selection_score": 4.5,
+        "mmr_relevance": 0.8181818181818182,
+        "mmr_score": 0.17006720266069525,
+        "mmr_relevance_component": 0.8181818181818182,
+        "mmr_redundancy_component": 0.8021047206209891,
+        "selection_method": "mmr",
+        "mmr_rank": 3,
+        "cross_encoder_rank": null,
+        "rank": 4,
+        "expansion_type": "retrieved",
+        "expansion_sources": [
+          "retrieved"
+        ],
+        "page": 2,
+        "metadata": {}
+      },
+      {
+        "chunk_id": "chk_6c7304e9ddca327c",
+        "document_id": "msft_fy26_q4_earnings",
+        "workspace_id": "workspace_default",
+        "company_id": "microsoft",
+        "content": "|                                                                | Percentage Change Y/Y (GAAP)   | Constant Currency Impact   | Percentage Change Y/Y Constant Currency   |\n|----------------------------------------------------------------|--------------------------------|----------------------------|-------------------------------------------|\n| Microsoft Cloud revenue                                        | 27%                            | 0%                         | 27%                                       |\n| Commercial remaining performance obligation                    | 84%                            | 0%                         | 84%                                       |\n| Microsoft 365 Commercial cloud revenue                         | 14%                            | 0%                         | 14%                                       |\n| Microsoft 365 Consumer cloud revenue                           | 24%                            | (2)%                       | 22%                                       |\n| LinkedIn revenue                                               | 12%                            | (2)%                       | 10%                                       |\n| Dynamics 365 revenue                                           | 13%                            | (1)%                       | 12%                                       |\n| Azure and other cloud services revenue                         | 43%                            | 0%                         | 43%                                       |\n| Windows OEM and Devices revenue                                | (7)%                           | 0%                         | (7)%                                      |\n| XBOX content and services revenue                              | (10)%                          | 0%                         | (10)%                                     |\n| Search advertising revenue excluding traffic acquisition costs | 10%                            | (1)%                       | 9%                                        |",
+        "evidence_ids": [
+          "ev_ddb6ba31"
+        ],
+        "page_start": 5,
+        "page_end": 5,
+        "section": null,
+        "chunk_type": "table",
+        "previous_chunk_id": "chk_349fb57c25eb614a",
+        "next_chunk_id": "chk_cfdc2acb98855485",
+        "evidence_selection_score": 3.5,
+        "mmr_relevance": 0.7777777777777778,
+        "mmr_score": 0.14299148013899404,
+        "mmr_relevance_component": 0.7777777777777778,
+        "mmr_redundancy_component": 0.8091879663191816,
+        "selection_method": "mmr",
+        "mmr_rank": 4,
+        "cross_encoder_rank": null,
+        "rank": 5,
+        "expansion_type": "retrieved",
+        "expansion_sources": [
+          "retrieved"
+        ],
+        "page": 5,
+        "metadata": {}
+      }
+    ],
+    "answer_origin": "model_generation",
+    "retrieved_chunks": 5,
+    "validation": {
+      "status": "FAIL",
+      "question": "comapre of \"FY26_Q4_PressRelease.pdf and fy25 Q4",
+      "citation_results": [],
+      "numerical_validation": {
+        "status": "NOT_APPLICABLE"
+      },
+      "period_validation": {
+        "status": "PASS",
+        "issues": []
+      },
+      "fact_validation": {
+        "status": "PASS",
+        "issues": [],
+        "checked_claims": 0
+      },
+      "evidence_grounding": "PASS",
+      "issues": [
+        {
+          "level": "numerical",
+          "severity": "hard_fail",
+          "claim": "$90,007 million",
+          "detail": "Explicit financial quantity '$90,007 million' is not supported with the same unit and currency."
+        },
+        {
+          "level": "numerical",
+          "severity": "hard_fail",
+          "claim": "$76,441 million",
+          "detail": "Explicit financial quantity '$76,441 million' is not supported with the same unit and currency."
+        },
+        {
+          "level": "numerical",
+          "severity": "hard_fail",
+          "claim": "$60,482 million",
+          "detail": "Explicit financial quantity '$60,482 million' is not supported with the same unit and currency."
+        },
+        {
+          "level": "numerical",
+          "severity": "hard_fail",
+          "claim": "$52,427 million",
+          "detail": "Explicit financial quantity '$52,427 million' is not supported with the same unit and currency."
+        },
+        {
+          "level": "numerical",
+          "severity": "hard_fail",
+          "claim": "$40,603 million",
+          "detail": "Explicit financial quantity '$40,603 million' is not supported with the same unit and currency."
+        },
+        {
+          "level": "numerical",
+          "severity": "hard_fail",
+          "claim": "$34,323 million",
+          "detail": "Explicit financial quantity '$34,323 million' is not supported with the same unit and currency."
+        },
+        {
+          "level": "numerical",
+          "severity": "hard_fail",
+          "claim": "$35,766 million",
+          "detail": "Explicit financial quantity '$35,766 million' is not supported with the same unit and currency."
+        },
+        {
+          "level": "numerical",
+          "severity": "hard_fail",
+          "claim": "$27,233 million",
+          "detail": "Explicit financial quantity '$27,233 million' is not supported with the same unit and currency."
+        },
+        {
+          "level": "numerical",
+          "severity": "hard_fail",
+          "claim": "$331,839 million",
+          "detail": "Explicit financial quantity '$331,839 million' is not supported with the same unit and currency."
+        },
+        {
+          "level": "numerical",
+          "severity": "hard_fail",
+          "claim": "$155,237 million",
+          "detail": "Explicit financial quantity '$155,237 million' is not supported with the same unit and currency."
+        },
+        {
+          "level": "numerical",
+          "severity": "hard_fail",
+          "claim": "$133,749 million",
+          "detail": "Explicit financial quantity '$133,749 million' is not supported with the same unit and currency."
+        }
+      ],
+      "validated_evidence_ids": [
+        "ev_a0904a5f",
+        "ev_b7a8fae8",
+        "ev_c54dd833",
+        "ev_ddb6ba31",
+        "ev_9fab7ccb",
+        "ev_a398242c",
+        "ev_cfd01f05",
+        "ev_c15fa919",
+        "ev_be7430c6",
+        "ev_e26dfc36",
+        "ev_cae2a69a",
+        "ev_d1761f10",
+        "ev_9f75d13c",
+        "ev_bcfe41cd"
+      ]
+    },
+    "answer": "I can't provide a reliable answer because the generated answer could not be sufficiently validated against the retrieved evidence.",
+    "abstained": true,
+    "abstention": {
+      "abstained": true,
+      "reason": "RECOVERY_EXHAUSTED",
+      "message": "I can't provide a reliable answer because the generated answer could not be sufficiently validated against the retrieved evidence.",
+      "final_validation_status": "FAIL",
+      "original_answer": "Based on the financial data provided in the context, here is the comparison between Microsoft's Fiscal Year 2026 (FY26) Q4 and Fiscal Year 2025 (FY25) Q4 results.\n\n### **1. Quarterly Results (Three Months Ended June 30)**\n\n| Metric | FY26 Q4 (2026) | FY25 Q4 (2025) | Change |\n| :--- | :--- | :--- | :--- |\n| **Total Revenue** | $90,007 million | $76,441 million | Increased |\n| **Gross Margin** | $60,482 million | $52,427 million | Increased |\n| **Operating Income** | $40,603 million | $34,323 million | Increased |\n| **Net Income** | $35,766 million | $27,233 million | Increased |\n| **Diluted EPS** | $4.81 | $3.65 | Increased |\n\n*Note: The specific percentage changes for the quarterly figures are not explicitly stated in the provided text sources (Source 5 only provides percentage changes for specific revenue segments, not total revenue or net income for the quarter). Therefore, only the direction of change (increase) is confirmed by the numerical values.*\n\n### **2. Full Year Results (Twelve Months Ended June 30)**\n\n| Metric | FY26 (2026) | FY25 (2025) | Change |\n| :--- | :--- | :--- | :--- |\n| **Total Revenue** | $331,839 million | $281,724 million | Increased |\n| **Operating Income** | $155,237 million | $128,528 million | Increased |\n| **Net Income** | $133,749 million | $101,832 million | Increased |\n| **Diluted EPS** | $17.95 | $13.64 | Increased |\n\n### **3. Key Segment Performance (FY26 Q4 vs FY25 Q4)**\n\nAccording to Source 5, the following segment revenue changes for the quarter ended June 30, 2026, compared to the same period in 2025, are reported:\n\n*   **Microsoft Cloud revenue:** Increased 27%\n*   **Azure and other cloud services revenue:** Increased 43%\n*   **Microsoft 365 Commercial cloud revenue:** Increased 14%\n*   **LinkedIn revenue:** Increased 12%\n*   **Dynamics 365 revenue:** Increased 13%\n*   **Windows OEM and Devices revenue:** Decreased 7%\n*   **XBOX content and services revenue:** Decreased 10%\n\n### **Summary**\nMicrosoft reported significant growth in both its fourth quarter and full-year fiscal 2026 results compared to fiscal 2025. Total revenue, operating income, and net income all increased across both periods. The growth was primarily driven by strong performance in cloud and AI services, particularly Azure, which saw a 43% increase in revenue for the quarter."
+    },
+    "cache": {
+      "hit": false
+    },
+    "self_correction": {
+      "corrected": false,
+      "corrected_answer": null,
+      "correction_prompt_used": null,
+      "attempts": 1,
+      "original_answer": "| Metric | FY26 Q4 (Jun 30, 2026) | FY25 Q4 (Jun 30, 2025) |\n| :--- | :--- | :--- |\n| Total Revenue | $90,007M | $76,441M |\n| Net Income | $35,766M | $27,233M |\n| Diluted EPS | $4.81 | $3.65 |\n| Microsoft Cloud YoY Growth | 27% | N/A in context |\n| Azure & Other Cloud YoY Growth | 43% | N/A in context |\n\n**Calculations:**\n*   **Total Revenue YoY:** ($90,007 - $76,441) / $76,441 = 17.7%\n*   **Net Income YoY:** ($35,766 - $27,233) / $27,233 = 31.3%\n\n**Sources:**\n*   FY26 Q4 Financials: Source 1 (Primary Financial Table)\n*   FY25 Q4 Financials: Source 2 (Primary Financial Table)\n*   FY26 Q4 Growth Rates: Source 5 (Primary Financial Table)\n\n**Takeaway:**\nFY26 Q4 revenue grew 17.7% YoY, driven by 43% growth in Azure and other cloud services.",
+      "error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01k2vhhem9eagvhsn4ggvb6mst` service tier `on_demand` on input tokens per minute (ITPM): Limit 7000, Used 3255, Requested 3896. Please try again in 1.294285714s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+    },
+    "targeted_retry": {
+      "retried": true,
+      "failure_type": "NUMERICAL_ERROR",
+      "strategy": "NumericalRetryStrategy",
+      "retry_answer": "Based on the financial data provided in the context, here is the comparison between Microsoft's Fiscal Year 2026 (FY26) Q4 and Fiscal Year 2025 (FY25) Q4 results.\n\n### **1. Quarterly Results (Three Months Ended June 30)**\n\n| Metric | FY26 Q4 (2026) | FY25 Q4 (2025) | Change |\n| :--- | :--- | :--- | :--- |\n| **Total Revenue** | $90,007 million | $76,441 million | Increased |\n| **Gross Margin** | $60,482 million | $52,427 million | Increased |\n| **Operating Income** | $40,603 million | $34,323 million | Increased |\n| **Net Income** | $35,766 million | $27,233 million | Increased |\n| **Diluted EPS** | $4.81 | $3.65 | Increased |\n\n*Note: The specific percentage changes for the quarterly figures are not explicitly stated in the provided text sources (Source 5 only provides percentage changes for specific revenue segments, not total revenue or net income for the quarter). Therefore, only the direction of change (increase) is confirmed by the numerical values.*\n\n### **2. Full Year Results (Twelve Months Ended June 30)**\n\n| Metric | FY26 (2026) | FY25 (2025) | Change |\n| :--- | :--- | :--- | :--- |\n| **Total Revenue** | $331,839 million | $281,724 million | Increased |\n| **Operating Income** | $155,237 million | $128,528 million | Increased |\n| **Net Income** | $133,749 million | $101,832 million | Increased |\n| **Diluted EPS** | $17.95 | $13.64 | Increased |\n\n### **3. Key Segment Performance (FY26 Q4 vs FY25 Q4)**\n\nAccording to Source 5, the following segment revenue changes for the quarter ended June 30, 2026, compared to the same period in 2025, are reported:\n\n*   **Microsoft Cloud revenue:** Increased 27%\n*   **Azure and other cloud services revenue:** Increased 43%\n*   **Microsoft 365 Commercial cloud revenue:** Increased 14%\n*   **LinkedIn revenue:** Increased 12%\n*   **Dynamics 365 revenue:** Increased 13%\n*   **Windows OEM and Devices revenue:** Decreased 7%\n*   **XBOX content and services revenue:** Decreased 10%\n\n### **Summary**\nMicrosoft reported significant growth in both its fourth quarter and full-year fiscal 2026 results compared to fiscal 2025. Total revenue, operating income, and net income all increased across both periods. The growth was primarily driven by strong performance in cloud and AI services, particularly Azure, which saw a 43% increase in revenue for the quarter.",
+      "pre_retry_validation": {
+        "status": "FAIL",
+        "question": "comapre of \"FY26_Q4_PressRelease.pdf and fy25 Q4",
+        "citation_results": [],
+        "numerical_validation": {
+          "status": "NOT_APPLICABLE"
+        },
+        "period_validation": {
+          "status": "PASS",
+          "issues": []
+        },
+        "fact_validation": {
+          "status": "PASS",
+          "issues": [],
+          "checked_claims": 0
+        },
+        "evidence_grounding": "PASS",
+        "issues": [
+          {
+            "level": "numerical",
+            "severity": "hard_fail",
+            "claim": "$90,007M",
+            "detail": "Explicit financial quantity '$90,007M' is not supported with the same unit and currency."
+          },
+          {
+            "level": "numerical",
+            "severity": "hard_fail",
+            "claim": "$76,441M",
+            "detail": "Explicit financial quantity '$76,441M' is not supported with the same unit and currency."
+          },
+          {
+            "level": "numerical",
+            "severity": "hard_fail",
+            "claim": "$35,766M",
+            "detail": "Explicit financial quantity '$35,766M' is not supported with the same unit and currency."
+          },
+          {
+            "level": "numerical",
+            "severity": "hard_fail",
+            "claim": "$27,233M",
+            "detail": "Explicit financial quantity '$27,233M' is not supported with the same unit and currency."
+          },
+          {
+            "level": "numerical",
+            "severity": "hard_fail",
+            "claim": "$90,007",
+            "detail": "Explicit financial quantity '$90,007' is not supported with the same unit and currency."
+          },
+          {
+            "level": "numerical",
+            "severity": "hard_fail",
+            "claim": "$76,441)",
+            "detail": "Explicit financial quantity '$76,441)' is not supported with the same unit and currency."
+          },
+          {
+            "level": "numerical",
+            "severity": "hard_fail",
+            "claim": "$76,441",
+            "detail": "Explicit financial quantity '$76,441' is not supported with the same unit and currency."
+          },
+          {
+            "level": "numerical",
+            "severity": "hard_fail",
+            "claim": "17.7%",
+            "detail": "Explicit financial quantity '17.7%' is not supported with the same unit and currency."
+          },
+          {
+            "level": "numerical",
+            "severity": "hard_fail",
+            "claim": "31.3%",
+            "detail": "Explicit financial quantity '31.3%' is not supported with the same unit and currency."
+          },
+          {
+            "level": "numerical",
+            "severity": "hard_fail",
+            "claim": "17.7%",
+            "detail": "Explicit financial quantity '17.7%' is not supported with the same unit and currency."
+          }
+        ],
+        "validated_evidence_ids": [
+          "ev_a0904a5f",
+          "ev_b7a8fae8",
+          "ev_c54dd833",
+          "ev_ddb6ba31",
+          "ev_9fab7ccb",
+          "ev_a398242c",
+          "ev_cfd01f05",
+          "ev_c15fa919",
+          "ev_be7430c6",
+          "ev_e26dfc36",
+          "ev_cae2a69a",
+          "ev_d1761f10",
+          "ev_9f75d13c",
+          "ev_bcfe41cd"
+        ]
+      },
+      "pre_retry_answer": "| Metric | FY26 Q4 (Jun 30, 2026) | FY25 Q4 (Jun 30, 2025) |\n| :--- | :--- | :--- |\n| Total Revenue | $90,007M | $76,441M |\n| Net Income | $35,766M | $27,233M |\n| Diluted EPS | $4.81 | $3.65 |\n| Microsoft Cloud YoY Growth | 27% | N/A in context |\n| Azure & Other Cloud YoY Growth | 43% | N/A in context |\n\n**Calculations:**\n*   **Total Revenue YoY:** ($90,007 - $76,441) / $76,441 = 17.7%\n*   **Net Income YoY:** ($35,766 - $27,233) / $27,233 = 31.3%\n\n**Sources:**\n*   FY26 Q4 Financials: Source 1 (Primary Financial Table)\n*   FY25 Q4 Financials: Source 2 (Primary Financial Table)\n*   FY26 Q4 Growth Rates: Source 5 (Primary Financial Table)\n\n**Takeaway:**\nFY26 Q4 revenue grew 17.7% YoY, driven by 43% growth in Azure and other cloud services.",
+      "attempts": 1
+    },
+    "conversation_id": "verification_q4_comparison",
+    "usage": {
+      "calls": [
+        {
+          "stage": "generate",
+          "provider": "groq",
+          "model": "qwen/qwen3.8-27b",
+          "status": "success",
+          "seconds": 1.1997456000099191,
+          "input_tokens": 3392,
+          "output_tokens": 335,
+          "cached_input_tokens": null
+        },
+        {
+          "stage": "self_correct",
+          "provider": "groq",
+          "model": "qwen/qwen3.8-27b",
+          "status": "error",
+          "seconds": 0.04655740001180675,
+          "input_tokens": null,
+          "output_tokens": null,
+          "cached_input_tokens": null
+        },
+        {
+          "stage": "targeted_retry",
+          "provider": "groq",
+          "model": "qwen/qwen3.8-27b",
+          "status": "success",
+          "seconds": 1.7467127999989316,
+          "input_tokens": 3447,
+          "output_tokens": 723,
+          "cached_input_tokens": null
+        }
+      ],
+      "api_attempts": 3,
+      "token_usage_complete": false,
+      "cached_input_tokens": null,
+      "input_tokens": null,
+      "output_tokens": null,
+      "wall_seconds": 13.485853400008637,
+      "cost_usd": null,
+      "cost_status": "requires_versioned_price_schedule"
+    },
+    "workflow": {
+      "engine": "langgraph",
+      "version": "v1-source-bound-3",
+      "request_id": "5533659575d94197abae518b93863b56",
+      "route": "rag",
+      "nodes": [
+        "load_memory",
+        "analyze",
+        "cag",
+        "answer_cache",
+        "rewrite",
+        "hybrid_retrieve",
+        "knowledge_retrieve",
+        "select_context",
+        "prepare_context",
+        "calculate",
+        "generate",
+        "validate",
+        "self_correct",
+        "validate",
+        "targeted_retry",
+        "validate",
+        "finalize",
+        "persist_memory"
+      ],
+      "stage_seconds": {
+        "load_memory": 0.8996934000024339,
+        "analyze": 0.8527818000002299,
+        "cag": 2.6900001103058457e-05,
+        "answer_cache": 2.5200002710334957e-05,
+        "rewrite": 1.4599994756281376e-05,
+        "hybrid_retrieve": 1.2729231000121217,
+        "knowledge_retrieve": 3.4612137000076473,
+        "select_context": 3.384503200009931,
+        "prepare_context": 0.00027770000451710075,
+        "calculate": 0.00020370000856928527,
+        "generate": 1.2003802999970503,
+        "validate": 0.20530829999188427,
+        "self_correct": 0.16927339999529067,
+        "targeted_retry": 1.7470634000055725,
+        "finalize": 2.6599998818710446e-05
+      },
+      "knowledge_diagnostics": {
+        "company_memory": {
+          "evidence_ids": [],
+          "rehydrated_chunks": 0,
+          "new_candidates": 0
+        },
+        "graph": {
+          "evidence_ids": [],
+          "rehydrated_chunks": 0,
+          "new_candidates": 0
+        },
+        "selected_sources_with_graph_evidence": 0
+      }
+    }
+  },
+  "validation_history": [
+    {
+      "answer": "| Metric | FY26 Q4 (Jun 30, 2026) | FY25 Q4 (Jun 30, 2025) |\n| :--- | :--- | :--- |\n| Total Revenue | $90,007M | $76,441M |\n| Net Income | $35,766M | $27,233M |\n| Diluted EPS | $4.81 | $3.65 |\n| Microsoft Cloud YoY Growth | 27% | N/A in context |\n| Azure & Other Cloud YoY Growth | 43% | N/A in context |\n\n**Calculations:**\n*   **Total Revenue YoY:** ($90,007 - $76,441) / $76,441 = 17.7%\n*   **Net Income YoY:** ($35,766 - $27,233) / $27,233 = 31.3%\n\n**Sources:**\n*   FY26 Q4 Financials: Source 1 (Primary Financial Table)\n*   FY25 Q4 Financials: Source 2 (Primary Financial Table)\n*   FY26 Q4 Growth Rates: Source 5 (Primary Financial Table)\n\n**Takeaway:**\nFY26 Q4 revenue grew 17.7% YoY, driven by 43% growth in Azure and other cloud services.",
+      "validation": {
+        "status": "FAIL",
+        "question": "comapre of \"FY26_Q4_PressRelease.pdf and fy25 Q4",
+        "citation_results": [],
+        "numerical_validation": {
+          "status": "NOT_APPLICABLE"
+        },
+        "period_validation": {
+          "status": "PASS",
+          "issues": []
+        },
+        "fact_validation": {
+          "status": "PASS",
+          "issues": [],
+          "checked_claims": 0
+        },
+        "evidence_grounding": "PASS",
+        "issues": [
+          {
+            "level": "numerical",
+            "severity": "hard_fail",
+            "claim": "$90,007M",
+            "detail": "Explicit financial quantity '$90,007M' is not supported with the same unit and currency."
+          },
+          {
+            "level": "numerical",
+            "severity": "hard_fail",
+            "claim": "$76,441M",
+            "detail": "Explicit financial quantity '$76,441M' is not supported with the same unit and currency."
+          },
+          {
+            "level": "numerical",
+            "severity": "hard_fail",
+            "claim": "$35,766M",
+            "detail": "Explicit financial quantity '$35,766M' is not supported with the same unit and currency."
+          },
+          {
+            "level": "numerical",
+            "severity": "hard_fail",
+            "claim": "$27,233M",
+            "detail": "Explicit financial quantity '$27,233M' is not supported with the same unit and currency."
+          },
+          {
+            "level": "numerical",
+            "severity": "hard_fail",
+            "claim": "$90,007",
+            "detail": "Explicit financial quantity '$90,007' is not supported with the same unit and currency."
+          },
+          {
+            "level": "numerical",
+            "severity": "hard_fail",
+            "claim": "$76,441)",
+            "detail": "Explicit financial quantity '$76,441)' is not supported with the same unit and currency."
+          },
+          {
+            "level": "numerical",
+            "severity": "hard_fail",
+            "claim": "$76,441",
+            "detail": "Explicit financial quantity '$76,441' is not supported with the same unit and currency."
+          },
+          {
+            "level": "numerical",
+            "severity": "hard_fail",
+            "claim": "17.7%",
+            "detail": "Explicit financial quantity '17.7%' is not supported with the same unit and currency."
+          },
+          {
+            "level": "numerical",
+            "severity": "hard_fail",
+            "claim": "31.3%",
+            "detail": "Explicit financial quantity '31.3%' is not supported with the same unit and currency."
+          },
+          {
+            "level": "numerical",
+            "severity": "hard_fail",
+            "claim": "17.7%",
+            "detail": "Explicit financial quantity '17.7%' is not supported with the same unit and currency."
+          }
+        ],
+        "validated_evidence_ids": [
+          "ev_a0904a5f",
+          "ev_b7a8fae8",
+          "ev_c54dd833",
+          "ev_ddb6ba31",
+          "ev_9fab7ccb",
+          "ev_a398242c",
+          "ev_cfd01f05",
+          "ev_c15fa919",
+          "ev_be7430c6",
+          "ev_e26dfc36",
+          "ev_cae2a69a",
+          "ev_d1761f10",
+          "ev_9f75d13c",
+          "ev_bcfe41cd"
+        ]
+      }
+    },
+    {
+      "answer": "| Metric | FY26 Q4 (Jun 30, 2026) | FY25 Q4 (Jun 30, 2025) |\n| :--- | :--- | :--- |\n| Total Revenue | $90,007M | $76,441M |\n| Net Income | $35,766M | $27,233M |\n| Diluted EPS | $4.81 | $3.65 |\n| Microsoft Cloud YoY Growth | 27% | N/A in context |\n| Azure & Other Cloud YoY Growth | 43% | N/A in context |\n\n**Calculations:**\n*   **Total Revenue YoY:** ($90,007 - $76,441) / $76,441 = 17.7%\n*   **Net Income YoY:** ($35,766 - $27,233) / $27,233 = 31.3%\n\n**Sources:**\n*   FY26 Q4 Financials: Source 1 (Primary Financial Table)\n*   FY25 Q4 Financials: Source 2 (Primary Financial Table)\n*   FY26 Q4 Growth Rates: Source 5 (Primary Financial Table)\n\n**Takeaway:**\nFY26 Q4 revenue grew 17.7% YoY, driven by 43% growth in Azure and other cloud services.",
+      "validation": {
+        "status": "FAIL",
+        "question": "comapre of \"FY26_Q4_PressRelease.pdf and fy25 Q4",
+        "citation_results": [],
+        "numerical_validation": {
+          "status": "NOT_APPLICABLE"
+        },
+        "period_validation": {
+          "status": "PASS",
+          "issues": []
+        },
+        "fact_validation": {
+          "status": "PASS",
+          "issues": [],
+          "checked_claims": 0
+        },
+        "evidence_grounding": "PASS",
+        "issues": [
+          {
+            "level": "numerical",
+            "severity": "hard_fail",
+            "claim": "$90,007M",
+            "detail": "Explicit financial quantity '$90,007M' is not supported with the same unit and currency."
+          },
+          {
+            "level": "numerical",
+            "severity": "hard_fail",
+            "claim": "$76,441M",
+            "detail": "Explicit financial quantity '$76,441M' is not supported with the same unit and currency."
+          },
+          {
+            "level": "numerical",
+            "severity": "hard_fail",
+            "claim": "$35,766M",
+            "detail": "Explicit financial quantity '$35,766M' is not supported with the same unit and currency."
+          },
+          {
+            "level": "numerical",
+            "severity": "hard_fail",
+            "claim": "$27,233M",
+            "detail": "Explicit financial quantity '$27,233M' is not supported with the same unit and currency."
+          },
+          {
+            "level": "numerical",
+            "severity": "hard_fail",
+            "claim": "$90,007",
+            "detail": "Explicit financial quantity '$90,007' is not supported with the same unit and currency."
+          },
+          {
+            "level": "numerical",
+            "severity": "hard_fail",
+            "claim": "$76,441)",
+            "detail": "Explicit financial quantity '$76,441)' is not supported with the same unit and currency."
+          },
+          {
+            "level": "numerical",
+            "severity": "hard_fail",
+            "claim": "$76,441",
+            "detail": "Explicit financial quantity '$76,441' is not supported with the same unit and currency."
+          },
+          {
+            "level": "numerical",
+            "severity": "hard_fail",
+            "claim": "17.7%",
+            "detail": "Explicit financial quantity '17.7%' is not supported with the same unit and currency."
+          },
+          {
+            "level": "numerical",
+            "severity": "hard_fail",
+            "claim": "31.3%",
+            "detail": "Explicit financial quantity '31.3%' is not supported with the same unit and currency."
+          },
+          {
+            "level": "numerical",
+            "severity": "hard_fail",
+            "claim": "17.7%",
+            "detail": "Explicit financial quantity '17.7%' is not supported with the same unit and currency."
+          }
+        ],
+        "validated_evidence_ids": [
+          "ev_a0904a5f",
+          "ev_b7a8fae8",
+          "ev_c54dd833",
+          "ev_ddb6ba31",
+          "ev_9fab7ccb",
+          "ev_a398242c",
+          "ev_cfd01f05",
+          "ev_c15fa919",
+          "ev_be7430c6",
+          "ev_e26dfc36",
+          "ev_cae2a69a",
+          "ev_d1761f10",
+          "ev_9f75d13c",
+          "ev_bcfe41cd"
+        ]
+      }
+    },
+    {
+      "answer": "Based on the financial data provided in the context, here is the comparison between Microsoft's Fiscal Year 2026 (FY26) Q4 and Fiscal Year 2025 (FY25) Q4 results.\n\n### **1. Quarterly Results (Three Months Ended June 30)**\n\n| Metric | FY26 Q4 (2026) | FY25 Q4 (2025) | Change |\n| :--- | :--- | :--- | :--- |\n| **Total Revenue** | $90,007 million | $76,441 million | Increased |\n| **Gross Margin** | $60,482 million | $52,427 million | Increased |\n| **Operating Income** | $40,603 million | $34,323 million | Increased |\n| **Net Income** | $35,766 million | $27,233 million | Increased |\n| **Diluted EPS** | $4.81 | $3.65 | Increased |\n\n*Note: The specific percentage changes for the quarterly figures are not explicitly stated in the provided text sources (Source 5 only provides percentage changes for specific revenue segments, not total revenue or net income for the quarter). Therefore, only the direction of change (increase) is confirmed by the numerical values.*\n\n### **2. Full Year Results (Twelve Months Ended June 30)**\n\n| Metric | FY26 (2026) | FY25 (2025) | Change |\n| :--- | :--- | :--- | :--- |\n| **Total Revenue** | $331,839 million | $281,724 million | Increased |\n| **Operating Income** | $155,237 million | $128,528 million | Increased |\n| **Net Income** | $133,749 million | $101,832 million | Increased |\n| **Diluted EPS** | $17.95 | $13.64 | Increased |\n\n### **3. Key Segment Performance (FY26 Q4 vs FY25 Q4)**\n\nAccording to Source 5, the following segment revenue changes for the quarter ended June 30, 2026, compared to the same period in 2025, are reported:\n\n*   **Microsoft Cloud revenue:** Increased 27%\n*   **Azure and other cloud services revenue:** Increased 43%\n*   **Microsoft 365 Commercial cloud revenue:** Increased 14%\n*   **LinkedIn revenue:** Increased 12%\n*   **Dynamics 365 revenue:** Increased 13%\n*   **Windows OEM and Devices revenue:** Decreased 7%\n*   **XBOX content and services revenue:** Decreased 10%\n\n### **Summary**\nMicrosoft reported significant growth in both its fourth quarter and full-year fiscal 2026 results compared to fiscal 2025. Total revenue, operating income, and net income all increased across both periods. The growth was primarily driven by strong performance in cloud and AI services, particularly Azure, which saw a 43% increase in revenue for the quarter.",
+      "validation": {
+        "status": "FAIL",
+        "question": "comapre of \"FY26_Q4_PressRelease.pdf and fy25 Q4",
+        "citation_results": [],
+        "numerical_validation": {
+          "status": "NOT_APPLICABLE"
+        },
+        "period_validation": {
+          "status": "PASS",
+          "issues": []
+        },
+        "fact_validation": {
+          "status": "PASS",
+          "issues": [],
+          "checked_claims": 0
+        },
+        "evidence_grounding": "PASS",
+        "issues": [
+          {
+            "level": "numerical",
+            "severity": "hard_fail",
+            "claim": "$90,007 million",
+            "detail": "Explicit financial quantity '$90,007 million' is not supported with the same unit and currency."
+          },
+          {
+            "level": "numerical",
+            "severity": "hard_fail",
+            "claim": "$76,441 million",
+            "detail": "Explicit financial quantity '$76,441 million' is not supported with the same unit and currency."
+          },
+          {
+            "level": "numerical",
+            "severity": "hard_fail",
+            "claim": "$60,482 million",
+            "detail": "Explicit financial quantity '$60,482 million' is not supported with the same unit and currency."
+          },
+          {
+            "level": "numerical",
+            "severity": "hard_fail",
+            "claim": "$52,427 million",
+            "detail": "Explicit financial quantity '$52,427 million' is not supported with the same unit and currency."
+          },
+          {
+            "level": "numerical",
+            "severity": "hard_fail",
+            "claim": "$40,603 million",
+            "detail": "Explicit financial quantity '$40,603 million' is not supported with the same unit and currency."
+          },
+          {
+            "level": "numerical",
+            "severity": "hard_fail",
+            "claim": "$34,323 million",
+            "detail": "Explicit financial quantity '$34,323 million' is not supported with the same unit and currency."
+          },
+          {
+            "level": "numerical",
+            "severity": "hard_fail",
+            "claim": "$35,766 million",
+            "detail": "Explicit financial quantity '$35,766 million' is not supported with the same unit and currency."
+          },
+          {
+            "level": "numerical",
+            "severity": "hard_fail",
+            "claim": "$27,233 million",
+            "detail": "Explicit financial quantity '$27,233 million' is not supported with the same unit and currency."
+          },
+          {
+            "level": "numerical",
+            "severity": "hard_fail",
+            "claim": "$331,839 million",
+            "detail": "Explicit financial quantity '$331,839 million' is not supported with the same unit and currency."
+          },
+          {
+            "level": "numerical",
+            "severity": "hard_fail",
+            "claim": "$155,237 million",
+            "detail": "Explicit financial quantity '$155,237 million' is not supported with the same unit and currency."
+          },
+          {
+            "level": "numerical",
+            "severity": "hard_fail",
+            "claim": "$133,749 million",
+            "detail": "Explicit financial quantity '$133,749 million' is not supported with the same unit and currency."
+          }
+        ],
+        "validated_evidence_ids": [
+          "ev_a0904a5f",
+          "ev_b7a8fae8",
+          "ev_c54dd833",
+          "ev_ddb6ba31",
+          "ev_9fab7ccb",
+          "ev_a398242c",
+          "ev_cfd01f05",
+          "ev_c15fa919",
+          "ev_be7430c6",
+          "ev_e26dfc36",
+          "ev_cae2a69a",
+          "ev_d1761f10",
+          "ev_9f75d13c",
+          "ev_bcfe41cd"
+        ]
+      }
+    }
+  ],
+  "database_writes_disabled": true,
+  "website_retrieval_options": {
+    "final_top_k": 4,
+    "mmr_enabled": true,
+    "mmr_lambda": 0.6
+  }
+}

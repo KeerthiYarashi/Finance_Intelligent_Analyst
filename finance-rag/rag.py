@@ -1,10 +1,12 @@
 import os
-from typing import List, Dict
+from typing import List, Dict, Any, TypedDict
 from dotenv import load_dotenv
 from langchain_community.embeddings.fastembed import FastEmbedEmbeddings
-from langchain_google_genai import ChatGoogleGenerativeAI
+from langchain_ollama import ChatOllama
 from langchain_community.vectorstores import Chroma
 from langchain_core.prompts import ChatPromptTemplate
+from langchain_core.documents import Document
+from langgraph.graph import StateGraph, START, END
 
 load_dotenv()
 
@@ -20,38 +22,52 @@ Question:
 {question}
 """
 
-def answer_question(question: str, top_k: int = 4) -> dict:
+class GraphState(TypedDict):
+    question: str
+    top_k: int
+    retrieved_documents: List[Document]
+    reranked_documents: List[Document]
+    answer: str
+    citations: List[Dict[str, Any]]
+
+def retrieve_node(state: GraphState):
     embeddings = FastEmbedEmbeddings(model_name="BAAI/bge-small-en-v1.5")
     
     if not os.path.exists(CHROMA_PATH):
         raise FileNotFoundError("ChromaDB not found. Please index documents first.")
         
     db = Chroma(persist_directory=CHROMA_PATH, embedding_function=embeddings)
-    
-    # Retrieve top chunks using FlashRank reranker
-    from langchain_classic.retrievers import ContextualCompressionRetriever
-    from langchain_community.document_compressors.flashrank_rerank import FlashrankRerank
-    
-    compressor = FlashrankRerank(top_n=top_k)
     base_retriever = db.as_retriever(search_kwargs={"k": 20})
-    compression_retriever = ContextualCompressionRetriever(
-        base_compressor=compressor, base_retriever=base_retriever
-    )
     
-    docs = compression_retriever.invoke(question)
+    docs = base_retriever.invoke(state["question"])
+    return {"retrieved_documents": docs}
+
+def rerank_node(state: GraphState):
+    docs = state.get("retrieved_documents", [])
+    if not docs:
+        return {"reranked_documents": []}
+        
+    from langchain_community.document_compressors.flashrank_rerank import FlashrankRerank
+    compressor = FlashrankRerank(top_n=state["top_k"])
+    # Flashrank needs the query and documents
+    reranked = compressor.compress_documents(documents=docs, query=state["question"])
     
+    return {"reranked_documents": reranked}
+
+def generate_node(state: GraphState):
+    docs = state.get("reranked_documents", [])
     if not docs:
         return {
             "answer": "The information is not available in the uploaded documents.",
-            "sources": []
+            "citations": []
         }
         
     context_text = "\n\n---\n\n".join([doc.page_content for doc in docs])
     prompt_template = ChatPromptTemplate.from_template(PROMPT_TEMPLATE)
-    prompt = prompt_template.format(context=context_text, question=question)
+    prompt = prompt_template.format(context=context_text, question=state["question"])
     
-    # Use Gemini model
-    llm = ChatGoogleGenerativeAI(model="gemini-3.7-flash", temperature=0)
+    # Use Ollama model instead of Gemini
+    llm = ChatOllama(model="qwen3:8b", temperature=0)
     response = llm.invoke(prompt)
     
     # Extract sources
@@ -79,5 +95,35 @@ def answer_question(question: str, top_k: int = 4) -> dict:
 
     return {
         "answer": answer_text,
-        "sources": unique_sources
+        "citations": unique_sources
+    }
+
+# Build LangGraph
+workflow = StateGraph(GraphState)
+workflow.add_node("retrieve", retrieve_node)
+workflow.add_node("rerank", rerank_node)
+workflow.add_node("generate", generate_node)
+
+workflow.add_edge(START, "retrieve")
+workflow.add_edge("retrieve", "rerank")
+workflow.add_edge("rerank", "generate")
+workflow.add_edge("generate", END)
+
+rag_app = workflow.compile()
+
+def answer_question(question: str, top_k: int = 4) -> dict:
+    initial_state = {
+        "question": question,
+        "top_k": top_k,
+        "retrieved_documents": [],
+        "reranked_documents": [],
+        "answer": "",
+        "citations": []
+    }
+    
+    result = rag_app.invoke(initial_state)
+    
+    return {
+        "answer": result["answer"],
+        "sources": result["citations"]
     }

@@ -1,0 +1,53 @@
+{
+  "id": "Q07",
+  "system": "v1",
+  "metric": "factual_correctness",
+  "trace_sha256": "8755bfe076dcd40bdb249d6b2d5f751939f5de6ef7cc8d9c2225fccd070e3938",
+  "score": null,
+  "status": "error",
+  "judge_calls": [
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    },
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    },
+    {
+      "status": "success",
+      "input_tokens": 403,
+      "output_tokens": 106,
+      "seconds": 0.875,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "9388a0d068206e0fa9e855edf1c1ba9abab94b60926dd5c4e303506fa2f8ea56",
+      "completion": "{\n  \"claims\": [\n    \"The value increased by 18 percent.\",\n    \"The amounts mentioned are $90,007 million and $76,441 million.\"\n  ]\n}",
+      "finish_reason": "stop"
+    },
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    },
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    },
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    },
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    }
+  ],
+  "human_review": false,
+  "error_class": "RateLimitError",
+  "wall_seconds": 120.2970000000023
+}

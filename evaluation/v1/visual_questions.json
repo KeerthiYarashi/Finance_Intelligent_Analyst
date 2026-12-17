@@ -1,0 +1,37 @@
+[
+  {
+    "id": "vq001",
+    "question": "According to the visual evidence, what type of chart shows the Microsoft Cloud Revenue FY25 vs FY26, and what is its title?",
+    "expected_answer": "bar_chart, Title: Microsoft Cloud Revenue FY25 vs FY26",
+    "category": "chart_identification",
+    "required_evidence": ["ev_dbb47ad5"]
+  },
+  {
+    "id": "vq002",
+    "question": "Based on the Operating Expenses Trend visual figure, what was the expense in FY24 compared to FY25?",
+    "expected_answer": "FY24: 15000, FY25: 18500",
+    "category": "trend",
+    "required_evidence": ["ev_e45e5be9"]
+  },
+  {
+    "id": "vq003",
+    "question": "According to the visual Revenue Breakdown by Segment pie chart, which segment is the largest and what is its percentage?",
+    "expected_answer": "Intelligent Cloud, 43%",
+    "category": "comparison",
+    "required_evidence": ["ev_e935f478"]
+  },
+  {
+    "id": "vq004",
+    "question": "Based on the visual figure for Microsoft Cloud Revenue, calculate the percentage growth from FY25 Q1 to FY26 Q1.",
+    "expected_answer": "Growth from 31.8 to 38.9 is approximately 22.3%",
+    "category": "calculation",
+    "required_evidence": ["ev_dbb47ad5"]
+  },
+  {
+    "id": "vq005",
+    "question": "According to the Net Income Bridge FY24 to FY25 visual figure, how much did the Cloud impact add to the net income, and what was the final end value?",
+    "expected_answer": "Cloud impact: +12.1, End: 88.1",
+    "category": "multi_source",
+    "required_evidence": ["ev_03cec970"]
+  }
+]

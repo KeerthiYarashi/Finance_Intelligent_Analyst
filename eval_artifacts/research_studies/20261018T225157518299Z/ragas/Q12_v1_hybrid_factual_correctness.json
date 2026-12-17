@@ -1,0 +1,48 @@
+{
+  "id": "Q12",
+  "system": "v1_hybrid",
+  "metric": "factual_correctness",
+  "trace_sha256": "e5412204daf4576c35f2598f6018453ff44882f46f78659b7ddcc6afc760efa6",
+  "score": null,
+  "status": "error",
+  "judge_calls": [
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    },
+    {
+      "status": "success",
+      "input_tokens": 404,
+      "output_tokens": 86,
+      "seconds": 0.7030000000013388,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "b5d4a03ebbfe5f81b94f1b3b2736c16a9893a65d53afff12cb2a563abcfeaf44",
+      "completion": "{\"claims\":[\"Windows OEM and Devices revenue decreased 7% in Q4 FY26.\"]}",
+      "finish_reason": "stop"
+    },
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    },
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    },
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    },
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    }
+  ],
+  "human_review": false,
+  "error_class": "RateLimitError",
+  "wall_seconds": 120.29600000000028
+}

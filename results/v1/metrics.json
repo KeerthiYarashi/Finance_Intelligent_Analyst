@@ -1,0 +1,15 @@
+{
+    "retrieval": {
+        "Recall@K": "Not available",
+        "MRR": "Not available"
+    },
+    "answer": {
+        "Answer correctness": "Not available"
+    },
+    "reliability": {
+        "citation correctness": "Not available",
+        "numerical correctness": "Not available",
+        "temporal correctness": "Not available",
+        "abstention correctness": "Not available"
+    }
+}

@@ -1,0 +1,163 @@
+{
+  "accepted": [
+    {
+      "chunk_id": "chk_9e5246b619153a7c",
+      "metric": "revenue",
+      "metric_name": "Azure annual revenue",
+      "period": "FY25",
+      "value": "$75 billion",
+      "unit": "USD",
+      "quote": "surpassing $75 billion in annual Azure revenue for the first time",
+      "document_id": "msft_fy25_annual_annual",
+      "evidence_ids": [
+        "ev_b11e21ed",
+        "ev_c6129479",
+        "ev_dc6980e9"
+      ]
+    },
+    {
+      "chunk_id": "chk_f9a25f9845ffccfa",
+      "metric": "expense",
+      "metric_name": "Shares repurchased to settle employee tax withholding",
+      "period": "FY25",
+      "value": "$5.4 billion",
+      "unit": "USD",
+      "quote": "excludes shares repurchased to settle employee tax withholding related to the vesting of stock awards of $5.4 billion, $5.3 billion, and $3.8 billion for fiscal years 2025, 2024, and 2023, respectively.",
+      "document_id": "msft_fy25_annual_annual",
+      "evidence_ids": [
+        "ev_79581435",
+        "ev_9bfd7bce",
+        "ev_c3c63c19",
+        "ev_c7ec60d5"
+      ]
+    }
+  ],
+  "rejected": [
+    {
+      "fact": {
+        "chunk_id": "chk_16d9dc9619a3c542",
+        "metric": "expense",
+        "metric_name": "Share repurchases - First Quarter",
+        "period": "FY25",
+        "value": "$ 2,800",
+        "unit": "millions",
+        "quote": "First Quarter | 7 | $ 2,800"
+      },
+      "reason": "unsupported_quote_or_value"
+    },
+    {
+      "fact": {
+        "chunk_id": "chk_16d9dc9619a3c542",
+        "metric": "expense",
+        "metric_name": "Share repurchases - Second Quarter",
+        "period": "FY25",
+        "value": "3,500",
+        "unit": "millions",
+        "quote": "Second Quarter | 8 | 3,500"
+      },
+      "reason": "unsupported_quote_or_value"
+    },
+    {
+      "fact": {
+        "chunk_id": "chk_16d9dc9619a3c542",
+        "metric": "expense",
+        "metric_name": "Share repurchases - Third Quarter",
+        "period": "FY25",
+        "value": "3,500",
+        "unit": "millions",
+        "quote": "Third Quarter | 8 | 3,500"
+      },
+      "reason": "unsupported_quote_or_value"
+    },
+    {
+      "fact": {
+        "chunk_id": "chk_16d9dc9619a3c542",
+        "metric": "expense",
+        "metric_name": "Share repurchases - Fourth Quarter",
+        "period": "FY25",
+        "value": "3,200",
+        "unit": "millions",
+        "quote": "Fourth Quarter | 8 | 3,200"
+      },
+      "reason": "unsupported_quote_or_value"
+    },
+    {
+      "fact": {
+        "chunk_id": "chk_16d9dc9619a3c542",
+        "metric": "expense",
+        "metric_name": "Total Share Repurchases",
+        "period": "FY25",
+        "value": "$ 13,000",
+        "unit": "millions",
+        "quote": "Total | 31 | $ 13,000"
+      },
+      "reason": "unsupported_quote_or_value"
+    },
+    {
+      "fact": {
+        "chunk_id": "chk_b1113666f5c459ad",
+        "metric": "expense",
+        "metric_name": "Dividends - September 16, 2024",
+        "period": "FY25",
+        "value": "$ 6,170",
+        "unit": "millions",
+        "quote": "September 16, 2024 | November 21, 2024 | December 12, 2024 | $ 0.83 | $ 6,170"
+      },
+      "reason": "unsupported_quote_or_value"
+    },
+    {
+      "fact": {
+        "chunk_id": "chk_b1113666f5c459ad",
+        "metric": "expense",
+        "metric_name": "Dividends - December 3, 2024",
+        "period": "FY25",
+        "value": "6,169",
+        "unit": "millions",
+        "quote": "December 3, 2024 | February 20, 2025 | March 13, 2025 | 0.83 | 6,169"
+      },
+      "reason": "unsupported_quote_or_value"
+    },
+    {
+      "fact": {
+        "chunk_id": "chk_b1113666f5c459ad",
+        "metric": "expense",
+        "metric_name": "Dividends - March 11, 2025",
+        "period": "FY25",
+        "value": "6,169",
+        "unit": "millions",
+        "quote": "March 11, 2025 | May 15, 2025 | June 12, 2025 | 0.83 | 6,169"
+      },
+      "reason": "unsupported_quote_or_value"
+    },
+    {
+      "fact": {
+        "chunk_id": "chk_b1113666f5c459ad",
+        "metric": "expense",
+        "metric_name": "Dividends - June 10, 2025",
+        "period": "FY25",
+        "value": "6,170",
+        "unit": "millions",
+        "quote": "June 10, 2025 | August 21, 2025 | September 11, 2025 | 0.83 | 6,170"
+      },
+      "reason": "unsupported_quote_or_value"
+    },
+    {
+      "fact": {
+        "chunk_id": "chk_b1113666f5c459ad",
+        "metric": "expense",
+        "metric_name": "Total Dividends",
+        "period": "FY25",
+        "value": "$ 24,678",
+        "unit": "millions",
+        "quote": "Total | | | $ 3.32 | $ 24,678"
+      },
+      "reason": "unsupported_quote_or_value"
+    }
+  ],
+  "raw_response": "{\n  \"facts\": [\n    {\n      \"chunk_id\": \"chk_9e5246b619153a7c\",\n      \"metric\": \"revenue\",\n      \"metric_name\": \"Azure annual revenue\",\n      \"period\": \"FY25\",\n      \"value\": \"$75 billion\",\n      \"unit\": \"USD\",\n      \"quote\": \"surpassing $75 billion in annual Azure revenue for the first time\"\n    },\n    {\n      \"chunk_id\": \"chk_16d9dc9619a3c542\",\n      \"metric\": \"expense\",\n      \"metric_name\": \"Share repurchases - First Quarter\",\n      \"period\": \"FY25\",\n      \"value\": \"$ 2,800\",\n      \"unit\": \"millions\",\n      \"quote\": \"First Quarter | 7 | $ 2,800\"\n    },\n    {\n      \"chunk_id\": \"chk_16d9dc9619a3c542\",\n      \"metric\": \"expense\",\n      \"metric_name\": \"Share repurchases - Second Quarter\",\n      \"period\": \"FY25\",\n      \"value\": \"3,500\",\n      \"unit\": \"millions\",\n      \"quote\": \"Second Quarter | 8 | 3,500\"\n    },\n    {\n      \"chunk_id\": \"chk_16d9dc9619a3c542\",\n      \"metric\": \"expense\",\n      \"metric_name\": \"Share repurchases - Third Quarter\",\n      \"period\": \"FY25\",\n      \"value\": \"3,500\",\n      \"unit\": \"millions\",\n      \"quote\": \"Third Quarter | 8 | 3,500\"\n    },\n    {\n      \"chunk_id\": \"chk_16d9dc9619a3c542\",\n      \"metric\": \"expense\",\n      \"metric_name\": \"Share repurchases - Fourth Quarter\",\n      \"period\": \"FY25\",\n      \"value\": \"3,200\",\n      \"unit\": \"millions\",\n      \"quote\": \"Fourth Quarter | 8 | 3,200\"\n    },\n    {\n      \"chunk_id\": \"chk_16d9dc9619a3c542\",\n      \"metric\": \"expense\",\n      \"metric_name\": \"Total Share Repurchases\",\n      \"period\": \"FY25\",\n      \"value\": \"$ 13,000\",\n      \"unit\": \"millions\",\n      \"quote\": \"Total | 31 | $ 13,000\"\n    },\n    {\n      \"chunk_id\": \"chk_b1113666f5c459ad\",\n      \"metric\": \"expense\",\n      \"metric_name\": \"Dividends - September 16, 2024\",\n      \"period\": \"FY25\",\n      \"value\": \"$ 6,170\",\n      \"unit\": \"millions\",\n      \"quote\": \"September 16, 2024 | November 21, 2024 | December 12, 2024 | $ 0.83 | $ 6,170\"\n    },\n    {\n      \"chunk_id\": \"chk_b1113666f5c459ad\",\n      \"metric\": \"expense\",\n      \"metric_name\": \"Dividends - December 3, 2024\",\n      \"period\": \"FY25\",\n      \"value\": \"6,169\",\n      \"unit\": \"millions\",\n      \"quote\": \"December 3, 2024 | February 20, 2025 | March 13, 2025 | 0.83 | 6,169\"\n    },\n    {\n      \"chunk_id\": \"chk_b1113666f5c459ad\",\n      \"metric\": \"expense\",\n      \"metric_name\": \"Dividends - March 11, 2025\",\n      \"period\": \"FY25\",\n      \"value\": \"6,169\",\n      \"unit\": \"millions\",\n      \"quote\": \"March 11, 2025 | May 15, 2025 | June 12, 2025 | 0.83 | 6,169\"\n    },\n    {\n      \"chunk_id\": \"chk_b1113666f5c459ad\",\n      \"metric\": \"expense\",\n      \"metric_name\": \"Dividends - June 10, 2025\",\n      \"period\": \"FY25\",\n      \"value\": \"6,170\",\n      \"unit\": \"millions\",\n      \"quote\": \"June 10, 2025 | August 21, 2025 | September 11, 2025 | 0.83 | 6,170\"\n    },\n    {\n      \"chunk_id\": \"chk_b1113666f5c459ad\",\n      \"metric\": \"expense\",\n      \"metric_name\": \"Total Dividends\",\n      \"period\": \"FY25\",\n      \"value\": \"$ 24,678\",\n      \"unit\": \"millions\",\n      \"quote\": \"Total | | | $ 3.32 | $ 24,678\"\n    },\n    {\n      \"chunk_id\": \"chk_f9a25f9845ffccfa\",\n      \"metric\": \"expense\",\n      \"metric_name\": \"Shares repurchased to settle employee tax withholding\",\n      \"period\": \"FY25\",\n      \"value\": \"$5.4 billion\",\n      \"unit\": \"USD\",\n      \"quote\": \"excludes shares repurchased to settle employee tax withholding related to the vesting of stock awards of $5.4 billion, $5.3 billion, and $3.8 billion for fiscal years 2025, 2024, and 2023, respectively.\"\n    }\n  ]\n}",
+  "usage": {
+    "input_tokens": 4842,
+    "output_tokens": 1464,
+    "total_tokens": 6306
+  }
+}

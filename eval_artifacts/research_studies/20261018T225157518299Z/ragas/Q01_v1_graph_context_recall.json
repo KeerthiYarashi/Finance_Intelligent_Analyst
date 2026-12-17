@@ -1,0 +1,22 @@
+{
+  "id": "Q01",
+  "system": "v1_graph",
+  "metric": "context_recall",
+  "trace_sha256": "9c1bc36aab4d52c20b75463d0fe05ab1720fb0400b2d227c90badbf8ea8995fb",
+  "score": 1.0,
+  "status": "scored",
+  "judge_calls": [
+    {
+      "status": "success",
+      "input_tokens": 2927,
+      "output_tokens": 136,
+      "seconds": 1.1720000000004802,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "a0e40f3cffee535bee7846fa5de03add1344cca8883ac0b1a3354a8b881f0542",
+      "completion": "{\n  \"classifications\": [\n    {\n      \"statement\": \"$90.0 billion ($90,007 million)\",\n      \"reason\": \"The context explicitly states \\\"Revenue was $90.0 billion\\\" for the fiscal year, matching the amount in the answer.\",\n      \"attributed\": 1\n    }\n  ]\n}",
+      "finish_reason": "stop"
+    }
+  ],
+  "human_review": false,
+  "wall_seconds": 13.141000000000531
+}

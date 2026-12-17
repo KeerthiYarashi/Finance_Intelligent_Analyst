@@ -1,0 +1,19 @@
+{
+  "id": "Q10",
+  "system": "latest_source_bound",
+  "metric": "context_recall",
+  "trace_sha256": "12fcfed85b89bcb1e1e57596f71a764222d9694abcfe77b632fc70c65c405794",
+  "score": null,
+  "status": "error",
+  "judge_calls": [
+    {
+      "status": "error",
+      "error_class": "APIConnectionError",
+      "input_tokens": null,
+      "output_tokens": null
+    }
+  ],
+  "human_review": false,
+  "error_class": "APIConnectionError",
+  "wall_seconds": 0.0
+}

@@ -1,0 +1,1221 @@
+{
+  "id": "Q14",
+  "question": "What risks or challenges are mentioned in the financial documents?",
+  "query": "What risks or challenges are mentioned in the financial documents?",
+  "analysis": {
+    "query": "What risks or challenges are mentioned in the financial documents?",
+    "query_type": "FACTUAL",
+    "fiscal_periods": [],
+    "fiscal_periods_inferred": false,
+    "target_metrics": [],
+    "document_preference": "any",
+    "requires_calculation": false,
+    "direct_fact_lookup": false,
+    "requires_visual_reasoning": false,
+    "requires_multi_document": false,
+    "is_conversational": false,
+    "is_conceptual": false,
+    "is_summary": false
+  },
+  "sources": [
+    {
+      "chunk_id": "chk_69ac9a010c4bab24",
+      "document_id": "msft_fy25_q2_earnings",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "sustainability regulations and expectations that may expose us to increased costs and legal and reputational risk;\n\nimpairment of goodwill or amortizable intangible assets causing a significant charge to earnings;\n\nadditional tax liabilities;\n\nclaims against us that may result in adverse outcomes in legal disputes;\n\nFor more information about risks and uncertainties associated with Microsoft's business, please refer to the \"Management's Discussion and Analysis of Financial Condition and Results of Operations\" and \"Risk Factors\" sections of Microsoft's SEC filings, including, but not limited to, its annual report on Form 10-K and quarterly reports on Form 10-Q, copies of which may be obtained by contacting Microsoft's Investor Relations department at (800) 285-7772 or at Microsoft's Investor Relations website at http://www.microsoft.com/enus/investor.\n\nStatements in this release that are \"forward-looking statements\" are based on current expectations and assumptions that are subject to risks and uncertainties. Actual results could differ materially because of factors such as:",
+      "evidence_ids": [
+        "ev_7f35b122",
+        "ev_85aca52b",
+        "ev_85af1298",
+        "ev_894a76c2",
+        "ev_9ca7c9e7",
+        "ev_9ef071ef"
+      ],
+      "section": null,
+      "page_start": 3,
+      "page_end": 3,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.730540199908031,
+      "dense_rank": 4,
+      "dense_score": 0.730540199908031,
+      "bm25_rank": 9,
+      "rrf_score": 0.03312952898550725,
+      "rank": 1,
+      "evidence_selection_score": 1.3928571428571428,
+      "expansion_type": "retrieved",
+      "expansion_sources": [
+        "retrieved"
+      ],
+      "page": 3
+    },
+    {
+      "chunk_id": "chk_fa672395b8ed1829",
+      "document_id": "msft_fy25_annual_annual",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "by the taxing authorities, based on the technical merits of the position. The tax benefits recognized in the financial statements from such a position are measured based on the largest benefit that has a greater than 50% likelihood of being realized upon ultimate settlement. Accounting literature also provides guidance on derecognition of income tax assets and liabilities, classification of deferred income tax assets and liabilities, accounting for interest and penalties associated with tax positions, and income tax disclosures. Judgment is required in assessing the future tax consequences of events that have been recognized in our consolidated financial statements or tax returns. Variations in the actual outcome of these future tax consequences could materially impact our consolidated financial statements. Discussion & Analysis\n\nWe are exposed to economic risk from foreign exchange rates, interest rates, credit risk, and equity prices. We use derivatives instruments to manage these risks, however, they may still impact our consolidated financial statements.\n\nAmy E. Hood Executive Vice President and Chief Financial Officer\n\n# QUANTITATIVE AND QUALITATIVE DISCLOSURES ABOUT MARKET RISK\n\nFINANCIAL STATEMENTS AND SUPPLEMENTARY DATA",
+      "evidence_ids": [
+        "ev_9c53faa7",
+        "ev_9f204c08",
+        "ev_cbabab6e",
+        "ev_dcf8efde",
+        "ev_0e12aeb0"
+      ],
+      "section": null,
+      "page_start": 34,
+      "page_end": 35,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.743244767189026,
+      "dense_rank": 2,
+      "dense_score": 0.743244767189026,
+      "bm25_rank": 14,
+      "rrf_score": 0.02964254577157803,
+      "rank": 2,
+      "evidence_selection_score": 1.3428571428571427,
+      "expansion_type": "retrieved",
+      "expansion_sources": [
+        "retrieved"
+      ],
+      "page": 34
+    },
+    {
+      "chunk_id": "chk_12e103d4c62e2f45",
+      "document_id": "msft_fy26_q4_earnings",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "Microsoft has provided non-GAAP financial measures related to the impact from investments in OpenAI to aid investors in better understanding our performance. Microsoft believes these non-GAAP measures assist investors by providing additional insight into its operational performance and help clarify trends affecting its business. For comparability of reporting, management considers non-GAAP measures in conjunction with GAAP financial results in evaluating business performance. The non-GAAP financial measures presented in this release should not be considered as a substitute for, or superior to, the measures of financial performance prepared in accordance with GAAP.\n\nStatements in this release that are \"forward-looking statements\" are based on current expectations and assumptions that are subject to risks and uncertainties. Actual results could differ materially because of factors such as:",
+      "evidence_ids": [
+        "ev_f70821a7",
+        "ev_3196a03c"
+      ],
+      "page_start": 4,
+      "page_end": 5,
+      "section": null,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "bm25_score": 10.172598951123437,
+      "bm25_rank": 2,
+      "rrf_score": 0.017741935483870968,
+      "rank": 3,
+      "dense_rank": null,
+      "evidence_selection_score": 1.3178571428571426,
+      "expansion_type": "retrieved",
+      "expansion_sources": [
+        "retrieved"
+      ],
+      "page": 4
+    },
+    {
+      "chunk_id": "chk_63e985cf0ad555d0",
+      "document_id": "msft_fy25_q3_earnings",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "impairment of goodwill or amortizable intangible assets causing a significant charge to earnings;\n\n(In millions, except per share amounts) (Unaudited)\n\nJonathan Neilson, Vice President, Investor Relations, (425) 706-4400\n\n# For more information, financial analysts and investors only:\n\nexposure to increased economic and operational uncertainties from operating a global business, including the effects of foreign currency exchange; and\n\nclaims against us that may result in adverse outcomes in legal disputes;\n\n# MICROSOFT CORPORATION\n\n# Forward-Looking Statements\n\nlaws and regulations relating to the handling of personal data that may impede the adoption of our services or result in increased costs, legal claims, fines, or reputational damage;\n\nStatements in this release that are \"forward-looking statements\" are based on current expectations and assumptions that are subject to risks and uncertainties. Actual results could differ materially because of factors such as:\n\nfocus on cloud-based and AI services presenting execution and competitive risks;\n\nabuse of our advertising, professional, marketplace, or gaming platforms that may harm our reputation or user engagement;",
+      "evidence_ids": [
+        "ev_a363414d",
+        "ev_a4289b5f",
+        "ev_a5692886",
+        "ev_ad843112",
+        "ev_aee8462d",
+        "ev_b06e19cb",
+        "ev_b2d4a52f",
+        "ev_b5229963",
+        "ev_c34082b9",
+        "ev_c5ecec76",
+        "ev_e210a575",
+        "ev_e4198a13"
+      ],
+      "page_start": 3,
+      "page_end": 3,
+      "section": null,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "bm25_score": 10.148400763939364,
+      "bm25_rank": 4,
+      "rrf_score": 0.0171875,
+      "rank": 4,
+      "dense_rank": null,
+      "evidence_selection_score": 1.307142857142857,
+      "expansion_type": "retrieved",
+      "expansion_sources": [
+        "retrieved"
+      ],
+      "page": 3
+    },
+    {
+      "chunk_id": "chk_0b8501dc00bff110",
+      "document_id": "msft_fy26_q2_earnings",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "potential consequences of new, existing, and evolving legal and regulatory requirements;\n\nFor more information about risks and uncertainties associated with Microsoft's business, please refer to the \"Management's Discussion and Analysis of Financial Condition and Results of Operations\" and \"Risk Factors\" sections of Microsoft's SEC filings, including, but not limited to, its annual report on Form 10-K and quarterly reports on Form 10-Q, copies of which may be obtained by contacting Microsoft's Investor Relations department at (800) 285-7772 or at Microsoft's Investor Relations website at http://www.microsoft.com/en-us/investor.\n\nMicrosoft Media Relations, WE Communications for Microsoft, (425) 638-7777, rrt@we-worldwide.com\n\nJonathan Neilson, Vice President, Investor Relations, (425) 706-4400",
+      "evidence_ids": [
+        "ev_eb61e981",
+        "ev_3c0c4d12",
+        "ev_49692b88",
+        "ev_7f97a877"
+      ],
+      "section": null,
+      "page_start": 5,
+      "page_end": 6,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.768285572528839,
+      "dense_rank": 1,
+      "dense_score": 0.768285572528839,
+      "rrf_score": 0.018032786885245903,
+      "rank": 5,
+      "bm25_rank": null,
+      "evidence_selection_score": 1.0404761904761906,
+      "expansion_type": "retrieved",
+      "expansion_sources": [
+        "retrieved"
+      ],
+      "page": 5
+    },
+    {
+      "chunk_id": "chk_5b67917a267da4cc",
+      "document_id": "msft_fy26_q4_earnings",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "For more information about risks and uncertainties associated with Microsoft's business, please refer to the \"Management's Discussion and Analysis of Financial Condition and Results of Operations\" and \"Risk Factors\" sections of Microsoft's SEC filings, including, but not limited to, its annual report on Form 10-K and quarterly reports on Form 10-Q, copies of which may be obtained by contacting Microsoft's Investor Relations department at (800) 285-7772 or at Microsoft's Investor Relations website at http://www.microsoft.com/en-us/investor.\n\nclaims that Microsoft has infringed the intellectual property rights of others;\n\nexcessive outages, disruptions, or capacity constraints of our services if we fail to maintain an adequate operations infrastructure or secure resources necessary to support it;\n\nclaims against us that could result in adverse outcomes in legal disputes;\n\ndisclosure and misuse of personal data that could cause liability and harm to our reputation;\n\ncyberattacks and security vulnerabilities that could lead to reduced revenue, increased costs, liability claims, or harm to our reputation or competitive position;\n\ninability to develop and expand adequate infrastructure;",
+      "evidence_ids": [
+        "ev_6ff47c4f",
+        "ev_766816c6",
+        "ev_768cb243",
+        "ev_76f0f2d2",
+        "ev_7fedb5c4",
+        "ev_9b999133",
+        "ev_9bcb9038"
+      ],
+      "section": null,
+      "page_start": 6,
+      "page_end": 6,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.711421234096363,
+      "dense_rank": 6,
+      "dense_score": 0.711421234096363,
+      "rrf_score": 0.01666666666666667,
+      "rank": 6,
+      "bm25_rank": null,
+      "evidence_selection_score": 1.019642857142857,
+      "expansion_type": "retrieved",
+      "expansion_sources": [
+        "retrieved"
+      ],
+      "page": 6
+    },
+    {
+      "chunk_id": "chk_54520320c6e1d988",
+      "document_id": "msft_fy26_q2_earnings",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "Statements in this release that are \"forward-looking statements\" are based on current expectations and assumptions that are subject to risks and uncertainties. Actual results could differ materially because of factors such as:\n\nThree Months Ended December 31, 2025\n\nexcessive outages, data losses, and disruptions of our online services if we fail to maintain an adequate operations infrastructure;\n\nsignificant investments in products and services that may not achieve expected returns;\n\nproducts and services, how they are used by customers, and how third-party products and services interact with them, presenting security, privacy, and execution risks;\n\nexposure to increased economic and operational uncertainties from operating a global business, including the effects of foreign currency exchange; and\n\nsupply or quality problems;\n\nissues about the use of AI in our offerings that may result in reputational or competitive harm, or liability;\n\ndisclosure and misuse of personal data that could cause liability and harm to our reputation;\n\nfocus on cloud-based and AI services presenting execution and competitive risks;\n\nclaims that Microsoft has infringed the intellectual property rights of others;",
+      "evidence_ids": [
+        "ev_d9bc7f2a",
+        "ev_f890e171",
+        "ev_05c8e2d7",
+        "ev_25ceda54",
+        "ev_3b33af9a",
+        "ev_3ba4870a",
+        "ev_4c6752cd",
+        "ev_4e0e7a13",
+        "ev_56506301",
+        "ev_566ff1cf",
+        "ev_56c88ff4"
+      ],
+      "page_start": 4,
+      "page_end": 5,
+      "section": null,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "bm25_score": 9.287370952408377,
+      "bm25_rank": 6,
+      "rrf_score": 0.01666666666666667,
+      "rank": 7,
+      "dense_rank": null,
+      "evidence_selection_score": 1.0182539682539682,
+      "expansion_type": "retrieved",
+      "expansion_sources": [
+        "retrieved"
+      ],
+      "page": 4
+    }
+  ],
+  "answer_origin": "model_generation",
+  "retrieved_chunks": 7,
+  "validation": {
+    "status": "PASS",
+    "question": "What risks or challenges are mentioned in the financial documents?",
+    "citation_results": [],
+    "numerical_validation": {
+      "status": "NOT_APPLICABLE"
+    },
+    "period_validation": {
+      "status": "PASS",
+      "issues": []
+    },
+    "fact_validation": {
+      "status": "PASS",
+      "issues": [],
+      "checked_claims": 0
+    },
+    "evidence_grounding": "PASS",
+    "issues": [],
+    "validated_evidence_ids": [
+      "ev_768cb243",
+      "ev_e210a575",
+      "ev_76f0f2d2",
+      "ev_9b999133",
+      "ev_b2d4a52f",
+      "ev_85af1298",
+      "ev_d9bc7f2a",
+      "ev_9bcb9038",
+      "ev_c34082b9",
+      "ev_05c8e2d7",
+      "ev_e4198a13",
+      "ev_dcf8efde",
+      "ev_aee8462d",
+      "ev_766816c6",
+      "ev_f70821a7",
+      "ev_a4289b5f",
+      "ev_7fedb5c4",
+      "ev_f890e171",
+      "ev_3ba4870a",
+      "ev_566ff1cf",
+      "ev_56c88ff4",
+      "ev_eb61e981",
+      "ev_a5692886",
+      "ev_894a76c2",
+      "ev_3b33af9a",
+      "ev_4e0e7a13",
+      "ev_9c53faa7",
+      "ev_3196a03c",
+      "ev_7f97a877",
+      "ev_4c6752cd",
+      "ev_7f35b122",
+      "ev_56506301",
+      "ev_6ff47c4f",
+      "ev_0e12aeb0",
+      "ev_25ceda54",
+      "ev_3c0c4d12",
+      "ev_cbabab6e",
+      "ev_c5ecec76",
+      "ev_49692b88",
+      "ev_ad843112",
+      "ev_b5229963",
+      "ev_9f204c08",
+      "ev_9ca7c9e7",
+      "ev_a363414d",
+      "ev_b06e19cb",
+      "ev_85aca52b",
+      "ev_9ef071ef"
+    ]
+  },
+  "answer": "Based on the provided financial documents, Microsoft identifies several key risks and challenges that could materially impact its business, financial condition, or results of operations. These risks are consistently cited across multiple fiscal periods (FY25 Q2, FY25 Q3, FY26 Q2, and FY26 Q4) and include:\n\n**Operational and Infrastructure Risks**\n*   **Service Disruptions:** Excessive outages, data losses, disruptions, or capacity constraints of online services if the company fails to maintain adequate operations infrastructure or secure necessary resources.\n*   **Infrastructure Development:** Inability to develop and expand adequate infrastructure to support business growth.\n*   **Supply Chain Issues:** Supply or quality problems related to products and services.\n\n**Legal, Regulatory, and Compliance Risks**\n*   **Legal Disputes:** Claims against Microsoft that may result in adverse outcomes in legal disputes.\n*   **Intellectual Property:** Claims that Microsoft has infringed the intellectual property rights of others.\n*   **Data Privacy and Security:** Disclosure and misuse of personal data, which could cause liability and harm to reputation.\n*   **Regulatory Changes:** Potential consequences of new, existing, and evolving legal and regulatory requirements, including laws and regulations relating to the handling of personal data that may impede service adoption or result in increased costs, legal claims, fines, or reputational damage.\n*   **Sustainability:** Sustainability regulations and expectations that may expose the company to increased costs and legal and reputational risk.\n\n**Financial and Accounting Risks**\n*   **Asset Impairment:** Impairment of goodwill or amortizable intangible assets, which could cause a significant charge to earnings.\n*   **Tax Liabilities:** Additional tax liabilities arising from variations in the actual outcome of future tax consequences or assessments by taxing authorities.\n*   **Market Risk Exposure:** Exposure to economic risks from foreign exchange rates, interest rates, credit risk",
+  "abstained": false,
+  "abstention": {
+    "abstained": false,
+    "reason": "NONE",
+    "message": "",
+    "final_validation_status": "PASS",
+    "original_answer": "Based on the provided financial documents, Microsoft identifies several key risks and challenges that could materially impact its business, financial condition, or results of operations. These risks are consistently cited across multiple fiscal periods (FY25 Q2, FY25 Q3, FY26 Q2, and FY26 Q4) and include:\n\n**Operational and Infrastructure Risks**\n*   **Service Disruptions:** Excessive outages, data losses, disruptions, or capacity constraints of online services if the company fails to maintain adequate operations infrastructure or secure necessary resources.\n*   **Infrastructure Development:** Inability to develop and expand adequate infrastructure to support business growth.\n*   **Supply Chain Issues:** Supply or quality problems related to products and services.\n\n**Legal, Regulatory, and Compliance Risks**\n*   **Legal Disputes:** Claims against Microsoft that may result in adverse outcomes in legal disputes.\n*   **Intellectual Property:** Claims that Microsoft has infringed the intellectual property rights of others.\n*   **Data Privacy and Security:** Disclosure and misuse of personal data, which could cause liability and harm to reputation.\n*   **Regulatory Changes:** Potential consequences of new, existing, and evolving legal and regulatory requirements, including laws and regulations relating to the handling of personal data that may impede service adoption or result in increased costs, legal claims, fines, or reputational damage.\n*   **Sustainability:** Sustainability regulations and expectations that may expose the company to increased costs and legal and reputational risk.\n\n**Financial and Accounting Risks**\n*   **Asset Impairment:** Impairment of goodwill or amortizable intangible assets, which could cause a significant charge to earnings.\n*   **Tax Liabilities:** Additional tax liabilities arising from variations in the actual outcome of future tax consequences or assessments by taxing authorities.\n*   **Market Risk Exposure:** Exposure to economic risks from foreign exchange rates, interest rates, credit risk"
+  },
+  "cache": {
+    "hit": false
+  },
+  "conversation_id": "conv_b0546239d5f3",
+  "usage": {
+    "calls": [
+      {
+        "stage": "generate",
+        "provider": "groq",
+        "model": "qwen/qwen3.8-27b",
+        "status": "success",
+        "seconds": 60.21383869999772,
+        "input_tokens": 2397,
+        "output_tokens": 400,
+        "cached_input_tokens": null
+      }
+    ],
+    "api_attempts": 1,
+    "token_usage_complete": true,
+    "cached_input_tokens": null,
+    "input_tokens": 2397,
+    "output_tokens": 400,
+    "wall_seconds": 60.79952630000116,
+    "cost_usd": null,
+    "cost_status": "requires_versioned_price_schedule"
+  },
+  "workflow": {
+    "engine": "langgraph",
+    "version": "v1-source-bound-3",
+    "request_id": "e20a5e0f7c5f4ccaa17698d266a6eccd",
+    "route": "rag",
+    "nodes": [
+      "load_memory",
+      "analyze",
+      "cag",
+      "answer_cache",
+      "rewrite",
+      "hybrid_retrieve",
+      "knowledge_retrieve",
+      "select_context",
+      "prepare_context",
+      "calculate",
+      "generate",
+      "validate",
+      "finalize",
+      "persist_memory"
+    ],
+    "stage_seconds": {
+      "load_memory": 0.00012700000297627412,
+      "analyze": 0.00018759999875328504,
+      "cag": 1.920000067912042e-05,
+      "answer_cache": 1.8799997633323073e-05,
+      "rewrite": 1.6000001778593287e-05,
+      "hybrid_retrieve": 0.5649618999996164,
+      "knowledge_retrieve": 0.00010039999688160606,
+      "select_context": 0.0013182000002416316,
+      "prepare_context": 0.0011602999984461349,
+      "calculate": 2.9800001357216388e-05,
+      "generate": 60.21422999999777,
+      "validate": 0.00603679999767337,
+      "finalize": 5.790000068373047e-05
+    },
+    "knowledge_diagnostics": {
+      "company_memory": {
+        "evidence_ids": [],
+        "rehydrated_chunks": 0,
+        "new_candidates": 0
+      },
+      "graph": {
+        "evidence_ids": [],
+        "rehydrated_chunks": 0,
+        "new_candidates": 0
+      },
+      "selected_sources_with_graph_evidence": 0
+    }
+  },
+  "retrieved_candidates": [
+    {
+      "chunk_id": "chk_69ac9a010c4bab24",
+      "document_id": "msft_fy25_q2_earnings",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "sustainability regulations and expectations that may expose us to increased costs and legal and reputational risk;\n\nimpairment of goodwill or amortizable intangible assets causing a significant charge to earnings;\n\nadditional tax liabilities;\n\nclaims against us that may result in adverse outcomes in legal disputes;\n\nFor more information about risks and uncertainties associated with Microsoft's business, please refer to the \"Management's Discussion and Analysis of Financial Condition and Results of Operations\" and \"Risk Factors\" sections of Microsoft's SEC filings, including, but not limited to, its annual report on Form 10-K and quarterly reports on Form 10-Q, copies of which may be obtained by contacting Microsoft's Investor Relations department at (800) 285-7772 or at Microsoft's Investor Relations website at http://www.microsoft.com/enus/investor.\n\nStatements in this release that are \"forward-looking statements\" are based on current expectations and assumptions that are subject to risks and uncertainties. Actual results could differ materially because of factors such as:",
+      "evidence_ids": [
+        "ev_7f35b122",
+        "ev_85aca52b",
+        "ev_85af1298",
+        "ev_894a76c2",
+        "ev_9ca7c9e7",
+        "ev_9ef071ef"
+      ],
+      "section": null,
+      "page_start": 3,
+      "page_end": 3,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.730540199908031,
+      "dense_rank": 4,
+      "dense_score": 0.730540199908031,
+      "bm25_rank": 9,
+      "rrf_score": 0.03312952898550725,
+      "rank": 1
+    },
+    {
+      "chunk_id": "chk_fa672395b8ed1829",
+      "document_id": "msft_fy25_annual_annual",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "by the taxing authorities, based on the technical merits of the position. The tax benefits recognized in the financial statements from such a position are measured based on the largest benefit that has a greater than 50% likelihood of being realized upon ultimate settlement. Accounting literature also provides guidance on derecognition of income tax assets and liabilities, classification of deferred income tax assets and liabilities, accounting for interest and penalties associated with tax positions, and income tax disclosures. Judgment is required in assessing the future tax consequences of events that have been recognized in our consolidated financial statements or tax returns. Variations in the actual outcome of these future tax consequences could materially impact our consolidated financial statements. Discussion & Analysis\n\nWe are exposed to economic risk from foreign exchange rates, interest rates, credit risk, and equity prices. We use derivatives instruments to manage these risks, however, they may still impact our consolidated financial statements.\n\nAmy E. Hood Executive Vice President and Chief Financial Officer\n\n# QUANTITATIVE AND QUALITATIVE DISCLOSURES ABOUT MARKET RISK\n\nFINANCIAL STATEMENTS AND SUPPLEMENTARY DATA",
+      "evidence_ids": [
+        "ev_9c53faa7",
+        "ev_9f204c08",
+        "ev_cbabab6e",
+        "ev_dcf8efde",
+        "ev_0e12aeb0"
+      ],
+      "section": null,
+      "page_start": 34,
+      "page_end": 35,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.743244767189026,
+      "dense_rank": 2,
+      "dense_score": 0.743244767189026,
+      "bm25_rank": 14,
+      "rrf_score": 0.02964254577157803,
+      "rank": 2
+    },
+    {
+      "chunk_id": "chk_0b8501dc00bff110",
+      "document_id": "msft_fy26_q2_earnings",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "potential consequences of new, existing, and evolving legal and regulatory requirements;\n\nFor more information about risks and uncertainties associated with Microsoft's business, please refer to the \"Management's Discussion and Analysis of Financial Condition and Results of Operations\" and \"Risk Factors\" sections of Microsoft's SEC filings, including, but not limited to, its annual report on Form 10-K and quarterly reports on Form 10-Q, copies of which may be obtained by contacting Microsoft's Investor Relations department at (800) 285-7772 or at Microsoft's Investor Relations website at http://www.microsoft.com/en-us/investor.\n\nMicrosoft Media Relations, WE Communications for Microsoft, (425) 638-7777, rrt@we-worldwide.com\n\nJonathan Neilson, Vice President, Investor Relations, (425) 706-4400",
+      "evidence_ids": [
+        "ev_eb61e981",
+        "ev_3c0c4d12",
+        "ev_49692b88",
+        "ev_7f97a877"
+      ],
+      "section": null,
+      "page_start": 5,
+      "page_end": 6,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.768285572528839,
+      "dense_rank": 1,
+      "dense_score": 0.768285572528839,
+      "rrf_score": 0.018032786885245903,
+      "rank": 3,
+      "bm25_rank": null
+    },
+    {
+      "chunk_id": "chk_12e103d4c62e2f45",
+      "document_id": "msft_fy26_q4_earnings",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "Microsoft has provided non-GAAP financial measures related to the impact from investments in OpenAI to aid investors in better understanding our performance. Microsoft believes these non-GAAP measures assist investors by providing additional insight into its operational performance and help clarify trends affecting its business. For comparability of reporting, management considers non-GAAP measures in conjunction with GAAP financial results in evaluating business performance. The non-GAAP financial measures presented in this release should not be considered as a substitute for, or superior to, the measures of financial performance prepared in accordance with GAAP.\n\nStatements in this release that are \"forward-looking statements\" are based on current expectations and assumptions that are subject to risks and uncertainties. Actual results could differ materially because of factors such as:",
+      "evidence_ids": [
+        "ev_f70821a7",
+        "ev_3196a03c"
+      ],
+      "page_start": 4,
+      "page_end": 5,
+      "section": null,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "bm25_score": 10.172598951123437,
+      "bm25_rank": 2,
+      "rrf_score": 0.017741935483870968,
+      "rank": 4,
+      "dense_rank": null
+    },
+    {
+      "chunk_id": "chk_5cb328ae891d7512",
+      "document_id": "msft_fy25_q3_earnings",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "the possibility that we may not be able to protect information stored in our products and services from use by others;\n\ncatastrophic events or geo-political conditions, such as the COVID-19 pandemic, that may disrupt our business;\n\ngovernment enforcement under competition laws and new market regulation may limit how we design and market our products;\n\nadditional tax liabilities;\n\n# COMPREHENSIVE INCOME STATEMENTS (In millions) (Unaudited)",
+      "evidence_ids": [
+        "ev_e481128a",
+        "ev_e6c2ea9c",
+        "ev_ed0f0932",
+        "ev_f3544864",
+        "ev_292ad1a4"
+      ],
+      "section": null,
+      "page_start": 3,
+      "page_end": 4,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.742817417215264,
+      "dense_rank": 3,
+      "dense_score": 0.742817417215264,
+      "rrf_score": 0.01746031746031746,
+      "rank": 5,
+      "bm25_rank": null
+    },
+    {
+      "chunk_id": "chk_804a604a685f7c7e",
+      "document_id": "msft_fy25_q2_earnings",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "XBRL \ue76c\n\nFinancial Statements\n\nInformation contained in these documents is current as of the earnings date, and not restated for new accounting standards\n\nOutlook\n\n# Related Information\n\n$517.31\n\nPress Release\n\nASSET PACKAGE\n\nCustomer & Partner Highlights\ue76c\n\n# Microsoft Corp (MSFT)\n\n10Q\n\nSEC Filings\ue76c",
+      "evidence_ids": [
+        "ev_2b341b98",
+        "ev_2fde2934",
+        "ev_305b4397",
+        "ev_347bf50e",
+        "ev_4f76e9cd",
+        "ev_522416d9",
+        "ev_5a13c873",
+        "ev_8094be91",
+        "ev_83198bf1",
+        "ev_85e752c8",
+        "ev_8c973029",
+        "ev_94c63ddd"
+      ],
+      "page_start": 8,
+      "page_end": 8,
+      "section": null,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "bm25_score": 10.163723144193959,
+      "bm25_rank": 3,
+      "rrf_score": 0.01746031746031746,
+      "rank": 6,
+      "dense_rank": null
+    },
+    {
+      "chunk_id": "chk_63e985cf0ad555d0",
+      "document_id": "msft_fy25_q3_earnings",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "impairment of goodwill or amortizable intangible assets causing a significant charge to earnings;\n\n(In millions, except per share amounts) (Unaudited)\n\nJonathan Neilson, Vice President, Investor Relations, (425) 706-4400\n\n# For more information, financial analysts and investors only:\n\nexposure to increased economic and operational uncertainties from operating a global business, including the effects of foreign currency exchange; and\n\nclaims against us that may result in adverse outcomes in legal disputes;\n\n# MICROSOFT CORPORATION\n\n# Forward-Looking Statements\n\nlaws and regulations relating to the handling of personal data that may impede the adoption of our services or result in increased costs, legal claims, fines, or reputational damage;\n\nStatements in this release that are \"forward-looking statements\" are based on current expectations and assumptions that are subject to risks and uncertainties. Actual results could differ materially because of factors such as:\n\nfocus on cloud-based and AI services presenting execution and competitive risks;\n\nabuse of our advertising, professional, marketplace, or gaming platforms that may harm our reputation or user engagement;",
+      "evidence_ids": [
+        "ev_a363414d",
+        "ev_a4289b5f",
+        "ev_a5692886",
+        "ev_ad843112",
+        "ev_aee8462d",
+        "ev_b06e19cb",
+        "ev_b2d4a52f",
+        "ev_b5229963",
+        "ev_c34082b9",
+        "ev_c5ecec76",
+        "ev_e210a575",
+        "ev_e4198a13"
+      ],
+      "page_start": 3,
+      "page_end": 3,
+      "section": null,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "bm25_score": 10.148400763939364,
+      "bm25_rank": 4,
+      "rrf_score": 0.0171875,
+      "rank": 7,
+      "dense_rank": null
+    },
+    {
+      "chunk_id": "chk_5b67917a267da4cc",
+      "document_id": "msft_fy26_q4_earnings",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "For more information about risks and uncertainties associated with Microsoft's business, please refer to the \"Management's Discussion and Analysis of Financial Condition and Results of Operations\" and \"Risk Factors\" sections of Microsoft's SEC filings, including, but not limited to, its annual report on Form 10-K and quarterly reports on Form 10-Q, copies of which may be obtained by contacting Microsoft's Investor Relations department at (800) 285-7772 or at Microsoft's Investor Relations website at http://www.microsoft.com/en-us/investor.\n\nclaims that Microsoft has infringed the intellectual property rights of others;\n\nexcessive outages, disruptions, or capacity constraints of our services if we fail to maintain an adequate operations infrastructure or secure resources necessary to support it;\n\nclaims against us that could result in adverse outcomes in legal disputes;\n\ndisclosure and misuse of personal data that could cause liability and harm to our reputation;\n\ncyberattacks and security vulnerabilities that could lead to reduced revenue, increased costs, liability claims, or harm to our reputation or competitive position;\n\ninability to develop and expand adequate infrastructure;",
+      "evidence_ids": [
+        "ev_6ff47c4f",
+        "ev_766816c6",
+        "ev_768cb243",
+        "ev_76f0f2d2",
+        "ev_7fedb5c4",
+        "ev_9b999133",
+        "ev_9bcb9038"
+      ],
+      "section": null,
+      "page_start": 6,
+      "page_end": 6,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.711421234096363,
+      "dense_rank": 6,
+      "dense_score": 0.711421234096363,
+      "rrf_score": 0.01666666666666667,
+      "rank": 8,
+      "bm25_rank": null
+    },
+    {
+      "chunk_id": "chk_54520320c6e1d988",
+      "document_id": "msft_fy26_q2_earnings",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "Statements in this release that are \"forward-looking statements\" are based on current expectations and assumptions that are subject to risks and uncertainties. Actual results could differ materially because of factors such as:\n\nThree Months Ended December 31, 2025\n\nexcessive outages, data losses, and disruptions of our online services if we fail to maintain an adequate operations infrastructure;\n\nsignificant investments in products and services that may not achieve expected returns;\n\nproducts and services, how they are used by customers, and how third-party products and services interact with them, presenting security, privacy, and execution risks;\n\nexposure to increased economic and operational uncertainties from operating a global business, including the effects of foreign currency exchange; and\n\nsupply or quality problems;\n\nissues about the use of AI in our offerings that may result in reputational or competitive harm, or liability;\n\ndisclosure and misuse of personal data that could cause liability and harm to our reputation;\n\nfocus on cloud-based and AI services presenting execution and competitive risks;\n\nclaims that Microsoft has infringed the intellectual property rights of others;",
+      "evidence_ids": [
+        "ev_d9bc7f2a",
+        "ev_f890e171",
+        "ev_05c8e2d7",
+        "ev_25ceda54",
+        "ev_3b33af9a",
+        "ev_3ba4870a",
+        "ev_4c6752cd",
+        "ev_4e0e7a13",
+        "ev_56506301",
+        "ev_566ff1cf",
+        "ev_56c88ff4"
+      ],
+      "page_start": 4,
+      "page_end": 5,
+      "section": null,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "bm25_score": 9.287370952408377,
+      "bm25_rank": 6,
+      "rrf_score": 0.01666666666666667,
+      "rank": 9,
+      "dense_rank": null
+    },
+    {
+      "chunk_id": "chk_32a6d59f577a8d1f",
+      "document_id": "msft_fy26_q2_earnings",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "claims against us that could result in adverse outcomes in legal disputes;\n\nabuse of our advertising, professional, marketplace, or gaming platforms that may harm our reputation or user engagement;\n\nthe possibility that we may not be able to protect information in our products and services from use by others;\n\ndamage to our reputation or our brands that may harm our business and results of operations;\n\nadditional tax liabilities;\n\nuncertainties relating to our business with government customers;\n\ncatastrophic events or geopolitical conditions, such as the COVID-19 pandemic, that could disrupt our business;\n\nacquisitions, joint ventures, and strategic alliances that could have an adverse effect on our business;\n\nan inability to protect and utilize our intellectual property may harm our business and operating results;\n\nthe dependence of our business on our ability to attract and retain talented employees.\n\ncyberattacks and security vulnerabilities that could lead to reduced revenue, increased costs, liability claims, or harm to our reputation or competitive position;\n\nadverse economic or market conditions that could harm our business;",
+      "evidence_ids": [
+        "ev_59cae1d2",
+        "ev_64e0a39b",
+        "ev_705af73c",
+        "ev_93805f07",
+        "ev_b04e4afc",
+        "ev_bcc8149b",
+        "ev_c422760a",
+        "ev_ce41c777",
+        "ev_d1a88320",
+        "ev_d27876af",
+        "ev_e358890a",
+        "ev_e6270a52"
+      ],
+      "section": null,
+      "page_start": 5,
+      "page_end": 5,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.706536075667622,
+      "dense_rank": 7,
+      "dense_score": 0.706536075667622,
+      "rrf_score": 0.016417910447761194,
+      "rank": 10,
+      "bm25_rank": null
+    },
+    {
+      "chunk_id": "chk_89ac5ca53089e3c8",
+      "document_id": "msft_fy25_annual_annual",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "The pattern of delivery (i.e., timing of when revenue is recognized) for each distinct performance obligation.\n\nWe evaluated the reasonableness of management's estimate of stand-alone selling prices for products and services that are not sold separately.\n\nare sold with cloud-based services.\n\nDetermination of stand-alone selling prices for each distinct performance obligation and for products and services that are not sold separately.\n\nHow the Critical Audit Matter Was Addressed in the Audit\n\nObtained and read contract source documents for each selection, including master agreements, and other documents that were part of the agreement.\n\n# should be accounted for separately versus together, such as software licenses and related services that Annual Report 2025\n\nWe tested the mathematical accuracy of management's calculations of revenue and the associated timing of revenue recognized in the financial statements.",
+      "evidence_ids": [
+        "ev_4650a1d8",
+        "ev_4707605e",
+        "ev_4f00d89b",
+        "ev_598fbb99",
+        "ev_65c780a9",
+        "ev_9ae5c519",
+        "ev_a4432ec5",
+        "ev_b59c3b93"
+      ],
+      "page_start": 74,
+      "page_end": 74,
+      "section": null,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "bm25_score": 10.669422152362207,
+      "bm25_rank": 1,
+      "rrf_score": 0.01639344262295082,
+      "rank": 11,
+      "dense_rank": null
+    },
+    {
+      "chunk_id": "chk_ec0962671bff4c2d",
+      "document_id": "msft_fy26_q3_earnings",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "potential consequences of new, existing, and evolving legal and regulatory requirements;\n\nan inability to protect and utilize our intellectual property may harm our business and operating results;\n\nadverse economic or market conditions that could harm our business;\n\nuncertainties relating to our business with government customers;\n\nadditional tax liabilities;\n\nexcessive outages, data losses, and disruptions of our online services if we fail to maintain an adequate operations infrastructure;\n\nMicrosoft Media Relations, WE Communications for Microsoft, (425) 638-7777, rrt@we-worldwide.com\n\n# For more information, press only:\n\n# For more information, financial analysts and investors only:\n\nJonathan Neilson, Vice President, Investor Relations, (425) 706-4400 Note to editors: For more information, news and perspectives from Microsoft, please visit the Microsoft News Center at http://www.microsoft.com/news. Web links, telephone numbers, and titles were correct at time of publication, but may since have changed. Shareholder and financial information, as well as today's 2:30 p.m. Pacific time conference call with investors and analysts, is available at http://www.microsoft.com/en-us/investor.",
+      "evidence_ids": [
+        "ev_9ca73833",
+        "ev_b2fede6f",
+        "ev_ddb3e5b7",
+        "ev_e50c2ba8",
+        "ev_f38fa2fb",
+        "ev_fd816eff",
+        "ev_2ed5ca4f",
+        "ev_7ef20ed2",
+        "ev_e9c7b13a",
+        "ev_f59a89db"
+      ],
+      "section": null,
+      "page_start": 5,
+      "page_end": 6,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.703173279762268,
+      "dense_rank": 8,
+      "dense_score": 0.703173279762268,
+      "rrf_score": 0.016176470588235296,
+      "rank": 12,
+      "bm25_rank": null
+    },
+    {
+      "chunk_id": "chk_253b6a6b5e57820f",
+      "document_id": "msft_fy26_q1_earnings",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "For more information about risks and uncertainties associated with Microsoft's business, please refer to the \"Management's Discussion and Analysis of Financial Condition and Results of Operations\" and \"Risk Factors\" sections of Microsoft's SEC filings, including, but not limited to, its annual report on Form 10-K and quarterly reports on Form 10-Q, copies of which may be obtained by contacting Microsoft's Investor Relations department at (800) 285-7772 or at Microsoft's Investor Relations website at http://www.microsoft.com/en-us/investor.\n\n# For more information, press only:\n\nNote to editors: For more information, news and perspectives from Microsoft, please visit the Microsoft News Center at http://www.microsoft.com/news. Web links, telephone numbers, and titles were correct at time of publication, but may since have changed. Shareholder and financial information, as well as today's 2:30 p.m. Pacific time conference call with investors and analysts, is available at http://www.microsoft.com/en-us/investor.\n\nJonathan Neilson, Vice President, Investor Relations, (425) 706-4400\n\n# For more information, financial analysts and investors only:\n\n# INCOME STATEMENTS",
+      "evidence_ids": [
+        "ev_2ea7b9a2",
+        "ev_4f94230c",
+        "ev_5c40a107",
+        "ev_690ecb8e",
+        "ev_8be25f94",
+        "ev_1e58be63"
+      ],
+      "section": null,
+      "page_start": 6,
+      "page_end": 7,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.703133404254913,
+      "dense_rank": 9,
+      "dense_score": 0.703133404254913,
+      "rrf_score": 0.01594202898550725,
+      "rank": 13,
+      "bm25_rank": null
+    },
+    {
+      "chunk_id": "chk_b8c56369c062666f",
+      "document_id": "msft_fy26_q1_earnings",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "an inability to protect and utilize our intellectual property may harm our business and operating results;\n\nexposure to increased economic and operational uncertainties from operating a global business, including the effects of foreign currency exchange; and\n\ndisclosure and misuse of personal data that could cause liability and harm to our reputation;\n\nadverse economic or market conditions that could harm our business;\n\nthe dependence of our business on our ability to attract and retain talented employees.\n\nproducts and services, how they are used by customers, and how third-party products and services interact with them, presenting security, privacy, and execution risks;\n\ncatastrophic events or geopolitical conditions, such as the COVID-19 pandemic, that could disrupt our business;\n\nuncertainties relating to our business with government customers;\n\nissues about the use of AI in our offerings that may result in reputational or competitive harm, or liability;\n\nclaims that Microsoft has infringed the intellectual property rights of others;\n\nintense competition in all of our markets that could adversely affect our results of operations;",
+      "evidence_ids": [
+        "ev_3ae02d45",
+        "ev_3b02b8db",
+        "ev_3d5d2c06",
+        "ev_4804eed7",
+        "ev_4d021ead",
+        "ev_5a86b242",
+        "ev_707845c1",
+        "ev_90c71062",
+        "ev_b40f9706",
+        "ev_b5281476",
+        "ev_b5b578d8"
+      ],
+      "section": null,
+      "page_start": 5,
+      "page_end": 5,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.699826979616525,
+      "dense_rank": 11,
+      "dense_score": 0.699826979616525,
+      "rrf_score": 0.015492957746478875,
+      "rank": 14,
+      "bm25_rank": null
+    },
+    {
+      "chunk_id": "chk_a5a891ef57aef41c",
+      "document_id": "msft_fy25_q1_earnings",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "September 30,\n\n# Download Earnings Related Files\n\nEarnings Call Transcript\n\nInformation contained in these documents is current as of the earnings date, and not restated for new accounting standards\n\nSegment Results\ue76c\n\nMetrics \ue76c",
+      "evidence_ids": [
+        "ev_f78158d9",
+        "ev_1a322a87",
+        "ev_1add2ab8",
+        "ev_1d6012cf",
+        "ev_2872137b",
+        "ev_287929c0"
+      ],
+      "page_start": 6,
+      "page_end": 7,
+      "section": null,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "bm25_score": 8.856850095202411,
+      "bm25_rank": 11,
+      "rrf_score": 0.015492957746478875,
+      "rank": 15,
+      "dense_rank": null
+    }
+  ],
+  "context_candidates": [
+    {
+      "chunk_id": "chk_69ac9a010c4bab24",
+      "document_id": "msft_fy25_q2_earnings",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "sustainability regulations and expectations that may expose us to increased costs and legal and reputational risk;\n\nimpairment of goodwill or amortizable intangible assets causing a significant charge to earnings;\n\nadditional tax liabilities;\n\nclaims against us that may result in adverse outcomes in legal disputes;\n\nFor more information about risks and uncertainties associated with Microsoft's business, please refer to the \"Management's Discussion and Analysis of Financial Condition and Results of Operations\" and \"Risk Factors\" sections of Microsoft's SEC filings, including, but not limited to, its annual report on Form 10-K and quarterly reports on Form 10-Q, copies of which may be obtained by contacting Microsoft's Investor Relations department at (800) 285-7772 or at Microsoft's Investor Relations website at http://www.microsoft.com/enus/investor.\n\nStatements in this release that are \"forward-looking statements\" are based on current expectations and assumptions that are subject to risks and uncertainties. Actual results could differ materially because of factors such as:",
+      "evidence_ids": [
+        "ev_7f35b122",
+        "ev_85aca52b",
+        "ev_85af1298",
+        "ev_894a76c2",
+        "ev_9ca7c9e7",
+        "ev_9ef071ef"
+      ],
+      "section": null,
+      "page_start": 3,
+      "page_end": 3,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.730540199908031,
+      "dense_rank": 4,
+      "dense_score": 0.730540199908031,
+      "bm25_rank": 9,
+      "rrf_score": 0.03312952898550725,
+      "rank": 1,
+      "evidence_selection_score": 1.3928571428571428,
+      "expansion_type": "retrieved",
+      "expansion_sources": [
+        "retrieved"
+      ]
+    },
+    {
+      "chunk_id": "chk_fa672395b8ed1829",
+      "document_id": "msft_fy25_annual_annual",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "by the taxing authorities, based on the technical merits of the position. The tax benefits recognized in the financial statements from such a position are measured based on the largest benefit that has a greater than 50% likelihood of being realized upon ultimate settlement. Accounting literature also provides guidance on derecognition of income tax assets and liabilities, classification of deferred income tax assets and liabilities, accounting for interest and penalties associated with tax positions, and income tax disclosures. Judgment is required in assessing the future tax consequences of events that have been recognized in our consolidated financial statements or tax returns. Variations in the actual outcome of these future tax consequences could materially impact our consolidated financial statements. Discussion & Analysis\n\nWe are exposed to economic risk from foreign exchange rates, interest rates, credit risk, and equity prices. We use derivatives instruments to manage these risks, however, they may still impact our consolidated financial statements.\n\nAmy E. Hood Executive Vice President and Chief Financial Officer\n\n# QUANTITATIVE AND QUALITATIVE DISCLOSURES ABOUT MARKET RISK\n\nFINANCIAL STATEMENTS AND SUPPLEMENTARY DATA",
+      "evidence_ids": [
+        "ev_9c53faa7",
+        "ev_9f204c08",
+        "ev_cbabab6e",
+        "ev_dcf8efde",
+        "ev_0e12aeb0"
+      ],
+      "section": null,
+      "page_start": 34,
+      "page_end": 35,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.743244767189026,
+      "dense_rank": 2,
+      "dense_score": 0.743244767189026,
+      "bm25_rank": 14,
+      "rrf_score": 0.02964254577157803,
+      "rank": 2,
+      "evidence_selection_score": 1.3428571428571427,
+      "expansion_type": "retrieved",
+      "expansion_sources": [
+        "retrieved"
+      ]
+    },
+    {
+      "chunk_id": "chk_12e103d4c62e2f45",
+      "document_id": "msft_fy26_q4_earnings",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "Microsoft has provided non-GAAP financial measures related to the impact from investments in OpenAI to aid investors in better understanding our performance. Microsoft believes these non-GAAP measures assist investors by providing additional insight into its operational performance and help clarify trends affecting its business. For comparability of reporting, management considers non-GAAP measures in conjunction with GAAP financial results in evaluating business performance. The non-GAAP financial measures presented in this release should not be considered as a substitute for, or superior to, the measures of financial performance prepared in accordance with GAAP.\n\nStatements in this release that are \"forward-looking statements\" are based on current expectations and assumptions that are subject to risks and uncertainties. Actual results could differ materially because of factors such as:",
+      "evidence_ids": [
+        "ev_f70821a7",
+        "ev_3196a03c"
+      ],
+      "page_start": 4,
+      "page_end": 5,
+      "section": null,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "bm25_score": 10.172598951123437,
+      "bm25_rank": 2,
+      "rrf_score": 0.017741935483870968,
+      "rank": 4,
+      "dense_rank": null,
+      "evidence_selection_score": 1.3178571428571426,
+      "expansion_type": "retrieved",
+      "expansion_sources": [
+        "retrieved"
+      ]
+    },
+    {
+      "chunk_id": "chk_63e985cf0ad555d0",
+      "document_id": "msft_fy25_q3_earnings",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "impairment of goodwill or amortizable intangible assets causing a significant charge to earnings;\n\n(In millions, except per share amounts) (Unaudited)\n\nJonathan Neilson, Vice President, Investor Relations, (425) 706-4400\n\n# For more information, financial analysts and investors only:\n\nexposure to increased economic and operational uncertainties from operating a global business, including the effects of foreign currency exchange; and\n\nclaims against us that may result in adverse outcomes in legal disputes;\n\n# MICROSOFT CORPORATION\n\n# Forward-Looking Statements\n\nlaws and regulations relating to the handling of personal data that may impede the adoption of our services or result in increased costs, legal claims, fines, or reputational damage;\n\nStatements in this release that are \"forward-looking statements\" are based on current expectations and assumptions that are subject to risks and uncertainties. Actual results could differ materially because of factors such as:\n\nfocus on cloud-based and AI services presenting execution and competitive risks;\n\nabuse of our advertising, professional, marketplace, or gaming platforms that may harm our reputation or user engagement;",
+      "evidence_ids": [
+        "ev_a363414d",
+        "ev_a4289b5f",
+        "ev_a5692886",
+        "ev_ad843112",
+        "ev_aee8462d",
+        "ev_b06e19cb",
+        "ev_b2d4a52f",
+        "ev_b5229963",
+        "ev_c34082b9",
+        "ev_c5ecec76",
+        "ev_e210a575",
+        "ev_e4198a13"
+      ],
+      "page_start": 3,
+      "page_end": 3,
+      "section": null,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "bm25_score": 10.148400763939364,
+      "bm25_rank": 4,
+      "rrf_score": 0.0171875,
+      "rank": 7,
+      "dense_rank": null,
+      "evidence_selection_score": 1.307142857142857,
+      "expansion_type": "retrieved",
+      "expansion_sources": [
+        "retrieved"
+      ]
+    },
+    {
+      "chunk_id": "chk_0b8501dc00bff110",
+      "document_id": "msft_fy26_q2_earnings",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "potential consequences of new, existing, and evolving legal and regulatory requirements;\n\nFor more information about risks and uncertainties associated with Microsoft's business, please refer to the \"Management's Discussion and Analysis of Financial Condition and Results of Operations\" and \"Risk Factors\" sections of Microsoft's SEC filings, including, but not limited to, its annual report on Form 10-K and quarterly reports on Form 10-Q, copies of which may be obtained by contacting Microsoft's Investor Relations department at (800) 285-7772 or at Microsoft's Investor Relations website at http://www.microsoft.com/en-us/investor.\n\nMicrosoft Media Relations, WE Communications for Microsoft, (425) 638-7777, rrt@we-worldwide.com\n\nJonathan Neilson, Vice President, Investor Relations, (425) 706-4400",
+      "evidence_ids": [
+        "ev_eb61e981",
+        "ev_3c0c4d12",
+        "ev_49692b88",
+        "ev_7f97a877"
+      ],
+      "section": null,
+      "page_start": 5,
+      "page_end": 6,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.768285572528839,
+      "dense_rank": 1,
+      "dense_score": 0.768285572528839,
+      "rrf_score": 0.018032786885245903,
+      "rank": 3,
+      "bm25_rank": null,
+      "evidence_selection_score": 1.0404761904761906,
+      "expansion_type": "retrieved",
+      "expansion_sources": [
+        "retrieved"
+      ]
+    },
+    {
+      "chunk_id": "chk_5b67917a267da4cc",
+      "document_id": "msft_fy26_q4_earnings",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "For more information about risks and uncertainties associated with Microsoft's business, please refer to the \"Management's Discussion and Analysis of Financial Condition and Results of Operations\" and \"Risk Factors\" sections of Microsoft's SEC filings, including, but not limited to, its annual report on Form 10-K and quarterly reports on Form 10-Q, copies of which may be obtained by contacting Microsoft's Investor Relations department at (800) 285-7772 or at Microsoft's Investor Relations website at http://www.microsoft.com/en-us/investor.\n\nclaims that Microsoft has infringed the intellectual property rights of others;\n\nexcessive outages, disruptions, or capacity constraints of our services if we fail to maintain an adequate operations infrastructure or secure resources necessary to support it;\n\nclaims against us that could result in adverse outcomes in legal disputes;\n\ndisclosure and misuse of personal data that could cause liability and harm to our reputation;\n\ncyberattacks and security vulnerabilities that could lead to reduced revenue, increased costs, liability claims, or harm to our reputation or competitive position;\n\ninability to develop and expand adequate infrastructure;",
+      "evidence_ids": [
+        "ev_6ff47c4f",
+        "ev_766816c6",
+        "ev_768cb243",
+        "ev_76f0f2d2",
+        "ev_7fedb5c4",
+        "ev_9b999133",
+        "ev_9bcb9038"
+      ],
+      "section": null,
+      "page_start": 6,
+      "page_end": 6,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.711421234096363,
+      "dense_rank": 6,
+      "dense_score": 0.711421234096363,
+      "rrf_score": 0.01666666666666667,
+      "rank": 8,
+      "bm25_rank": null,
+      "evidence_selection_score": 1.019642857142857,
+      "expansion_type": "retrieved",
+      "expansion_sources": [
+        "retrieved"
+      ]
+    },
+    {
+      "chunk_id": "chk_54520320c6e1d988",
+      "document_id": "msft_fy26_q2_earnings",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "Statements in this release that are \"forward-looking statements\" are based on current expectations and assumptions that are subject to risks and uncertainties. Actual results could differ materially because of factors such as:\n\nThree Months Ended December 31, 2025\n\nexcessive outages, data losses, and disruptions of our online services if we fail to maintain an adequate operations infrastructure;\n\nsignificant investments in products and services that may not achieve expected returns;\n\nproducts and services, how they are used by customers, and how third-party products and services interact with them, presenting security, privacy, and execution risks;\n\nexposure to increased economic and operational uncertainties from operating a global business, including the effects of foreign currency exchange; and\n\nsupply or quality problems;\n\nissues about the use of AI in our offerings that may result in reputational or competitive harm, or liability;\n\ndisclosure and misuse of personal data that could cause liability and harm to our reputation;\n\nfocus on cloud-based and AI services presenting execution and competitive risks;\n\nclaims that Microsoft has infringed the intellectual property rights of others;",
+      "evidence_ids": [
+        "ev_d9bc7f2a",
+        "ev_f890e171",
+        "ev_05c8e2d7",
+        "ev_25ceda54",
+        "ev_3b33af9a",
+        "ev_3ba4870a",
+        "ev_4c6752cd",
+        "ev_4e0e7a13",
+        "ev_56506301",
+        "ev_566ff1cf",
+        "ev_56c88ff4"
+      ],
+      "page_start": 4,
+      "page_end": 5,
+      "section": null,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "bm25_score": 9.287370952408377,
+      "bm25_rank": 6,
+      "rrf_score": 0.01666666666666667,
+      "rank": 9,
+      "dense_rank": null,
+      "evidence_selection_score": 1.0182539682539682,
+      "expansion_type": "retrieved",
+      "expansion_sources": [
+        "retrieved"
+      ]
+    },
+    {
+      "chunk_id": "chk_89ac5ca53089e3c8",
+      "document_id": "msft_fy25_annual_annual",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "The pattern of delivery (i.e., timing of when revenue is recognized) for each distinct performance obligation.\n\nWe evaluated the reasonableness of management's estimate of stand-alone selling prices for products and services that are not sold separately.\n\nare sold with cloud-based services.\n\nDetermination of stand-alone selling prices for each distinct performance obligation and for products and services that are not sold separately.\n\nHow the Critical Audit Matter Was Addressed in the Audit\n\nObtained and read contract source documents for each selection, including master agreements, and other documents that were part of the agreement.\n\n# should be accounted for separately versus together, such as software licenses and related services that Annual Report 2025\n\nWe tested the mathematical accuracy of management's calculations of revenue and the associated timing of revenue recognized in the financial statements.",
+      "evidence_ids": [
+        "ev_4650a1d8",
+        "ev_4707605e",
+        "ev_4f00d89b",
+        "ev_598fbb99",
+        "ev_65c780a9",
+        "ev_9ae5c519",
+        "ev_a4432ec5",
+        "ev_b59c3b93"
+      ],
+      "page_start": 74,
+      "page_end": 74,
+      "section": null,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "bm25_score": 10.669422152362207,
+      "bm25_rank": 1,
+      "rrf_score": 0.01639344262295082,
+      "rank": 11,
+      "dense_rank": null,
+      "evidence_selection_score": 1.0162337662337662,
+      "expansion_type": "retrieved",
+      "expansion_sources": [
+        "retrieved"
+      ]
+    }
+  ],
+  "model_settings": {
+    "model": "qwen/qwen3.8-27b",
+    "provider": "groq",
+    "temperature": 0,
+    "max_tokens": 1024,
+    "use_cross_encoder": false,
+    "memory_regime": "cold_no_memory_no_answer_cache",
+    "indexed_chunks": 782,
+    "documents": 13,
+    "corpus_sha256": "1c19ddac99a3206a16267c346b024bc18a1ca4328e9120312540bb6172b40e94",
+    "benchmark_sha256": "9ada95f637bf8ee5ef63369e3bd743bfb211ff06f29a350634cfad12059e14dd",
+    "code_hashes": {
+      "finance-rag\\orchestration\\abstention.py": "fc44f16f04af6889c3f50eeb5890b97d7b7d6d7706cf398004a3731c71bf6827",
+      "finance-rag\\orchestration\\cag.py": "290b30eacab48cd823b8104f11fc1afb983f36dcfb74192f882e36e034b0d984",
+      "finance-rag\\orchestration\\cag_api.py": "d72f7e9f3af168b93fb570037a44a6fa36b4c7c2afb16f71aff0ec9ffca18594",
+      "finance-rag\\orchestration\\calculator.py": "04b4b9738d37c44a34e85a76c5d9c32ac86eb70274ddeee87040f2426a0d0a35",
+      "finance-rag\\orchestration\\company_memory.py": "c38d4bc853ec2104b4d52c266f086b6a59f6c501f8cea62da678f1c6e1f7025a",
+      "finance-rag\\orchestration\\context_builder.py": "5dfdf2f80b3dbcf8ef8c9f4559b280b070ec445bc5fb8ed3b190c752aa649c2d",
+      "finance-rag\\orchestration\\context_expansion.py": "4d51dd2c414d81eaab653e3f9aafefdc8959387ba7e63c82dd9b5e5163ce671f",
+      "finance-rag\\orchestration\\conversation_memory.py": "1a00bc5cbe6bb1e818a1c8047e85b7c0c8ab3bfc8fbb70e56a089e3aebd43366",
+      "finance-rag\\orchestration\\direct_fact_answer.py": "52f2ef35c99eb4f7cc103cd59fad005503b3aeabd01f5267b33b94a2f6e95172",
+      "finance-rag\\orchestration\\document_scope.py": "4cf63e9bac85e3ac68054afef086a5bf2ed94c5b8c6447d1b4182c991fb5b457",
+      "finance-rag\\orchestration\\evidence_selection.py": "1b98e1ac1b297a65da4c199f79a1689cee7216c7d2ab8d53f220a653b4754054",
+      "finance-rag\\orchestration\\financial_facts.py": "b521212c7f06009eecf7c82ba177e4bdc23ab141add737a70dd15297dd30d050",
+      "finance-rag\\orchestration\\fiscal_periods.py": "5976c71a45c0ed5c636180b0266150c22f57a5b037380096dbf1b1ccace12c18",
+      "finance-rag\\orchestration\\llm_gateway.py": "46e7abe64f89ab732b198587815c21ae0dcc01b091a3061eaa121bb9ccd265be",
+      "finance-rag\\orchestration\\mmr.py": "cdaf32224884293c0061ce1d36b559c4b650efe4bead1574fc7e64e0324237d6",
+      "finance-rag\\orchestration\\query_analyzer.py": "bb3600bf83c8d6c191a56f4611af3d8aa5cbb879ab3573449dbd26cd2ad9b820",
+      "finance-rag\\orchestration\\query_orchestrator.py": "950fa8805b6ef065550896e43c49f2d77001abc4025bf944cf52ec2e34f42037",
+      "finance-rag\\orchestration\\query_rewrite.py": "59ba34e22305818028c0205949bb3f5e7a781bf33cedec4ee77feb24e20e647e",
+      "finance-rag\\orchestration\\self_correction.py": "2d22c444a9e95018c787d65293d19551b2c6ba070aeba6a0a746e04673499db7",
+      "finance-rag\\orchestration\\semantic_cache.py": "5e9fb9078da3cdfb34ebbc45e04dc905b68c90f0543b624f12484ddf3efd195c",
+      "finance-rag\\orchestration\\targeted_retry.py": "d9c3b0c46b06940445df06748333054d7e1a9af9b2a31598980fabb4e6330c31",
+      "finance-rag\\orchestration\\usage_tracking.py": "42ce60d221b9e1a50694b251050549c555401fb1c33cbd3317ee8b819a0bc32f",
+      "finance-rag\\orchestration\\validator.py": "366b721d57cfa4decfee937199685e43789623e566fa2a14a98e23d62395ca3a",
+      "finance-rag\\orchestration\\workflow.py": "cf6761281f2869a4fe663d504dcddc167a49de9b0b80feac0a9baa3cfd0c7e74",
+      "finance-rag\\retrieval\\bm25_retriever.py": "729e73889439c72afa4e70eea77c26a88994ac84aa338687e8265767ff3106b3",
+      "finance-rag\\retrieval\\chunker.py": "f3b50b1fd34fd2b48af7b67f0ab2e6cc700ef2059033fc0be7127626fedef714",
+      "finance-rag\\retrieval\\cross_encoder_reranker.py": "78d666b94ea090d3f0bb7634c6380d42ca587084717da3eb52e691f87ef4d64a",
+      "finance-rag\\retrieval\\hybrid_retriever.py": "769a38cb9ff56740fb1d087347828feb8dab16f17334c2b3b3f1aff6eda99637",
+      "finance-rag\\retrieval\\rrf.py": "bee31118cf77acb6319b68fc666d8b03346b9adbfdb4c4f7e8995a74952216d3",
+      "finance-rag\\verification\\financial_calculation.py": "4becf05c2dc0aa911542daf7926759cf16fe0c6a025c58a8240c97499a81a4c0",
+      "finance-rag\\verification\\operand_binding.py": "7b345287d76c99078f8b079d340e727c153770266c3c45162daf7684ed4e10de",
+      "finance-rag\\verification\\statement_reader.py": "62fa3bca9bbfbbe41ae14931a41ca9728e62bec895333bd5d86947d5ed9e4853",
+      "finance-rag\\verification\\__init__.py": "0cde5bfda09a36436d55c8d5d6173ac1cc0d6618e58a1b47cf3b3602028c77f9",
+      "finance-rag\\graph\\graph_builder.py": "cf480b0a3b5ef1f90695a847f66875a9781d54ce33736c2d1d07cfc35fe14b2f",
+      "finance-rag\\graph\\graph_retriever.py": "8b33a724b7bba9a99992d6b26af4f93b4f53cbcc1e135a1b5fd112c017791e3b",
+      "finance-rag\\graph\\llm_experiment.py": "0cade437a916947cb7eaa00fa6ce6c3cf990063765297e581c5ff9606d3ba892",
+      "finance-rag\\graph\\neo4j_client.py": "396c97771a2aac8a8470bf9817b7d3d3d2647cb880627938d4229d3b6e0bedc8",
+      "finance-rag\\graph\\source_fact_backfill.py": "c3c2341c963deab76c5d282aa8de18376dffe3da46e06f21809b8556865c9d1d",
+      "finance-rag\\graph\\__init__.py": "c0b227fe42cd8468e02c0dc562c559aec0422790982182b85fb45d2fb97c5a64"
+    },
+    "status": "running",
+    "questions": 20,
+    "question_ids": null,
+    "not_held_out": true,
+    "quota_pacing": {
+      "input_tokens_per_window": 8000,
+      "window_seconds": 62,
+      "reservation": "conservative character estimate; observed receipts used after each call"
+    },
+    "statement_tool": "Explicit duration columns and unit captions; up to four statements read as tool evidence separately from the LLM context budget. Exact cells and hashes retained."
+  },
+  "latency_seconds": 60.79959610000151,
+  "quota_wait_seconds": 58.93800000000192,
+  "service_latency_excluding_quota_wait_seconds": 1.8615960999995878,
+  "retrieval_telemetry": {
+    "indexed_chunks": 782,
+    "dense_count": 15,
+    "sparse_count": 15,
+    "hybrid_count": 15,
+    "selected_count": 8,
+    "retrieval_latency_ms": 564.9287700653076,
+    "retrieval_calls": [
+      {
+        "counts": {
+          "dense_candidates": 15,
+          "bm25_candidates": 15,
+          "fused_total": 15
+        },
+        "latency": {
+          "dense": 0.5481913089752197,
+          "bm25": 0.01673746109008789,
+          "rrf": 0.0,
+          "total": 0.5649287700653076
+        }
+      }
+    ],
+    "reranker_enabled": false
+  },
+  "review_status": "pending_human_review",
+  "standard_list_price_estimate_usd": 0.0035176
+}

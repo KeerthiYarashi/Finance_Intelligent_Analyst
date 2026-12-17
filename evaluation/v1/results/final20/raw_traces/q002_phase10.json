@@ -1,0 +1,515 @@
+{
+  "question_id": "q002",
+  "phase": "phase10",
+  "retrieval_mode": "hybrid_ce",
+  "expected_evidence_ids": [
+    "ev_2a231c41"
+  ],
+  "rrf_candidates": [
+    {
+      "rank": 1,
+      "chunk_id": "chk_ffbd084d422bcc0c",
+      "document_id": "msft_fy26_q2_investor",
+      "evidence_ids": [
+        "ev_263d70b2",
+        "ev_5f8cf9a0",
+        "ev_7dc91d7d",
+        "ev_a6c1870f"
+      ],
+      "similarity": 0.797906708842117,
+      "dense_rank": 2,
+      "bm25_rank": 2,
+      "rrf_score": 0.03225806451612903,
+      "cross_encoder_score": 5.664344310760498,
+      "content_preview": "# FY26 Q2 Segment Overview: More Personal Computing\n\n# Results\n\nGross margin dollars grew 2% (increased 1% CC) and gross margin percentage increased driven by sales mix shift to higher margin business"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "chk_60ad1b3249650069",
+      "document_id": "msft_fy26_q3_investor",
+      "evidence_ids": [
+        "ev_754c15f2",
+        "ev_80208884",
+        "ev_8aeba426",
+        "ev_d23be774",
+        "ev_f4589c8b",
+        "ev_057124c6"
+      ],
+      "similarity": 0.798581993833425,
+      "dense_rank": 1,
+      "bm25_rank": 13,
+      "rrf_score": 0.03009207275993712,
+      "cross_encoder_score": 7.299033164978027,
+      "content_preview": "Operating expenses grew 11% (up 9% CC) driven by continued investments in R&D compute capacity, Al talent, and data to support product development that benefits the entire portfolio, as well as higher"
+    },
+    {
+      "rank": 3,
+      "chunk_id": "chk_a0ecee93cde37276",
+      "document_id": "msft_fy26_q2_investor",
+      "evidence_ids": [
+        "ev_3526e18f"
+      ],
+      "similarity": 0.753119088616401,
+      "dense_rank": 11,
+      "bm25_rank": 3,
+      "rrf_score": 0.029957522915269395,
+      "cross_encoder_score": -0.49020877480506897,
+      "content_preview": "| Investor Metrics                                          | FY25 Q2   | FY25 Q3   | FY25 Q4   | FY26 Q1   | FY26 Q2     |\n|-----------------------------------------------------------|-----------|---"
+    },
+    {
+      "rank": 4,
+      "chunk_id": "chk_af55eb0ea5ff2163",
+      "document_id": "msft_fy26_q4_investor",
+      "evidence_ids": [
+        "ev_d51df7c7"
+      ],
+      "similarity": 0.748222202274537,
+      "dense_rank": 13,
+      "bm25_rank": 8,
+      "rrf_score": 0.028404512489927477,
+      "cross_encoder_score": -0.8995531797409058,
+      "content_preview": "| Investor Metrics                                 | FY25 Q4   | FY26 Q1   | FY26 Q2     | FY26 Q3     | FY26 Q4   |\n|--------------------------------------------------|-----------|-----------|-------"
+    },
+    {
+      "rank": 5,
+      "chunk_id": "chk_2013fdd8ad971787",
+      "document_id": "msft_fy26_q2_investor",
+      "evidence_ids": [
+        "ev_48a997ab",
+        "ev_5d7d927d",
+        "ev_7155a370",
+        "ev_7fd41b34",
+        "ev_953453ee",
+        "ev_b87630fd"
+      ],
+      "similarity": 0.764705924426803,
+      "dense_rank": 7,
+      "bm25_rank": 15,
+      "rrf_score": 0.028258706467661692,
+      "cross_encoder_score": 5.359046459197998,
+      "content_preview": "# Results\n\nOperating income grew 22% (up 19% CC) and operating margins increased driven by operating leverage and higher gross margins\n\n# FY26 Q2 Segment Overview: Productivity and Business Processes\n"
+    },
+    {
+      "rank": 6,
+      "chunk_id": "chk_dc24a837076d61c1",
+      "document_id": "msft_fy26_q4_investor",
+      "evidence_ids": [
+        "ev_08b88cb3"
+      ],
+      "similarity": 0.737592355156402,
+      "dense_rank": 20,
+      "bm25_rank": 7,
+      "rrf_score": 0.027425373134328357,
+      "cross_encoder_score": -0.5526514053344727,
+      "content_preview": "| Investor Metrics                                     | FY25 Q4     | FY26 Q1   | FY26 Q2   | FY26 Q3   | FY26 Q4   |\n|------------------------------------------------------|-------------|-----------"
+    },
+    {
+      "rank": 7,
+      "chunk_id": "chk_47a2168df9dbe47c",
+      "document_id": "msft_fy26_q3_investor",
+      "evidence_ids": [
+        "ev_6e8f8c5d"
+      ],
+      "similarity": 0.73948136097415,
+      "dense_rank": 19,
+      "bm25_rank": 10,
+      "rrf_score": 0.02694394213381555,
+      "cross_encoder_score": -0.8548117876052856,
+      "content_preview": "| Investor Metrics                                 | FY25 Q3   | FY25 Q4   | FY26 Q1   | FY26 Q2     | FY26 Q3     |\n|--------------------------------------------------|-----------|-----------|-------"
+    },
+    {
+      "rank": 8,
+      "chunk_id": "chk_216a1eddf8b27677",
+      "document_id": "msft_fy25_annual_annual",
+      "evidence_ids": [
+        "ev_8ffc1eca",
+        "ev_92d00d5f",
+        "ev_942be84a",
+        "ev_96b95c3e",
+        "ev_9864be30",
+        "ev_a4f32404"
+      ],
+      "similarity": null,
+      "dense_rank": null,
+      "bm25_rank": 1,
+      "rrf_score": 0.01639344262295082,
+      "cross_encoder_score": -8.965057373046875,
+      "content_preview": "foreign exchange rates may significantly affect revenue and expenses. Fluctuations in the U.S. dollar relative to certain foreign currencies did not have a material impact on reported revenue and expe"
+    },
+    {
+      "rank": 9,
+      "chunk_id": "chk_5e1ea560b98d87d5",
+      "document_id": "msft_fy26_q1_investor",
+      "evidence_ids": [
+        "ev_43f165f0",
+        "ev_6d0f598f",
+        "ev_79ab6e83",
+        "ev_981352dc",
+        "ev_9e6c8f04"
+      ],
+      "similarity": 0.785246921464986,
+      "dense_rank": 3,
+      "bm25_rank": null,
+      "rrf_score": 0.015873015873015872,
+      "cross_encoder_score": 3.106182098388672,
+      "content_preview": "# FY26 Q1 Financial Highlights\n\nCash flow from operations was $45.1 billion, up 32% driven by strong cloud billings and collections, partially offset by higher supplier payments\n\nFree cash flow was $2"
+    },
+    {
+      "rank": 10,
+      "chunk_id": "chk_6b15d84ae6124dcc",
+      "document_id": "msft_fy26_q4_investor",
+      "evidence_ids": [
+        "ev_1f696bae"
+      ],
+      "similarity": 0.776815010499061,
+      "dense_rank": 4,
+      "bm25_rank": null,
+      "rrf_score": 0.015625,
+      "cross_encoder_score": -3.934013843536377,
+      "content_preview": "# FY26 Q4 Financial Summary"
+    },
+    {
+      "rank": 11,
+      "chunk_id": "chk_101eb15ade7a4f5d",
+      "document_id": "msft_fy26_q2_investor",
+      "evidence_ids": [
+        "ev_78c01124"
+      ],
+      "similarity": null,
+      "dense_rank": null,
+      "bm25_rank": 4,
+      "rrf_score": 0.015625,
+      "cross_encoder_score": -1.1812390089035034,
+      "content_preview": "| Investor Metrics                                     | FY25 Q2   | FY25 Q3     | FY25 Q4     | FY26 Q1   | FY26 Q2   |\n|------------------------------------------------------|-----------|-----------"
+    },
+    {
+      "rank": 12,
+      "chunk_id": "chk_ebc7739a89e3aefb",
+      "document_id": "msft_fy26_q4_investor",
+      "evidence_ids": [
+        "ev_eeed4671"
+      ],
+      "similarity": 0.769925502547562,
+      "dense_rank": 5,
+      "bm25_rank": null,
+      "rrf_score": 0.015384615384615385,
+      "cross_encoder_score": 2.492584228515625,
+      "content_preview": "| ($ in billions, except per share amounts)   | FY26 Q4   | Growth   | CC Growth*   |\n|---------------------------------------------|-----------|----------|--------------|\n| Productivity and Business "
+    },
+    {
+      "rank": 13,
+      "chunk_id": "chk_a0219db616702530",
+      "document_id": "msft_fy26_q2_investor",
+      "evidence_ids": [
+        "ev_919d2714"
+      ],
+      "similarity": null,
+      "dense_rank": null,
+      "bm25_rank": 5,
+      "rrf_score": 0.015384615384615385,
+      "cross_encoder_score": -0.3778475522994995,
+      "content_preview": "|                                           | GAAP and CC results   | GAAP and CC results   | GAAP and CC results   | Non-GAAP and CC results   | Non-GAAP and CC results   | Non-GAAP and CC results   "
+    },
+    {
+      "rank": 14,
+      "chunk_id": "chk_c41d3357de75cfd4",
+      "document_id": "msft_fy26_q2_investor",
+      "evidence_ids": [
+        "ev_f7038bd2",
+        "ev_08808a4e",
+        "ev_262db1a6",
+        "ev_424dc3f9",
+        "ev_480a002c",
+        "ev_50f9463b",
+        "ev_602632f9",
+        "ev_62ea8c7f",
+        "ev_6435a909"
+      ],
+      "similarity": 0.767337455312167,
+      "dense_rank": 6,
+      "bm25_rank": null,
+      "rrf_score": 0.015151515151515152,
+      "cross_encoder_score": 5.961959362030029,
+      "content_preview": "# Agenda\n\nOther income and expense was $10.0 billion driven by a gain as a result of the OpenAl recapitalization. On a nonGAAP basis, results were $(0.0) billion as interest income was offset by inter"
+    },
+    {
+      "rank": 15,
+      "chunk_id": "chk_b9143d619961b5bd",
+      "document_id": "msft_fy26_q2_investor",
+      "evidence_ids": [
+        "ev_01513d57",
+        "ev_18620951",
+        "ev_1a97d15a"
+      ],
+      "similarity": null,
+      "dense_rank": null,
+      "bm25_rank": 6,
+      "rrf_score": 0.015151515151515152,
+      "cross_encoder_score": 3.358976364135742,
+      "content_preview": "Linkedln revenue grew 11% (up 10% CC) driven by growth in Marketing Solutions\n\n# FY26 Q2 Segment Highlights: Productivity and Business Processes\n\nMicrosoft 365 Commercial cloud revenue grew 17% (up 14"
+    },
+    {
+      "rank": 16,
+      "chunk_id": "chk_de3af3bda33818c5",
+      "document_id": "msft_fy26_q4_investor",
+      "evidence_ids": [
+        "ev_1ccce394",
+        "ev_2539b7c8",
+        "ev_527ca85e"
+      ],
+      "similarity": 0.762559919052134,
+      "dense_rank": 8,
+      "bm25_rank": null,
+      "rrf_score": 0.014705882352941176,
+      "cross_encoder_score": 2.9306962490081787,
+      "content_preview": "# Results\n\nOperating expenses grew 10% primarily driven by continued investments in R&D compute capacity, talent, and data to support product development that benefits the entire portfolio\n\nGross marg"
+    },
+    {
+      "rank": 17,
+      "chunk_id": "chk_251c68693e96373f",
+      "document_id": "msft_fy26_q1_investor",
+      "evidence_ids": [
+        "ev_7a60e15e",
+        "ev_b864ff46",
+        "ev_cfa6e8da",
+        "ev_f5118eaa",
+        "ev_0adbb154",
+        "ev_1c4457da",
+        "ev_3c86b9e4"
+      ],
+      "similarity": 0.75890627397224,
+      "dense_rank": 9,
+      "bm25_rank": null,
+      "rrf_score": 0.014492753623188406,
+      "cross_encoder_score": 6.696497917175293,
+      "content_preview": "Operating expenses grew 4% driven by investments in cloud and Al engineering, including compute capacity and Al talent to support product development that benefits the entire portfolio\n\nRevenue grew 2"
+    },
+    {
+      "rank": 18,
+      "chunk_id": "chk_8f55ed5481c4e38b",
+      "document_id": "msft_fy26_q3_investor",
+      "evidence_ids": [
+        "ev_052003bf"
+      ],
+      "similarity": null,
+      "dense_rank": null,
+      "bm25_rank": 9,
+      "rrf_score": 0.014492753623188406,
+      "cross_encoder_score": -0.9936428070068359,
+      "content_preview": "| Investor Metrics                                     | FY25 Q3     | FY25 Q4     | FY26 Q1   | FY26 Q2   | FY26 Q3   |\n|------------------------------------------------------|-------------|---------"
+    },
+    {
+      "rank": 19,
+      "chunk_id": "chk_9f380a7319bba345",
+      "document_id": "msft_fy26_q4_investor",
+      "evidence_ids": [
+        "ev_8eeefe96"
+      ],
+      "similarity": 0.755470968619857,
+      "dense_rank": 10,
+      "bm25_rank": null,
+      "rrf_score": 0.014285714285714285,
+      "cross_encoder_score": 0.19470931589603424,
+      "content_preview": "| Trended Financial Highlights                       | FY25 Q4   | FY26 Q1   | FY26 Q2   | FY26 Q3   | FY26 Q4   |\n|----------------------------------------------------|-----------|-----------|-------"
+    },
+    {
+      "rank": 20,
+      "chunk_id": "chk_7131a2c0d8da7550",
+      "document_id": "msft_fy26_q2_investor",
+      "evidence_ids": [
+        "ev_9efb0e31"
+      ],
+      "similarity": null,
+      "dense_rank": null,
+      "bm25_rank": 11,
+      "rrf_score": 0.014084507042253521,
+      "cross_encoder_score": 0.11982312798500061,
+      "content_preview": "| Investor Metrics                                          | FY25 Q2   | FY25 Q3   | FY25 Q4   | FY26 Q1    | FY26 Q2    |\n|-----------------------------------------------------------|-----------|---"
+    }
+  ],
+  "ranked_chunks": [
+    {
+      "rank": 1,
+      "chunk_id": "chk_60ad1b3249650069",
+      "document_id": "msft_fy26_q3_investor",
+      "evidence_ids": [
+        "ev_754c15f2",
+        "ev_80208884",
+        "ev_8aeba426",
+        "ev_d23be774",
+        "ev_f4589c8b",
+        "ev_057124c6"
+      ],
+      "similarity": 0.798581993833425,
+      "dense_rank": 1,
+      "bm25_rank": 13,
+      "rrf_score": 0.03009207275993712,
+      "cross_encoder_score": 7.299033164978027,
+      "content_preview": "Operating expenses grew 11% (up 9% CC) driven by continued investments in R&D compute capacity, Al talent, and data to support product development that benefits the entire portfolio, as well as higher"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "chk_251c68693e96373f",
+      "document_id": "msft_fy26_q1_investor",
+      "evidence_ids": [
+        "ev_7a60e15e",
+        "ev_b864ff46",
+        "ev_cfa6e8da",
+        "ev_f5118eaa",
+        "ev_0adbb154",
+        "ev_1c4457da",
+        "ev_3c86b9e4"
+      ],
+      "similarity": 0.75890627397224,
+      "dense_rank": 9,
+      "bm25_rank": null,
+      "rrf_score": 0.014492753623188406,
+      "cross_encoder_score": 6.696497917175293,
+      "content_preview": "Operating expenses grew 4% driven by investments in cloud and Al engineering, including compute capacity and Al talent to support product development that benefits the entire portfolio\n\nRevenue grew 2"
+    },
+    {
+      "rank": 3,
+      "chunk_id": "chk_c41d3357de75cfd4",
+      "document_id": "msft_fy26_q2_investor",
+      "evidence_ids": [
+        "ev_f7038bd2",
+        "ev_08808a4e",
+        "ev_262db1a6",
+        "ev_424dc3f9",
+        "ev_480a002c",
+        "ev_50f9463b",
+        "ev_602632f9",
+        "ev_62ea8c7f",
+        "ev_6435a909"
+      ],
+      "similarity": 0.767337455312167,
+      "dense_rank": 6,
+      "bm25_rank": null,
+      "rrf_score": 0.015151515151515152,
+      "cross_encoder_score": 5.961959362030029,
+      "content_preview": "# Agenda\n\nOther income and expense was $10.0 billion driven by a gain as a result of the OpenAl recapitalization. On a nonGAAP basis, results were $(0.0) billion as interest income was offset by inter"
+    },
+    {
+      "rank": 4,
+      "chunk_id": "chk_ffbd084d422bcc0c",
+      "document_id": "msft_fy26_q2_investor",
+      "evidence_ids": [
+        "ev_263d70b2",
+        "ev_5f8cf9a0",
+        "ev_7dc91d7d",
+        "ev_a6c1870f"
+      ],
+      "similarity": 0.797906708842117,
+      "dense_rank": 2,
+      "bm25_rank": 2,
+      "rrf_score": 0.03225806451612903,
+      "cross_encoder_score": 5.664344310760498,
+      "content_preview": "# FY26 Q2 Segment Overview: More Personal Computing\n\n# Results\n\nGross margin dollars grew 2% (increased 1% CC) and gross margin percentage increased driven by sales mix shift to higher margin business"
+    },
+    {
+      "rank": 5,
+      "chunk_id": "chk_2013fdd8ad971787",
+      "document_id": "msft_fy26_q2_investor",
+      "evidence_ids": [
+        "ev_48a997ab",
+        "ev_5d7d927d",
+        "ev_7155a370",
+        "ev_7fd41b34",
+        "ev_953453ee",
+        "ev_b87630fd"
+      ],
+      "similarity": 0.764705924426803,
+      "dense_rank": 7,
+      "bm25_rank": 15,
+      "rrf_score": 0.028258706467661692,
+      "cross_encoder_score": 5.359046459197998,
+      "content_preview": "# Results\n\nOperating income grew 22% (up 19% CC) and operating margins increased driven by operating leverage and higher gross margins\n\n# FY26 Q2 Segment Overview: Productivity and Business Processes\n"
+    },
+    {
+      "rank": 6,
+      "chunk_id": "chk_b9143d619961b5bd",
+      "document_id": "msft_fy26_q2_investor",
+      "evidence_ids": [
+        "ev_01513d57",
+        "ev_18620951",
+        "ev_1a97d15a"
+      ],
+      "similarity": null,
+      "dense_rank": null,
+      "bm25_rank": 6,
+      "rrf_score": 0.015151515151515152,
+      "cross_encoder_score": 3.358976364135742,
+      "content_preview": "Linkedln revenue grew 11% (up 10% CC) driven by growth in Marketing Solutions\n\n# FY26 Q2 Segment Highlights: Productivity and Business Processes\n\nMicrosoft 365 Commercial cloud revenue grew 17% (up 14"
+    },
+    {
+      "rank": 7,
+      "chunk_id": "chk_5e1ea560b98d87d5",
+      "document_id": "msft_fy26_q1_investor",
+      "evidence_ids": [
+        "ev_43f165f0",
+        "ev_6d0f598f",
+        "ev_79ab6e83",
+        "ev_981352dc",
+        "ev_9e6c8f04"
+      ],
+      "similarity": 0.785246921464986,
+      "dense_rank": 3,
+      "bm25_rank": null,
+      "rrf_score": 0.015873015873015872,
+      "cross_encoder_score": 3.106182098388672,
+      "content_preview": "# FY26 Q1 Financial Highlights\n\nCash flow from operations was $45.1 billion, up 32% driven by strong cloud billings and collections, partially offset by higher supplier payments\n\nFree cash flow was $2"
+    },
+    {
+      "rank": 8,
+      "chunk_id": "chk_de3af3bda33818c5",
+      "document_id": "msft_fy26_q4_investor",
+      "evidence_ids": [
+        "ev_1ccce394",
+        "ev_2539b7c8",
+        "ev_527ca85e"
+      ],
+      "similarity": 0.762559919052134,
+      "dense_rank": 8,
+      "bm25_rank": null,
+      "rrf_score": 0.014705882352941176,
+      "cross_encoder_score": 2.9306962490081787,
+      "content_preview": "# Results\n\nOperating expenses grew 10% primarily driven by continued investments in R&D compute capacity, talent, and data to support product development that benefits the entire portfolio\n\nGross marg"
+    },
+    {
+      "rank": 9,
+      "chunk_id": "chk_ebc7739a89e3aefb",
+      "document_id": "msft_fy26_q4_investor",
+      "evidence_ids": [
+        "ev_eeed4671"
+      ],
+      "similarity": 0.769925502547562,
+      "dense_rank": 5,
+      "bm25_rank": null,
+      "rrf_score": 0.015384615384615385,
+      "cross_encoder_score": 2.492584228515625,
+      "content_preview": "| ($ in billions, except per share amounts)   | FY26 Q4   | Growth   | CC Growth*   |\n|---------------------------------------------|-----------|----------|--------------|\n| Productivity and Business "
+    },
+    {
+      "rank": 10,
+      "chunk_id": "chk_9f380a7319bba345",
+      "document_id": "msft_fy26_q4_investor",
+      "evidence_ids": [
+        "ev_8eeefe96"
+      ],
+      "similarity": 0.755470968619857,
+      "dense_rank": 10,
+      "bm25_rank": null,
+      "rrf_score": 0.014285714285714285,
+      "cross_encoder_score": 0.19470931589603424,
+      "content_preview": "| Trended Financial Highlights                       | FY25 Q4   | FY26 Q1   | FY26 Q2   | FY26 Q3   | FY26 Q4   |\n|----------------------------------------------------|-----------|-----------|-------"
+    }
+  ],
+  "ground_truth_in_rrf_pool": false,
+  "ce_effect": "GT_NOT_IN_RRF_POOL",
+  "latency": 1.4051997661590576,
+  "recall_at_1": 0,
+  "recall_at_5": 0,
+  "recall_at_10": 0,
+  "mrr": 0.0,
+  "first_relevant_chunk_rank": null
+}

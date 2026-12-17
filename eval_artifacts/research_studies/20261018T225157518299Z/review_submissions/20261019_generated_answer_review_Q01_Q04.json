@@ -1,0 +1,21 @@
+{
+  "kind": "user_submitted_generated_answer_review",
+  "recorded_verdicts": 9,
+  "pending": [
+    {
+      "id": "Q01",
+      "blind_label": "Response 3",
+      "reason": "Wrong-period justification conflicts with stored Q4 source; support/period verdict requires reconciliation."
+    },
+    {
+      "id": "Q03",
+      "blind_label": "Response 3",
+      "reason": "Conditional support verdict in user review. Cited stored Q2 investor page 4 snippet contains the stated 6.8/6.0 breakdown; original-page check remains pending."
+    }
+  ],
+  "unreviewed": [
+    "Q04 Response 2"
+  ],
+  "evaluation_issue": "Several textual refusals have abstained=false. Flag-based coverage and false-abstention counts require an audited semantic refusal annotation; raw traces preserved.",
+  "status": "AI-assisted recommendations, not independent human certification"
+}

@@ -1,0 +1,52 @@
+{
+  "id": "Q02",
+  "system": "v1_graph_end_to_end",
+  "metric": "factual_correctness",
+  "trace_sha256": "fbfc4bfd08c19ca4a1650a3475c0acfb2298ba9faf347a7941b210f2497724c5",
+  "score": 0.0,
+  "status": "scored",
+  "judge_calls": [
+    {
+      "status": "success",
+      "input_tokens": 399,
+      "output_tokens": 92,
+      "seconds": 0.6570000000001528,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "41df41be9481c26fde7bc7a6639175a2c23cce74e0c609634cf8060d7307a0c1",
+      "completion": "{\"claims\":[\"$38.458 billion is equivalent to $38,458 million.\"]}",
+      "finish_reason": "stop"
+    },
+    {
+      "status": "success",
+      "input_tokens": 407,
+      "output_tokens": 103,
+      "seconds": 0.7039999999997235,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "79828701f52d706beea702340f10fd8a34285063c62f92195006c4f0d7a352d6",
+      "completion": "{\n  \"claims\": [\n    \"The speaker cannot provide a reliable answer.\",\n    \"The available evidence does not sufficiently support the requested claim.\"\n  ]\n}",
+      "finish_reason": "stop"
+    },
+    {
+      "status": "success",
+      "input_tokens": 907,
+      "output_tokens": 160,
+      "seconds": 0.8429999999998472,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "3b20fc56efe83d274f572079586752a2baa2d072e540dfcf1b8b94aa06686d4a",
+      "completion": "{\n  \"statements\": [\n    {\n      \"statement\": \"The speaker cannot provide a reliable answer.\",\n      \"reason\": \"The context only provides a monetary figure and contains no information about any speaker or their ability to answer, so this cannot be inferred.\",\n      \"verdict\": 0\n    },\n    {\n      \"statement\": \"The available evidence does not sufficiently support the requested claim.\",\n      \"reason\": \"The context consists solely of a numeric amount and does not mention any evidence or claims, thus this statement cannot be inferred.\",\n      \"verdict\": 0\n    }\n  ]\n}",
+      "finish_reason": "stop"
+    },
+    {
+      "status": "success",
+      "input_tokens": 907,
+      "output_tokens": 195,
+      "seconds": 1.139999999999418,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "a95aedb8a4a3914fbdcc0402e34513154e8354ef003dadbdd9e05f84e1f6f80a",
+      "completion": "{\n  \"statements\": [\n    {\n      \"statement\": \"$38.458 billion is equivalent to $38,458 million.\",\n      \"reason\": \"The context does not contain any information about monetary conversions or the relationship between billions and millions, so the statement cannot be directly inferred from the given context.\",\n      \"verdict\": 0\n    }\n  ]\n}",
+      "finish_reason": "stop"
+    }
+  ],
+  "human_review": false,
+  "wall_seconds": 25.764999999999418
+}

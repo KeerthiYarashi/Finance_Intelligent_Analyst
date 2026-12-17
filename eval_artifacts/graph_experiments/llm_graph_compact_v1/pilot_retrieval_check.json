@@ -1,0 +1,9 @@
+{
+  "pilot_only": true,
+  "graph_namespace": "llm_graph_compact_v1",
+  "graph_hits": 20,
+  "rehydrated_chunks": 5,
+  "documents": [
+    "msft_fy25_annual_annual"
+  ]
+}

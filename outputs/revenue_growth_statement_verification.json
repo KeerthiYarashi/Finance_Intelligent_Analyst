@@ -1,0 +1,53 @@
+{
+  "question": "Calculate Microsoft\u2019s revenue growth from FY25 Q4 to FY26 Q4. Show the source values and formula.",
+  "answer": "Source values (quarterly total revenue):\n- FY25Q4: $76,441 million [SOURCE 1] [SOURCE 2] [SOURCE 3] [SOURCE 4]\n- FY26Q4: $90,007 million [SOURCE 3] [SOURCE 4]\n\nFormula: (new revenue - old revenue) / old revenue \u00d7 100.\n\nCalculation: (90007 - 76441) / 76441 \u00d7 100 = 17.75%.\n\nRevenue growth from FY25Q4 to FY26Q4: **17.75%**.",
+  "validation": {
+    "status": "PASS",
+    "issues": [],
+    "statement_verification": {
+      "status": "PASS",
+      "policy": "explicit_statement_columns_v1"
+    }
+  },
+  "abstained": false,
+  "source_documents": [
+    "msft_fy25_q4_earnings",
+    "msft_fy26_q4_earnings"
+  ],
+  "receipt": {
+    "policy": "explicit_statement_columns_v1",
+    "question": "Calculate Microsoft\u2019s revenue growth from FY25 Q4 to FY26 Q4. Show the source values and formula.",
+    "rows": [
+      {
+        "period": "FY25Q4",
+        "revenue": {
+          "metric": "revenue",
+          "period": "FY25Q4",
+          "value": "76441",
+          "scale": "million",
+          "currency": "USD",
+          "raw_cell": "76,441"
+        }
+      },
+      {
+        "period": "FY26Q4",
+        "revenue": {
+          "metric": "revenue",
+          "period": "FY26Q4",
+          "value": "90007",
+          "scale": "million",
+          "currency": "USD",
+          "raw_cell": "90,007"
+        }
+      }
+    ],
+    "source_hashes": {
+      "chk_31003be36584e312": "21ef9b4e4f299640e667a33482e6281b1ab19128e453c0a51e07af419c729f3c",
+      "chk_80c3e9145e4fe9ff": "a200cc5b68dd77445c6db927b7a8659b5fc65b57fdc66589243b8fcf6f493e15",
+      "chk_e24ffed545613ca1": "b11c1d2ab827a93098245a539eb54deeb2fdddb309d13dc5b9dd364264556c93",
+      "chk_2256cff63a7d12a9": "a501149ffd69a9d08599ebdbbfe23aca66e77f15770dfaaa7e6a20dbad795605"
+    },
+    "tool_evidence_chars": 9754
+  },
+  "llm_calls": 0
+}

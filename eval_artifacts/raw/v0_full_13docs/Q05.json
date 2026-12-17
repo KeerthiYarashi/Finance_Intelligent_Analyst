@@ -1,0 +1,260 @@
+{
+  "question_id": "Q05",
+  "question": "What was the annual revenue run rate of Microsoft's AI business?",
+  "category": "numerical_extraction",
+  "answerable": true,
+  "expected_answer": "$37 billion, up 123%",
+  "acceptable_keywords": [
+    "37 billion",
+    "37B",
+    "$37"
+  ],
+  "relevant_sources": [
+    "PressReleaseFY26Q1.pdf",
+    "PressReleaseFY26Q2.pdf",
+    "PressReleaseFY26Q3.pdf",
+    "PressReleaseFY26Q4.pdf"
+  ],
+  "relevant_pages": [
+    0,
+    1
+  ],
+  "required_quarters": [],
+  "generated_answer": "Based on the provided context, the annual revenue run rate of Microsoft's AI business is reported for two different periods:\n\n*   **$13 billion** (as of the quarter ended December 31, 2024) [Source: FY25_Q2_PressRelease.pdf, Page: 0]\n*   **$37 billion** (as of the quarter ended March 31, 2026) [Source: FY26_Q3_PressRelease.pdf, Page: 0]\n\nThe most recent figure available in the documents is **$37 billion**.",
+  "citations": [
+    {
+      "file": "FY25_Q2_PressRelease.pdf",
+      "page": 1,
+      "year": 2025,
+      "quarter": "Q2"
+    },
+    {
+      "file": "FY26_Q3_PressRelease.pdf",
+      "page": 1,
+      "year": 2026,
+      "quarter": "Q3"
+    },
+    {
+      "file": "FY26_Q1_PressRelease.pdf",
+      "page": 1,
+      "year": 2026,
+      "quarter": "Q1"
+    }
+  ],
+  "retrieved_top20": [
+    {
+      "rank": 1,
+      "source": "FY26_Q4_PressRelease.pdf",
+      "page": 4,
+      "quarter": "Q4",
+      "year": 2026,
+      "score": 0.7434,
+      "snippet": "Windows OEM and Devices revenue (7)%  0%  (7)%   XBOX content and services revenue (10)%  0%  (10)%   Search advertising"
+    },
+    {
+      "rank": 2,
+      "source": "FY26_Q3_PressRelease.pdf",
+      "page": 0,
+      "quarter": "Q3",
+      "year": 2026,
+      "score": 0.719,
+      "snippet": "Microsoft Cloud and AI Strength Fuels Third Quarter Results  REDMOND, Wash. \u2014 April 29, 2026 \u2014 Microsoft Corp. today ann"
+    },
+    {
+      "rank": 3,
+      "source": "FY26_Q2_PressRelease.pdf",
+      "page": 0,
+      "quarter": "Q2",
+      "year": 2026,
+      "score": 0.7162,
+      "snippet": "Microsoft Cloud and AI Strength Drives Second Quarter Results  REDMOND, Wash. \u2014 January 28, 2026 \u2014 Microsoft Corp. today"
+    },
+    {
+      "rank": 4,
+      "source": "FY25_Q2_PressRelease.pdf",
+      "page": 0,
+      "quarter": "Q2",
+      "year": 2025,
+      "score": 0.7071,
+      "snippet": "\u201cThis quarter Microsoft Cloud revenue was $40.9 billion, up 21% year-over-year,\u201d said Amy Hood, executive vice president"
+    },
+    {
+      "rank": 5,
+      "source": "FY26_Q3_PressRelease.pdf",
+      "page": 3,
+      "quarter": "Q3",
+      "year": 2026,
+      "score": 0.7071,
+      "snippet": "Productivity and Business Processes $35,013   $29,944   17% $1,325  13%  Intelligent Cloud $34,681   $26,751   30% $506 "
+    },
+    {
+      "rank": 6,
+      "source": "FY25_Q2_PressRelease.pdf",
+      "page": 0,
+      "quarter": "Q2",
+      "year": 2025,
+      "score": 0.6995,
+      "snippet": "\ue700 Investor Relations Browse Prior Earnings Releases: Fiscal Year 2025 Quarter Q2 GO RESET FILTER \ue721 \ue70d Press Release & Web"
+    },
+    {
+      "rank": 7,
+      "source": "FY25_Q1_PressRelease.pdf",
+      "page": 0,
+      "quarter": "Q1",
+      "year": 2025,
+      "score": 0.6932,
+      "snippet": "Revenue in Intelligent Cloud was $24.1\u00a0billion and increased 20% (up 21% in constant currency), with the following busin"
+    },
+    {
+      "rank": 8,
+      "source": "FY26_Q1_PressRelease.pdf",
+      "page": 0,
+      "quarter": "Q1",
+      "year": 2026,
+      "score": 0.6804,
+      "snippet": "Microsoft Cloud and AI Strength Drives First Quarter Results  REDMOND, Wash. \u2014 October 29, 2025 \u2014 Microsoft Corp. today "
+    },
+    {
+      "rank": 9,
+      "source": "FY25_Q4_PressRelease.pdf",
+      "page": 2,
+      "quarter": "Q4",
+      "year": 2025,
+      "score": 0.6796,
+      "snippet": "Three Months Ended June 30, 2025 Percentage Change Y/Y (GAAP) Constant Currency Impact Percentage Change Y/Y Constant Cu"
+    },
+    {
+      "rank": 10,
+      "source": "FY25_Q1_PressRelease.pdf",
+      "page": 1,
+      "quarter": "Q1",
+      "year": 2025,
+      "score": 0.6784,
+      "snippet": "Three Months Ended September 30, 2024 Percentage Change Y/Y (GAAP) Constant Currency Impact Percentage Change Y/Y Consta"
+    },
+    {
+      "rank": 11,
+      "source": "FY25_Annual_Report.pdf",
+      "page": 25,
+      "quarter": "Annual",
+      "year": 2025,
+      "score": 0.6779,
+      "snippet": "Operating income increased $10.1 billion or 17%. Cost of revenue increased $2.8 billion or 14% driven by growth in Micro"
+    },
+    {
+      "rank": 12,
+      "source": "FY26_Q1_PressRelease.pdf",
+      "page": 3,
+      "quarter": "Q1",
+      "year": 2026,
+      "score": 0.6772,
+      "snippet": "Windows OEM and Devices 6% 0% 6%  Xbox content and services  1% (1)% 0%  Search and news advertising excluding traffic a"
+    },
+    {
+      "rank": 13,
+      "source": "FY26_Q3_PressRelease.pdf",
+      "page": 1,
+      "quarter": "Q3",
+      "year": 2026,
+      "score": 0.6742,
+      "snippet": "\u2022 Microsoft 365 Consumer cloud revenue increased 33% (up 29% in constant currency)   \u2022 LinkedIn revenue increased 12% (u"
+    },
+    {
+      "rank": 14,
+      "source": "FY26_Q4_PressRelease.pdf",
+      "page": 0,
+      "quarter": "Q4",
+      "year": 2026,
+      "score": 0.6717,
+      "snippet": "These include a $3.2 billion gain from our investment in Anthropic and lower-than-expected expenses  related to the Volu"
+    },
+    {
+      "rank": 15,
+      "source": "FY26_Q3_PressRelease.pdf",
+      "page": 0,
+      "quarter": "Q3",
+      "year": 2026,
+      "score": 0.6717,
+      "snippet": "officer of Microsoft. \u201cOur AI business surpassed an annual revenue run rate of $37 billion, up 123% year- over-year.\u201d   "
+    },
+    {
+      "rank": 16,
+      "source": "FY26_Q4_PressRelease.pdf",
+      "page": 1,
+      "quarter": "Q4",
+      "year": 2026,
+      "score": 0.6714,
+      "snippet": "Microsoft Cloud revenue was $59.3 billion and increased 27%, and commercial remaining performance  obligation increased "
+    },
+    {
+      "rank": 17,
+      "source": "FY25_Annual_Report.pdf",
+      "page": 25,
+      "quarter": "Annual",
+      "year": 2025,
+      "score": 0.6709,
+      "snippet": "Support Services, offset in part by a decline in Industry Solutions. Operating income increased $6.8 billion or 18%. Cos"
+    },
+    {
+      "rank": 18,
+      "source": "FY25_Annual_Report.pdf",
+      "page": 23,
+      "quarter": "Annual",
+      "year": 2025,
+      "score": 0.6658,
+      "snippet": "increased driven by Azure. Productivity and Business Processes revenue increased driven by Microsoft 365 Commercial clou"
+    },
+    {
+      "rank": 19,
+      "source": "FY25_Q1_PressRelease.pdf",
+      "page": 0,
+      "quarter": "Q1",
+      "year": 2025,
+      "score": 0.6624,
+      "snippet": "\u201cStrong execution by our sales teams and partners delivered a solid start to our fiscal year with Microsoft Cloud revenu"
+    },
+    {
+      "rank": 20,
+      "source": "FY26_Q1_PressRelease.pdf",
+      "page": 1,
+      "quarter": "Q1",
+      "year": 2026,
+      "score": 0.6547,
+      "snippet": "Microsoft Cloud revenue was $49.1 billion and increased 26% (up 25% in constant currency), and  commercial remaining per"
+    }
+  ],
+  "reranked_top4": [
+    {
+      "source": "FY25_Q2_PressRelease.pdf",
+      "page": 0,
+      "quarter": "Q2",
+      "snippet": "\ue700 Investor Relations Browse Prior Earnings Releases: Fiscal Year 2025 Quarter Q2 GO RESET FILTER \ue721 \ue70d Press Release & Web"
+    },
+    {
+      "source": "FY26_Q3_PressRelease.pdf",
+      "page": 0,
+      "quarter": "Q3",
+      "snippet": "Microsoft Cloud and AI Strength Fuels Third Quarter Results  REDMOND, Wash. \u2014 April 29, 2026 \u2014 Microsoft Corp. today ann"
+    },
+    {
+      "source": "FY26_Q1_PressRelease.pdf",
+      "page": 0,
+      "quarter": "Q1",
+      "snippet": "Microsoft Cloud and AI Strength Drives First Quarter Results  REDMOND, Wash. \u2014 October 29, 2025 \u2014 Microsoft Corp. today "
+    },
+    {
+      "source": "FY26_Q3_PressRelease.pdf",
+      "page": 0,
+      "quarter": "Q3",
+      "snippet": "officer of Microsoft. \u201cOur AI business surpassed an annual revenue run rate of $37 billion, up 123% year- over-year.\u201d   "
+    }
+  ],
+  "latency": {
+    "retrieval": 0.06519055366516113,
+    "reranking": 2.5255072116851807,
+    "generation": 0.9876630306243896,
+    "total": 3.5783607959747314
+  },
+  "git_commit_hash": "1891c9a7395451dc8c686f5b110f49be8fa81d6e",
+  "config": "v0_baseline_13docs"
+}

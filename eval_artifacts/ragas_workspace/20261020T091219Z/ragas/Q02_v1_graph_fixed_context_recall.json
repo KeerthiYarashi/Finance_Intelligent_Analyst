@@ -1,0 +1,22 @@
+{
+  "id": "Q02",
+  "system": "v1_graph_fixed",
+  "metric": "context_recall",
+  "trace_sha256": "a81ef3aa77aebba328dedc516e26bdcfcef145936a634c0ace9099726bfd7256",
+  "score": 0.0,
+  "status": "scored",
+  "judge_calls": [
+    {
+      "status": "success",
+      "input_tokens": 2235,
+      "output_tokens": 183,
+      "seconds": 1.030999999999949,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "97171ffc5af8b43428424f6f2578e9123ac5355ad13e15cdff09b0492a14c3af",
+      "completion": "{\n  \"classifications\": [\n    {\n      \"statement\": \"$38.458 billion ($38,458 million)\",\n      \"reason\": \"The context provides a net income figure of $38,458 million for FY2025 (as reported GAAP), not for Q2 FY26; therefore the answer cannot be directly attributed to the given context.\",\n      \"attributed\": 0\n    }\n  ]\n}",
+      "finish_reason": "stop"
+    }
+  ],
+  "human_review": false,
+  "wall_seconds": 13.014999999999418
+}

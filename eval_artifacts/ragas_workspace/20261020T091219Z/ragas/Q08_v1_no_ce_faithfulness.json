@@ -1,0 +1,38 @@
+{
+  "id": "Q08",
+  "system": "v1_no_ce",
+  "metric": "faithfulness",
+  "trace_sha256": "55c4c9099f253ad99f3e498ac9aed658193b2b40a92ae04a9d54ea537b98bdb7",
+  "score": null,
+  "status": "error",
+  "judge_calls": [
+    {
+      "status": "success",
+      "input_tokens": 537,
+      "output_tokens": 326,
+      "seconds": 1.0630000000019209,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "05c7f0b022e7ddb5e3d1687d7c30ff3918c52e3b64e9a5f37a197c742d94e882",
+      "completion": "{\n  \"statements\": [\n    \"The provided context does not contain verified data for net income for any quarter of FY26.\",\n    \"The available sources only report Microsoft Cloud Revenue for FY25 Q1 and FY26 Q1.\",\n    \"The available sources only report Cash Flow from Operations for FY26 Q1.\",\n    \"The available sources only report Free Cash Flow for FY26 Q1.\",\n    \"The available sources only report Capital Expenditures for FY26 Q1.\",\n    \"Comparison of net income across all four quarters of FY26 is not possible based on the given evidence.\",\n    \"Identification of the quarter with the highest net income is not possible based on the given evidence.\"\n  ]\n}",
+      "finish_reason": "stop"
+    },
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    },
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    },
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    }
+  ],
+  "human_review": false,
+  "error_class": "RateLimitError",
+  "wall_seconds": 133.4220000000023
+}

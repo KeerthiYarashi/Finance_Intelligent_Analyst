@@ -1,0 +1,19 @@
+{
+  "kind": "readiness_audit",
+  "ready": false,
+  "problems": [
+    "Benchmark ground truth is not human_verified",
+    "No research-schema items; legacy proposed questions require explicit conversion/review"
+  ],
+  "source_metadata": {
+    "version": "4.1.0",
+    "status": "AI-PROPOSED, NOT HUMAN-VERIFIED",
+    "description": "Grounded 40-Question Benchmark (10 DEV, 30 TEST) across 8 categories with exact PDF snippets and searches.",
+    "total_questions": 40,
+    "dev_count": 10,
+    "test_count": 30,
+    "batches": 5,
+    "questions_per_batch": 8
+  },
+  "benchmark": "eval_artifacts/benchmark_questions_v4.json"
+}

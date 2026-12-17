@@ -1,0 +1,22 @@
+{
+  "id": "Q01",
+  "system": "v1_graph_fixed",
+  "metric": "context_recall",
+  "trace_sha256": "0e7710be2013dbd8f48393534c3ce1f94ef55d486804f0ddb53065f06159811e",
+  "score": 0.0,
+  "status": "scored",
+  "judge_calls": [
+    {
+      "status": "success",
+      "input_tokens": 1961,
+      "output_tokens": 147,
+      "seconds": 0.875,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "9c320dc612a8b0b71a3eee603ff6ea5b2a0661d067df6ee1745ac36121149021",
+      "completion": "{\n  \"classifications\": [\n    {\n      \"statement\": \"$90.0 billion ($90,007 million)\",\n      \"reason\": \"The context provides detailed segment revenues and net income but does not mention Microsoft's total revenue for Q4 FY26, so the statement cannot be supported.\",\n      \"attributed\": 0\n    }\n  ]\n}",
+      "finish_reason": "stop"
+    }
+  ],
+  "human_review": false,
+  "wall_seconds": 12.859999999999673
+}

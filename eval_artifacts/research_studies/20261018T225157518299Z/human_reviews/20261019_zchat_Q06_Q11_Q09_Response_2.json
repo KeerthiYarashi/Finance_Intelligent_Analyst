@@ -1,0 +1,18 @@
+{
+  "id": "Q09",
+  "stage": "answer",
+  "blind_label": "Response 2",
+  "source_checked": true,
+  "reviewed_by": "User-submitted review recommendations",
+  "reviewer_role": "user_submitted_ai_assisted_review",
+  "review_status": "ai_assisted_pending_human_confirmation",
+  "reviewed_at_utc": "2026-10-19T07:54:54.122237+00:00",
+  "not_external_expert_certification": true,
+  "source": "User-attested Q06-Q11 source review in chat, 2026-10-19",
+  "trace_sha256": "69522b067a8180f05f0431b6ba184d757aca07111846f414641be8885ca79a6a",
+  "note": "User reviewed: Response 1 identifies Q2 rather than latest indexed Q4 FY26.",
+  "correct": true,
+  "supported": true,
+  "wrong_period": false,
+  "wrong_unit": false
+}

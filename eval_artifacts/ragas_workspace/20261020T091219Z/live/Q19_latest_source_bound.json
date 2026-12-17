@@ -1,0 +1,1192 @@
+{
+  "id": "Q19",
+  "question": "What was the growth in the latest period?",
+  "query": "What was the growth in the latest period?",
+  "analysis": {
+    "query": "What was the growth in the latest period?",
+    "query_type": "NUMERICAL",
+    "fiscal_periods": [
+      "FY26 Q4"
+    ],
+    "fiscal_periods_inferred": true,
+    "target_metrics": [],
+    "document_preference": "earnings",
+    "requires_calculation": true,
+    "direct_fact_lookup": false,
+    "requires_visual_reasoning": false,
+    "requires_multi_document": false,
+    "is_conversational": false,
+    "is_conceptual": false,
+    "is_summary": false
+  },
+  "sources": [
+    {
+      "chunk_id": "chk_3356c308ff83b80e",
+      "document_id": "msft_fy26_q4_earnings",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "Net income was $35.8 billion and increased 31% on a GAAP basis, and was $35.3 billion and increased 22% on a non-GAAP basis\n\nNon-GAAP results exclude the impact from investments in OpenAI, explained in the Non-GAAP Definition section below\n\nRevenue in More Personal Computing was $12.9 billion and decreased 4% (down 5% in constant currency), with the following business highlights:\n\nThe following table adjusts for the impact from investments in OpenAI and reconciles our financial results reported in accordance with GAAP to non-GAAP financial results. Additional information regarding our non-GAAP definition is provided below. All growth comparisons relate to the corresponding period in the last fiscal year.\n\nRevenue in Productivity and Business Processes was $37.8 billion and increased 14%, with the following business highlights:\n\nRevenue was $331.8 billion and increased 18% (up 16% in constant currency)\n\nXBOX content and services revenue decreased 10%\n\nLinkedIn revenue increased 12% (up 10% in constant currency)\n\nRevenue in Intelligent Cloud was $39.3 billion and increased 32% (up 31% in constant currency), with the following business highlights:",
+      "evidence_ids": [
+        "ev_fcfa2a91",
+        "ev_00a8b5fb",
+        "ev_044997d8",
+        "ev_127dbbbe",
+        "ev_1b070a42",
+        "ev_24b0fe00",
+        "ev_335ff22d",
+        "ev_37eedb0b",
+        "ev_4fc638ea"
+      ],
+      "page_start": 1,
+      "page_end": 2,
+      "section": null,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "bm25_score": 9.285281649720945,
+      "bm25_rank": 1,
+      "rrf_score": 0.022540983606557378,
+      "rank": 1,
+      "dense_rank": null,
+      "evidence_selection_score": 4.25,
+      "expansion_type": "retrieved",
+      "expansion_sources": [
+        "retrieved"
+      ],
+      "page": 1
+    },
+    {
+      "chunk_id": "chk_a03a06cf277c8d6a",
+      "document_id": "msft_fy26_q4_earnings",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "|                                     | 2026               | 2025               | Percentage Change Y/Y   |                          | Percentage Change Y/Y   |\n|-------------------------------------|--------------------|--------------------|-------------------------|--------------------------|-------------------------|\n| ($ in millions)                     | As Reported (GAAP) | As Reported (GAAP) | GAAP                    | Constant Currency Impact | Constant Currency       |\n| Productivity and Business Processes | $37,847            | $33,112            | 14%                     | $244                     | 14%                     |\n| Intelligent Cloud                   | $39,306            | $29,878            | 32%                     | $80                      | 31%                     |\n| More Personal Computing             | $12,854            | $13,451            | (4)%                    | $67                      | (5)%                    |",
+      "evidence_ids": [
+        "ev_40b54bcf"
+      ],
+      "section": null,
+      "page_start": 5,
+      "page_end": 5,
+      "chunk_type": "table",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.68331136355732,
+      "dense_rank": 12,
+      "dense_score": 0.68331136355732,
+      "rrf_score": 0.019965277777777776,
+      "rank": 2,
+      "bm25_rank": null,
+      "evidence_selection_score": 2.1999999999999997,
+      "expansion_type": "retrieved",
+      "expansion_sources": [
+        "retrieved"
+      ],
+      "page": 5
+    },
+    {
+      "chunk_id": "chk_8364132394537e75",
+      "document_id": "msft_fy25_q4_earnings",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "\"Cloud and AI is the driving force of business transformation across every industry and sector, \" said Satya Nadella, chairman and chief executive officer of Microsoft. \"We're innovating across the tech stack to help customers adapt and grow in this new era, and this year, Azure surpassed $75 billion in revenue, up 34 percent, driven by growth across all workloads. \"\n\nRevenue in More Personal Computing was $13.5 billion and increased 9%, with the following business highlights:\n\nMicrosoft Corp. today announced the following results for the fiscal year ended June 30, 2025, as compared to the corresponding period of last fiscal year:\n\nMicrosoft 365 Commercial products and cloud services revenue increased 16% (up 15% in constant currency) driven by Microsoft 365 Commercial cloud revenue growth of 18% (up 16% in constant currency)\n\n# Microsoft Cloud and AI Strength Fuels Fourth Quarter Results\n\nLinkedIn revenue increased 9% (up 8% in constant currency)\n\nOperating income was $128.5 billion and increased 17% (up 18% in constant currency)\n\n# Webcast Details\n\nNet income was $27.2 billion and increased 24% (up 22% in constant currency)\n\nNet income was $101.8 billion and increased 16% (up 15% in constant currency)",
+      "evidence_ids": [
+        "ev_9f75d13c",
+        "ev_9fab7ccb",
+        "ev_a0904a5f",
+        "ev_a398242c",
+        "ev_b7a8fae8",
+        "ev_bcfe41cd",
+        "ev_be7430c6",
+        "ev_c15fa919",
+        "ev_c54dd833",
+        "ev_d1761f10"
+      ],
+      "page_start": 1,
+      "page_end": 1,
+      "section": null,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "bm25_score": 8.940382593982573,
+      "bm25_rank": 3,
+      "rrf_score": 0.01746031746031746,
+      "rank": 3,
+      "dense_rank": null,
+      "evidence_selection_score": 2.164285714285714,
+      "expansion_type": "retrieved",
+      "expansion_sources": [
+        "retrieved"
+      ],
+      "page": 1
+    },
+    {
+      "chunk_id": "chk_1f784cd278939fa3",
+      "document_id": "msft_fy26_q2_earnings",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "REDMOND, Wash. - January 28, 2026 - Microsoft Corp. today announced the following results for the quarter ended December 31, 2025, as compared to the corresponding period of last fiscal year:\n\nOperating income was $38.3 billion and increased 21% (up 19% in constant currency)\n\nThe following table reconciles our financial results reported in accordance with generally accepted accounting principles (GAAP) to non-GAAP financial results. Additional information regarding our nonGAAP definition is provided below. All growth comparisons relate to the corresponding period in the last fiscal year.\n\nDiluted earnings per share on a GAAP basis was $5.16 and increased 60%, and on a non-GAAP basis was $4.14 and increased 24% (up 21% in constant currency)\n\nNon-GAAP results exclude the impact from investments in OpenAI, explained in the Non-GAAP Definition section below\n\n# Business Highlights\n\nEvery quarter Microsoft delivers hundreds of products, services, and enhancements. These releases are driven by years of significant research and development investments, to empower customers with greater productivity, security, and differentiated value.",
+      "evidence_ids": [
+        "ev_c1d73be0",
+        "ev_c31c7a6d",
+        "ev_d856c6a4",
+        "ev_dba85bbb",
+        "ev_e2cfa21d",
+        "ev_f7caa075",
+        "ev_1619f8df"
+      ],
+      "page_start": 1,
+      "page_end": 2,
+      "section": null,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "bm25_score": 9.027202893294023,
+      "bm25_rank": 2,
+      "rrf_score": 0.015080645161290323,
+      "rank": 4,
+      "dense_rank": null,
+      "evidence_selection_score": 2.157142857142857,
+      "expansion_type": "retrieved",
+      "expansion_sources": [
+        "retrieved"
+      ],
+      "page": 1
+    },
+    {
+      "chunk_id": "chk_a723d8e855c44074",
+      "document_id": "msft_fy26_q4_investor",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "|                                     | 2026               | 2025               | Percentage Change Y/Y   |                          | Percentage Change Y/Y   |\n|-------------------------------------|--------------------|--------------------|-------------------------|--------------------------|-------------------------|\n| ($ in millions)                     | As Reported (GAAP) | As Reported (GAAP) | GAAP                    | Constant Currency Impact | Constant Currency       |\n| Productivity and Business Processes | $37,847            | $33,112            | 14%                     | $244                     | 14%                     |\n| Intelligent Cloud                   | $39,306            | $29,878            | 32%                     | $80                      | 31%                     |\n| More Personal Computing             | $12,854            | $13,451            | (4)%                    | $67                      | (5)%                    |",
+      "evidence_ids": [
+        "ev_69c6bae8"
+      ],
+      "section": null,
+      "page_start": 18,
+      "page_end": 18,
+      "chunk_type": "table",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.68331136355732,
+      "dense_rank": 13,
+      "dense_score": 0.68331136355732,
+      "rrf_score": 0.019691780821917807,
+      "rank": 5,
+      "bm25_rank": null,
+      "evidence_selection_score": 2.033333333333333,
+      "expansion_type": "retrieved",
+      "expansion_sources": [
+        "retrieved"
+      ],
+      "page": 18
+    },
+    {
+      "chunk_id": "chk_48dfa8488ec50446",
+      "document_id": "msft_fy25_q4_earnings",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "Revenue was $281.7 billion and increased 15%\n\nDiluted earnings per share was $3.65 and increased 24% (up 22% in constant currency)\n\n# Business Outlook\n\n# Microsoft\n\nRevenue in Productivity and Business Processes was $33.1 billion and increased 16% (up 14% in constant currency), with the following business highlights:\n\nREDMOND, Wash. - July 30, 2025 - Microsoft Corp. today announced the following results for the quarter ended June 30, 2025, as compared to the corresponding period of last fiscal year:\n\nHere are the major product releases and other highlights for the quarter, organized by product categories, to help illustrate how we are accelerating innovation across our businesses while expanding our market opportunities.",
+      "evidence_ids": [
+        "ev_455f8ef1",
+        "ev_46f4f6f4",
+        "ev_4738f50f",
+        "ev_484f95dc",
+        "ev_4b35d612",
+        "ev_52cdd375",
+        "ev_63b821dd"
+      ],
+      "page_start": 1,
+      "page_end": 1,
+      "section": null,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "bm25_score": 7.651778505354045,
+      "bm25_rank": 12,
+      "rrf_score": 0.015277777777777779,
+      "rank": 6,
+      "dense_rank": null,
+      "evidence_selection_score": 1.1583333333333332,
+      "expansion_type": "retrieved",
+      "expansion_sources": [
+        "retrieved"
+      ],
+      "page": 1
+    },
+    {
+      "chunk_id": "chk_435a360b303a6f78",
+      "document_id": "msft_fy25_annual_annual",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "| (In millions) Year Ended June 30, Discussion & Analysis   | 2025   | 2024   | 2023   |\n|-----------------------------------------------------------|--------|--------|--------|\n| Balance, beginning of year                                | 7,434  | 7,432  | 7,464  |\n| Issued                                                    | 31     | 34     | 37     |\n| Repurchased                                               | (31)   | (32)   | (69)   |\n| Balance, end of year                                      | 7,434  | 7,434  | 7,432  |",
+      "evidence_ids": [
+        "ev_428d64e2"
+      ],
+      "section": null,
+      "page_start": 66,
+      "page_end": 66,
+      "chunk_type": "table",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.709351581892465,
+      "dense_rank": 1,
+      "dense_score": 0.709351581892465,
+      "rrf_score": 0.01885245901639344,
+      "rank": 7,
+      "bm25_rank": null,
+      "evidence_selection_score": 0.175,
+      "expansion_type": "retrieved",
+      "expansion_sources": [
+        "retrieved"
+      ],
+      "page": 66
+    },
+    {
+      "chunk_id": "chk_85043607cf917623",
+      "document_id": "msft_fy25_annual_annual",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "| (In millions, except percentages)   | 2025   | 2024   | Percentage Change   |\n|-------------------------------------|--------|--------|---------------------|\n| Productivity and Business Processes |        |        |                     |",
+      "evidence_ids": [
+        "ev_8315bc34"
+      ],
+      "section": null,
+      "page_start": 24,
+      "page_end": 24,
+      "chunk_type": "table",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.704250833518828,
+      "dense_rank": 2,
+      "dense_score": 0.704250833518828,
+      "rrf_score": 0.018548387096774192,
+      "rank": 8,
+      "bm25_rank": null,
+      "evidence_selection_score": 0.16999999999999998,
+      "expansion_type": "retrieved",
+      "expansion_sources": [
+        "retrieved"
+      ],
+      "page": 24
+    }
+  ],
+  "retrieved_chunks": 8,
+  "validation": {
+    "status": "PASS",
+    "question": "What was the growth in the latest period?",
+    "citation_results": [],
+    "numerical_validation": {
+      "status": "PASS",
+      "issues": []
+    },
+    "period_validation": {
+      "status": "PASS",
+      "issues": []
+    },
+    "fact_validation": {
+      "status": "PASS",
+      "issues": [],
+      "checked_claims": 2
+    },
+    "evidence_grounding": "PASS",
+    "issues": [],
+    "validated_evidence_ids": [
+      "ev_40b54bcf",
+      "ev_bcfe41cd",
+      "ev_69c6bae8",
+      "ev_4738f50f",
+      "ev_f7caa075",
+      "ev_127dbbbe",
+      "ev_a0904a5f",
+      "ev_fcfa2a91",
+      "ev_1619f8df",
+      "ev_d1761f10",
+      "ev_c15fa919",
+      "ev_63b821dd",
+      "ev_e2cfa21d",
+      "ev_4b35d612",
+      "ev_d856c6a4",
+      "ev_24b0fe00",
+      "ev_8315bc34",
+      "ev_335ff22d",
+      "ev_a398242c",
+      "ev_428d64e2",
+      "ev_044997d8",
+      "ev_455f8ef1",
+      "ev_b7a8fae8",
+      "ev_52cdd375",
+      "ev_c31c7a6d",
+      "ev_9fab7ccb",
+      "ev_37eedb0b",
+      "ev_46f4f6f4",
+      "ev_9f75d13c",
+      "ev_c1d73be0",
+      "ev_00a8b5fb",
+      "ev_be7430c6",
+      "ev_1b070a42",
+      "ev_dba85bbb",
+      "ev_c54dd833",
+      "ev_484f95dc",
+      "ev_4fc638ea"
+    ]
+  },
+  "answer": "Based on the provided context, the latest reporting period is **Fiscal Year 2026, Quarter 4** (ended June 30, 2026), as indicated by the document `msft_fy26_q4_earnings` (Sources 1, 2, and 5).\n\nAccording to Source 1 (Audited Report / Press Release) and Source 2 (Primary Financial Table) for this period:\n\n*   **Total Revenue Growth:** Revenue was **$331.8 billion** and increased **18%** year-over-year (up 16% in constant currency).\n*   **Net Income Growth:** Net income was **$35.8 billion** and increased **31%** on a GAAP basis (and $35.3 billion, up 22% on a non-GAAP basis).\n\nBy segment, the year-over-year growth rates for the latest period (FY26 Q4) were:\n*   **Intelligent Cloud:** Increased **32%** (to $39.3 billion).\n*   **Productivity and Business Processes:** Increased **14%** (to $37.8 billion).\n*   **More Personal Computing:** Decreased **4%** (to $12.9 billion).\n\n**Answer:** In the latest period (FY26 Q4), total revenue grew by **18%**.",
+  "abstained": false,
+  "abstention": {
+    "abstained": false,
+    "reason": "NONE",
+    "message": "",
+    "final_validation_status": "PASS",
+    "original_answer": "Based on the provided context, the latest reporting period is **Fiscal Year 2026, Quarter 4** (ended June 30, 2026), as indicated by the document `msft_fy26_q4_earnings` (Sources 1, 2, and 5).\n\nAccording to Source 1 (Audited Report / Press Release) and Source 2 (Primary Financial Table) for this period:\n\n*   **Total Revenue Growth:** Revenue was **$331.8 billion** and increased **18%** year-over-year (up 16% in constant currency).\n*   **Net Income Growth:** Net income was **$35.8 billion** and increased **31%** on a GAAP basis (and $35.3 billion, up 22% on a non-GAAP basis).\n\nBy segment, the year-over-year growth rates for the latest period (FY26 Q4) were:\n*   **Intelligent Cloud:** Increased **32%** (to $39.3 billion).\n*   **Productivity and Business Processes:** Increased **14%** (to $37.8 billion).\n*   **More Personal Computing:** Decreased **4%** (to $12.9 billion).\n\n**Answer:** In the latest period (FY26 Q4), total revenue grew by **18%**."
+  },
+  "cache": {
+    "hit": false
+  },
+  "conversation_id": "conv_56e6611d9444",
+  "usage": {
+    "calls": [
+      {
+        "stage": "calculate",
+        "provider": "groq",
+        "model": "qwen/qwen3.8-27b",
+        "status": "success",
+        "seconds": 61.4630032,
+        "input_tokens": 2844,
+        "output_tokens": 18,
+        "cached_input_tokens": null
+      },
+      {
+        "stage": "generate",
+        "provider": "groq",
+        "model": "qwen/qwen3.8-27b",
+        "status": "success",
+        "seconds": 62.93936940000003,
+        "input_tokens": 2510,
+        "output_tokens": 300,
+        "cached_input_tokens": null
+      }
+    ],
+    "api_attempts": 2,
+    "token_usage_complete": true,
+    "cached_input_tokens": null,
+    "input_tokens": 5354,
+    "output_tokens": 318,
+    "wall_seconds": 125.3347162,
+    "cost_usd": null,
+    "cost_status": "requires_versioned_price_schedule"
+  },
+  "workflow": {
+    "engine": "langgraph",
+    "version": "v1-source-bound-2",
+    "request_id": "61cafb8d78854c1687e3f5ecd3d6e7d4",
+    "route": "rag",
+    "nodes": [
+      "load_memory",
+      "analyze",
+      "cag",
+      "answer_cache",
+      "rewrite",
+      "hybrid_retrieve",
+      "knowledge_retrieve",
+      "select_context",
+      "prepare_context",
+      "calculate",
+      "generate",
+      "validate",
+      "finalize",
+      "persist_memory"
+    ],
+    "stage_seconds": {
+      "load_memory": 0.00013440000020636944,
+      "analyze": 0.00011409999979150598,
+      "cag": 1.8900000213761814e-05,
+      "answer_cache": 1.4600000213249587e-05,
+      "rewrite": 1.0400000064691994e-05,
+      "hybrid_retrieve": 0.905913099999907,
+      "knowledge_retrieve": 0.0032876000000214844,
+      "select_context": 0.0014589000002160901,
+      "prepare_context": 0.0010452999999870372,
+      "calculate": 61.463363800000025,
+      "generate": 62.93967190000012,
+      "validate": 0.009533200000078068,
+      "finalize": 5.229999987932388e-05
+    },
+    "knowledge_diagnostics": {
+      "company_memory": {
+        "evidence_ids": [],
+        "rehydrated_chunks": 0,
+        "new_candidates": 0
+      },
+      "graph": {
+        "evidence_ids": [],
+        "rehydrated_chunks": 0,
+        "new_candidates": 0
+      },
+      "selected_sources_with_graph_evidence": 0
+    }
+  },
+  "retrieved_candidates": [
+    {
+      "chunk_id": "chk_3356c308ff83b80e",
+      "document_id": "msft_fy26_q4_earnings",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "Net income was $35.8 billion and increased 31% on a GAAP basis, and was $35.3 billion and increased 22% on a non-GAAP basis\n\nNon-GAAP results exclude the impact from investments in OpenAI, explained in the Non-GAAP Definition section below\n\nRevenue in More Personal Computing was $12.9 billion and decreased 4% (down 5% in constant currency), with the following business highlights:\n\nThe following table adjusts for the impact from investments in OpenAI and reconciles our financial results reported in accordance with GAAP to non-GAAP financial results. Additional information regarding our non-GAAP definition is provided below. All growth comparisons relate to the corresponding period in the last fiscal year.\n\nRevenue in Productivity and Business Processes was $37.8 billion and increased 14%, with the following business highlights:\n\nRevenue was $331.8 billion and increased 18% (up 16% in constant currency)\n\nXBOX content and services revenue decreased 10%\n\nLinkedIn revenue increased 12% (up 10% in constant currency)\n\nRevenue in Intelligent Cloud was $39.3 billion and increased 32% (up 31% in constant currency), with the following business highlights:",
+      "evidence_ids": [
+        "ev_fcfa2a91",
+        "ev_00a8b5fb",
+        "ev_044997d8",
+        "ev_127dbbbe",
+        "ev_1b070a42",
+        "ev_24b0fe00",
+        "ev_335ff22d",
+        "ev_37eedb0b",
+        "ev_4fc638ea"
+      ],
+      "page_start": 1,
+      "page_end": 2,
+      "section": null,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "bm25_score": 9.285281649720945,
+      "bm25_rank": 1,
+      "rrf_score": 0.022540983606557378,
+      "rank": 1,
+      "dense_rank": null
+    },
+    {
+      "chunk_id": "chk_a03a06cf277c8d6a",
+      "document_id": "msft_fy26_q4_earnings",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "|                                     | 2026               | 2025               | Percentage Change Y/Y   |                          | Percentage Change Y/Y   |\n|-------------------------------------|--------------------|--------------------|-------------------------|--------------------------|-------------------------|\n| ($ in millions)                     | As Reported (GAAP) | As Reported (GAAP) | GAAP                    | Constant Currency Impact | Constant Currency       |\n| Productivity and Business Processes | $37,847            | $33,112            | 14%                     | $244                     | 14%                     |\n| Intelligent Cloud                   | $39,306            | $29,878            | 32%                     | $80                      | 31%                     |\n| More Personal Computing             | $12,854            | $13,451            | (4)%                    | $67                      | (5)%                    |",
+      "evidence_ids": [
+        "ev_40b54bcf"
+      ],
+      "section": null,
+      "page_start": 5,
+      "page_end": 5,
+      "chunk_type": "table",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.68331136355732,
+      "dense_rank": 12,
+      "dense_score": 0.68331136355732,
+      "rrf_score": 0.019965277777777776,
+      "rank": 2,
+      "bm25_rank": null
+    },
+    {
+      "chunk_id": "chk_a723d8e855c44074",
+      "document_id": "msft_fy26_q4_investor",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "|                                     | 2026               | 2025               | Percentage Change Y/Y   |                          | Percentage Change Y/Y   |\n|-------------------------------------|--------------------|--------------------|-------------------------|--------------------------|-------------------------|\n| ($ in millions)                     | As Reported (GAAP) | As Reported (GAAP) | GAAP                    | Constant Currency Impact | Constant Currency       |\n| Productivity and Business Processes | $37,847            | $33,112            | 14%                     | $244                     | 14%                     |\n| Intelligent Cloud                   | $39,306            | $29,878            | 32%                     | $80                      | 31%                     |\n| More Personal Computing             | $12,854            | $13,451            | (4)%                    | $67                      | (5)%                    |",
+      "evidence_ids": [
+        "ev_69c6bae8"
+      ],
+      "section": null,
+      "page_start": 18,
+      "page_end": 18,
+      "chunk_type": "table",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.68331136355732,
+      "dense_rank": 13,
+      "dense_score": 0.68331136355732,
+      "rrf_score": 0.019691780821917807,
+      "rank": 3,
+      "bm25_rank": null
+    },
+    {
+      "chunk_id": "chk_435a360b303a6f78",
+      "document_id": "msft_fy25_annual_annual",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "| (In millions) Year Ended June 30, Discussion & Analysis   | 2025   | 2024   | 2023   |\n|-----------------------------------------------------------|--------|--------|--------|\n| Balance, beginning of year                                | 7,434  | 7,432  | 7,464  |\n| Issued                                                    | 31     | 34     | 37     |\n| Repurchased                                               | (31)   | (32)   | (69)   |\n| Balance, end of year                                      | 7,434  | 7,434  | 7,432  |",
+      "evidence_ids": [
+        "ev_428d64e2"
+      ],
+      "section": null,
+      "page_start": 66,
+      "page_end": 66,
+      "chunk_type": "table",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.709351581892465,
+      "dense_rank": 1,
+      "dense_score": 0.709351581892465,
+      "rrf_score": 0.01885245901639344,
+      "rank": 4,
+      "bm25_rank": null
+    },
+    {
+      "chunk_id": "chk_85043607cf917623",
+      "document_id": "msft_fy25_annual_annual",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "| (In millions, except percentages)   | 2025   | 2024   | Percentage Change   |\n|-------------------------------------|--------|--------|---------------------|\n| Productivity and Business Processes |        |        |                     |",
+      "evidence_ids": [
+        "ev_8315bc34"
+      ],
+      "section": null,
+      "page_start": 24,
+      "page_end": 24,
+      "chunk_type": "table",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.704250833518828,
+      "dense_rank": 2,
+      "dense_score": 0.704250833518828,
+      "rrf_score": 0.018548387096774192,
+      "rank": 5,
+      "bm25_rank": null
+    },
+    {
+      "chunk_id": "chk_ac8305c24e9b922b",
+      "document_id": "msft_fy25_annual_annual",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "| (In millions, except percentages) Discussion & Analysis   | 2025     | 2024     | Percentage Change   |\n|-----------------------------------------------------------|----------|----------|---------------------|\n| Research and development                                  | $ 32,488 | $ 29,510 | 10%                 |\n| As a percent of revenue                                   | 12%      | 12%      | 0ppt                |",
+      "evidence_ids": [
+        "ev_44c3abf6"
+      ],
+      "section": null,
+      "page_start": 27,
+      "page_end": 27,
+      "chunk_type": "table",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.695631187893819,
+      "dense_rank": 5,
+      "dense_score": 0.695631187893819,
+      "rrf_score": 0.01769230769230769,
+      "rank": 6,
+      "bm25_rank": null
+    },
+    {
+      "chunk_id": "chk_8364132394537e75",
+      "document_id": "msft_fy25_q4_earnings",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "\"Cloud and AI is the driving force of business transformation across every industry and sector, \" said Satya Nadella, chairman and chief executive officer of Microsoft. \"We're innovating across the tech stack to help customers adapt and grow in this new era, and this year, Azure surpassed $75 billion in revenue, up 34 percent, driven by growth across all workloads. \"\n\nRevenue in More Personal Computing was $13.5 billion and increased 9%, with the following business highlights:\n\nMicrosoft Corp. today announced the following results for the fiscal year ended June 30, 2025, as compared to the corresponding period of last fiscal year:\n\nMicrosoft 365 Commercial products and cloud services revenue increased 16% (up 15% in constant currency) driven by Microsoft 365 Commercial cloud revenue growth of 18% (up 16% in constant currency)\n\n# Microsoft Cloud and AI Strength Fuels Fourth Quarter Results\n\nLinkedIn revenue increased 9% (up 8% in constant currency)\n\nOperating income was $128.5 billion and increased 17% (up 18% in constant currency)\n\n# Webcast Details\n\nNet income was $27.2 billion and increased 24% (up 22% in constant currency)\n\nNet income was $101.8 billion and increased 16% (up 15% in constant currency)",
+      "evidence_ids": [
+        "ev_9f75d13c",
+        "ev_9fab7ccb",
+        "ev_a0904a5f",
+        "ev_a398242c",
+        "ev_b7a8fae8",
+        "ev_bcfe41cd",
+        "ev_be7430c6",
+        "ev_c15fa919",
+        "ev_c54dd833",
+        "ev_d1761f10"
+      ],
+      "page_start": 1,
+      "page_end": 1,
+      "section": null,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "bm25_score": 8.940382593982573,
+      "bm25_rank": 3,
+      "rrf_score": 0.01746031746031746,
+      "rank": 7,
+      "dense_rank": null
+    },
+    {
+      "chunk_id": "chk_6a7ae04f9593dd85",
+      "document_id": "msft_fy25_q4_earnings",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "| Volume       | 17.82 Mil   |\n|--------------|-------------|\n| Market Cap   | 3842.94 Bil |\n| 52 Week High | 553.72      |\n| 52 Week Low  | 349.20      |",
+      "evidence_ids": [
+        "ev_7dfd3f44"
+      ],
+      "section": null,
+      "page_start": 9,
+      "page_end": 9,
+      "chunk_type": "table",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.689045706717801,
+      "dense_rank": 7,
+      "dense_score": 0.689045706717801,
+      "rrf_score": 0.01716417910447761,
+      "rank": 8,
+      "bm25_rank": null
+    },
+    {
+      "chunk_id": "chk_175aeb226a5b2838",
+      "document_id": "msft_fy25_annual_annual",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "| (In millions)        |    |        |\n|----------------------|----|--------|\n| Year Ending June 30, |    |        |\n| 2026                 | $  |  3,000 |\n| 2027                 |    |  9,250 |\n| 2028                 |    |      0 |\n| 2029                 |    |  2,054 |\n| 2030                 |    |      0 |\n| Thereafter           |    | 34,902 |\n| Total                | $  | 49,206 |",
+      "evidence_ids": [
+        "ev_782213d5"
+      ],
+      "section": null,
+      "page_start": 59,
+      "page_end": 59,
+      "chunk_type": "table",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.687152961279366,
+      "dense_rank": 11,
+      "dense_score": 0.687152961279366,
+      "rrf_score": 0.01619718309859155,
+      "rank": 9,
+      "bm25_rank": null
+    },
+    {
+      "chunk_id": "chk_ab9c7000aef708cb",
+      "document_id": "msft_fy25_annual_annual",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "I asked our team: What are you working on today that, 15 years from now, you will look back on and say, \"we got it right\"? Hundreds of answers poured in spanning near-term priorities and long-term ambitions alike: Discussion & Analysis\n\nOn September 14, 2021, our Board of Directors approved a share repurchase program authorizing up to $60.0 billion in share repurchases. This share repurchase program commenced in November 2021 and was completed in April 2025.\n\n# SHARE REPURCHASES AND DIVIDENDS\n\n# Dividends\n\n# $60.0 billion in share repurchases. This share repurchase program commenced in April 2025, following Annual Report 2025\n\nWe repurchased the following shares of common stock under the share repurchase programs:",
+      "evidence_ids": [
+        "ev_e8b7ccf4",
+        "ev_ec5da34c",
+        "ev_f6407f1d",
+        "ev_2187b4d9",
+        "ev_4021f946",
+        "ev_54b75d7f"
+      ],
+      "page_start": 6,
+      "page_end": 7,
+      "section": null,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "bm25_score": 8.77267868006873,
+      "bm25_rank": 4,
+      "rrf_score": 0.015625,
+      "rank": 10,
+      "dense_rank": null
+    },
+    {
+      "chunk_id": "chk_433c8148ea9bba96",
+      "document_id": "msft_fy25_annual_annual",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "| Year Ended June Discussion & Analysis   |         |          |          |          |\n|-----------------------------------------|---------|----------|----------|----------|\n| 30,                                     | 2025    |          | 2024     |          |\n| Marketing-related                       | $ 13    | 10 years | $ 11,619 | 24 years |\n| Technology-based                        | 912     | 9 years  | 10,947   | 4 years  |\n| Customer-related                        | 0       | 0 years  | 660      | 4 years  |\n| Contract-based                          | 171     | 5 years  | 38       | 4 years  |\n| Total                                   | $ 1,096 | 9 years  | $ 23,264 | 14 years |",
+      "evidence_ids": [
+        "ev_b1dafc82"
+      ],
+      "section": null,
+      "page_start": 58,
+      "page_end": 58,
+      "chunk_type": "table",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.680452426685465,
+      "dense_rank": 15,
+      "dense_score": 0.680452426685465,
+      "rrf_score": 0.015333333333333332,
+      "rank": 11,
+      "bm25_rank": null
+    },
+    {
+      "chunk_id": "chk_48dfa8488ec50446",
+      "document_id": "msft_fy25_q4_earnings",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "Revenue was $281.7 billion and increased 15%\n\nDiluted earnings per share was $3.65 and increased 24% (up 22% in constant currency)\n\n# Business Outlook\n\n# Microsoft\n\nRevenue in Productivity and Business Processes was $33.1 billion and increased 16% (up 14% in constant currency), with the following business highlights:\n\nREDMOND, Wash. - July 30, 2025 - Microsoft Corp. today announced the following results for the quarter ended June 30, 2025, as compared to the corresponding period of last fiscal year:\n\nHere are the major product releases and other highlights for the quarter, organized by product categories, to help illustrate how we are accelerating innovation across our businesses while expanding our market opportunities.",
+      "evidence_ids": [
+        "ev_455f8ef1",
+        "ev_46f4f6f4",
+        "ev_4738f50f",
+        "ev_484f95dc",
+        "ev_4b35d612",
+        "ev_52cdd375",
+        "ev_63b821dd"
+      ],
+      "page_start": 1,
+      "page_end": 1,
+      "section": null,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "bm25_score": 7.651778505354045,
+      "bm25_rank": 12,
+      "rrf_score": 0.015277777777777779,
+      "rank": 12,
+      "dense_rank": null
+    },
+    {
+      "chunk_id": "chk_42c43ad98425d120",
+      "document_id": "msft_fy26_q3_earnings",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "| Three Months Ended March 31,   | 2026               | 2025               | Percentage Change Y/Y   |                          | Percentage Change Y/Y   |\n|--------------------------------|--------------------|--------------------|-------------------------|--------------------------|-------------------------|\n| ($ in millions)                | As Reported (GAAP) | As Reported (GAAP) | GAAP                    | Constant Currency Impact | Constant Currency       |",
+      "evidence_ids": [
+        "ev_2070c679"
+      ],
+      "section": null,
+      "page_start": 3,
+      "page_end": 3,
+      "chunk_type": "table",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.695669987926784,
+      "dense_rank": 4,
+      "dense_score": 0.695669987926784,
+      "rrf_score": 0.015273437499999999,
+      "rank": 13,
+      "bm25_rank": null
+    },
+    {
+      "chunk_id": "chk_1f784cd278939fa3",
+      "document_id": "msft_fy26_q2_earnings",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "REDMOND, Wash. - January 28, 2026 - Microsoft Corp. today announced the following results for the quarter ended December 31, 2025, as compared to the corresponding period of last fiscal year:\n\nOperating income was $38.3 billion and increased 21% (up 19% in constant currency)\n\nThe following table reconciles our financial results reported in accordance with generally accepted accounting principles (GAAP) to non-GAAP financial results. Additional information regarding our nonGAAP definition is provided below. All growth comparisons relate to the corresponding period in the last fiscal year.\n\nDiluted earnings per share on a GAAP basis was $5.16 and increased 60%, and on a non-GAAP basis was $4.14 and increased 24% (up 21% in constant currency)\n\nNon-GAAP results exclude the impact from investments in OpenAI, explained in the Non-GAAP Definition section below\n\n# Business Highlights\n\nEvery quarter Microsoft delivers hundreds of products, services, and enhancements. These releases are driven by years of significant research and development investments, to empower customers with greater productivity, security, and differentiated value.",
+      "evidence_ids": [
+        "ev_c1d73be0",
+        "ev_c31c7a6d",
+        "ev_d856c6a4",
+        "ev_dba85bbb",
+        "ev_e2cfa21d",
+        "ev_f7caa075",
+        "ev_1619f8df"
+      ],
+      "page_start": 1,
+      "page_end": 2,
+      "section": null,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "bm25_score": 9.027202893294023,
+      "bm25_rank": 2,
+      "rrf_score": 0.015080645161290323,
+      "rank": 14,
+      "dense_rank": null
+    },
+    {
+      "chunk_id": "chk_cb72c0e5ee2c0489",
+      "document_id": "msft_fy25_q4_earnings",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "# What's new",
+      "evidence_ids": [
+        "ev_910e47f3"
+      ],
+      "page_start": 9,
+      "page_end": 9,
+      "section": null,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "bm25_score": 7.621826707141729,
+      "bm25_rank": 14,
+      "rrf_score": 0.014864864864864867,
+      "rank": 15,
+      "dense_rank": null
+    }
+  ],
+  "context_candidates": [
+    {
+      "chunk_id": "chk_3356c308ff83b80e",
+      "document_id": "msft_fy26_q4_earnings",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "Net income was $35.8 billion and increased 31% on a GAAP basis, and was $35.3 billion and increased 22% on a non-GAAP basis\n\nNon-GAAP results exclude the impact from investments in OpenAI, explained in the Non-GAAP Definition section below\n\nRevenue in More Personal Computing was $12.9 billion and decreased 4% (down 5% in constant currency), with the following business highlights:\n\nThe following table adjusts for the impact from investments in OpenAI and reconciles our financial results reported in accordance with GAAP to non-GAAP financial results. Additional information regarding our non-GAAP definition is provided below. All growth comparisons relate to the corresponding period in the last fiscal year.\n\nRevenue in Productivity and Business Processes was $37.8 billion and increased 14%, with the following business highlights:\n\nRevenue was $331.8 billion and increased 18% (up 16% in constant currency)\n\nXBOX content and services revenue decreased 10%\n\nLinkedIn revenue increased 12% (up 10% in constant currency)\n\nRevenue in Intelligent Cloud was $39.3 billion and increased 32% (up 31% in constant currency), with the following business highlights:",
+      "evidence_ids": [
+        "ev_fcfa2a91",
+        "ev_00a8b5fb",
+        "ev_044997d8",
+        "ev_127dbbbe",
+        "ev_1b070a42",
+        "ev_24b0fe00",
+        "ev_335ff22d",
+        "ev_37eedb0b",
+        "ev_4fc638ea"
+      ],
+      "page_start": 1,
+      "page_end": 2,
+      "section": null,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "bm25_score": 9.285281649720945,
+      "bm25_rank": 1,
+      "rrf_score": 0.022540983606557378,
+      "rank": 1,
+      "dense_rank": null,
+      "evidence_selection_score": 4.25,
+      "expansion_type": "retrieved",
+      "expansion_sources": [
+        "retrieved"
+      ]
+    },
+    {
+      "chunk_id": "chk_a03a06cf277c8d6a",
+      "document_id": "msft_fy26_q4_earnings",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "|                                     | 2026               | 2025               | Percentage Change Y/Y   |                          | Percentage Change Y/Y   |\n|-------------------------------------|--------------------|--------------------|-------------------------|--------------------------|-------------------------|\n| ($ in millions)                     | As Reported (GAAP) | As Reported (GAAP) | GAAP                    | Constant Currency Impact | Constant Currency       |\n| Productivity and Business Processes | $37,847            | $33,112            | 14%                     | $244                     | 14%                     |\n| Intelligent Cloud                   | $39,306            | $29,878            | 32%                     | $80                      | 31%                     |\n| More Personal Computing             | $12,854            | $13,451            | (4)%                    | $67                      | (5)%                    |",
+      "evidence_ids": [
+        "ev_40b54bcf"
+      ],
+      "section": null,
+      "page_start": 5,
+      "page_end": 5,
+      "chunk_type": "table",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.68331136355732,
+      "dense_rank": 12,
+      "dense_score": 0.68331136355732,
+      "rrf_score": 0.019965277777777776,
+      "rank": 2,
+      "bm25_rank": null,
+      "evidence_selection_score": 2.1999999999999997,
+      "expansion_type": "retrieved",
+      "expansion_sources": [
+        "retrieved"
+      ]
+    },
+    {
+      "chunk_id": "chk_8364132394537e75",
+      "document_id": "msft_fy25_q4_earnings",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "\"Cloud and AI is the driving force of business transformation across every industry and sector, \" said Satya Nadella, chairman and chief executive officer of Microsoft. \"We're innovating across the tech stack to help customers adapt and grow in this new era, and this year, Azure surpassed $75 billion in revenue, up 34 percent, driven by growth across all workloads. \"\n\nRevenue in More Personal Computing was $13.5 billion and increased 9%, with the following business highlights:\n\nMicrosoft Corp. today announced the following results for the fiscal year ended June 30, 2025, as compared to the corresponding period of last fiscal year:\n\nMicrosoft 365 Commercial products and cloud services revenue increased 16% (up 15% in constant currency) driven by Microsoft 365 Commercial cloud revenue growth of 18% (up 16% in constant currency)\n\n# Microsoft Cloud and AI Strength Fuels Fourth Quarter Results\n\nLinkedIn revenue increased 9% (up 8% in constant currency)\n\nOperating income was $128.5 billion and increased 17% (up 18% in constant currency)\n\n# Webcast Details\n\nNet income was $27.2 billion and increased 24% (up 22% in constant currency)\n\nNet income was $101.8 billion and increased 16% (up 15% in constant currency)",
+      "evidence_ids": [
+        "ev_9f75d13c",
+        "ev_9fab7ccb",
+        "ev_a0904a5f",
+        "ev_a398242c",
+        "ev_b7a8fae8",
+        "ev_bcfe41cd",
+        "ev_be7430c6",
+        "ev_c15fa919",
+        "ev_c54dd833",
+        "ev_d1761f10"
+      ],
+      "page_start": 1,
+      "page_end": 1,
+      "section": null,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "bm25_score": 8.940382593982573,
+      "bm25_rank": 3,
+      "rrf_score": 0.01746031746031746,
+      "rank": 7,
+      "dense_rank": null,
+      "evidence_selection_score": 2.164285714285714,
+      "expansion_type": "retrieved",
+      "expansion_sources": [
+        "retrieved"
+      ]
+    },
+    {
+      "chunk_id": "chk_1f784cd278939fa3",
+      "document_id": "msft_fy26_q2_earnings",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "REDMOND, Wash. - January 28, 2026 - Microsoft Corp. today announced the following results for the quarter ended December 31, 2025, as compared to the corresponding period of last fiscal year:\n\nOperating income was $38.3 billion and increased 21% (up 19% in constant currency)\n\nThe following table reconciles our financial results reported in accordance with generally accepted accounting principles (GAAP) to non-GAAP financial results. Additional information regarding our nonGAAP definition is provided below. All growth comparisons relate to the corresponding period in the last fiscal year.\n\nDiluted earnings per share on a GAAP basis was $5.16 and increased 60%, and on a non-GAAP basis was $4.14 and increased 24% (up 21% in constant currency)\n\nNon-GAAP results exclude the impact from investments in OpenAI, explained in the Non-GAAP Definition section below\n\n# Business Highlights\n\nEvery quarter Microsoft delivers hundreds of products, services, and enhancements. These releases are driven by years of significant research and development investments, to empower customers with greater productivity, security, and differentiated value.",
+      "evidence_ids": [
+        "ev_c1d73be0",
+        "ev_c31c7a6d",
+        "ev_d856c6a4",
+        "ev_dba85bbb",
+        "ev_e2cfa21d",
+        "ev_f7caa075",
+        "ev_1619f8df"
+      ],
+      "page_start": 1,
+      "page_end": 2,
+      "section": null,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "bm25_score": 9.027202893294023,
+      "bm25_rank": 2,
+      "rrf_score": 0.015080645161290323,
+      "rank": 14,
+      "dense_rank": null,
+      "evidence_selection_score": 2.157142857142857,
+      "expansion_type": "retrieved",
+      "expansion_sources": [
+        "retrieved"
+      ]
+    },
+    {
+      "chunk_id": "chk_a723d8e855c44074",
+      "document_id": "msft_fy26_q4_investor",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "|                                     | 2026               | 2025               | Percentage Change Y/Y   |                          | Percentage Change Y/Y   |\n|-------------------------------------|--------------------|--------------------|-------------------------|--------------------------|-------------------------|\n| ($ in millions)                     | As Reported (GAAP) | As Reported (GAAP) | GAAP                    | Constant Currency Impact | Constant Currency       |\n| Productivity and Business Processes | $37,847            | $33,112            | 14%                     | $244                     | 14%                     |\n| Intelligent Cloud                   | $39,306            | $29,878            | 32%                     | $80                      | 31%                     |\n| More Personal Computing             | $12,854            | $13,451            | (4)%                    | $67                      | (5)%                    |",
+      "evidence_ids": [
+        "ev_69c6bae8"
+      ],
+      "section": null,
+      "page_start": 18,
+      "page_end": 18,
+      "chunk_type": "table",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.68331136355732,
+      "dense_rank": 13,
+      "dense_score": 0.68331136355732,
+      "rrf_score": 0.019691780821917807,
+      "rank": 3,
+      "bm25_rank": null,
+      "evidence_selection_score": 2.033333333333333,
+      "expansion_type": "retrieved",
+      "expansion_sources": [
+        "retrieved"
+      ]
+    },
+    {
+      "chunk_id": "chk_48dfa8488ec50446",
+      "document_id": "msft_fy25_q4_earnings",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "Revenue was $281.7 billion and increased 15%\n\nDiluted earnings per share was $3.65 and increased 24% (up 22% in constant currency)\n\n# Business Outlook\n\n# Microsoft\n\nRevenue in Productivity and Business Processes was $33.1 billion and increased 16% (up 14% in constant currency), with the following business highlights:\n\nREDMOND, Wash. - July 30, 2025 - Microsoft Corp. today announced the following results for the quarter ended June 30, 2025, as compared to the corresponding period of last fiscal year:\n\nHere are the major product releases and other highlights for the quarter, organized by product categories, to help illustrate how we are accelerating innovation across our businesses while expanding our market opportunities.",
+      "evidence_ids": [
+        "ev_455f8ef1",
+        "ev_46f4f6f4",
+        "ev_4738f50f",
+        "ev_484f95dc",
+        "ev_4b35d612",
+        "ev_52cdd375",
+        "ev_63b821dd"
+      ],
+      "page_start": 1,
+      "page_end": 1,
+      "section": null,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "bm25_score": 7.651778505354045,
+      "bm25_rank": 12,
+      "rrf_score": 0.015277777777777779,
+      "rank": 12,
+      "dense_rank": null,
+      "evidence_selection_score": 1.1583333333333332,
+      "expansion_type": "retrieved",
+      "expansion_sources": [
+        "retrieved"
+      ]
+    },
+    {
+      "chunk_id": "chk_435a360b303a6f78",
+      "document_id": "msft_fy25_annual_annual",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "| (In millions) Year Ended June 30, Discussion & Analysis   | 2025   | 2024   | 2023   |\n|-----------------------------------------------------------|--------|--------|--------|\n| Balance, beginning of year                                | 7,434  | 7,432  | 7,464  |\n| Issued                                                    | 31     | 34     | 37     |\n| Repurchased                                               | (31)   | (32)   | (69)   |\n| Balance, end of year                                      | 7,434  | 7,434  | 7,432  |",
+      "evidence_ids": [
+        "ev_428d64e2"
+      ],
+      "section": null,
+      "page_start": 66,
+      "page_end": 66,
+      "chunk_type": "table",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.709351581892465,
+      "dense_rank": 1,
+      "dense_score": 0.709351581892465,
+      "rrf_score": 0.01885245901639344,
+      "rank": 4,
+      "bm25_rank": null,
+      "evidence_selection_score": 0.175,
+      "expansion_type": "retrieved",
+      "expansion_sources": [
+        "retrieved"
+      ]
+    },
+    {
+      "chunk_id": "chk_85043607cf917623",
+      "document_id": "msft_fy25_annual_annual",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "| (In millions, except percentages)   | 2025   | 2024   | Percentage Change   |\n|-------------------------------------|--------|--------|---------------------|\n| Productivity and Business Processes |        |        |                     |",
+      "evidence_ids": [
+        "ev_8315bc34"
+      ],
+      "section": null,
+      "page_start": 24,
+      "page_end": 24,
+      "chunk_type": "table",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.704250833518828,
+      "dense_rank": 2,
+      "dense_score": 0.704250833518828,
+      "rrf_score": 0.018548387096774192,
+      "rank": 5,
+      "bm25_rank": null,
+      "evidence_selection_score": 0.16999999999999998,
+      "expansion_type": "retrieved",
+      "expansion_sources": [
+        "retrieved"
+      ]
+    }
+  ],
+  "model_settings": {
+    "model": "qwen/qwen3.8-27b",
+    "provider": "groq",
+    "temperature": 0,
+    "max_tokens": 1024,
+    "use_cross_encoder": false,
+    "memory_regime": "cold_no_memory_no_answer_cache",
+    "indexed_chunks": 782,
+    "documents": 13,
+    "corpus_sha256": "1c19ddac99a3206a16267c346b024bc18a1ca4328e9120312540bb6172b40e94",
+    "benchmark_sha256": "9ada95f637bf8ee5ef63369e3bd743bfb211ff06f29a350634cfad12059e14dd",
+    "code_hashes": {
+      "finance-rag\\orchestration\\abstention.py": "fc44f16f04af6889c3f50eeb5890b97d7b7d6d7706cf398004a3731c71bf6827",
+      "finance-rag\\orchestration\\cag.py": "290b30eacab48cd823b8104f11fc1afb983f36dcfb74192f882e36e034b0d984",
+      "finance-rag\\orchestration\\cag_api.py": "d72f7e9f3af168b93fb570037a44a6fa36b4c7c2afb16f71aff0ec9ffca18594",
+      "finance-rag\\orchestration\\calculator.py": "04b4b9738d37c44a34e85a76c5d9c32ac86eb70274ddeee87040f2426a0d0a35",
+      "finance-rag\\orchestration\\company_memory.py": "c38d4bc853ec2104b4d52c266f086b6a59f6c501f8cea62da678f1c6e1f7025a",
+      "finance-rag\\orchestration\\context_builder.py": "5dfdf2f80b3dbcf8ef8c9f4559b280b070ec445bc5fb8ed3b190c752aa649c2d",
+      "finance-rag\\orchestration\\context_expansion.py": "4d51dd2c414d81eaab653e3f9aafefdc8959387ba7e63c82dd9b5e5163ce671f",
+      "finance-rag\\orchestration\\conversation_memory.py": "1a00bc5cbe6bb1e818a1c8047e85b7c0c8ab3bfc8fbb70e56a089e3aebd43366",
+      "finance-rag\\orchestration\\document_scope.py": "4cf63e9bac85e3ac68054afef086a5bf2ed94c5b8c6447d1b4182c991fb5b457",
+      "finance-rag\\orchestration\\evidence_selection.py": "f98e810242273ad86ee260e704c715830f7c7990fc6cada199fd460849dead00",
+      "finance-rag\\orchestration\\financial_facts.py": "560019de54d00f3f3607da8f8bb0118b67084be89a6c1bb51ac1f37de3fe41c4",
+      "finance-rag\\orchestration\\fiscal_periods.py": "5976c71a45c0ed5c636180b0266150c22f57a5b037380096dbf1b1ccace12c18",
+      "finance-rag\\orchestration\\llm_gateway.py": "7eb5ba9af2a8cdaf9fcfa778f338d121672ecd69b61c3f1ce7af41317a4188f6",
+      "finance-rag\\orchestration\\mmr.py": "cdaf32224884293c0061ce1d36b559c4b650efe4bead1574fc7e64e0324237d6",
+      "finance-rag\\orchestration\\query_analyzer.py": "a811d16acbe8a03dea2997253f6e3b9e59eb893b332943804f9257ecf457ed5f",
+      "finance-rag\\orchestration\\query_orchestrator.py": "950fa8805b6ef065550896e43c49f2d77001abc4025bf944cf52ec2e34f42037",
+      "finance-rag\\orchestration\\query_rewrite.py": "59ba34e22305818028c0205949bb3f5e7a781bf33cedec4ee77feb24e20e647e",
+      "finance-rag\\orchestration\\self_correction.py": "2d22c444a9e95018c787d65293d19551b2c6ba070aeba6a0a746e04673499db7",
+      "finance-rag\\orchestration\\semantic_cache.py": "012f8c5cb36d04e66ac49f67b5500d0c48eea90ac1e50fd0ccc3064ae69e070f",
+      "finance-rag\\orchestration\\targeted_retry.py": "d9c3b0c46b06940445df06748333054d7e1a9af9b2a31598980fabb4e6330c31",
+      "finance-rag\\orchestration\\usage_tracking.py": "42ce60d221b9e1a50694b251050549c555401fb1c33cbd3317ee8b819a0bc32f",
+      "finance-rag\\orchestration\\validator.py": "2a0d2fddbc5bf9d91564a6087857475aca43615a3b1743c4c4dd97ddee25f455",
+      "finance-rag\\orchestration\\workflow.py": "5f79d1be256f7e2d76721be125f7a048cb39523f8dd51d71919ce043978258c7",
+      "finance-rag\\retrieval\\bm25_retriever.py": "729e73889439c72afa4e70eea77c26a88994ac84aa338687e8265767ff3106b3",
+      "finance-rag\\retrieval\\chunker.py": "f3b50b1fd34fd2b48af7b67f0ab2e6cc700ef2059033fc0be7127626fedef714",
+      "finance-rag\\retrieval\\cross_encoder_reranker.py": "78d666b94ea090d3f0bb7634c6380d42ca587084717da3eb52e691f87ef4d64a",
+      "finance-rag\\retrieval\\hybrid_retriever.py": "769a38cb9ff56740fb1d087347828feb8dab16f17334c2b3b3f1aff6eda99637",
+      "finance-rag\\retrieval\\rrf.py": "bee31118cf77acb6319b68fc666d8b03346b9adbfdb4c4f7e8995a74952216d3",
+      "finance-rag\\verification\\financial_calculation.py": "4becf05c2dc0aa911542daf7926759cf16fe0c6a025c58a8240c97499a81a4c0",
+      "finance-rag\\verification\\operand_binding.py": "7b345287d76c99078f8b079d340e727c153770266c3c45162daf7684ed4e10de",
+      "finance-rag\\verification\\__init__.py": "0cde5bfda09a36436d55c8d5d6173ac1cc0d6618e58a1b47cf3b3602028c77f9",
+      "finance-rag\\graph\\graph_builder.py": "cf480b0a3b5ef1f90695a847f66875a9781d54ce33736c2d1d07cfc35fe14b2f",
+      "finance-rag\\graph\\graph_retriever.py": "8b33a724b7bba9a99992d6b26af4f93b4f53cbcc1e135a1b5fd112c017791e3b",
+      "finance-rag\\graph\\llm_experiment.py": "0cade437a916947cb7eaa00fa6ce6c3cf990063765297e581c5ff9606d3ba892",
+      "finance-rag\\graph\\neo4j_client.py": "396c97771a2aac8a8470bf9817b7d3d3d2647cb880627938d4229d3b6e0bedc8",
+      "finance-rag\\graph\\source_fact_backfill.py": "c3c2341c963deab76c5d282aa8de18376dffe3da46e06f21809b8556865c9d1d",
+      "finance-rag\\graph\\__init__.py": "c0b227fe42cd8468e02c0dc562c559aec0422790982182b85fb45d2fb97c5a64"
+    },
+    "status": "running",
+    "questions": 20,
+    "not_held_out": true,
+    "resume_previous_code_hashes": {
+      "finance-rag\\orchestration\\abstention.py": "fc44f16f04af6889c3f50eeb5890b97d7b7d6d7706cf398004a3731c71bf6827",
+      "finance-rag\\orchestration\\cag.py": "290b30eacab48cd823b8104f11fc1afb983f36dcfb74192f882e36e034b0d984",
+      "finance-rag\\orchestration\\cag_api.py": "d72f7e9f3af168b93fb570037a44a6fa36b4c7c2afb16f71aff0ec9ffca18594",
+      "finance-rag\\orchestration\\calculator.py": "04b4b9738d37c44a34e85a76c5d9c32ac86eb70274ddeee87040f2426a0d0a35",
+      "finance-rag\\orchestration\\company_memory.py": "c38d4bc853ec2104b4d52c266f086b6a59f6c501f8cea62da678f1c6e1f7025a",
+      "finance-rag\\orchestration\\context_builder.py": "5dfdf2f80b3dbcf8ef8c9f4559b280b070ec445bc5fb8ed3b190c752aa649c2d",
+      "finance-rag\\orchestration\\context_expansion.py": "4d51dd2c414d81eaab653e3f9aafefdc8959387ba7e63c82dd9b5e5163ce671f",
+      "finance-rag\\orchestration\\conversation_memory.py": "1a00bc5cbe6bb1e818a1c8047e85b7c0c8ab3bfc8fbb70e56a089e3aebd43366",
+      "finance-rag\\orchestration\\document_scope.py": "4cf63e9bac85e3ac68054afef086a5bf2ed94c5b8c6447d1b4182c991fb5b457",
+      "finance-rag\\orchestration\\evidence_selection.py": "f98e810242273ad86ee260e704c715830f7c7990fc6cada199fd460849dead00",
+      "finance-rag\\orchestration\\financial_facts.py": "560019de54d00f3f3607da8f8bb0118b67084be89a6c1bb51ac1f37de3fe41c4",
+      "finance-rag\\orchestration\\fiscal_periods.py": "5976c71a45c0ed5c636180b0266150c22f57a5b037380096dbf1b1ccace12c18",
+      "finance-rag\\orchestration\\llm_gateway.py": "7eb5ba9af2a8cdaf9fcfa778f338d121672ecd69b61c3f1ce7af41317a4188f6",
+      "finance-rag\\orchestration\\mmr.py": "cdaf32224884293c0061ce1d36b559c4b650efe4bead1574fc7e64e0324237d6",
+      "finance-rag\\orchestration\\query_analyzer.py": "a811d16acbe8a03dea2997253f6e3b9e59eb893b332943804f9257ecf457ed5f",
+      "finance-rag\\orchestration\\query_orchestrator.py": "950fa8805b6ef065550896e43c49f2d77001abc4025bf944cf52ec2e34f42037",
+      "finance-rag\\orchestration\\query_rewrite.py": "59ba34e22305818028c0205949bb3f5e7a781bf33cedec4ee77feb24e20e647e",
+      "finance-rag\\orchestration\\self_correction.py": "2d22c444a9e95018c787d65293d19551b2c6ba070aeba6a0a746e04673499db7",
+      "finance-rag\\orchestration\\semantic_cache.py": "012f8c5cb36d04e66ac49f67b5500d0c48eea90ac1e50fd0ccc3064ae69e070f",
+      "finance-rag\\orchestration\\targeted_retry.py": "d9c3b0c46b06940445df06748333054d7e1a9af9b2a31598980fabb4e6330c31",
+      "finance-rag\\orchestration\\usage_tracking.py": "42ce60d221b9e1a50694b251050549c555401fb1c33cbd3317ee8b819a0bc32f",
+      "finance-rag\\orchestration\\validator.py": "2a0d2fddbc5bf9d91564a6087857475aca43615a3b1743c4c4dd97ddee25f455",
+      "finance-rag\\orchestration\\workflow.py": "5f79d1be256f7e2d76721be125f7a048cb39523f8dd51d71919ce043978258c7",
+      "finance-rag\\retrieval\\bm25_retriever.py": "729e73889439c72afa4e70eea77c26a88994ac84aa338687e8265767ff3106b3",
+      "finance-rag\\retrieval\\chunker.py": "f3b50b1fd34fd2b48af7b67f0ab2e6cc700ef2059033fc0be7127626fedef714",
+      "finance-rag\\retrieval\\cross_encoder_reranker.py": "78d666b94ea090d3f0bb7634c6380d42ca587084717da3eb52e691f87ef4d64a",
+      "finance-rag\\retrieval\\hybrid_retriever.py": "769a38cb9ff56740fb1d087347828feb8dab16f17334c2b3b3f1aff6eda99637",
+      "finance-rag\\retrieval\\rrf.py": "bee31118cf77acb6319b68fc666d8b03346b9adbfdb4c4f7e8995a74952216d3",
+      "finance-rag\\verification\\financial_calculation.py": "4becf05c2dc0aa911542daf7926759cf16fe0c6a025c58a8240c97499a81a4c0",
+      "finance-rag\\verification\\operand_binding.py": "7b345287d76c99078f8b079d340e727c153770266c3c45162daf7684ed4e10de",
+      "finance-rag\\verification\\__init__.py": "0cde5bfda09a36436d55c8d5d6173ac1cc0d6618e58a1b47cf3b3602028c77f9",
+      "finance-rag\\graph\\graph_builder.py": "cf480b0a3b5ef1f90695a847f66875a9781d54ce33736c2d1d07cfc35fe14b2f",
+      "finance-rag\\graph\\graph_retriever.py": "8b33a724b7bba9a99992d6b26af4f93b4f53cbcc1e135a1b5fd112c017791e3b",
+      "finance-rag\\graph\\llm_experiment.py": "0cade437a916947cb7eaa00fa6ce6c3cf990063765297e581c5ff9606d3ba892",
+      "finance-rag\\graph\\neo4j_client.py": "396c97771a2aac8a8470bf9817b7d3d3d2647cb880627938d4229d3b6e0bedc8",
+      "finance-rag\\graph\\source_fact_backfill.py": "c3c2341c963deab76c5d282aa8de18376dffe3da46e06f21809b8556865c9d1d",
+      "finance-rag\\graph\\__init__.py": "c0b227fe42cd8468e02c0dc562c559aec0422790982182b85fb45d2fb97c5a64"
+    },
+    "resume_code_changed": false,
+    "resumed_at": "20261020T080252Z",
+    "limitations": [
+      "Resumed after connection failure; per-attempt code receipts retained."
+    ]
+  },
+  "latency_seconds": 125.33477200000016,
+  "quota_wait_seconds": 123.07799999999997,
+  "service_latency_excluding_quota_wait_seconds": 2.2567720000001827,
+  "retrieval_telemetry": {
+    "indexed_chunks": 782,
+    "dense_count": 15,
+    "sparse_count": 15,
+    "hybrid_count": 15,
+    "selected_count": 8,
+    "retrieval_latency_ms": 905.949592590332,
+    "retrieval_calls": [
+      {
+        "counts": {
+          "dense_candidates": 15,
+          "bm25_candidates": 15,
+          "fused_total": 15
+        },
+        "latency": {
+          "dense": 0.8918328285217285,
+          "bm25": 0.014116764068603516,
+          "rrf": 0.0,
+          "total": 0.905949592590332
+        }
+      }
+    ],
+    "reranker_enabled": false
+  },
+  "review_status": "pending_human_review",
+  "standard_list_price_estimate_usd": 0.0055552,
+  "full_context_unavailable": false,
+  "original_trace_sha256": "c8e168f34ea50a335ff9e9204019b6588eb56a74f95af0ef0087d2b5e394a2a0",
+  "original_trace": "eval_artifacts\\raw\\latest_source_bound\\20261019T175515Z\\Q19.json"
+}

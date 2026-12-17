@@ -1,0 +1,52 @@
+{
+  "baseline": {
+    "Recall@1": 0.4444444444444444,
+    "Recall@5": 0.6111111111111112,
+    "Recall@10": 0.6666666666666666,
+    "MRR": 0.5055555555555555,
+    "Mean redundancy": 0.838054661141101,
+    "Unique evidence coverage": 35.611111111111114,
+    "Unique document coverage": 4.666666666666667,
+    "Mean latency": 3.0458133618036904
+  },
+  "mmr_lambda_1.0": {
+    "Recall@1": 0.4444444444444444,
+    "Recall@5": 0.6111111111111112,
+    "Recall@10": 0.6666666666666666,
+    "MRR": 0.5055555555555555,
+    "Mean redundancy": 0.838054661141101,
+    "Unique evidence coverage": 35.611111111111114,
+    "Unique document coverage": 4.666666666666667,
+    "Mean latency": 3.037336654133267
+  },
+  "mmr_lambda_0.75": {
+    "Recall@1": 0.4444444444444444,
+    "Recall@5": 0.6111111111111112,
+    "Recall@10": 0.6666666666666666,
+    "MRR": 0.5190476190476191,
+    "Mean redundancy": 0.8259385704350515,
+    "Unique evidence coverage": 37.888888888888886,
+    "Unique document coverage": 4.944444444444445,
+    "Mean latency": 3.041708827018738
+  },
+  "mmr_lambda_0.50": {
+    "Recall@1": 0.4444444444444444,
+    "Recall@5": 0.6666666666666666,
+    "Recall@10": 0.6666666666666666,
+    "MRR": 0.5249999999999999,
+    "Mean redundancy": 0.8166437317809219,
+    "Unique evidence coverage": 39.0,
+    "Unique document coverage": 4.944444444444445,
+    "Mean latency": 3.0384208891126843
+  },
+  "mmr_lambda_0.25": {
+    "Recall@1": 0.4444444444444444,
+    "Recall@5": 0.6666666666666666,
+    "Recall@10": 0.6666666666666666,
+    "MRR": 0.5037037037037038,
+    "Mean redundancy": 0.7950890232467308,
+    "Unique evidence coverage": 38.111111111111114,
+    "Unique document coverage": 4.722222222222222,
+    "Mean latency": 3.034627834955851
+  }
+}

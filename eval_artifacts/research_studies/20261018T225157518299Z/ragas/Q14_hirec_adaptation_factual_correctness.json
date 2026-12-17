@@ -1,0 +1,48 @@
+{
+  "id": "Q14",
+  "system": "hirec_adaptation",
+  "metric": "factual_correctness",
+  "trace_sha256": "5a66dbb2c418ce4ba8fe894637ad3a894261594c5dcf661cd3fbe86271f1eb55",
+  "score": null,
+  "status": "error",
+  "judge_calls": [
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    },
+    {
+      "status": "success",
+      "input_tokens": 406,
+      "output_tokens": 149,
+      "seconds": 1.2810000000008586,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "0a32f4aae1fafd95033ceab987b7e64031c466a793358d0da025ef3b6a974311",
+      "completion": "{\n  \"claims\": [\n    \"Cybersecurity is a relevant factor.\",\n    \"Intellectual property (IP) is a relevant factor.\",\n    \"Competition is a relevant factor.\",\n    \"Artificial intelligence (AI) risks are a relevant factor.\",\n    \"Macro conditions are a relevant factor.\",\n    \"Regulatory issues are a relevant factor.\"\n  ]\n}",
+      "finish_reason": "stop"
+    },
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    },
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    },
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    },
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    }
+  ],
+  "human_review": false,
+  "error_class": "RateLimitError",
+  "wall_seconds": 120.25
+}

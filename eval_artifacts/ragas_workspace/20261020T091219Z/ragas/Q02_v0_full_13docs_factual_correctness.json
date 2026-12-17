@@ -1,0 +1,52 @@
+{
+  "id": "Q02",
+  "system": "v0_full_13docs",
+  "metric": "factual_correctness",
+  "trace_sha256": "9ed394b366ce1dd6e6107b3354e3fff5aa85b0c7ed6ee6d15b663a1f6dfa9c58",
+  "score": 0.2,
+  "status": "scored",
+  "judge_calls": [
+    {
+      "status": "success",
+      "input_tokens": 651,
+      "output_tokens": 250,
+      "seconds": 0.9529999999995198,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "711ffcad8115a612e65e1f794d9cb9f3d9c5a34c9ef019ad28e09cbade495734",
+      "completion": "{\n  \"claims\": [\n    \"The information is not available in the uploaded documents.\",\n    \"The provided context contains financial data for FY26 Q3, FY25 Q4, FY25 Q2, and FY25 Q3.\",\n    \"FY26 Q3 reports Net Income of $31,778 million for the three months ended September 30, 2025.\",\n    \"FY25 Q4 reports Net Income of $101,832 million for the twelve months ended June 30, 2025.\",\n    \"FY25 Q2 reports Net Income of $24,108 million for the three months ended December 31, 2024.\",\n    \"FY25 Q3 reports Net Income of $25,824 million for the three months ended March 31, 2025.\",\n    \"There is no document provided for FY26 Q2.\",\n    \"The net income for FY26 Q2 cannot be determined from the provided context.\"\n  ]\n}",
+      "finish_reason": "stop"
+    },
+    {
+      "status": "success",
+      "input_tokens": 399,
+      "output_tokens": 97,
+      "seconds": 1.780999999999949,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "41df41be9481c26fde7bc7a6639175a2c23cce74e0c609634cf8060d7307a0c1",
+      "completion": "{\n  \"claims\": [\n    \"$38.458 billion is equivalent to $38,458 million.\"\n  ]\n}",
+      "finish_reason": "stop"
+    },
+    {
+      "status": "success",
+      "input_tokens": 1151,
+      "output_tokens": 211,
+      "seconds": 1.0,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "a418014e18c2e2a3d3ea048bcb6cca7ce5b25a715c9745377104064ef8bdcb0c",
+      "completion": "{\n  \"statements\": [\n    {\n      \"statement\": \"$38.458 billion is equivalent to $38,458 million.\",\n      \"reason\": \"The context only provides net income figures in millions and does not discuss unit conversions; therefore the equivalence cannot be directly inferred from the given information.\",\n      \"verdict\": 0\n    }\n  ]\n}",
+      "finish_reason": "stop"
+    },
+    {
+      "status": "success",
+      "input_tokens": 1069,
+      "output_tokens": 708,
+      "seconds": 2.532000000000153,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "a34467f4c4a205c8178667742018d97662d83d373c3df7488e9ad095cbd10bab",
+      "completion": "{\n  \"statements\": [\n    {\n      \"statement\": \"The information is not available in the uploaded documents.\",\n      \"reason\": \"The context only provides a single monetary figure and does not mention any documents or their availability, so this cannot be directly inferred.\",\n      \"verdict\": 0\n    },\n    {\n      \"statement\": \"The provided context contains financial data for FY26 Q3, FY25 Q4, FY25 Q2, and FY25 Q3.\",\n      \"reason\": \"The context contains only \\\"$38.458 billion ($38,458 million)\\\" and does not list any fiscal periods or detailed financial data.\",\n      \"verdict\": 0\n    },\n    {\n      \"statement\": \"FY26 Q3 reports Net Income of $31,778 million for the three months ended September 30, 2025.\",\n      \"reason\": \"The specific net income figure and period are not present in the given context.\",\n      \"verdict\": 0\n    },\n    {\n      \"statement\": \"FY25 Q4 reports Net Income of $101,832 million for the twelve months ended June 30, 2025.\",\n      \"reason\": \"The context does not provide this net income amount or any reference to FY25 Q4.\",\n      \"verdict\": 0\n    },\n    {\n      \"statement\": \"FY25 Q2 reports Net Income of $24,108 million for the three months ended December 31, 2024.\",\n      \"reason\": \"No such financial detail is included in the provided context.\",\n      \"verdict\": 0\n    },\n    {\n      \"statement\": \"FY25 Q3 reports Net Income of $25,824 million for the three months ended March 31, 2025.\",\n      \"reason\": \"The context does not contain this information.\",\n      \"verdict\": 0\n    },\n    {\n      \"statement\": \"There is no document provided for FY26 Q2.\",\n      \"reason\": \"The context does not mention any documents or their presence/absence for FY26 Q2, so this cannot be directly inferred.\",\n      \"verdict\": 0\n    },\n    {\n      \"statement\": \"The net income for FY26 Q2 cannot be determined from the provided context.\",\n      \"reason\": \"Given that the context only includes a single monetary figure and no FY26 Q2 net income data, it follows that the net income for FY26 Q2 cannot be determined from this context.\",\n      \"verdict\": 1\n    }\n  ]\n}",
+      "finish_reason": "stop"
+    }
+  ],
+  "human_review": false,
+  "wall_seconds": 27.438000000000102
+}

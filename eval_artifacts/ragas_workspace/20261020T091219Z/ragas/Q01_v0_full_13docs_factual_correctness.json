@@ -1,0 +1,52 @@
+{
+  "id": "Q01",
+  "system": "v0_full_13docs",
+  "metric": "factual_correctness",
+  "trace_sha256": "aa239825156a831f1443f773778ddc0147451684103047407c11336aabb0b3d6",
+  "score": 0.0,
+  "status": "scored",
+  "judge_calls": [
+    {
+      "status": "success",
+      "input_tokens": 399,
+      "output_tokens": 84,
+      "seconds": 0.75,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "29e8cd2a082401b79b9a08dc5a37774370ea8ee32b5a6dbe277adbadf30f6d10",
+      "completion": "{\n  \"claims\": [\n    \"$90.0\u202fbillion is equivalent to $90,007\u202fmillion.\"\n  ]\n}",
+      "finish_reason": "stop"
+    },
+    {
+      "status": "success",
+      "input_tokens": 543,
+      "output_tokens": 149,
+      "seconds": 0.8279999999995198,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "ab7d24678732a0d87211573a70da43b3c1d68042ddcf807d07bebdfda67c6c1c",
+      "completion": "{\n  \"claims\": [\n    \"The information is not available in the uploaded documents.\",\n    \"The provided context contains financial data for FY25 Q2, FY25 Q4, FY26 Q1, and FY25 Annual.\",\n    \"There is no document or data provided for Q4 FY26.\"\n  ]\n}",
+      "finish_reason": "stop"
+    },
+    {
+      "status": "success",
+      "input_tokens": 1046,
+      "output_tokens": 162,
+      "seconds": 0.9210000000002765,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "64db4e8afee4f078b818f100f597233a37752b3a1edd082c9d22faee372c6262",
+      "completion": "{\n  \"statements\": [\n    {\n      \"statement\": \"$90.0\u202fbillion is equivalent to $90,007\u202fmillion.\",\n      \"reason\": \"The context provides no financial figures, and mathematically $90.0\u202fbillion equals $90,000\u202fmillion, not $90,007\u202fmillion, so the statement cannot be inferred.\",\n      \"verdict\": 0\n    }\n  ]\n}",
+      "finish_reason": "stop"
+    },
+    {
+      "status": "success",
+      "input_tokens": 940,
+      "output_tokens": 340,
+      "seconds": 1.5,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "139c4580cd35b0724143c255c177b73aee2238e2fb2ba21348f8ab53b2d37276",
+      "completion": "{\n  \"statements\": [\n    {\n      \"statement\": \"The information is not available in the uploaded documents.\",\n      \"reason\": \"The context only provides a monetary figure and does not mention any documents or their availability, so this cannot be inferred.\",\n      \"verdict\": 0\n    },\n    {\n      \"statement\": \"The provided context contains financial data for FY25 Q2, FY25 Q4, FY26 Q1, and FY25 Annual.\",\n      \"reason\": \"The context contains only a single monetary amount and does not specify any fiscal periods, therefore this statement cannot be inferred.\",\n      \"verdict\": 0\n    },\n    {\n      \"statement\": \"There is no document or data provided for Q4 FY26.\",\n      \"reason\": \"The context does not reference any documents or specific quarters, so this claim cannot be directly inferred.\",\n      \"verdict\": 0\n    }\n  ]\n}",
+      "finish_reason": "stop"
+    }
+  ],
+  "human_review": false,
+  "wall_seconds": 14.360000000000582
+}

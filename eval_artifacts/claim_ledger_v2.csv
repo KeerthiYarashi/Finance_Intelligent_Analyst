@@ -1,0 +1,48 @@
+claim_id,claim_type,claimed_value,claim_description,source_file,source_key_or_line,verification_status
+CLM2-001,DATASET,13,Total Microsoft documents in identical evaluation corpus,eval_artifacts/paper_sections_v2.md,Section V.A.1,VERIFIED
+CLM2-002,DATASET,1326,Total chunks indexed in V0 13-document corpus,eval_artifacts/paper_sections_v2.md,Section V.A.1,VERIFIED
+CLM2-003,DATASET,955,Total chunks indexed in V1 13-document corpus,eval_artifacts/paper_sections_v2.md,Section V.A.1,VERIFIED
+CLM2-004,DATASET,20,Total evaluated benchmark queries,results/v0/evaluation_dataset.json,root length,VERIFIED
+CLM2-005,DATASET,17,Answerable evaluation queries,results/v0/evaluation_dataset.json,answerable==True,VERIFIED
+CLM2-006,DATASET,3,Unanswerable trap queries,results/v0/evaluation_dataset.json,answerable==False,VERIFIED
+CLM2-007,METRIC,4 / 20 (20.0%),V0 baseline Correct answers (13-doc pool),eval_artifacts/results.json,v0_baseline.overall.correct,VERIFIED
+CLM2-008,METRIC,0 / 20 (0.0%),V0 baseline Partial answers (13-doc pool),eval_artifacts/results.json,v0_baseline.overall.partial,VERIFIED
+CLM2-009,METRIC,0 / 20 (0.0%),V0 baseline Incorrect answers (13-doc pool),eval_artifacts/results.json,v0_baseline.overall.incorrect,VERIFIED
+CLM2-010,METRIC,3 / 20 (15.0%),V0 baseline Correct abstentions,eval_artifacts/results.json,v0_baseline.overall.correct_abstention,VERIFIED
+CLM2-011,METRIC,13 / 20 (65.0%),V0 baseline False abstentions,eval_artifacts/results.json,v0_baseline.overall.false_abstention,VERIFIED
+CLM2-012,METRIC,2 C / 0 P / 4 I,V0 baseline Numerical accuracy (n=6),eval_artifacts/results.json,v0_baseline.overall.numerical,VERIFIED
+CLM2-013,METRIC,1 / 14 (7.1%),V0 baseline Temporal correctness (n=14),eval_artifacts/results.json,v0_baseline.overall.temporal.correct,VERIFIED
+CLM2-014,METRIC,2 / 17 (11.8%),V0 baseline Citations Fully Correct,eval_artifacts/results.json,v0_baseline.overall.citations.full,VERIFIED
+CLM2-015,METRIC,3 / 17 (17.6%),V0 baseline Citations Partially Correct,eval_artifacts/results.json,v0_baseline.overall.citations.partial,VERIFIED
+CLM2-016,METRIC,12 / 17 (70.6%),V0 baseline Citations Incorrect,eval_artifacts/results.json,v0_baseline.overall.citations.incorrect,VERIFIED
+CLM2-017,METRIC,0.0588 (1/17),V0 baseline Recall@1 (13-doc pool),eval_artifacts/results.json,v0_baseline.retrieval.Recall@1,VERIFIED
+CLM2-018,METRIC,0.6471 (11/17),V0 baseline Recall@5 (13-doc pool),eval_artifacts/results.json,v0_baseline.retrieval.Recall@5,VERIFIED
+CLM2-019,METRIC,0.8235 (14/17),V0 baseline Recall@10 (13-doc pool),eval_artifacts/results.json,v0_baseline.retrieval.Recall@10,VERIFIED
+CLM2-020,METRIC,0.9412 (16/17),V0 baseline Recall@20 (13-doc pool),eval_artifacts/results.json,v0_baseline.retrieval.Recall@20,VERIFIED
+CLM2-021,METRIC,0.3022,V0 baseline MRR (13-doc pool),eval_artifacts/results.json,v0_baseline.retrieval.MRR,VERIFIED
+CLM2-022,METRIC,5 / 20 (25.0%),V1 system Correct answers on 13-doc corpus,eval_artifacts/results.json,v1_system.overall.correct,VERIFIED
+CLM2-023,METRIC,0 / 20 (0.0%),V1 system Partial answers on 13-doc corpus,eval_artifacts/results.json,v1_system.overall.partial,VERIFIED
+CLM2-024,METRIC,1 / 20 (5.0%),V1 system Incorrect answers on 13-doc corpus,eval_artifacts/results.json,v1_system.overall.incorrect,VERIFIED
+CLM2-025,METRIC,2 / 20 (10.0%),V1 system Correct abstentions,eval_artifacts/results.json,v1_system.overall.correct_abstention,VERIFIED
+CLM2-026,METRIC,11 / 20 (55.0%),V1 system False abstentions,eval_artifacts/results.json,v1_system.overall.false_abstention,VERIFIED
+CLM2-027,METRIC,1 C / 0 P / 5 I,V1 system Numerical accuracy (n=6),eval_artifacts/results.json,v1_system.overall.numerical,VERIFIED
+CLM2-028,METRIC,3 / 14 (21.4%),V1 system Temporal correctness (n=14),eval_artifacts/results.json,v1_system.overall.temporal.correct,VERIFIED
+CLM2-029,METRIC,2 / 17 (11.8%),V1 system Citations Fully Correct,eval_artifacts/results.json,v1_system.overall.citations.full,VERIFIED
+CLM2-030,METRIC,3 / 17 (17.6%),V1 system Citations Partially Correct,eval_artifacts/results.json,v1_system.overall.citations.partial,VERIFIED
+CLM2-031,METRIC,12 / 17 (70.6%),V1 system Citations Incorrect,eval_artifacts/results.json,v1_system.overall.citations.incorrect,VERIFIED
+CLM2-032,METRIC,0.0588 (1/17),V1 system Recall@1 (13-doc pool),eval_artifacts/results.json,v1_system.retrieval.Recall@1,VERIFIED
+CLM2-033,METRIC,0.2941 (5/17),V1 system Recall@5 (13-doc pool),eval_artifacts/results.json,v1_system.retrieval.Recall@5,VERIFIED
+CLM2-034,METRIC,0.4118 (7/17),V1 system Recall@10 (13-doc pool),eval_artifacts/results.json,v1_system.retrieval.Recall@10,VERIFIED
+CLM2-035,METRIC,0.6471 (11/17),V1 system Recall@20 (13-doc pool),eval_artifacts/results.json,v1_system.retrieval.Recall@20,VERIFIED
+CLM2-036,METRIC,0.1780,V1 system MRR (13-doc pool),eval_artifacts/results.json,v1_system.retrieval.MRR,VERIFIED
+CLM2-037,METRIC,0.0588,Dense-only ablation Recall@1 (13-doc pool),eval_artifacts/results.json,ablations.dense_only.Recall@1,VERIFIED
+CLM2-038,METRIC,0.2353,Dense-only ablation Recall@5 (13-doc pool),eval_artifacts/results.json,ablations.dense_only.Recall@5,VERIFIED
+CLM2-039,METRIC,0.4706,Dense-only ablation Recall@20 (13-doc pool),eval_artifacts/results.json,ablations.dense_only.Recall@20,VERIFIED
+CLM2-040,METRIC,0.1529,Dense-only ablation MRR (13-doc pool),eval_artifacts/results.json,ablations.dense_only.MRR,VERIFIED
+CLM2-041,METRIC,0.0588,Hybrid no-CE ablation Recall@1 (13-doc pool),eval_artifacts/results.json,ablations.hybrid_no_ce.Recall@1,VERIFIED
+CLM2-042,METRIC,0.2941,Hybrid no-CE ablation Recall@5 (13-doc pool),eval_artifacts/results.json,ablations.hybrid_no_ce.Recall@5,VERIFIED
+CLM2-043,METRIC,0.6471,Hybrid no-CE ablation Recall@20 (13-doc pool),eval_artifacts/results.json,ablations.hybrid_no_ce.Recall@20,VERIFIED
+CLM2-044,METRIC,0.1780,Hybrid no-CE ablation MRR (13-doc pool),eval_artifacts/results.json,ablations.hybrid_no_ce.MRR,VERIFIED
+CLM2-045,METRIC,0.0000,Hybrid CE ablation Recall@1 (13-doc pool),eval_artifacts/results.json,ablations.hybrid_ce.Recall@1,VERIFIED
+CLM2-046,METRIC,0.2941,Hybrid CE ablation Recall@5 (13-doc pool),eval_artifacts/results.json,ablations.hybrid_ce.Recall@5,VERIFIED
+CLM2-047,METRIC,0.1638,Hybrid CE ablation MRR (13-doc pool),eval_artifacts/results.json,ablations.hybrid_ce.MRR,VERIFIED

@@ -1,0 +1,268 @@
+{
+  "question_id": "Q03",
+  "question": "How much did Microsoft return to shareholders in Q2 FY26?",
+  "category": "direct_factual",
+  "answerable": true,
+  "expected_answer": "$12.7 billion in dividends and share repurchases",
+  "acceptable_keywords": [
+    "12.7"
+  ],
+  "relevant_sources": [
+    "PressReleaseFY26Q2.pdf"
+  ],
+  "relevant_pages": [
+    1
+  ],
+  "required_quarters": [
+    "Q2"
+  ],
+  "generated_answer": "Microsoft returned $12.7 billion to shareholders in the form of dividends and share repurchases in the second quarter of fiscal year 2026.\n\nSource: FY26_Q2_PressRelease.pdf, Page: 1",
+  "citations": [
+    {
+      "file": "FY25_Q2_PressRelease.pdf",
+      "page": 1,
+      "year": 2025,
+      "quarter": "Q2"
+    },
+    {
+      "file": "FY26_Q2_PressRelease.pdf",
+      "page": 2,
+      "year": 2026,
+      "quarter": "Q2"
+    },
+    {
+      "file": "FY25_Q1_PressRelease.pdf",
+      "page": 7,
+      "year": 2025,
+      "quarter": "Q1"
+    },
+    {
+      "file": "FY26_Q1_PressRelease.pdf",
+      "page": 2,
+      "year": 2026,
+      "quarter": "Q1"
+    }
+  ],
+  "retrieved_top20": [
+    {
+      "rank": 1,
+      "source": "FY25_Q2_PressRelease.pdf",
+      "page": 6,
+      "quarter": "Q2",
+      "year": 2025,
+      "score": 0.7659,
+      "snippet": "Total \u00a0$31,653 \u00a0 \u00a0$27,032 \u00a0 \u00a0$62,205 \u00a0 \u00a0$53,927 We have recast certain prior period amounts to conform to the way we int"
+    },
+    {
+      "rank": 2,
+      "source": "FY26_Q4_PressRelease.pdf",
+      "page": 1,
+      "quarter": "Q4",
+      "year": 2026,
+      "score": 0.7429,
+      "snippet": "currency), with the following business highlights:  \u2022 Windows OEM and Devices revenue decreased 7%   \u2022 XBOX content and "
+    },
+    {
+      "rank": 3,
+      "source": "FY26_Q2_PressRelease.pdf",
+      "page": 1,
+      "quarter": "Q2",
+      "year": 2026,
+      "score": 0.7228,
+      "snippet": "constant currency)  Microsoft returned $12.7 billion to shareholders in the form of dividends and share repurchases in t"
+    },
+    {
+      "rank": 4,
+      "source": "FY25_Q2_PressRelease.pdf",
+      "page": 0,
+      "quarter": "Q2",
+      "year": 2025,
+      "score": 0.7197,
+      "snippet": "Revenue in Intelligent Cloud was $25.5 billion and increased 19%, with the following business highlights: \u00b7         Serv"
+    },
+    {
+      "rank": 5,
+      "source": "FY25_Q4_PressRelease.pdf",
+      "page": 1,
+      "quarter": "Q4",
+      "year": 2025,
+      "score": 0.7112,
+      "snippet": "Twelve Months Ended June 30, \u00a0 \u00a0($ in millions, except per share amounts) Revenue Operating Income Net Income Diluted Ea"
+    },
+    {
+      "rank": 6,
+      "source": "FY25_Q4_PressRelease.pdf",
+      "page": 0,
+      "quarter": "Q4",
+      "year": 2025,
+      "score": 0.7088,
+      "snippet": "Microsoft returned $9.4 billion to shareholders in the form of dividends and share repurchases in the fourth quarter of "
+    },
+    {
+      "rank": 7,
+      "source": "FY25_Q3_PressRelease.pdf",
+      "page": 6,
+      "quarter": "Q3",
+      "year": 2025,
+      "score": 0.6943,
+      "snippet": "Total \u00a0$70,066 \u00a0 \u00a0$61,858 \u00a0 \u00a0$205,283 \u00a0 \u00a0$180,395 Operating Income \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 Productivity and Business Processes \u00a0$1"
+    },
+    {
+      "rank": 8,
+      "source": "FY26_Q1_PressRelease.pdf",
+      "page": 1,
+      "quarter": "Q1",
+      "year": 2026,
+      "score": 0.692,
+      "snippet": "highlights:  \u2022 Windows OEM and Devices revenue increased 6%  \u2022 Xbox content and services revenue increased 1% (relativel"
+    },
+    {
+      "rank": 9,
+      "source": "FY25_Q1_PressRelease.pdf",
+      "page": 0,
+      "quarter": "Q1",
+      "year": 2025,
+      "score": 0.6903,
+      "snippet": "Revenue in Intelligent Cloud was $24.1\u00a0billion and increased 20% (up 21% in constant currency), with the following busin"
+    },
+    {
+      "rank": 10,
+      "source": "FY25_Q2_PressRelease.pdf",
+      "page": 0,
+      "quarter": "Q2",
+      "year": 2025,
+      "score": 0.6842,
+      "snippet": "\ue700 Investor Relations Browse Prior Earnings Releases: Fiscal Year 2025 Quarter Q2 GO RESET FILTER \ue721 \ue70d Press Release & Web"
+    },
+    {
+      "rank": 11,
+      "source": "FY25_Annual_Report.pdf",
+      "page": 5,
+      "quarter": "Annual",
+      "year": 2025,
+      "score": 0.684,
+      "snippet": "in quarters on this journey to empower us all. Satya Nadella Chairman and Chief Executive Officer October 15, 2025 Finan"
+    },
+    {
+      "rank": 12,
+      "source": "FY26_Q3_PressRelease.pdf",
+      "page": 1,
+      "quarter": "Q3",
+      "year": 2026,
+      "score": 0.6827,
+      "snippet": "\u2022 Microsoft 365 Consumer cloud revenue increased 33% (up 29% in constant currency)   \u2022 LinkedIn revenue increased 12% (u"
+    },
+    {
+      "rank": 13,
+      "source": "FY25_Q1_PressRelease.pdf",
+      "page": 6,
+      "quarter": "Q1",
+      "year": 2025,
+      "score": 0.6813,
+      "snippet": "Total \u00a0$30,552 \u00a0$26,895 \u00a0 We have recast certain prior period amounts to conform to the way we internally manage and mon"
+    },
+    {
+      "rank": 14,
+      "source": "FY25_Q4_PressRelease.pdf",
+      "page": 3,
+      "quarter": "Q4",
+      "year": 2025,
+      "score": 0.6794,
+      "snippet": "Basic \u00a0$3.66 \u00a0$2.96 \u00a0$13.70 \u00a0$11.86 Diluted \u00a0$3.65 \u00a0$2.95 \u00a0$13.64 \u00a0$11.80 Weighted average shares outstanding: Basic 7,4"
+    },
+    {
+      "rank": 15,
+      "source": "FY25_Q2_PressRelease.pdf",
+      "page": 4,
+      "quarter": "Q2",
+      "year": 2025,
+      "score": 0.6711,
+      "snippet": "Short-term unearned revenue 45,508 57,582 Other current liabilities 20,286 19,185 Total current liabilities 108,882 125,"
+    },
+    {
+      "rank": 16,
+      "source": "FY25_Q3_PressRelease.pdf",
+      "page": 4,
+      "quarter": "Q3",
+      "year": 2025,
+      "score": 0.6699,
+      "snippet": "Short-term unearned revenue 44,636 57,582 Other current liabilities 22,937 19,185 Total current liabilities 114,206 125,"
+    },
+    {
+      "rank": 17,
+      "source": "FY25_Annual_Report.pdf",
+      "page": 65,
+      "quarter": "Annual",
+      "year": 2025,
+      "score": 0.6655,
+      "snippet": "Year Ended June 30, 2025 2024 2023 First Quarter 7 2,800 11 3,560 17 4,600 Second Quarter 8 3,500 7 2,800 20 4,600 Third"
+    },
+    {
+      "rank": 18,
+      "source": "FY25_Q3_PressRelease.pdf",
+      "page": 0,
+      "quarter": "Q3",
+      "year": 2025,
+      "score": 0.6651,
+      "snippet": "10% (up 12% in constant currency) \u00b7        LinkedIn revenue increased 7% (up 8% in constant currency) \u00b7        Dynamics "
+    },
+    {
+      "rank": 19,
+      "source": "FY25_Q4_PressRelease.pdf",
+      "page": 8,
+      "quarter": "Q4",
+      "year": 2025,
+      "score": 0.6614,
+      "snippet": "Sustainability $517.53 +$4.73\u00a0(+0.92%) Volume 17.82 Mil Market Cap 3842.94 Bil 52 Week High 553.72 52 Week Low 349.20 $5"
+    },
+    {
+      "rank": 20,
+      "source": "FY25_Q1_PressRelease.pdf",
+      "page": 7,
+      "quarter": "Q1",
+      "year": 2025,
+      "score": 0.6613,
+      "snippet": "Microsoft Corp (MSFT) What's new Surface Pro Surface Laptop Surface Laptop Ultra Surface RTX Spark Dev Box Explore Copil"
+    }
+  ],
+  "reranked_top4": [
+    {
+      "source": "FY25_Q2_PressRelease.pdf",
+      "page": 0,
+      "quarter": "Q2",
+      "snippet": "\ue700 Investor Relations Browse Prior Earnings Releases: Fiscal Year 2025 Quarter Q2 GO RESET FILTER \ue721 \ue70d Press Release & Web"
+    },
+    {
+      "source": "FY26_Q2_PressRelease.pdf",
+      "page": 1,
+      "quarter": "Q2",
+      "snippet": "constant currency)  Microsoft returned $12.7 billion to shareholders in the form of dividends and share repurchases in t"
+    },
+    {
+      "source": "FY25_Q1_PressRelease.pdf",
+      "page": 6,
+      "quarter": "Q1",
+      "snippet": "Total \u00a0$30,552 \u00a0$26,895 \u00a0 We have recast certain prior period amounts to conform to the way we internally manage and mon"
+    },
+    {
+      "source": "FY26_Q1_PressRelease.pdf",
+      "page": 1,
+      "quarter": "Q1",
+      "snippet": "highlights:  \u2022 Windows OEM and Devices revenue increased 6%  \u2022 Xbox content and services revenue increased 1% (relativel"
+    }
+  ],
+  "latency": {
+    "retrieval": 0.03919672966003418,
+    "reranking": 3.0634162425994873,
+    "generation": 45.4835090637207,
+    "total": 48.586122035980225
+  },
+  "git_commit_hash": "1891c9a7395451dc8c686f5b110f49be8fa81d6e",
+  "config": "v0_baseline_13docs",
+  "id": "Q03",
+  "answer": "Microsoft returned $12.7 billion to shareholders in the form of dividends and share repurchases in the second quarter of fiscal year 2026.\n\nSource: FY26_Q2_PressRelease.pdf, Page: 1",
+  "sources": [],
+  "full_context_unavailable": true,
+  "original_trace_sha256": "bda03c1ccad6dc51b38ba02579d29c74094b8fc376dc124f1d95f54c15c14439",
+  "original_trace": "eval_artifacts\\raw\\v0_full_13docs\\Q03.json"
+}

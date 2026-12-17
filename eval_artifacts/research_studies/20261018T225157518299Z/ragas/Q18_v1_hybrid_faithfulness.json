@@ -1,0 +1,38 @@
+{
+  "id": "Q18",
+  "system": "v1_hybrid",
+  "metric": "faithfulness",
+  "trace_sha256": "d83ea00f7707a419cc179a2f2498aaff3d1eff986ea51defd05565c42eb642d3",
+  "score": null,
+  "status": "error",
+  "judge_calls": [
+    {
+      "status": "success",
+      "input_tokens": 486,
+      "output_tokens": 176,
+      "seconds": 0.8590000000003783,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "6ee944da269d0fd1875f1cafc250e8345ba98f6bca3564e8bedad7e8e112662e",
+      "completion": "{\n  \"statements\": [\n    \"The provided context does not contain verified data for Apple's revenue.\",\n    \"The documents exclusively cover Microsoft's financial results for the fiscal year ended June 30, 2026.\",\n    \"The evidence is insufficient to answer the question about Apple's revenue in Q4 2026.\"\n  ]\n}",
+      "finish_reason": "stop"
+    },
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    },
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    },
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    }
+  ],
+  "human_review": false,
+  "error_class": "RateLimitError",
+  "wall_seconds": 133.28099999999904
+}

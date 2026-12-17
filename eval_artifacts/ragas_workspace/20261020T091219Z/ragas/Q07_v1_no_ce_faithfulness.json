@@ -1,0 +1,43 @@
+{
+  "id": "Q07",
+  "system": "v1_no_ce",
+  "metric": "faithfulness",
+  "trace_sha256": "5449ddc93c43d0c22b1869398e28ac97b4b14394bcce7e3d6b4fd2a8ff7b3d68",
+  "score": null,
+  "status": "error",
+  "judge_calls": [
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    },
+    {
+      "status": "success",
+      "input_tokens": 716,
+      "output_tokens": 347,
+      "seconds": 61.31299999999828,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "008f1962b5c08d919b73db5a3d7d42b90be80932893702f4a0c0945423e5f133",
+      "completion": "{\n  \"statements\": [\n    \"The answer states that the provided context does not contain enough evidence to determine the specific Year-over-Year revenue growth rate for total company revenue in Q4 FY26.\",\n    \"The answer lists a YoY growth rate of 43% for Azure and other cloud services revenue, citing Source 1.\",\n    \"The answer lists a YoY growth rate of 27% for Microsoft Cloud revenue, citing Source 3.\",\n    \"The answer lists a YoY growth rate of (7)% for Windows OEM and Devices revenue, citing Source 2.\",\n    \"The answer lists a YoY growth rate of (10)% for XBOX content and services revenue, citing Source 2.\",\n    \"The answer lists a YoY growth rate of 10%/9% for Search advertising revenue (ex TAC), citing Source 2.\",\n    \"The answer lists a YoY growth rate of 14% for Microsoft 365 Commercial cloud revenue, citing Source 4.\",\n    \"The answer lists a YoY growth rate of 12%/10% for LinkedIn revenue, citing Source 4.\",\n    \"The answer lists a YoY growth rate of 13%/12% for Dynamics 365 revenue, citing Source 4.\",\n    \"The answer concludes that no table or figure for total consolidated revenue or its YoY growth rate for Q4 FY26 is provided in the context.\",\n    \"The answer concludes that the overall YoY revenue growth rate for the company for Q4 FY26 cannot be provided.\"\n  ]\n}",
+      "finish_reason": "stop"
+    },
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    },
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    },
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    }
+  ],
+  "human_review": false,
+  "error_class": "RateLimitError",
+  "wall_seconds": 193.65699999999924
+}

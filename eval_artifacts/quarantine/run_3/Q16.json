@@ -1,0 +1,336 @@
+{
+  "question_id": "Q16",
+  "run_id": 3,
+  "config": "v1_hybrid_grounded",
+  "git_commit_hash": "1891c9a7395451dc8c686f5b110f49be8fa81d6e",
+  "timestamp": "2026-10-12T20:24:29.388127",
+  "query": "Was a per-share dividend amount and record date declared?",
+  "category": "abstention",
+  "answerable": false,
+  "expected_answer": "Not available \u2014 press releases mention total dividends but not per-share amounts or record dates",
+  "acceptable_keywords": [
+    "not available",
+    "not provided",
+    "not specified"
+  ],
+  "relevant_sources": [],
+  "required_quarters": [],
+  "analysis": {
+    "query": "Was a per-share dividend amount and record date declared?",
+    "query_type": "FACTUAL",
+    "requires_calculation": false,
+    "requires_visual_reasoning": false,
+    "requires_multi_document": false,
+    "is_conversational": false,
+    "is_conceptual": false
+  },
+  "rewritten_query": "Was a per-share dividend amount and record date declared?",
+  "retrieved_candidates_count": 20,
+  "retrieved_candidates": [
+    {
+      "rank": 1,
+      "chunk_id": "chk_11ce5177d5b662a0",
+      "document_id": "msft_fy25_annual_annual",
+      "source_file": "msft_fy25_annual_annual",
+      "cross_encoder_score": 6.23377799987793
+    },
+    {
+      "rank": 2,
+      "chunk_id": "chk_b1113666f5c459ad",
+      "document_id": "msft_fy25_annual_annual",
+      "source_file": "msft_fy25_annual_annual",
+      "cross_encoder_score": 5.581446170806885
+    },
+    {
+      "rank": 3,
+      "chunk_id": "chk_d801ae8bf6197f95",
+      "document_id": "msft_fy25_annual_annual",
+      "source_file": "msft_fy25_annual_annual",
+      "cross_encoder_score": -1.4304628372192383
+    },
+    {
+      "rank": 4,
+      "chunk_id": "chk_e341d50f89a663cf",
+      "document_id": "msft_fy25_annual_annual",
+      "source_file": "msft_fy25_annual_annual",
+      "cross_encoder_score": -1.4780819416046143
+    },
+    {
+      "rank": 5,
+      "chunk_id": "chk_990f72efc8d0772a",
+      "document_id": "msft_fy25_annual_annual",
+      "source_file": "msft_fy25_annual_annual",
+      "cross_encoder_score": -1.6348662376403809
+    },
+    {
+      "rank": 6,
+      "chunk_id": "chk_7213e349cbaa2d5e",
+      "document_id": "msft_fy25_annual_annual",
+      "source_file": "msft_fy25_annual_annual",
+      "cross_encoder_score": -2.8051862716674805
+    },
+    {
+      "rank": 7,
+      "chunk_id": "chk_0920c7f2b5601118",
+      "document_id": "msft_fy25_annual_annual",
+      "source_file": "msft_fy25_annual_annual",
+      "cross_encoder_score": -3.5530762672424316
+    },
+    {
+      "rank": 8,
+      "chunk_id": "chk_f9a25f9845ffccfa",
+      "document_id": "msft_fy25_annual_annual",
+      "source_file": "msft_fy25_annual_annual",
+      "cross_encoder_score": -3.7181923389434814
+    },
+    {
+      "rank": 9,
+      "chunk_id": "chk_9f45af261f729298",
+      "document_id": "msft_fy25_annual_annual",
+      "source_file": "msft_fy25_annual_annual",
+      "cross_encoder_score": -7.551885604858398
+    },
+    {
+      "rank": 10,
+      "chunk_id": "chk_ab9c7000aef708cb",
+      "document_id": "msft_fy25_annual_annual",
+      "source_file": "msft_fy25_annual_annual",
+      "cross_encoder_score": -8.303642272949219
+    },
+    {
+      "rank": 11,
+      "chunk_id": "chk_4c3ac3ce0b17f60d",
+      "document_id": "msft_fy25_q3_earnings",
+      "source_file": "msft_fy25_q3_earnings",
+      "cross_encoder_score": -9.591203689575195
+    },
+    {
+      "rank": 12,
+      "chunk_id": "chk_82491fc118dabf94",
+      "document_id": "msft_fy25_annual_annual",
+      "source_file": "msft_fy25_annual_annual",
+      "cross_encoder_score": -9.873124122619629
+    },
+    {
+      "rank": 13,
+      "chunk_id": "chk_c36d6a20632873e2",
+      "document_id": "msft_fy25_annual_annual",
+      "source_file": "msft_fy25_annual_annual",
+      "cross_encoder_score": -10.510784149169922
+    },
+    {
+      "rank": 14,
+      "chunk_id": "chk_cef38e31e7d09513",
+      "document_id": "msft_fy25_annual_annual",
+      "source_file": "msft_fy25_annual_annual",
+      "cross_encoder_score": -11.120940208435059
+    },
+    {
+      "rank": 15,
+      "chunk_id": "chk_f49bfcdd7e69550d",
+      "document_id": "msft_fy25_annual_annual",
+      "source_file": "msft_fy25_annual_annual",
+      "cross_encoder_score": -11.162900924682617
+    },
+    {
+      "rank": 16,
+      "chunk_id": "chk_3b1ed27f7e50b8db",
+      "document_id": "msft_fy25_q4_earnings",
+      "source_file": "msft_fy25_q4_earnings",
+      "cross_encoder_score": -11.187166213989258
+    },
+    {
+      "rank": 17,
+      "chunk_id": "chk_d13cdf4059014f77",
+      "document_id": "msft_fy25_annual_annual",
+      "source_file": "msft_fy25_annual_annual",
+      "cross_encoder_score": -11.20230484008789
+    },
+    {
+      "rank": 18,
+      "chunk_id": "chk_d662df509ffd21ad",
+      "document_id": "msft_fy25_annual_annual",
+      "source_file": "msft_fy25_annual_annual",
+      "cross_encoder_score": -11.231201171875
+    },
+    {
+      "rank": 19,
+      "chunk_id": "chk_c9645461b1267da6",
+      "document_id": "msft_fy25_annual_annual",
+      "source_file": "msft_fy25_annual_annual",
+      "cross_encoder_score": -11.268278121948242
+    },
+    {
+      "rank": 20,
+      "chunk_id": "chk_81d1192896605f67",
+      "document_id": "msft_fy25_annual_annual",
+      "source_file": "msft_fy25_annual_annual",
+      "cross_encoder_score": -11.313714981079102
+    }
+  ],
+  "reranked_chunks": [
+    {
+      "rank": 1,
+      "chunk_id": "chk_fb90a39a3be9b237",
+      "document_id": "msft_fy26_q3_earnings",
+      "source_file": "PressReleaseFY26Q3.pdf",
+      "page": 3,
+      "cross_encoder_score": -3.6502416133880615,
+      "content_preview": "| Three Months Ended March 31,              | Three Months Ended March 31,   | Three Months Ended March 31,   | Three Mo"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "chk_96c873891f073802",
+      "document_id": "msft_fy26_q4_earnings",
+      "source_file": "PressReleaseFY26Q4.pdf",
+      "page": 4,
+      "cross_encoder_score": -6.339667797088623,
+      "content_preview": "| ($ in millions, except per share amounts)   | 2026               | 2026                   | 2025               | 2025 "
+    },
+    {
+      "rank": 3,
+      "chunk_id": "chk_25aafeca52ce2e62",
+      "document_id": "msft_fy26_q1_earnings",
+      "source_file": "PressReleaseFY26Q1.pdf",
+      "page": 3,
+      "cross_encoder_score": -7.4578704833984375,
+      "content_preview": "| ($ in millions, except per share amounts)   | Revenue   | Operating Income   | Net Income   | Diluted Earnings per Sha"
+    },
+    {
+      "rank": 4,
+      "chunk_id": "chk_5b69c5b5ae66fe3f",
+      "document_id": "msft_fy26_q1_earnings",
+      "source_file": "PressReleaseFY26Q1.pdf",
+      "page": 1,
+      "cross_encoder_score": -7.596948146820068,
+      "content_preview": "| ($ in millions, except per share amounts)          | Net Income   | Diluted Earnings per Share   |\n|------------------"
+    }
+  ],
+  "expanded_context": "SOURCE 1 [Directly Retrieved]\nEvidence IDs: ev_417e9e8e\nDocument: msft_fy26_q3_earnings\nPage: 3\nSection: None\nContent:\n| Three Months Ended March 31,              | Three Months Ended March 31,   | Three Months Ended March 31,   | Three Months Ended March 31,   | Three Months Ended March 31,   | Three Months Ended March 31,   | Three Months Ended March 31,   | Three Months Ended March 31,   | Three Months Ended March 31,   | Three Months Ended March 31,   |\n|-------------------------------------------|--------------------------------|--------------------------------|--------------------------------|--------------------------------|--------------------------------|--------------------------------|--------------------------------|--------------------------------|--------------------------------|\n| ($ in millions, except per share amounts) | 2026                           | 2026                           | 2025                           | 2025                           | Percentage Change Y/Y          | Percentage Change Y/Y          |                                | Percentage Change Y/Y          | Percentage Change Y/Y          |\n| ($ in millions, except per share amounts) | As Reported (GAAP)             | As Adjusted (non-GAAP)         | As Reported (GAAP)             | As Adjusted (non-GAAP)         | GAAP                           | Non- GAAP                      | Constant Currency Impact       | Constant Currency              | Non-GAAP Constant Currency     |\n| Revenue                                   | $82,886                        | -                              | $70,066                        | -                              | 18%                            | -                              | $2,067                         | 15%                            | -                              |\n| Operating Income                          | $38,398                        | -                              | $32,000                        | -                              | 20%                            | -                              | $1,300                         | 16%                            | -                              |\n| Net Income                                | $31,778                        | $31,792                        | $25,824                        | $26,407                        | 23%                            | 20%                            | $740                           | 20%                            | 18%                            |\n| Diluted Earnings per Share                | $4.27                          | $4.27                          | $3.46                          | $3.54                          | 23%                            | 21%                            | $0.10                          | 21%                            | 18%                            |\n\nSOURCE 2 [Directly Retrieved]\nEvidence IDs: ev_921566c8\nDocument: msft_fy26_q4_earnings\nPage: 4\nSection: None\nContent:\n| ($ in millions, except per share amounts)   | 2026               | 2026                   | 2025               | 2025                   | Percentage Change Y/Y   | Percentage Change Y/Y   |                          | Percentage Change Y/Y   | Percentage Change Y/Y      |\n|---------------------------------------------|--------------------|------------------------|--------------------|------------------------|-------------------------|-------------------------|--------------------------|-------------------------|----------------------------|\n| ($ in millions, except per share amounts)   | As Reported (GAAP) | As Adjusted (non-GAAP) | As Reported (GAAP) | As Adjusted (non-GAAP) | GAAP                    | Non- GAAP               | Constant Currency Impact | Constant Currency       | Non-GAAP Constant Currency |\n| Revenue                                     | $331,839           | -                      | $281,724           | -                      | 18%                     | -                       | $4,445                   | 16%                     | -                          |\n| Operating Income                            | $155,237           | -                      | $128,528           | -                      | 21%                     | -                       | $2,896                   | 19%                     | -                          |\n| Net Income                                  | $133,749           | $128,786               | $101,832           | $105,452               | 31%                     | 22%                     | $1,772                   | 30%                     | 20%                        |\n| Diluted Earnings per Share                  | $17.95             | $17.28                 | $13.64             | $14.13                 | 32%                     | 22%                     | $0.24                    | 30%                     | 21%                        |\n\nSOURCE 3 [Directly Retrieved]\nEvidence IDs: ev_93238b69\nDocument: msft_fy26_q1_earnings\nPage: 3\nSection: None\nContent:\n| ($ in millions, except per share amounts)   | Revenue   | Operating Income   | Net Income   | Diluted Earnings per Share   |\n|---------------------------------------------|-----------|--------------------|--------------|------------------------------|\n| 2024 As Reported (GAAP)                     | $65,585   | $30,552            | $24,667      | $3.30                        |\n| 2024 As Adjusted (non-GAAP)                 | $65,585   | $30,552            | $25,190      | $3.37                        |\n| 2025 As Reported (GAAP)                     | $77,673   | $37,961            | $27,747      | $3.72                        |\n| 2025 As Adjusted (non-GAAP)                 | $77,673   | $37,961            | $30,833      | $4.13                        |\n| Percentage Change Y/Y (GAAP)                | 18%       | 24%                | 12%          | 13%                          |\n| Percentage Change Y/Y (non-GAAP)            | 18%       | 24%                | 22%          | 23%                          |\n| Constant Currency Impact                    | $1,015    | $730               | $430         | $0.06                        |\n\nSOURCE 4 [Directly Retrieved]\nEvidence IDs: ev_a32ba394\nDocument: msft_fy26_q1_earnings\nPage: 1\nSection: None\nContent:\n| ($ in millions, except per share amounts)          | Net Income   | Diluted Earnings per Share   |\n|----------------------------------------------------|--------------|------------------------------|\n| 2024 As Reported (GAAP)                            | $24,667      | $3.30                        |\n| Impact from investments in OpenAI                  | 523          | 0.07                         |\n| 2024 As Adjusted (non-GAAP)                        | $25,190      | $3.37                        |\n| 2025 As Reported (GAAP)                            | $27,747      | $3.72                        |\n| Impact from investments in OpenAI                  | 3,086        | 0.41                         |\n| 2025 As Adjusted (non-GAAP)                        | $30,833      | $4.13                        |\n| Percentage Change Y/Y (GAAP)                       | 12%          | 13%                          |\n| Percentage Change Y/Y Constant Currency            | 11%          | 11%                          |\n| Percentage Change Y/Y (non-GAAP)                   | 22%          | 23%                          |\n| Percentage Change Y/Y (non-GAAP) Constant Currency | 21%          | 21%                          |\n",
+  "sources": [
+    {
+      "chunk_id": "chk_fb90a39a3be9b237",
+      "document_id": "msft_fy26_q3_earnings",
+      "file": "PressReleaseFY26Q3.pdf",
+      "page": 3,
+      "section": null,
+      "content": "| Three Months Ended March 31,              | Three Months Ended March 31,   | Three Months Ended March 31,   | Three Months Ended March 31,   | Three Months Ended March 31,   | Three Months Ended March 31,   | Three Months Ended March 31,   | Three Months Ended March 31,   | Three Months Ended March 31,   | Three Months Ended March 31,   |\n|-------------------------------------------|--------------------------------|--------------------------------|--------------------------------|--------------------------------|--------------------------------|--------------------------------|--------------------------------|--------------------------------|--------------------------------|\n| ($ in millions, except per share amounts) | 2026                           | 2026                           | 2025                           | 2025                           | Percentage Change Y/Y          | Percentage Change Y/Y          |                                | Percentage Change Y/Y          | Percentage Change Y/Y          |\n| ($ in millions, except per share amounts) | As Reported (GAAP)             | As Adjusted (non-GAAP)         | As Reported (GAAP)             | As Adjusted (non-GAAP)         | GAAP                           | Non- GAAP                      | Constant Currency Impact       | Constant Currency              | Non-GAAP Constant Currency     |\n| Revenue                                   | $82,886                        | -                              | $70,066                        | -                              | 18%                            | -                              | $2,067                         | 15%                            | -                              |\n| Operating Income                          | $38,398                        | -                              | $32,000                        | -                              | 20%                            | -                              | $1,300                         | 16%                            | -                              |\n| Net Income                                | $31,778                        | $31,792                        | $25,824                        | $26,407                        | 23%                            | 20%                            | $740                           | 20%                            | 18%                            |\n| Diluted Earnings per Share                | $4.27                          | $4.27                          | $3.46                          | $3.54                          | 23%                            | 21%                            | $0.10                          | 21%                            | 18%                            |",
+      "evidence_ids": [
+        "ev_417e9e8e"
+      ]
+    },
+    {
+      "chunk_id": "chk_96c873891f073802",
+      "document_id": "msft_fy26_q4_earnings",
+      "file": "PressReleaseFY26Q4.pdf",
+      "page": 4,
+      "section": null,
+      "content": "| ($ in millions, except per share amounts)   | 2026               | 2026                   | 2025               | 2025                   | Percentage Change Y/Y   | Percentage Change Y/Y   |                          | Percentage Change Y/Y   | Percentage Change Y/Y      |\n|---------------------------------------------|--------------------|------------------------|--------------------|------------------------|-------------------------|-------------------------|--------------------------|-------------------------|----------------------------|\n| ($ in millions, except per share amounts)   | As Reported (GAAP) | As Adjusted (non-GAAP) | As Reported (GAAP) | As Adjusted (non-GAAP) | GAAP                    | Non- GAAP               | Constant Currency Impact | Constant Currency       | Non-GAAP Constant Currency |\n| Revenue                                     | $331,839           | -                      | $281,724           | -                      | 18%                     | -                       | $4,445                   | 16%                     | -                          |\n| Operating Income                            | $155,237           | -                      | $128,528           | -                      | 21%                     | -                       | $2,896                   | 19%                     | -                          |\n| Net Income                                  | $133,749           | $128,786               | $101,832           | $105,452               | 31%                     | 22%                     | $1,772                   | 30%                     | 20%                        |\n| Diluted Earnings per Share                  | $17.95             | $17.28                 | $13.64             | $14.13                 | 32%                     | 22%                     | $0.24                    | 30%                     | 21%                        |",
+      "evidence_ids": [
+        "ev_921566c8"
+      ]
+    },
+    {
+      "chunk_id": "chk_25aafeca52ce2e62",
+      "document_id": "msft_fy26_q1_earnings",
+      "file": "PressReleaseFY26Q1.pdf",
+      "page": 3,
+      "section": null,
+      "content": "| ($ in millions, except per share amounts)   | Revenue   | Operating Income   | Net Income   | Diluted Earnings per Share   |\n|---------------------------------------------|-----------|--------------------|--------------|------------------------------|\n| 2024 As Reported (GAAP)                     | $65,585   | $30,552            | $24,667      | $3.30                        |\n| 2024 As Adjusted (non-GAAP)                 | $65,585   | $30,552            | $25,190      | $3.37                        |\n| 2025 As Reported (GAAP)                     | $77,673   | $37,961            | $27,747      | $3.72                        |\n| 2025 As Adjusted (non-GAAP)                 | $77,673   | $37,961            | $30,833      | $4.13                        |\n| Percentage Change Y/Y (GAAP)                | 18%       | 24%                | 12%          | 13%                          |\n| Percentage Change Y/Y (non-GAAP)            | 18%       | 24%                | 22%          | 23%                          |\n| Constant Currency Impact                    | $1,015    | $730               | $430         | $0.06                        |",
+      "evidence_ids": [
+        "ev_93238b69"
+      ]
+    },
+    {
+      "chunk_id": "chk_5b69c5b5ae66fe3f",
+      "document_id": "msft_fy26_q1_earnings",
+      "file": "PressReleaseFY26Q1.pdf",
+      "page": 1,
+      "section": null,
+      "content": "| ($ in millions, except per share amounts)          | Net Income   | Diluted Earnings per Share   |\n|----------------------------------------------------|--------------|------------------------------|\n| 2024 As Reported (GAAP)                            | $24,667      | $3.30                        |\n| Impact from investments in OpenAI                  | 523          | 0.07                         |\n| 2024 As Adjusted (non-GAAP)                        | $25,190      | $3.37                        |\n| 2025 As Reported (GAAP)                            | $27,747      | $3.72                        |\n| Impact from investments in OpenAI                  | 3,086        | 0.41                         |\n| 2025 As Adjusted (non-GAAP)                        | $30,833      | $4.13                        |\n| Percentage Change Y/Y (GAAP)                       | 12%          | 13%                          |\n| Percentage Change Y/Y Constant Currency            | 11%          | 11%                          |\n| Percentage Change Y/Y (non-GAAP)                   | 22%          | 23%                          |\n| Percentage Change Y/Y (non-GAAP) Constant Currency | 21%          | 21%                          |",
+      "evidence_ids": [
+        "ev_a32ba394"
+      ]
+    }
+  ],
+  "generated_answer": "Based on the provided context, there is no information regarding a declared per-share dividend amount or a record date. The documents provided (Sources 1, 2, 3, and 4) contain financial performance data such as Revenue, Operating Income, Net Income, and Diluted Earnings per Share for various quarters of Microsoft's fiscal year 2026 and 2025, but they do not mention dividends.\n\nTherefore, I cannot answer this question using the provided context.",
+  "citations": [
+    {
+      "chunk_id": "chk_fb90a39a3be9b237",
+      "document_id": "msft_fy26_q3_earnings",
+      "file": "PressReleaseFY26Q3.pdf",
+      "page": 3,
+      "section": null,
+      "content": "| Three Months Ended March 31,              | Three Months Ended March 31,   | Three Months Ended March 31,   | Three Months Ended March 31,   | Three Months Ended March 31,   | Three Months Ended March 31,   | Three Months Ended March 31,   | Three Months Ended March 31,   | Three Months Ended March 31,   | Three Months Ended March 31,   |\n|-------------------------------------------|--------------------------------|--------------------------------|--------------------------------|--------------------------------|--------------------------------|--------------------------------|--------------------------------|--------------------------------|--------------------------------|\n| ($ in millions, except per share amounts) | 2026                           | 2026                           | 2025                           | 2025                           | Percentage Change Y/Y          | Percentage Change Y/Y          |                                | Percentage Change Y/Y          | Percentage Change Y/Y          |\n| ($ in millions, except per share amounts) | As Reported (GAAP)             | As Adjusted (non-GAAP)         | As Reported (GAAP)             | As Adjusted (non-GAAP)         | GAAP                           | Non- GAAP                      | Constant Currency Impact       | Constant Currency              | Non-GAAP Constant Currency     |\n| Revenue                                   | $82,886                        | -                              | $70,066                        | -                              | 18%                            | -                              | $2,067                         | 15%                            | -                              |\n| Operating Income                          | $38,398                        | -                              | $32,000                        | -                              | 20%                            | -                              | $1,300                         | 16%                            | -                              |\n| Net Income                                | $31,778                        | $31,792                        | $25,824                        | $26,407                        | 23%                            | 20%                            | $740                           | 20%                            | 18%                            |\n| Diluted Earnings per Share                | $4.27                          | $4.27                          | $3.46                          | $3.54                          | 23%                            | 21%                            | $0.10                          | 21%                            | 18%                            |",
+      "evidence_ids": [
+        "ev_417e9e8e"
+      ]
+    },
+    {
+      "chunk_id": "chk_96c873891f073802",
+      "document_id": "msft_fy26_q4_earnings",
+      "file": "PressReleaseFY26Q4.pdf",
+      "page": 4,
+      "section": null,
+      "content": "| ($ in millions, except per share amounts)   | 2026               | 2026                   | 2025               | 2025                   | Percentage Change Y/Y   | Percentage Change Y/Y   |                          | Percentage Change Y/Y   | Percentage Change Y/Y      |\n|---------------------------------------------|--------------------|------------------------|--------------------|------------------------|-------------------------|-------------------------|--------------------------|-------------------------|----------------------------|\n| ($ in millions, except per share amounts)   | As Reported (GAAP) | As Adjusted (non-GAAP) | As Reported (GAAP) | As Adjusted (non-GAAP) | GAAP                    | Non- GAAP               | Constant Currency Impact | Constant Currency       | Non-GAAP Constant Currency |\n| Revenue                                     | $331,839           | -                      | $281,724           | -                      | 18%                     | -                       | $4,445                   | 16%                     | -                          |\n| Operating Income                            | $155,237           | -                      | $128,528           | -                      | 21%                     | -                       | $2,896                   | 19%                     | -                          |\n| Net Income                                  | $133,749           | $128,786               | $101,832           | $105,452               | 31%                     | 22%                     | $1,772                   | 30%                     | 20%                        |\n| Diluted Earnings per Share                  | $17.95             | $17.28                 | $13.64             | $14.13                 | 32%                     | 22%                     | $0.24                    | 30%                     | 21%                        |",
+      "evidence_ids": [
+        "ev_921566c8"
+      ]
+    },
+    {
+      "chunk_id": "chk_25aafeca52ce2e62",
+      "document_id": "msft_fy26_q1_earnings",
+      "file": "PressReleaseFY26Q1.pdf",
+      "page": 3,
+      "section": null,
+      "content": "| ($ in millions, except per share amounts)   | Revenue   | Operating Income   | Net Income   | Diluted Earnings per Share   |\n|---------------------------------------------|-----------|--------------------|--------------|------------------------------|\n| 2024 As Reported (GAAP)                     | $65,585   | $30,552            | $24,667      | $3.30                        |\n| 2024 As Adjusted (non-GAAP)                 | $65,585   | $30,552            | $25,190      | $3.37                        |\n| 2025 As Reported (GAAP)                     | $77,673   | $37,961            | $27,747      | $3.72                        |\n| 2025 As Adjusted (non-GAAP)                 | $77,673   | $37,961            | $30,833      | $4.13                        |\n| Percentage Change Y/Y (GAAP)                | 18%       | 24%                | 12%          | 13%                          |\n| Percentage Change Y/Y (non-GAAP)            | 18%       | 24%                | 22%          | 23%                          |\n| Constant Currency Impact                    | $1,015    | $730               | $430         | $0.06                        |",
+      "evidence_ids": [
+        "ev_93238b69"
+      ]
+    },
+    {
+      "chunk_id": "chk_5b69c5b5ae66fe3f",
+      "document_id": "msft_fy26_q1_earnings",
+      "file": "PressReleaseFY26Q1.pdf",
+      "page": 1,
+      "section": null,
+      "content": "| ($ in millions, except per share amounts)          | Net Income   | Diluted Earnings per Share   |\n|----------------------------------------------------|--------------|------------------------------|\n| 2024 As Reported (GAAP)                            | $24,667      | $3.30                        |\n| Impact from investments in OpenAI                  | 523          | 0.07                         |\n| 2024 As Adjusted (non-GAAP)                        | $25,190      | $3.37                        |\n| 2025 As Reported (GAAP)                            | $27,747      | $3.72                        |\n| Impact from investments in OpenAI                  | 3,086        | 0.41                         |\n| 2025 As Adjusted (non-GAAP)                        | $30,833      | $4.13                        |\n| Percentage Change Y/Y (GAAP)                       | 12%          | 13%                          |\n| Percentage Change Y/Y Constant Currency            | 11%          | 11%                          |\n| Percentage Change Y/Y (non-GAAP)                   | 22%          | 23%                          |\n| Percentage Change Y/Y (non-GAAP) Constant Currency | 21%          | 21%                          |",
+      "evidence_ids": [
+        "ev_a32ba394"
+      ]
+    }
+  ],
+  "validation": {
+    "status": "PASS",
+    "question": "Was a per-share dividend amount and record date declared?",
+    "citation_results": [],
+    "numerical_validation": {
+      "status": "NOT_APPLICABLE"
+    },
+    "evidence_grounding": "PASS",
+    "issues": [],
+    "validated_evidence_ids": [
+      "ev_921566c8",
+      "ev_417e9e8e",
+      "ev_a32ba394",
+      "ev_93238b69"
+    ]
+  },
+  "retry_count": 0,
+  "abstention": {
+    "abstained": false,
+    "reason": "NONE",
+    "message": "",
+    "final_validation_status": "PASS",
+    "original_answer": "Based on the provided context, there is no information regarding a declared per-share dividend amount or a record date. The documents provided (Sources 1, 2, 3, and 4) contain financial performance data such as Revenue, Operating Income, Net Income, and Diluted Earnings per Share for various quarters of Microsoft's fiscal year 2026 and 2025, but they do not mention dividends.\n\nTherefore, I cannot answer this question using the provided context."
+  },
+  "is_abstained": false,
+  "latency": {
+    "retrieval": 1.9831523895263672,
+    "reranking": 1.1944501399993896,
+    "expansion": 0.8395600318908691,
+    "generation": 10.568008661270142,
+    "validation": 0.0,
+    "total": 14.585171222686768
+  }
+}

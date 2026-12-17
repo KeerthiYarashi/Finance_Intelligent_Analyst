@@ -1,0 +1,48 @@
+{
+  "id": "Q05",
+  "system": "v1",
+  "metric": "context_precision",
+  "trace_sha256": "c16bd818f82b1ce47e3f1d77c0a49f917ae76516b4abea0076805b37923853a0",
+  "score": null,
+  "status": "error",
+  "judge_calls": [
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    },
+    {
+      "status": "success",
+      "input_tokens": 396,
+      "output_tokens": 91,
+      "seconds": 121.98400000000038,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "6ed4e0aa1f1b947d832dae4bcab2aed3f89b577b89317d12218ffd526558111a",
+      "completion": "{\"claims\":[\"The amount mentioned is $37 billion.\",\"It is reported as up 123%.\"]}",
+      "finish_reason": "stop"
+    },
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    },
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    },
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    },
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    }
+  ],
+  "human_review": false,
+  "error_class": "RateLimitError",
+  "wall_seconds": 120.375
+}

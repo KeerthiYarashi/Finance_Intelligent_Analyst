@@ -1,0 +1,48 @@
+{
+  "id": "Q04",
+  "system": "v1_graph_end_to_end",
+  "metric": "factual_correctness",
+  "trace_sha256": "fe609026da172474f51cada94ac4adf84d1d7d91c3a8baf16a0001174d096e6a",
+  "score": null,
+  "status": "error",
+  "judge_calls": [
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    },
+    {
+      "status": "success",
+      "input_tokens": 399,
+      "output_tokens": 77,
+      "seconds": 1.140000000001237,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "450bca4b57fabde0ff552ac2cda4b6f4567c8c63112bce3fb89e759c1d2e27bc",
+      "completion": "{\n  \"claims\": [\n    \"$331.8 billion equals $331,839 million.\"\n  ]\n}",
+      "finish_reason": "stop"
+    },
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    },
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    },
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    },
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    }
+  ],
+  "human_review": false,
+  "error_class": "RateLimitError",
+  "wall_seconds": 120.40600000000086
+}

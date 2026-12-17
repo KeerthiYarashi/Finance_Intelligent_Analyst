@@ -1,0 +1,18 @@
+{
+  "id": "Q08",
+  "stage": "answer",
+  "blind_label": "Response 3",
+  "source_checked": true,
+  "reviewed_by": "User-submitted review recommendations",
+  "reviewer_role": "user_submitted_ai_assisted_review",
+  "review_status": "ai_assisted_pending_human_confirmation",
+  "reviewed_at_utc": "2026-10-19T07:54:54.120236+00:00",
+  "not_external_expert_certification": true,
+  "source": "User-attested Q06-Q11 source review in chat, 2026-10-19",
+  "trace_sha256": "d9d915e51ea84dacccc7ba1fd44bf31bd75774676a01278785a413a223d97c46",
+  "note": "User reviewed: Response 1 substitutes FY25 Q4 net income; Responses 2 and 3 fail to supply the full comparison.",
+  "correct": false,
+  "supported": false,
+  "wrong_period": false,
+  "wrong_unit": false
+}

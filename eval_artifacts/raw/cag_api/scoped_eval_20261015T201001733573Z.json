@@ -1,0 +1,19 @@
+{
+  "synthetic_smoke": false,
+  "retrieval_used": false,
+  "provider_cache_reuse_verified": false,
+  "traces": [
+    {
+      "question": "What was Microsoft revenue in FY26 Q1?",
+      "error": "API CAG request failed (413). Check model access, token quota and network availability.",
+      "mode": "cag",
+      "fallback_used": false
+    },
+    {
+      "question": "What was Microsoft revenue in FY26 Q1?",
+      "error": "API CAG request failed (413). Check model access, token quota and network availability.",
+      "mode": "cag",
+      "fallback_used": false
+    }
+  ]
+}

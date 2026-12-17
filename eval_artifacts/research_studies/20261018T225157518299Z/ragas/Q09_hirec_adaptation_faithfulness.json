@@ -1,0 +1,43 @@
+{
+  "id": "Q09",
+  "system": "hirec_adaptation",
+  "metric": "faithfulness",
+  "trace_sha256": "d59d0e91c7aa92f406c5ba2bf945ba2f752d96b1fa1fe54e6916ffd7d9127be5",
+  "score": null,
+  "status": "error",
+  "judge_calls": [
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    },
+    {
+      "status": "success",
+      "input_tokens": 569,
+      "output_tokens": 303,
+      "seconds": 61.15599999999904,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "9224cebf49360d63e28a76b1463e7790a262c607e06f48ec9ca3a88daa487cfd",
+      "completion": "{\n  \"statements\": [\n    \"The most recent fiscal period reported is the three months ended December 31, 2025.\",\n    \"The source of this information is the document msft_fy26_q2_earnings.\",\n    \"The primary financial table in Source 1 lists total revenue for the three months ended December 31, 2025 as $81,273 million.\",\n    \"$81,273 million is equivalent to $81.3 billion.\",\n    \"This quarter is the latest quarter available in the provided evidence.\",\n    \"The answer is $81,273 million (or $81.3 billion).\"\n  ]\n}",
+      "finish_reason": "stop"
+    },
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    },
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    },
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    }
+  ],
+  "human_review": false,
+  "error_class": "RateLimitError",
+  "wall_seconds": 193.46899999999914
+}

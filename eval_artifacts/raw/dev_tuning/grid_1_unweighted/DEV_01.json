@@ -1,0 +1,127 @@
+{
+  "question_id": "DEV_01",
+  "question": "What was Microsoft's total revenue in Q1 FY26?",
+  "answerable": true,
+  "gold_answer": "$65,585 million ($65.6 billion)",
+  "generated_answer": "Based on the provided context, there is **insufficient evidence** to determine Microsoft's total revenue for Q1 FY26.\n\n**Reasoning:**\n1.  **Source Hierarchy & Temporal Grounding:** The question asks for **Q1 FY26** total revenue.\n2.  **Context Analysis:**\n    *   **Source 1** and **Source 2** provide \"Microsoft Cloud revenue\" for FY26 Q1 ($49.1 billion), but not *total* company revenue.\n    *   **Source 3** and **Source 4** are from the **FY25 Q1** earnings release (quarter ended September 30, 2024). Source 4 explicitly states: \"Revenue was $65.6 billion and increased 16%\" for the quarter ended September 30, 2024 (FY25 Q1).\n    *   **Source 5** and **Source 6** are from the FY26 Q1 investor presentation but do not contain the specific figure for total revenue in the provided text snippets.\n3.  **Abstention:** Since the context does not contain the verified total revenue figure for the specific fiscal period requested (Q1 FY26), and substituting the FY25 Q1 figure ($65.6 billion) would violate the strict temporal grounding guideline, the answer must state that the evidence is insufficient.\n\n**Answer:** The provided context does not contain verified data for Microsoft's total revenue in Q1 FY26.",
+  "verdict": "False Abstention",
+  "is_valid": true,
+  "is_abstained": true,
+  "retrieved_candidates": [
+    {
+      "chunk_id": "chk_1ff055032ee6916b",
+      "document_id": "msft_fy26_q4_investor",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "| Investor Metrics                                          | FY25 Q4   | FY26 Q1   | FY26 Q2    | FY26 Q3     | FY26 Q4   |\n|-----------------------------------------------------------|-----------|-----------|------------|-------------|-----------|\n| Commercial bookings growth (y/y)                          | 37%/30%   | 112%/111% | 230% /228% | (4)% / (6)% | 10%/11%   |\n| Commercial remaining performance obligation (in billions) | $368      | $392      | $625       | $627        | $678      |\n| Microsoft Cloud revenue (in billions)                     | $46.7     | $49.1     | $51.5      | $54.5       | $59.3     |\n| Microsoft Cloud revenue growth (y/y)                      | 27% / 25% | 26%/25%   | 26% / 24%  | 29% /25%    | 27%       |\n| Microsoft Cloud gross margin percentage                   | 68%       | 68%       | 67%        | 66%         | 65%       |",
+      "evidence_ids": [
+        "ev_f601d653"
+      ],
+      "section": null,
+      "page_start": 7,
+      "page_end": 7,
+      "chunk_type": "table",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.778768549451401,
+      "dense_rank": 19,
+      "dense_score": 0.778768549451401,
+      "bm25_rank": 5,
+      "rrf_score": 0.027411879259980523,
+      "rank": 1
+    },
+    {
+      "chunk_id": "chk_7a8dcc291e4bb1e1",
+      "document_id": "msft_fy26_q1_investor",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "| Investor Metrics                                          | FY25 Q1   | FY25 Q2   | FY25 Q3   | FY25 Q4   | FY26 Q1    |\n|-----------------------------------------------------------|-----------|-----------|-----------|-----------|------------|\n| Commercial bookings growth (y/y)                          | 30% /23%  | 67% / 75% | 18%/17%   | 37%/30%   | 112% /111% |\n| Commercial remaining performance obligation (in billions) | $259      | $298      | $315      | $368      | $392       |\n| Microsoft Cloud revenue (in billions)                     | $38.9     | $40.9     | $42.4     | $46.7     | $49.1      |\n| Microsoft Cloud revenue growth (y/y)                      | 22%       | 21%       | 20%/22%   | 27% / 25% | 26%/25%    |\n| Microsoft Cloud gross margin percentage                   | 71%       | 70%       | 69%       | 68%       | 68%        |",
+      "evidence_ids": [
+        "ev_37c85c56"
+      ],
+      "page_start": 6,
+      "page_end": 6,
+      "section": null,
+      "chunk_type": "table",
+      "previous_chunk_id": "chk_4b7963ae3214086f",
+      "next_chunk_id": "chk_f02c0219b5dc091f",
+      "bm25_score": 11.910532914932464,
+      "bm25_rank": 7,
+      "rrf_score": 0.01716417910447761,
+      "rank": 2,
+      "dense_rank": null
+    },
+    {
+      "chunk_id": "chk_e32681319ef39961",
+      "document_id": "msft_fy25_q1_earnings",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "GO\n\nDiluted earnings per share was $3.30 and increased 10%\n\nEvery quarter Microsoft delivers hundreds of products, either as new releases, services, or enhancements to current products and services. These releases are a result of significant research and development investments, made over multiple years, designed to help customers be more productive and secure and to deliver differentiated value across the cloud and the edge.\n\n\"Strong execution by our sales teams and partners delivered a solid start to our fiscal year with Microsoft Cloud revenue of $38.9 billion, up 22% year-over-year, \" said Amy Hood, executive vice president and chief financial officer of Microsoft.\n\nRevenue in Intelligent Cloud was $24.1 billion and increased 20% (up 21% in constant currency), with the following business highlights:\n\n# Microsoft Cloud Strength Drives First Quarter Results\n\nXbox content and services revenue increased 61% driven by 53 points of net impact from the Activision acquisition\n\nNet income was $24.7 billion and increased 11% (up 10% in constant currency)\n\nOperating income was $30.6 billion and increased 14%\n\n# Environmental, Social, and Governance (ESG)\n\n# Earnings Release FY25 Q1\n\nMicrosoft returned $9.0 billion to shareholders in the form of dividends and share repurchases in the first quarter of fiscal year 2025.",
+      "evidence_ids": [
+        "ev_a61a5406",
+        "ev_aa0ca6d5",
+        "ev_aa8120ce",
+        "ev_b3feab00",
+        "ev_b974aa92",
+        "ev_be1fda6d",
+        "ev_c3f7a642",
+        "ev_d4f52c83",
+        "ev_da0625d1",
+        "ev_dbcbefe3",
+        "ev_e4fbd70e",
+        "ev_e549992b"
+      ],
+      "section": null,
+      "page_start": 1,
+      "page_end": 1,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.797182631240723,
+      "dense_rank": 7,
+      "dense_score": 0.797182631240723,
+      "rrf_score": 0.016417910447761194,
+      "rank": 3,
+      "bm25_rank": null
+    },
+    {
+      "chunk_id": "chk_d4bc06211c765347",
+      "document_id": "msft_fy25_q1_earnings",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "Search and news advertising revenue excluding traffic acquisition costs increased 18% (up 19% in constant currency)\n\n# Financial Performance Constant Currency Reconciliation\n\nREDMOND, Wash. - October 30, 2024 - Microsoft Corp. today announced the following results for the quarter ended September 30, 2024, as compared to the corresponding period of last fiscal year:\n\n# Quarterly Highlights, Product Releases, and Enhancements\n\nRevenue in Productivity and Business Processes was $28.3 billion and increased 12% (up 13% in constant currency), with the following business highlights:\n\nRESET FILTER\n\nRevenue was $65.6 billion and increased 16%\n\nServer products and cloud services revenue increased 23% driven by Azure and other cloud services revenue growth of 33% (up 34% in constant currency)",
+      "evidence_ids": [
+        "ev_652b268c",
+        "ev_66b22053",
+        "ev_6c1554ef",
+        "ev_701d8342",
+        "ev_7b521597",
+        "ev_7c14bcc5",
+        "ev_8a1bcca5",
+        "ev_8ca23e96"
+      ],
+      "section": null,
+      "page_start": 1,
+      "page_end": 1,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.788056433200842,
+      "dense_rank": 10,
+      "dense_score": 0.788056433200842,
+      "rrf_score": 0.015714285714285715,
+      "rank": 4,
+      "bm25_rank": null
+    }
+  ],
+  "latency": {
+    "total": 6.280425548553467,
+    "retrieval": 2.3507893085479736,
+    "expansion": 2.5277554988861084,
+    "generation": 1.3998546600341797,
+    "validation": 0.002026081085205078
+  }
+}

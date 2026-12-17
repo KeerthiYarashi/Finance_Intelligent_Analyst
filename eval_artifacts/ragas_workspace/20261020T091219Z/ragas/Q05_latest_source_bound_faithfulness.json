@@ -1,0 +1,48 @@
+{
+  "id": "Q05",
+  "system": "latest_source_bound",
+  "metric": "faithfulness",
+  "trace_sha256": "08a07d79e9655b016668d9ed9324a91ee2220f8ade670a71f231a4d377b93e72",
+  "score": null,
+  "status": "error",
+  "judge_calls": [
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    },
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    },
+    {
+      "status": "success",
+      "input_tokens": 590,
+      "output_tokens": 277,
+      "seconds": 121.32800000000134,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "43aeea18da87e69a92275e82f3dbc4e1bb0dc0133899216b03fb0254ae782249",
+      "completion": "{\n  \"statements\": [\n    \"Microsoft's AI business had an annual revenue run rate of $13 billion for the quarter ended December 31, 2024 (FY25 Q2), which was up 175% year-over-year.\",\n    \"Microsoft's AI business had an annual revenue run rate of $37 billion for the quarter ended March 31, 2026 (FY26 Q3), which was up 123% year-over-year.\",\n    \"The question does not specify a fiscal period, so both verified figures are reported.\"\n  ]\n}",
+      "finish_reason": "stop"
+    },
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    },
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    },
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    }
+  ],
+  "human_review": false,
+  "error_class": "RateLimitError",
+  "wall_seconds": 253.75
+}

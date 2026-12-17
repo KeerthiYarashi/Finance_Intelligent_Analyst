@@ -1,0 +1,1112 @@
+{
+  "events": [
+    {
+      "type": "status",
+      "message": "Understanding your question\u2026"
+    },
+    {
+      "type": "status",
+      "message": "Checking previous answers\u2026"
+    },
+    {
+      "type": "status",
+      "message": "Searching your documents\u2026"
+    },
+    {
+      "type": "status",
+      "message": "Preparing evidence and calculations\u2026"
+    },
+    {
+      "type": "metadata",
+      "conversation_id": "verify_compact_1792038291",
+      "sources": [
+        {
+          "evidence_id": "ev_07a89340",
+          "document_id": "msft_fy26_q3_earnings",
+          "source_filename": "FY26_Q3_PressRelease.pdf",
+          "page": 1,
+          "section": "Financial Report",
+          "evidence_type": "text",
+          "excerpt": "Net income was $31.8 billion and increased 23% on a GAAP basis, and increased 20% (up 18% in constant currency) on a non-GAAP basis\n\n# Microsoft Cloud and AI Strength Fuels Third Quarter Results\n\n# Business Highlights\n\nMicrosoft Cloud revenue was $54.5 billion and increased 29% (up 25% in constant currency), and commercial remaining performance obligation increased 99% to $627 billion.\n\nREDMOND, W...",
+          "rank": 1
+        },
+        {
+          "evidence_id": "ev_2d23db3e",
+          "document_id": "msft_fy26_q4_earnings",
+          "source_filename": "FY26_Q4_PressRelease.pdf",
+          "page": 1,
+          "section": "Financial Report",
+          "evidence_type": "text",
+          "excerpt": "Operating income was $40.6 billion and increased 18%\n\nThe following table adjusts for the impact from investments in OpenAI and reconciles our financial results reported in accordance with generally accepted accounting principles (GAAP) to non-GAAP financial results. Additional information regarding our non-GAAP definition is provided below. All growth comparisons relate to the corresponding perio...",
+          "rank": 2
+        },
+        {
+          "evidence_id": "ev_f059a4a5",
+          "document_id": "msft_fy26_q3_earnings",
+          "source_filename": "FY26_Q3_PressRelease.pdf",
+          "page": 1,
+          "section": "Financial Report",
+          "evidence_type": "text",
+          "excerpt": "\"We delivered results that exceeded expectations across revenue, operating income, and earnings per share, reflecting strong execution and growing demand for the Microsoft Cloud,\" said Amy Hood, executive vice president and chief financial officer of Microsoft.\n\nThree Months Ended March 31,\n\nLinkedIn revenue increased 12% (up 9% in constant currency)\n\nAzure and other cloud services revenue increas...",
+          "rank": 3
+        },
+        {
+          "evidence_id": "ev_74349d74",
+          "document_id": "msft_fy26_q4_earnings",
+          "source_filename": "FY26_Q4_PressRelease.pdf",
+          "page": 2,
+          "section": "Financial Report",
+          "evidence_type": "text",
+          "excerpt": "Microsoft returned $10.2 billion to shareholders in the form of dividends and share repurchases in the fourth quarter of fiscal year 2026.\n\nMicrosoft 365 Consumer cloud revenue increased 24% (up 22% in constant currency)\n\nMicrosoft 365 Commercial cloud revenue increased 16% when adjusted for the prior year comparable that benefited from 2 points of in-period revenue recognition. On a reported basi...",
+          "rank": 4
+        }
+      ],
+      "calculations": null,
+      "cached": false
+    },
+    {
+      "type": "status",
+      "message": "Writing your answer\u2026"
+    },
+    {
+      "type": "token",
+      "token": "|"
+    },
+    {
+      "type": "token",
+      "token": " Metric"
+    },
+    {
+      "type": "token",
+      "token": " |"
+    },
+    {
+      "type": "token",
+      "token": " FY"
+    },
+    {
+      "type": "token",
+      "token": "2"
+    },
+    {
+      "type": "token",
+      "token": "6"
+    },
+    {
+      "type": "token",
+      "token": " Q"
+    },
+    {
+      "type": "token",
+      "token": "3"
+    },
+    {
+      "type": "token",
+      "token": " |"
+    },
+    {
+      "type": "token",
+      "token": " FY"
+    },
+    {
+      "type": "token",
+      "token": "2"
+    },
+    {
+      "type": "token",
+      "token": "6"
+    },
+    {
+      "type": "token",
+      "token": " Q"
+    },
+    {
+      "type": "token",
+      "token": "4"
+    },
+    {
+      "type": "token",
+      "token": " |"
+    },
+    {
+      "type": "token",
+      "token": "\n"
+    },
+    {
+      "type": "token",
+      "token": "|"
+    },
+    {
+      "type": "token",
+      "token": " :"
+    },
+    {
+      "type": "token",
+      "token": "---"
+    },
+    {
+      "type": "token",
+      "token": " |"
+    },
+    {
+      "type": "token",
+      "token": " :"
+    },
+    {
+      "type": "token",
+      "token": "---"
+    },
+    {
+      "type": "token",
+      "token": " |"
+    },
+    {
+      "type": "token",
+      "token": " :"
+    },
+    {
+      "type": "token",
+      "token": "---"
+    },
+    {
+      "type": "token",
+      "token": " |"
+    },
+    {
+      "type": "token",
+      "token": "\n"
+    },
+    {
+      "type": "token",
+      "token": "|"
+    },
+    {
+      "type": "token",
+      "token": " Total"
+    },
+    {
+      "type": "token",
+      "token": " Revenue"
+    },
+    {
+      "type": "token",
+      "token": " |"
+    },
+    {
+      "type": "token",
+      "token": " $"
+    },
+    {
+      "type": "token",
+      "token": "8"
+    },
+    {
+      "type": "token",
+      "token": "2"
+    },
+    {
+      "type": "token",
+      "token": "."
+    },
+    {
+      "type": "token",
+      "token": "9"
+    },
+    {
+      "type": "token",
+      "token": " billion"
+    },
+    {
+      "type": "token",
+      "token": " |"
+    },
+    {
+      "type": "token",
+      "token": " $"
+    },
+    {
+      "type": "token",
+      "token": "9"
+    },
+    {
+      "type": "token",
+      "token": "0"
+    },
+    {
+      "type": "token",
+      "token": "."
+    },
+    {
+      "type": "token",
+      "token": "0"
+    },
+    {
+      "type": "token",
+      "token": " billion"
+    },
+    {
+      "type": "token",
+      "token": " |"
+    },
+    {
+      "type": "token",
+      "token": "\n"
+    },
+    {
+      "type": "token",
+      "token": "|"
+    },
+    {
+      "type": "token",
+      "token": " Total"
+    },
+    {
+      "type": "token",
+      "token": " Revenue"
+    },
+    {
+      "type": "token",
+      "token": " Yo"
+    },
+    {
+      "type": "token",
+      "token": "Y"
+    },
+    {
+      "type": "token",
+      "token": " Growth"
+    },
+    {
+      "type": "token",
+      "token": " |"
+    },
+    {
+      "type": "token",
+      "token": " "
+    },
+    {
+      "type": "token",
+      "token": "1"
+    },
+    {
+      "type": "token",
+      "token": "8"
+    },
+    {
+      "type": "token",
+      "token": "%"
+    },
+    {
+      "type": "token",
+      "token": " |"
+    },
+    {
+      "type": "token",
+      "token": " "
+    },
+    {
+      "type": "token",
+      "token": "1"
+    },
+    {
+      "type": "token",
+      "token": "8"
+    },
+    {
+      "type": "token",
+      "token": "%"
+    },
+    {
+      "type": "token",
+      "token": " |"
+    },
+    {
+      "type": "token",
+      "token": "\n"
+    },
+    {
+      "type": "token",
+      "token": "|"
+    },
+    {
+      "type": "token",
+      "token": " Microsoft"
+    },
+    {
+      "type": "token",
+      "token": " Cloud"
+    },
+    {
+      "type": "token",
+      "token": " Revenue"
+    },
+    {
+      "type": "token",
+      "token": " |"
+    },
+    {
+      "type": "token",
+      "token": " $"
+    },
+    {
+      "type": "token",
+      "token": "5"
+    },
+    {
+      "type": "token",
+      "token": "4"
+    },
+    {
+      "type": "token",
+      "token": "."
+    },
+    {
+      "type": "token",
+      "token": "5"
+    },
+    {
+      "type": "token",
+      "token": " billion"
+    },
+    {
+      "type": "token",
+      "token": " |"
+    },
+    {
+      "type": "token",
+      "token": " $"
+    },
+    {
+      "type": "token",
+      "token": "5"
+    },
+    {
+      "type": "token",
+      "token": "9"
+    },
+    {
+      "type": "token",
+      "token": "."
+    },
+    {
+      "type": "token",
+      "token": "3"
+    },
+    {
+      "type": "token",
+      "token": " billion"
+    },
+    {
+      "type": "token",
+      "token": " |"
+    },
+    {
+      "type": "token",
+      "token": "\n"
+    },
+    {
+      "type": "token",
+      "token": "|"
+    },
+    {
+      "type": "token",
+      "token": " Microsoft"
+    },
+    {
+      "type": "token",
+      "token": " Cloud"
+    },
+    {
+      "type": "token",
+      "token": " Yo"
+    },
+    {
+      "type": "token",
+      "token": "Y"
+    },
+    {
+      "type": "token",
+      "token": " Growth"
+    },
+    {
+      "type": "token",
+      "token": " |"
+    },
+    {
+      "type": "token",
+      "token": " "
+    },
+    {
+      "type": "token",
+      "token": "2"
+    },
+    {
+      "type": "token",
+      "token": "9"
+    },
+    {
+      "type": "token",
+      "token": "%"
+    },
+    {
+      "type": "token",
+      "token": " |"
+    },
+    {
+      "type": "token",
+      "token": " "
+    },
+    {
+      "type": "token",
+      "token": "2"
+    },
+    {
+      "type": "token",
+      "token": "7"
+    },
+    {
+      "type": "token",
+      "token": "%"
+    },
+    {
+      "type": "token",
+      "token": " |"
+    },
+    {
+      "type": "token",
+      "token": "\n"
+    },
+    {
+      "type": "token",
+      "token": "|"
+    },
+    {
+      "type": "token",
+      "token": " Azure"
+    },
+    {
+      "type": "token",
+      "token": " &"
+    },
+    {
+      "type": "token",
+      "token": " Other"
+    },
+    {
+      "type": "token",
+      "token": " Cloud"
+    },
+    {
+      "type": "token",
+      "token": " Yo"
+    },
+    {
+      "type": "token",
+      "token": "Y"
+    },
+    {
+      "type": "token",
+      "token": " Growth"
+    },
+    {
+      "type": "token",
+      "token": " |"
+    },
+    {
+      "type": "token",
+      "token": " "
+    },
+    {
+      "type": "token",
+      "token": "4"
+    },
+    {
+      "type": "token",
+      "token": "0"
+    },
+    {
+      "type": "token",
+      "token": "%"
+    },
+    {
+      "type": "token",
+      "token": " |"
+    },
+    {
+      "type": "token",
+      "token": " "
+    },
+    {
+      "type": "token",
+      "token": "4"
+    },
+    {
+      "type": "token",
+      "token": "3"
+    },
+    {
+      "type": "token",
+      "token": "%"
+    },
+    {
+      "type": "token",
+      "token": " |"
+    },
+    {
+      "type": "token",
+      "token": "\n\n"
+    },
+    {
+      "type": "token",
+      "token": "**"
+    },
+    {
+      "type": "token",
+      "token": "Sources"
+    },
+    {
+      "type": "token",
+      "token": ":**"
+    },
+    {
+      "type": "token",
+      "token": "\n"
+    },
+    {
+      "type": "token",
+      "token": "*"
+    },
+    {
+      "type": "token",
+      "token": "  "
+    },
+    {
+      "type": "token",
+      "token": " **"
+    },
+    {
+      "type": "token",
+      "token": "FY"
+    },
+    {
+      "type": "token",
+      "token": "2"
+    },
+    {
+      "type": "token",
+      "token": "6"
+    },
+    {
+      "type": "token",
+      "token": " Q"
+    },
+    {
+      "type": "token",
+      "token": "3"
+    },
+    {
+      "type": "token",
+      "token": ":**"
+    },
+    {
+      "type": "token",
+      "token": " Source"
+    },
+    {
+      "type": "token",
+      "token": " "
+    },
+    {
+      "type": "token",
+      "token": "1"
+    },
+    {
+      "type": "token",
+      "token": " ("
+    },
+    {
+      "type": "token",
+      "token": "Revenue"
+    },
+    {
+      "type": "token",
+      "token": ","
+    },
+    {
+      "type": "token",
+      "token": " Cloud"
+    },
+    {
+      "type": "token",
+      "token": " Revenue"
+    },
+    {
+      "type": "token",
+      "token": ","
+    },
+    {
+      "type": "token",
+      "token": " Cloud"
+    },
+    {
+      "type": "token",
+      "token": " Growth"
+    },
+    {
+      "type": "token",
+      "token": ");"
+    },
+    {
+      "type": "token",
+      "token": " Source"
+    },
+    {
+      "type": "token",
+      "token": " "
+    },
+    {
+      "type": "token",
+      "token": "3"
+    },
+    {
+      "type": "token",
+      "token": " ("
+    },
+    {
+      "type": "token",
+      "token": "Azure"
+    },
+    {
+      "type": "token",
+      "token": " Growth"
+    },
+    {
+      "type": "token",
+      "token": ")."
+    },
+    {
+      "type": "token",
+      "token": "\n"
+    },
+    {
+      "type": "token",
+      "token": "*"
+    },
+    {
+      "type": "token",
+      "token": "  "
+    },
+    {
+      "type": "token",
+      "token": " **"
+    },
+    {
+      "type": "token",
+      "token": "FY"
+    },
+    {
+      "type": "token",
+      "token": "2"
+    },
+    {
+      "type": "token",
+      "token": "6"
+    },
+    {
+      "type": "token",
+      "token": " Q"
+    },
+    {
+      "type": "token",
+      "token": "4"
+    },
+    {
+      "type": "token",
+      "token": ":**"
+    },
+    {
+      "type": "token",
+      "token": " Source"
+    },
+    {
+      "type": "token",
+      "token": " "
+    },
+    {
+      "type": "token",
+      "token": "2"
+    },
+    {
+      "type": "token",
+      "token": " ("
+    },
+    {
+      "type": "token",
+      "token": "Revenue"
+    },
+    {
+      "type": "token",
+      "token": ","
+    },
+    {
+      "type": "token",
+      "token": " Cloud"
+    },
+    {
+      "type": "token",
+      "token": " Revenue"
+    },
+    {
+      "type": "token",
+      "token": ","
+    },
+    {
+      "type": "token",
+      "token": " Cloud"
+    },
+    {
+      "type": "token",
+      "token": " Growth"
+    },
+    {
+      "type": "token",
+      "token": ");"
+    },
+    {
+      "type": "token",
+      "token": " Source"
+    },
+    {
+      "type": "token",
+      "token": " "
+    },
+    {
+      "type": "token",
+      "token": "4"
+    },
+    {
+      "type": "token",
+      "token": " ("
+    },
+    {
+      "type": "token",
+      "token": "Azure"
+    },
+    {
+      "type": "token",
+      "token": " Growth"
+    },
+    {
+      "type": "token",
+      "token": ")."
+    },
+    {
+      "type": "token",
+      "token": "\n\n"
+    },
+    {
+      "type": "token",
+      "token": "**"
+    },
+    {
+      "type": "token",
+      "token": "Take"
+    },
+    {
+      "type": "token",
+      "token": "away"
+    },
+    {
+      "type": "token",
+      "token": ":**"
+    },
+    {
+      "type": "token",
+      "token": "\n"
+    },
+    {
+      "type": "token",
+      "token": "While"
+    },
+    {
+      "type": "token",
+      "token": " total"
+    },
+    {
+      "type": "token",
+      "token": " revenue"
+    },
+    {
+      "type": "token",
+      "token": " growth"
+    },
+    {
+      "type": "token",
+      "token": " remained"
+    },
+    {
+      "type": "token",
+      "token": " steady"
+    },
+    {
+      "type": "token",
+      "token": " at"
+    },
+    {
+      "type": "token",
+      "token": " "
+    },
+    {
+      "type": "token",
+      "token": "1"
+    },
+    {
+      "type": "token",
+      "token": "8"
+    },
+    {
+      "type": "token",
+      "token": "%,"
+    },
+    {
+      "type": "token",
+      "token": " Azure"
+    },
+    {
+      "type": "token",
+      "token": " and"
+    },
+    {
+      "type": "token",
+      "token": " other"
+    },
+    {
+      "type": "token",
+      "token": " cloud"
+    },
+    {
+      "type": "token",
+      "token": " services"
+    },
+    {
+      "type": "token",
+      "token": " accelerated"
+    },
+    {
+      "type": "token",
+      "token": " from"
+    },
+    {
+      "type": "token",
+      "token": " "
+    },
+    {
+      "type": "token",
+      "token": "4"
+    },
+    {
+      "type": "token",
+      "token": "0"
+    },
+    {
+      "type": "token",
+      "token": "%"
+    },
+    {
+      "type": "token",
+      "token": " to"
+    },
+    {
+      "type": "token",
+      "token": " "
+    },
+    {
+      "type": "token",
+      "token": "4"
+    },
+    {
+      "type": "token",
+      "token": "3"
+    },
+    {
+      "type": "token",
+      "token": "%"
+    },
+    {
+      "type": "token",
+      "token": " year"
+    },
+    {
+      "type": "token",
+      "token": "-over"
+    },
+    {
+      "type": "token",
+      "token": "-year"
+    },
+    {
+      "type": "token",
+      "token": ","
+    },
+    {
+      "type": "token",
+      "token": " offset"
+    },
+    {
+      "type": "token",
+      "token": "ting"
+    },
+    {
+      "type": "token",
+      "token": " a"
+    },
+    {
+      "type": "token",
+      "token": " slight"
+    },
+    {
+      "type": "token",
+      "token": " dec"
+    },
+    {
+      "type": "token",
+      "token": "eler"
+    },
+    {
+      "type": "token",
+      "token": "ation"
+    },
+    {
+      "type": "token",
+      "token": " in"
+    },
+    {
+      "type": "token",
+      "token": " overall"
+    },
+    {
+      "type": "token",
+      "token": " Microsoft"
+    },
+    {
+      "type": "token",
+      "token": " Cloud"
+    },
+    {
+      "type": "token",
+      "token": " growth"
+    },
+    {
+      "type": "token",
+      "token": "."
+    },
+    {
+      "type": "status",
+      "message": "Checking figures and sources\u2026"
+    },
+    {
+      "type": "done",
+      "status": "success",
+      "abstained": false,
+      "abstention_reason": "NONE",
+      "answer": "| Metric | FY26 Q3 | FY26 Q4 |\n| :--- | :--- | :--- |\n| Total Revenue | $82.9 billion | $90.0 billion |\n| Total Revenue YoY Growth | 18% | 18% |\n| Microsoft Cloud Revenue | $54.5 billion | $59.3 billion |\n| Microsoft Cloud YoY Growth | 29% | 27% |\n| Azure & Other Cloud YoY Growth | 40% | 43% |\n\n**Sources:**\n*   **FY26 Q3:** Source 1 (Revenue, Cloud Revenue, Cloud Growth); Source 3 (Azure Growth).\n*   **FY26 Q4:** Source 2 (Revenue, Cloud Revenue, Cloud Growth); Source 4 (Azure Growth).\n\n**Takeaway:**\nWhile total revenue growth remained steady at 18%, Azure and other cloud services accelerated from 40% to 43% year-over-year, offsetting a slight deceleration in overall Microsoft Cloud growth.",
+      "conversation_id": "verify_compact_1792038291",
+      "sources": [
+        {
+          "evidence_id": "ev_07a89340",
+          "document_id": "msft_fy26_q3_earnings",
+          "source_filename": "FY26_Q3_PressRelease.pdf",
+          "page": 1,
+          "section": "Financial Report",
+          "evidence_type": "text",
+          "excerpt": "Net income was $31.8 billion and increased 23% on a GAAP basis, and increased 20% (up 18% in constant currency) on a non-GAAP basis\n\n# Microsoft Cloud and AI Strength Fuels Third Quarter Results\n\n# Business Highlights\n\nMicrosoft Cloud revenue was $54.5 billion and increased 29% (up 25% in constant currency), and commercial remaining performance obligation increased 99% to $627 billion.\n\nREDMOND, W...",
+          "rank": 1
+        },
+        {
+          "evidence_id": "ev_2d23db3e",
+          "document_id": "msft_fy26_q4_earnings",
+          "source_filename": "FY26_Q4_PressRelease.pdf",
+          "page": 1,
+          "section": "Financial Report",
+          "evidence_type": "text",
+          "excerpt": "Operating income was $40.6 billion and increased 18%\n\nThe following table adjusts for the impact from investments in OpenAI and reconciles our financial results reported in accordance with generally accepted accounting principles (GAAP) to non-GAAP financial results. Additional information regarding our non-GAAP definition is provided below. All growth comparisons relate to the corresponding perio...",
+          "rank": 2
+        },
+        {
+          "evidence_id": "ev_f059a4a5",
+          "document_id": "msft_fy26_q3_earnings",
+          "source_filename": "FY26_Q3_PressRelease.pdf",
+          "page": 1,
+          "section": "Financial Report",
+          "evidence_type": "text",
+          "excerpt": "\"We delivered results that exceeded expectations across revenue, operating income, and earnings per share, reflecting strong execution and growing demand for the Microsoft Cloud,\" said Amy Hood, executive vice president and chief financial officer of Microsoft.\n\nThree Months Ended March 31,\n\nLinkedIn revenue increased 12% (up 9% in constant currency)\n\nAzure and other cloud services revenue increas...",
+          "rank": 3
+        },
+        {
+          "evidence_id": "ev_74349d74",
+          "document_id": "msft_fy26_q4_earnings",
+          "source_filename": "FY26_Q4_PressRelease.pdf",
+          "page": 2,
+          "section": "Financial Report",
+          "evidence_type": "text",
+          "excerpt": "Microsoft returned $10.2 billion to shareholders in the form of dividends and share repurchases in the fourth quarter of fiscal year 2026.\n\nMicrosoft 365 Consumer cloud revenue increased 24% (up 22% in constant currency)\n\nMicrosoft 365 Commercial cloud revenue increased 16% when adjusted for the prior year comparable that benefited from 2 points of in-period revenue recognition. On a reported basi...",
+          "rank": 4
+        }
+      ],
+      "calculations": null,
+      "validation_status": "PASS"
+    }
+  ],
+  "final": {
+    "type": "done",
+    "status": "success",
+    "abstained": false,
+    "abstention_reason": "NONE",
+    "answer": "| Metric | FY26 Q3 | FY26 Q4 |\n| :--- | :--- | :--- |\n| Total Revenue | $82.9 billion | $90.0 billion |\n| Total Revenue YoY Growth | 18% | 18% |\n| Microsoft Cloud Revenue | $54.5 billion | $59.3 billion |\n| Microsoft Cloud YoY Growth | 29% | 27% |\n| Azure & Other Cloud YoY Growth | 40% | 43% |\n\n**Sources:**\n*   **FY26 Q3:** Source 1 (Revenue, Cloud Revenue, Cloud Growth); Source 3 (Azure Growth).\n*   **FY26 Q4:** Source 2 (Revenue, Cloud Revenue, Cloud Growth); Source 4 (Azure Growth).\n\n**Takeaway:**\nWhile total revenue growth remained steady at 18%, Azure and other cloud services accelerated from 40% to 43% year-over-year, offsetting a slight deceleration in overall Microsoft Cloud growth.",
+    "conversation_id": "verify_compact_1792038291",
+    "sources": [
+      {
+        "evidence_id": "ev_07a89340",
+        "document_id": "msft_fy26_q3_earnings",
+        "source_filename": "FY26_Q3_PressRelease.pdf",
+        "page": 1,
+        "section": "Financial Report",
+        "evidence_type": "text",
+        "excerpt": "Net income was $31.8 billion and increased 23% on a GAAP basis, and increased 20% (up 18% in constant currency) on a non-GAAP basis\n\n# Microsoft Cloud and AI Strength Fuels Third Quarter Results\n\n# Business Highlights\n\nMicrosoft Cloud revenue was $54.5 billion and increased 29% (up 25% in constant currency), and commercial remaining performance obligation increased 99% to $627 billion.\n\nREDMOND, W...",
+        "rank": 1
+      },
+      {
+        "evidence_id": "ev_2d23db3e",
+        "document_id": "msft_fy26_q4_earnings",
+        "source_filename": "FY26_Q4_PressRelease.pdf",
+        "page": 1,
+        "section": "Financial Report",
+        "evidence_type": "text",
+        "excerpt": "Operating income was $40.6 billion and increased 18%\n\nThe following table adjusts for the impact from investments in OpenAI and reconciles our financial results reported in accordance with generally accepted accounting principles (GAAP) to non-GAAP financial results. Additional information regarding our non-GAAP definition is provided below. All growth comparisons relate to the corresponding perio...",
+        "rank": 2
+      },
+      {
+        "evidence_id": "ev_f059a4a5",
+        "document_id": "msft_fy26_q3_earnings",
+        "source_filename": "FY26_Q3_PressRelease.pdf",
+        "page": 1,
+        "section": "Financial Report",
+        "evidence_type": "text",
+        "excerpt": "\"We delivered results that exceeded expectations across revenue, operating income, and earnings per share, reflecting strong execution and growing demand for the Microsoft Cloud,\" said Amy Hood, executive vice president and chief financial officer of Microsoft.\n\nThree Months Ended March 31,\n\nLinkedIn revenue increased 12% (up 9% in constant currency)\n\nAzure and other cloud services revenue increas...",
+        "rank": 3
+      },
+      {
+        "evidence_id": "ev_74349d74",
+        "document_id": "msft_fy26_q4_earnings",
+        "source_filename": "FY26_Q4_PressRelease.pdf",
+        "page": 2,
+        "section": "Financial Report",
+        "evidence_type": "text",
+        "excerpt": "Microsoft returned $10.2 billion to shareholders in the form of dividends and share repurchases in the fourth quarter of fiscal year 2026.\n\nMicrosoft 365 Consumer cloud revenue increased 24% (up 22% in constant currency)\n\nMicrosoft 365 Commercial cloud revenue increased 16% when adjusted for the prior year comparable that benefited from 2 points of in-period revenue recognition. On a reported basi...",
+        "rank": 4
+      }
+    ],
+    "calculations": null,
+    "validation_status": "PASS"
+  }
+}

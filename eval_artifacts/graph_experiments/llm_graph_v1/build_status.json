@@ -1,0 +1,10 @@
+{
+  "complete": false,
+  "completed_batches": 2,
+  "total_batches": 52,
+  "accepted_facts": 12,
+  "production_unchanged": true,
+  "error": "Error code: 429 - {'error': {'message': \"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m4xkba1qerybpz94v8gwdaaz` service tier `on_demand` on output tokens per minute (OTPM): Limit 1000, Requested 1464. The request's expected output tokens exceed the enforced limit; reduce max_tokens (or the request's expected output) and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\", 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+  "snapshot": "D:\\HACK\\college\\RM-IPR\\Finance-Intelligent-Analyst\\eval_artifacts\\graph_experiments\\llm_graph_v1\\production_snapshot_20261015T034914131096.json",
+  "namespace": "llm_graph_v1"
+}

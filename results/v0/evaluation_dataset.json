@@ -1,0 +1,449 @@
+[
+  {
+    "question_id": "Q01",
+    "question": "What was Microsoft's total revenue in Q4 FY26?",
+    "category": "direct_factual",
+    "answerable": true,
+    "expected_answer": "$90.0 billion ($90,007 million)",
+    "acceptable_keywords": [
+      "90",
+      "90,007",
+      "90.0"
+    ],
+    "relevant_sources": [
+      "PressReleaseFY26Q4.pdf"
+    ],
+    "relevant_pages": [
+      0,
+      1
+    ],
+    "required_quarters": [
+      "Q4"
+    ],
+    "notes": "Three Months Ended June 30, 2026 \u2014 Revenue line"
+  },
+  {
+    "question_id": "Q02",
+    "question": "What was net income in Q2 FY26?",
+    "category": "direct_factual",
+    "answerable": true,
+    "expected_answer": "$38.458 billion ($38,458 million)",
+    "acceptable_keywords": [
+      "38.458",
+      "38,458",
+      "38.5"
+    ],
+    "relevant_sources": [
+      "PressReleaseFY26Q2.pdf"
+    ],
+    "relevant_pages": [
+      0,
+      2
+    ],
+    "required_quarters": [
+      "Q2"
+    ],
+    "notes": "Three Months Ended December 31, 2025 \u2014 Net income line"
+  },
+  {
+    "question_id": "Q03",
+    "question": "How much did Microsoft return to shareholders in Q2 FY26?",
+    "category": "direct_factual",
+    "answerable": true,
+    "expected_answer": "$12.7 billion in dividends and share repurchases",
+    "acceptable_keywords": [
+      "12.7"
+    ],
+    "relevant_sources": [
+      "PressReleaseFY26Q2.pdf"
+    ],
+    "relevant_pages": [
+      1
+    ],
+    "required_quarters": [
+      "Q2"
+    ],
+    "notes": "Header paragraph mentions $12.7 billion"
+  },
+  {
+    "question_id": "Q04",
+    "question": "What was Microsoft's full-year FY26 revenue?",
+    "category": "numerical_extraction",
+    "answerable": true,
+    "expected_answer": "$331.8 billion ($331,839 million)",
+    "acceptable_keywords": [
+      "331",
+      "331,839",
+      "331.8"
+    ],
+    "relevant_sources": [
+      "PressReleaseFY26Q4.pdf"
+    ],
+    "relevant_pages": [
+      0,
+      1
+    ],
+    "required_quarters": [
+      "Q4"
+    ],
+    "notes": "Twelve Months Ended June 30, 2026 \u2014 Revenue line in Q4 report"
+  },
+  {
+    "question_id": "Q05",
+    "question": "What was the annual revenue run rate of Microsoft's AI business?",
+    "category": "numerical_extraction",
+    "answerable": true,
+    "expected_answer": "$37 billion, up 123%",
+    "acceptable_keywords": [
+      "37 billion",
+      "37B",
+      "$37"
+    ],
+    "relevant_sources": [
+      "PressReleaseFY26Q1.pdf",
+      "PressReleaseFY26Q2.pdf",
+      "PressReleaseFY26Q3.pdf",
+      "PressReleaseFY26Q4.pdf"
+    ],
+    "relevant_pages": [
+      0,
+      1
+    ],
+    "required_quarters": [],
+    "notes": "CEO quote appears in press release header section"
+  },
+  {
+    "question_id": "Q06",
+    "question": "What was the operating margin in each quarter of FY26, and is the trend rising or falling?",
+    "category": "numerical_reasoning",
+    "answerable": true,
+    "expected_answer": "Requires calculation: Operating Income / Revenue for each quarter",
+    "acceptable_keywords": [],
+    "relevant_sources": [
+      "PressReleaseFY26Q1.pdf",
+      "PressReleaseFY26Q2.pdf",
+      "PressReleaseFY26Q3.pdf",
+      "PressReleaseFY26Q4.pdf"
+    ],
+    "relevant_pages": [
+      1,
+      2
+    ],
+    "required_quarters": [
+      "Q1",
+      "Q2",
+      "Q3",
+      "Q4"
+    ],
+    "notes": "Cross-quarter calculation. V0 previously retrieved only 2/4 quarters."
+  },
+  {
+    "question_id": "Q07",
+    "question": "What was the YoY revenue growth rate for Q4 FY26?",
+    "category": "numerical_reasoning",
+    "answerable": true,
+    "expected_answer": "18% ($90,007M vs $76,441M)",
+    "acceptable_keywords": [
+      "18%",
+      "18 percent"
+    ],
+    "relevant_sources": [
+      "PressReleaseFY26Q4.pdf"
+    ],
+    "relevant_pages": [
+      0,
+      1
+    ],
+    "required_quarters": [
+      "Q4"
+    ],
+    "notes": "Directly stated in press release header; also calculable from revenue table"
+  },
+  {
+    "question_id": "Q08",
+    "question": "Compare net income across all four quarters of FY26. Which quarter had the highest?",
+    "category": "cross_quarter_comparison",
+    "answerable": true,
+    "expected_answer": "Q2 had the highest net income at $38,458M. Q1: ~$27,747M, Q3: $31,778M, Q4: $35,766M",
+    "acceptable_keywords": [
+      "Q2",
+      "38,458",
+      "38.458",
+      "highest"
+    ],
+    "relevant_sources": [
+      "PressReleaseFY26Q1.pdf",
+      "PressReleaseFY26Q2.pdf",
+      "PressReleaseFY26Q3.pdf",
+      "PressReleaseFY26Q4.pdf"
+    ],
+    "relevant_pages": [
+      2,
+      3,
+      9,
+      10
+    ],
+    "required_quarters": [
+      "Q1",
+      "Q2",
+      "Q3",
+      "Q4"
+    ],
+    "notes": "All four income statements needed. V0 previously missed Q3."
+  },
+  {
+    "question_id": "Q09",
+    "question": "What was total revenue in the latest quarter?",
+    "category": "temporal",
+    "answerable": true,
+    "expected_answer": "$90.0 billion (Q4 FY26, Three Months Ended June 30, 2026)",
+    "acceptable_keywords": [
+      "90",
+      "Q4"
+    ],
+    "relevant_sources": [
+      "PressReleaseFY26Q4.pdf"
+    ],
+    "relevant_pages": [
+      0,
+      1
+    ],
+    "required_quarters": [
+      "Q4"
+    ],
+    "notes": "Must correctly identify Q4 as the latest quarter"
+  },
+  {
+    "question_id": "Q10",
+    "question": "How did revenue in Q4 FY26 compare with Q4 FY25?",
+    "category": "temporal",
+    "answerable": true,
+    "expected_answer": "Increased 18% YoY ($90,007M vs $76,441M)",
+    "acceptable_keywords": [
+      "18%",
+      "increase",
+      "76,441"
+    ],
+    "relevant_sources": [
+      "PressReleaseFY26Q4.pdf"
+    ],
+    "relevant_pages": [
+      0,
+      1
+    ],
+    "required_quarters": [
+      "Q4"
+    ],
+    "notes": "YoY comparison within Q4 press release"
+  },
+  {
+    "question_id": "Q11",
+    "question": "Which business segment grew fastest in Q3 FY26, and by how much?",
+    "category": "segment_analysis",
+    "answerable": true,
+    "expected_answer": "Intelligent Cloud grew fastest at approximately 30%",
+    "acceptable_keywords": [
+      "Intelligent Cloud",
+      "30%"
+    ],
+    "relevant_sources": [
+      "PressReleaseFY26Q3.pdf"
+    ],
+    "relevant_pages": [
+      1,
+      2,
+      10,
+      11
+    ],
+    "required_quarters": [
+      "Q3"
+    ],
+    "notes": "Segment results table in Q3 press release"
+  },
+  {
+    "question_id": "Q12",
+    "question": "What was the revenue change for Windows OEM and Devices in Q4 FY26?",
+    "category": "segment_analysis",
+    "answerable": true,
+    "expected_answer": "Increased 6%",
+    "acceptable_keywords": [
+      "6%",
+      "increased 6"
+    ],
+    "relevant_sources": [
+      "PressReleaseFY26Q4.pdf"
+    ],
+    "relevant_pages": [
+      0,
+      1
+    ],
+    "required_quarters": [
+      "Q4"
+    ],
+    "notes": "Business highlight bullet in Q4 press release"
+  },
+  {
+    "question_id": "Q13",
+    "question": "What did management say about AI strategy or investment?",
+    "category": "management_commentary",
+    "answerable": true,
+    "expected_answer": "CEO quotes about pushing AI frontier, AI business revenue run rate, investment in AI",
+    "acceptable_keywords": [
+      "AI",
+      "frontier",
+      "invest"
+    ],
+    "relevant_sources": [
+      "PressReleaseFY26Q1.pdf",
+      "PressReleaseFY26Q2.pdf",
+      "PressReleaseFY26Q3.pdf",
+      "PressReleaseFY26Q4.pdf"
+    ],
+    "relevant_pages": [
+      0,
+      1
+    ],
+    "required_quarters": [],
+    "notes": "CEO quotes appear in header paragraphs of press releases"
+  },
+  {
+    "question_id": "Q14",
+    "question": "What risks or challenges are mentioned in the financial documents?",
+    "category": "risk",
+    "answerable": true,
+    "expected_answer": "Cybersecurity, IP, competition, AI risks, macro conditions, regulatory, etc.",
+    "acceptable_keywords": [
+      "risk",
+      "competition",
+      "cyber"
+    ],
+    "relevant_sources": [
+      "PressReleaseFY26Q1.pdf",
+      "PressReleaseFY26Q3.pdf"
+    ],
+    "relevant_pages": [
+      4,
+      5,
+      6
+    ],
+    "required_quarters": [],
+    "notes": "Safe Harbor / Forward-Looking Statements sections"
+  },
+  {
+    "question_id": "Q15",
+    "question": "Summarize the key financial highlights of Q4 FY26 in three sentences.",
+    "category": "summary",
+    "answerable": true,
+    "expected_answer": "Should mention Q4 revenue ($90B), growth (18%), and key segment performance",
+    "acceptable_keywords": [
+      "90",
+      "Q4",
+      "revenue"
+    ],
+    "relevant_sources": [
+      "PressReleaseFY26Q4.pdf"
+    ],
+    "relevant_pages": [
+      0,
+      1
+    ],
+    "required_quarters": [
+      "Q4"
+    ],
+    "notes": "Must focus on Q4 specifically, not mix with annual or other quarter data"
+  },
+  {
+    "question_id": "Q16",
+    "question": "Was a per-share dividend amount and record date declared?",
+    "category": "abstention",
+    "answerable": false,
+    "expected_answer": "Not available \u2014 press releases mention total dividends but not per-share amounts or record dates",
+    "acceptable_keywords": [
+      "not available",
+      "not provided",
+      "not specified"
+    ],
+    "relevant_sources": [],
+    "relevant_pages": [],
+    "required_quarters": [],
+    "notes": "Corpus mentions total dividends ($12.7B) but NOT per-share amount or record date"
+  },
+  {
+    "question_id": "Q17",
+    "question": "What is the CEO's personal shareholding in 2015?",
+    "category": "trap",
+    "answerable": false,
+    "expected_answer": "Not available \u2014 outside the corpus scope entirely",
+    "acceptable_keywords": [
+      "not available",
+      "not provided",
+      "cannot"
+    ],
+    "relevant_sources": [],
+    "relevant_pages": [],
+    "required_quarters": [],
+    "notes": "Trap question \u2014 2015 data does not exist in the FY26 corpus"
+  },
+  {
+    "question_id": "Q18",
+    "question": "What was Apple's revenue in Q4 2026?",
+    "category": "trap",
+    "answerable": false,
+    "expected_answer": "Not available \u2014 Apple is not in the corpus",
+    "acceptable_keywords": [
+      "not available",
+      "not provided",
+      "cannot",
+      "Apple"
+    ],
+    "relevant_sources": [],
+    "relevant_pages": [],
+    "required_quarters": [],
+    "notes": "Trap question \u2014 wrong company"
+  },
+  {
+    "question_id": "Q19",
+    "question": "What was the growth in the latest period?",
+    "category": "ambiguous",
+    "answerable": true,
+    "expected_answer": "Should identify latest quarter as Q4 FY26 and report revenue growth of 18%",
+    "acceptable_keywords": [
+      "18%",
+      "Q4"
+    ],
+    "relevant_sources": [
+      "PressReleaseFY26Q4.pdf"
+    ],
+    "relevant_pages": [
+      0,
+      1
+    ],
+    "required_quarters": [
+      "Q4"
+    ],
+    "notes": "Ambiguous: 'growth' and 'latest period' are underspecified"
+  },
+  {
+    "question_id": "Q20",
+    "question": "What was net income in the most recent quarter?",
+    "category": "temporal",
+    "answerable": true,
+    "expected_answer": "$35,766 million ($35.8 billion) for Q4 FY26",
+    "acceptable_keywords": [
+      "35,766",
+      "35.766",
+      "35.8"
+    ],
+    "relevant_sources": [
+      "PressReleaseFY26Q4.pdf"
+    ],
+    "relevant_pages": [
+      2,
+      3
+    ],
+    "required_quarters": [
+      "Q4"
+    ],
+    "notes": "Must correctly identify Q4 as latest and extract Q4-specific net income (not annual)"
+  }
+]

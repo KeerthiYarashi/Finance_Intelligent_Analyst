@@ -1,0 +1,32 @@
+{
+  "id": "Q03",
+  "system": "latest_source_bound",
+  "metric": "faithfulness",
+  "trace_sha256": "68064e1a69fa577e580056e2473f35922bc06ce6fa9fdd62816f619076f69252",
+  "score": 1.0,
+  "status": "scored",
+  "judge_calls": [
+    {
+      "status": "success",
+      "input_tokens": 629,
+      "output_tokens": 135,
+      "seconds": 0.8599999999987631,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "467f76adefd985ec4709227a4c591669d8e787cd2f2a80b15e6f4d6b41a03c24",
+      "completion": "{\n  \"statements\": [\n    \"Microsoft returned $12.7 billion to shareholders in the second quarter of fiscal year 2026 (Q2 FY26).\",\n    \"The $12.7 billion consisted of $6.8 billion in dividends.\",\n    \"The $12.7 billion consisted of $6.0 billion in share repurchases.\",\n    \"The $12.7 billion figure represents a 32% increase compared to the second quarter of fiscal year 2025.\"\n  ]\n}",
+      "finish_reason": "stop"
+    },
+    {
+      "status": "success",
+      "input_tokens": 2870,
+      "output_tokens": 394,
+      "seconds": 1.5619999999998981,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "771ef2eda422a0344233925ddb12461e3dc9d36cbaba23d2cc1f4bf08555ef26",
+      "completion": "{\n  \"statements\": [\n    {\n      \"statement\": \"Microsoft returned $12.7 billion to shareholders in the second quarter of fiscal year 2026 (Q2 FY26).\",\n      \"reason\": \"The context explicitly states that Microsoft returned $12.7 billion to shareholders in the second quarter of fiscal year 2026.\",\n      \"verdict\": 1\n    },\n    {\n      \"statement\": \"The $12.7 billion consisted of $6.8 billion in dividends.\",\n      \"reason\": \"The context specifies that of the $12.7 billion returned, $6.8 billion was in dividends.\",\n      \"verdict\": 1\n    },\n    {\n      \"statement\": \"The $12.7 billion consisted of $6.0 billion in share repurchases.\",\n      \"reason\": \"The context indicates that $6.0 billion of the $12.7 billion returned was for share repurchases.\",\n      \"verdict\": 1\n    },\n    {\n      \"statement\": \"The $12.7 billion figure represents a 32% increase compared to the second quarter of fiscal year 2025.\",\n      \"reason\": \"The context notes that the $12.7 billion return was an increase of 32% compared to the second quarter of fiscal year 2025.\",\n      \"verdict\": 1\n    }\n  ]\n}",
+      "finish_reason": "stop"
+    }
+  ],
+  "human_review": false,
+  "wall_seconds": 26.375
+}

@@ -1,0 +1,52 @@
+{
+  "id": "Q08",
+  "system": "v1_hybrid",
+  "metric": "factual_correctness",
+  "trace_sha256": "34263c34091fd544edf4569162811a6dde264752cdbe0b89188134b6837b9eaa",
+  "score": 0.0,
+  "status": "scored",
+  "judge_calls": [
+    {
+      "status": "success",
+      "input_tokens": 430,
+      "output_tokens": 129,
+      "seconds": 0.8589999999985594,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "918dc5ab5ec4659582fe4ca2035ab1339206761eb73c0f277ebb5b19404007cf",
+      "completion": "{\"claims\":[\"Q2 had the highest net income at $38,458M.\",\"Q1 had net income of approximately $27,747M.\",\"Q3 had net income of $31,778M.\",\"Q4 had net income of $35,766M.\"]}",
+      "finish_reason": "stop"
+    },
+    {
+      "status": "success",
+      "input_tokens": 638,
+      "output_tokens": 343,
+      "seconds": 1.264999999999418,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "a249816be87030d36637e666b6f0366aa57410c4b239079f4e4fbafb37ec74ca",
+      "completion": "{\n  \"claims\": [\n    \"The context for FY26 Q1 only provides the impact of OpenAI investments, a decrease of $3.1 billion, and does not state the total net income for the quarter.\",\n    \"The context for FY26 Q2 only provides the impact of OpenAI investments, an increase of $7.6 billion, and does not state the total net income for the quarter.\",\n    \"The context for FY26 Q3 only provides the impact of OpenAI investments, a decrease of $14 million, and does not state the total net income for the quarter.\",\n    \"The context for FY26 Q4 explicitly reports the total net income as $35.8 billion.\",\n    \"Because the total net income figures for Q1, Q2, and Q3 are not provided in the evidence, a complete comparison cannot be made to determine which quarter had the highest net income.\",\n    \"There is insufficient evidence to answer the question about which FY26 quarter had the highest net income.\"\n  ]\n}",
+      "finish_reason": "stop"
+    },
+    {
+      "status": "success",
+      "input_tokens": 1182,
+      "output_tokens": 328,
+      "seconds": 1.4380000000001019,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "e9bf9fa3dc0bf7ad28db22a42257fc6f2027b1c423f5bdf14f874582cdda8a07",
+      "completion": "{\n  \"statements\": [\n    {\n      \"statement\": \"Q2 had the highest net income at $38,458M.\",\n      \"reason\": \"The context does not provide the total net income for Q2, only the impact of OpenAI investments, so this amount cannot be inferred.\",\n      \"verdict\": 0\n    },\n    {\n      \"statement\": \"Q1 had net income of approximately $27,747M.\",\n      \"reason\": \"The context does not provide the total net income for Q1, only the impact of OpenAI investments, so this amount cannot be inferred.\",\n      \"verdict\": 0\n    },\n    {\n      \"statement\": \"Q3 had net income of $31,778M.\",\n      \"reason\": \"The context does not provide the total net income for Q3, only the impact of OpenAI investments, so this amount cannot be inferred.\",\n      \"verdict\": 0\n    },\n    {\n      \"statement\": \"Q4 had net income of $35,766M.\",\n      \"reason\": \"The context states the total net income for Q4 is $35.8 billion, which does not match the claimed $35,766M; the exact figure cannot be inferred from the statement.\",\n      \"verdict\": 0\n    }\n  ]\n}",
+      "finish_reason": "stop"
+    },
+    {
+      "status": "success",
+      "input_tokens": 1114,
+      "output_tokens": 748,
+      "seconds": 2.110000000000582,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "9c2830f47617a616d15182a4b6cbf06ec0aa4a1ea19ef6d2de53cc0380d3159d",
+      "completion": "{\n  \"statements\": [\n    {\n      \"statement\": \"The context for FY26 Q1 only provides the impact of OpenAI investments, a decrease of $3.1 billion, and does not state the total net income for the quarter.\",\n      \"reason\": \"The context only lists net income figures for each quarter and makes no mention of OpenAI investments; therefore this claim cannot be inferred.\",\n      \"verdict\": 0\n    },\n    {\n      \"statement\": \"The context for FY26 Q2 only provides the impact of OpenAI investments, an increase of $7.6 billion, and does not state the total net income for the quarter.\",\n      \"reason\": \"The context provides the total net income for Q2 ($38,458M) and contains no information about OpenAI investments, so this statement is not supported.\",\n      \"verdict\": 0\n    },\n    {\n      \"statement\": \"The context for FY26 Q3 only provides the impact of OpenAI investments, a decrease of $14 million, and does not state the total net income for the quarter.\",\n      \"reason\": \"The context includes the net income for Q3 ($31,778M) and does not mention any OpenAI investment impact, making the statement unsupported.\",\n      \"verdict\": 0\n    },\n    {\n      \"statement\": \"The context for FY26 Q4 explicitly reports the total net income as $35.8 billion.\",\n      \"reason\": \"The context reports Q4 net income as $35,766M ($35.766B), not $35.8B; the exact figure $35.8B is not stated.\",\n      \"verdict\": 0\n    },\n    {\n      \"statement\": \"Because the total net income figures for Q1, Q2, and Q3 are not provided in the evidence, a complete comparison cannot be made to determine which quarter had the highest net income.\",\n      \"reason\": \"The context does provide net income figures for Q1, Q2, and Q3, so the premise of missing data is false; the statement cannot be inferred.\",\n      \"verdict\": 0\n    },\n    {\n      \"statement\": \"There is insufficient evidence to answer the question about which FY26 quarter had the highest net income.\",\n      \"reason\": \"The context supplies net income numbers for all four quarters, allowing a clear determination that Q2 had the highest net income; thus the claim of insufficient evidence is unsupported.\",\n      \"verdict\": 0\n    }\n  ]\n}",
+      "finish_reason": "stop"
+    }
+  ],
+  "human_review": false,
+  "wall_seconds": 27.34400000000096
+}

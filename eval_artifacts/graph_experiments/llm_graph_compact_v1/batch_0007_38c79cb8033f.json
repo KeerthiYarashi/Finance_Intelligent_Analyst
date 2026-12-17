@@ -1,0 +1,75 @@
+{
+  "accepted": [
+    {
+      "chunk_id": "chk_e4f46d8151995adf",
+      "metric": "cash flow",
+      "metric_name": "Cash from operations",
+      "period": "FY25",
+      "value": "$136.2 billion",
+      "unit": "USD",
+      "quote": "Cash from operations increased $17.6 billion to $136.2 billion for fiscal year 2025",
+      "document_id": "msft_fy25_annual_annual",
+      "evidence_ids": [
+        "ev_4e2615e6",
+        "ev_4f3360c3",
+        "ev_557cfaaf",
+        "ev_5f77be2f"
+      ]
+    },
+    {
+      "chunk_id": "chk_e4f46d8151995adf",
+      "metric": "cash flow",
+      "metric_name": "Cash used in financing",
+      "period": "FY25",
+      "value": "$51.7 billion",
+      "unit": "USD",
+      "quote": "Cash used in financing increased $13.9 billion to $51.7 billion for fiscal year 2025",
+      "document_id": "msft_fy25_annual_annual",
+      "evidence_ids": [
+        "ev_4e2615e6",
+        "ev_4f3360c3",
+        "ev_557cfaaf",
+        "ev_5f77be2f"
+      ]
+    },
+    {
+      "chunk_id": "chk_e4f46d8151995adf",
+      "metric": "cash flow",
+      "metric_name": "Cash used in investing",
+      "period": "FY25",
+      "value": "$72.6 billion",
+      "unit": "USD",
+      "quote": "Cash used in investing decreased $24.4 billion to $72.6 billion for fiscal year 2025",
+      "document_id": "msft_fy25_annual_annual",
+      "evidence_ids": [
+        "ev_4e2615e6",
+        "ev_4f3360c3",
+        "ev_557cfaaf",
+        "ev_5f77be2f"
+      ]
+    },
+    {
+      "chunk_id": "chk_990f72efc8d0772a",
+      "metric": "expense",
+      "metric_name": "Dividends declared",
+      "period": "FY25",
+      "value": "$24.7 billion",
+      "unit": "USD",
+      "quote": "During fiscal years 2025 and 2024, our Board of Directors declared dividends totaling $24.7 billion",
+      "document_id": "msft_fy25_annual_annual",
+      "evidence_ids": [
+        "ev_e562d42e",
+        "ev_eb075c8d",
+        "ev_083cf7cb",
+        "ev_1de67653"
+      ]
+    }
+  ],
+  "rejected": [],
+  "raw_response": "{\n  \"facts\": [\n    {\n      \"chunk_id\": \"chk_e4f46d8151995adf\",\n      \"metric\": \"cash flow\",\n      \"metric_name\": \"Cash from operations\",\n      \"period\": \"FY25\",\n      \"value\": \"$136.2 billion\",\n      \"unit\": \"USD\",\n      \"quote\": \"Cash from operations increased $17.6 billion to $136.2 billion for fiscal year 2025\"\n    },\n    {\n      \"chunk_id\": \"chk_e4f46d8151995adf\",\n      \"metric\": \"cash flow\",\n      \"metric_name\": \"Cash used in financing\",\n      \"period\": \"FY25\",\n      \"value\": \"$51.7 billion\",\n      \"unit\": \"USD\",\n      \"quote\": \"Cash used in financing increased $13.9 billion to $51.7 billion for fiscal year 2025\"\n    },\n    {\n      \"chunk_id\": \"chk_e4f46d8151995adf\",\n      \"metric\": \"cash flow\",\n      \"metric_name\": \"Cash used in investing\",\n      \"period\": \"FY25\",\n      \"value\": \"$72.6 billion\",\n      \"unit\": \"USD\",\n      \"quote\": \"Cash used in investing decreased $24.4 billion to $72.6 billion for fiscal year 2025\"\n    },\n    {\n      \"chunk_id\": \"chk_990f72efc8d0772a\",\n      \"metric\": \"expense\",\n      \"metric_name\": \"Dividends declared\",\n      \"period\": \"FY25\",\n      \"value\": \"$24.7 billion\",\n      \"unit\": \"USD\",\n      \"quote\": \"During fiscal years 2025 and 2024, our Board of Directors declared dividends totaling $24.7 billion\"\n    }\n  ]\n}",
+  "usage": {
+    "input_tokens": 4040,
+    "output_tokens": 468,
+    "total_tokens": 4508
+  }
+}

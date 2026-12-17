@@ -1,0 +1,2015 @@
+{
+  "kind": "constructed_production_policy_comparison",
+  "no_llm_calls": true,
+  "no_database_writes": true,
+  "not_end_to_end_quality": true,
+  "not_held_out": true,
+  "old_memory_source": "D:\\HACK\\college\\RM-IPR\\Finance-Intelligent-Analyst\\eval_artifacts\\research_studies\\20261018T225157518299Z\\original_code_snapshot\\finance-rag\\orchestration\\company_memory.py",
+  "summary": {
+    "memory_reads": {
+      "previous": {
+        "stale_reused": 74,
+        "stale_cases": 74,
+        "valid_reused": 37,
+        "valid_cases": 37
+      },
+      "revised": {
+        "stale_reused": 0,
+        "stale_cases": 74,
+        "valid_reused": 37,
+        "valid_cases": 37
+      }
+    },
+    "operand_rounding_cases": {
+      "total": 12,
+      "previous_exact": 0,
+      "revised_exact": 6,
+      "revised_guarded_refusals": 6
+    }
+  },
+  "memory_cases": [
+    {
+      "fact": 0,
+      "kind": "unchanged",
+      "expected_reuse": true,
+      "previous_reused": true,
+      "revised_reused": true,
+      "source_evidence_id": "ev_8a1bcca5",
+      "diagnostics": {
+        "checked": 1,
+        "accepted": 1,
+        "rejected": []
+      }
+    },
+    {
+      "fact": 0,
+      "kind": "revised",
+      "expected_reuse": false,
+      "previous_reused": true,
+      "revised_reused": false,
+      "source_evidence_id": "ev_8a1bcca5",
+      "diagnostics": {
+        "checked": 1,
+        "accepted": 0,
+        "rejected": [
+          {
+            "memory_id": "m_0",
+            "reason": "SOURCE_CHANGED_OR_REMOVED"
+          }
+        ]
+      }
+    },
+    {
+      "fact": 0,
+      "kind": "deleted",
+      "expected_reuse": false,
+      "previous_reused": true,
+      "revised_reused": false,
+      "source_evidence_id": "ev_8a1bcca5",
+      "diagnostics": {
+        "checked": 1,
+        "accepted": 0,
+        "rejected": [
+          {
+            "memory_id": "m_0",
+            "reason": "SOURCE_CHANGED_OR_REMOVED"
+          }
+        ]
+      }
+    },
+    {
+      "fact": 1,
+      "kind": "unchanged",
+      "expected_reuse": true,
+      "previous_reused": true,
+      "revised_reused": true,
+      "source_evidence_id": "ev_da0625d1",
+      "diagnostics": {
+        "checked": 1,
+        "accepted": 1,
+        "rejected": []
+      }
+    },
+    {
+      "fact": 1,
+      "kind": "revised",
+      "expected_reuse": false,
+      "previous_reused": true,
+      "revised_reused": false,
+      "source_evidence_id": "ev_da0625d1",
+      "diagnostics": {
+        "checked": 1,
+        "accepted": 0,
+        "rejected": [
+          {
+            "memory_id": "m_1",
+            "reason": "SOURCE_CHANGED_OR_REMOVED"
+          }
+        ]
+      }
+    },
+    {
+      "fact": 1,
+      "kind": "deleted",
+      "expected_reuse": false,
+      "previous_reused": true,
+      "revised_reused": false,
+      "source_evidence_id": "ev_da0625d1",
+      "diagnostics": {
+        "checked": 1,
+        "accepted": 0,
+        "rejected": [
+          {
+            "memory_id": "m_1",
+            "reason": "SOURCE_CHANGED_OR_REMOVED"
+          }
+        ]
+      }
+    },
+    {
+      "fact": 2,
+      "kind": "unchanged",
+      "expected_reuse": true,
+      "previous_reused": true,
+      "revised_reused": true,
+      "source_evidence_id": "ev_d4f52c83",
+      "diagnostics": {
+        "checked": 1,
+        "accepted": 1,
+        "rejected": []
+      }
+    },
+    {
+      "fact": 2,
+      "kind": "revised",
+      "expected_reuse": false,
+      "previous_reused": true,
+      "revised_reused": false,
+      "source_evidence_id": "ev_d4f52c83",
+      "diagnostics": {
+        "checked": 1,
+        "accepted": 0,
+        "rejected": [
+          {
+            "memory_id": "m_2",
+            "reason": "SOURCE_CHANGED_OR_REMOVED"
+          }
+        ]
+      }
+    },
+    {
+      "fact": 2,
+      "kind": "deleted",
+      "expected_reuse": false,
+      "previous_reused": true,
+      "revised_reused": false,
+      "source_evidence_id": "ev_d4f52c83",
+      "diagnostics": {
+        "checked": 1,
+        "accepted": 0,
+        "rejected": [
+          {
+            "memory_id": "m_2",
+            "reason": "SOURCE_CHANGED_OR_REMOVED"
+          }
+        ]
+      }
+    },
+    {
+      "fact": 3,
+      "kind": "unchanged",
+      "expected_reuse": true,
+      "previous_reused": true,
+      "revised_reused": true,
+      "source_evidence_id": "ev_aa0ca6d5",
+      "diagnostics": {
+        "checked": 1,
+        "accepted": 1,
+        "rejected": []
+      }
+    },
+    {
+      "fact": 3,
+      "kind": "revised",
+      "expected_reuse": false,
+      "previous_reused": true,
+      "revised_reused": false,
+      "source_evidence_id": "ev_aa0ca6d5",
+      "diagnostics": {
+        "checked": 1,
+        "accepted": 0,
+        "rejected": [
+          {
+            "memory_id": "m_3",
+            "reason": "SOURCE_CHANGED_OR_REMOVED"
+          }
+        ]
+      }
+    },
+    {
+      "fact": 3,
+      "kind": "deleted",
+      "expected_reuse": false,
+      "previous_reused": true,
+      "revised_reused": false,
+      "source_evidence_id": "ev_aa0ca6d5",
+      "diagnostics": {
+        "checked": 1,
+        "accepted": 0,
+        "rejected": [
+          {
+            "memory_id": "m_3",
+            "reason": "SOURCE_CHANGED_OR_REMOVED"
+          }
+        ]
+      }
+    },
+    {
+      "fact": 4,
+      "kind": "unchanged",
+      "expected_reuse": true,
+      "previous_reused": true,
+      "revised_reused": true,
+      "source_evidence_id": "ev_6ac62576",
+      "diagnostics": {
+        "checked": 1,
+        "accepted": 1,
+        "rejected": []
+      }
+    },
+    {
+      "fact": 4,
+      "kind": "revised",
+      "expected_reuse": false,
+      "previous_reused": true,
+      "revised_reused": false,
+      "source_evidence_id": "ev_6ac62576",
+      "diagnostics": {
+        "checked": 1,
+        "accepted": 0,
+        "rejected": [
+          {
+            "memory_id": "m_4",
+            "reason": "SOURCE_CHANGED_OR_REMOVED"
+          }
+        ]
+      }
+    },
+    {
+      "fact": 4,
+      "kind": "deleted",
+      "expected_reuse": false,
+      "previous_reused": true,
+      "revised_reused": false,
+      "source_evidence_id": "ev_6ac62576",
+      "diagnostics": {
+        "checked": 1,
+        "accepted": 0,
+        "rejected": [
+          {
+            "memory_id": "m_4",
+            "reason": "SOURCE_CHANGED_OR_REMOVED"
+          }
+        ]
+      }
+    },
+    {
+      "fact": 5,
+      "kind": "unchanged",
+      "expected_reuse": true,
+      "previous_reused": true,
+      "revised_reused": true,
+      "source_evidence_id": "ev_ae1b11f7",
+      "diagnostics": {
+        "checked": 1,
+        "accepted": 1,
+        "rejected": []
+      }
+    },
+    {
+      "fact": 5,
+      "kind": "revised",
+      "expected_reuse": false,
+      "previous_reused": true,
+      "revised_reused": false,
+      "source_evidence_id": "ev_ae1b11f7",
+      "diagnostics": {
+        "checked": 1,
+        "accepted": 0,
+        "rejected": [
+          {
+            "memory_id": "m_5",
+            "reason": "SOURCE_CHANGED_OR_REMOVED"
+          }
+        ]
+      }
+    },
+    {
+      "fact": 5,
+      "kind": "deleted",
+      "expected_reuse": false,
+      "previous_reused": true,
+      "revised_reused": false,
+      "source_evidence_id": "ev_ae1b11f7",
+      "diagnostics": {
+        "checked": 1,
+        "accepted": 0,
+        "rejected": [
+          {
+            "memory_id": "m_5",
+            "reason": "SOURCE_CHANGED_OR_REMOVED"
+          }
+        ]
+      }
+    },
+    {
+      "fact": 6,
+      "kind": "unchanged",
+      "expected_reuse": true,
+      "previous_reused": true,
+      "revised_reused": true,
+      "source_evidence_id": "ev_ef2576c3",
+      "diagnostics": {
+        "checked": 1,
+        "accepted": 1,
+        "rejected": []
+      }
+    },
+    {
+      "fact": 6,
+      "kind": "revised",
+      "expected_reuse": false,
+      "previous_reused": true,
+      "revised_reused": false,
+      "source_evidence_id": "ev_ef2576c3",
+      "diagnostics": {
+        "checked": 1,
+        "accepted": 0,
+        "rejected": [
+          {
+            "memory_id": "m_6",
+            "reason": "SOURCE_CHANGED_OR_REMOVED"
+          }
+        ]
+      }
+    },
+    {
+      "fact": 6,
+      "kind": "deleted",
+      "expected_reuse": false,
+      "previous_reused": true,
+      "revised_reused": false,
+      "source_evidence_id": "ev_ef2576c3",
+      "diagnostics": {
+        "checked": 1,
+        "accepted": 0,
+        "rejected": [
+          {
+            "memory_id": "m_6",
+            "reason": "SOURCE_CHANGED_OR_REMOVED"
+          }
+        ]
+      }
+    },
+    {
+      "fact": 7,
+      "kind": "unchanged",
+      "expected_reuse": true,
+      "previous_reused": true,
+      "revised_reused": true,
+      "source_evidence_id": "ev_1547a62f",
+      "diagnostics": {
+        "checked": 1,
+        "accepted": 1,
+        "rejected": []
+      }
+    },
+    {
+      "fact": 7,
+      "kind": "revised",
+      "expected_reuse": false,
+      "previous_reused": true,
+      "revised_reused": false,
+      "source_evidence_id": "ev_1547a62f",
+      "diagnostics": {
+        "checked": 1,
+        "accepted": 0,
+        "rejected": [
+          {
+            "memory_id": "m_7",
+            "reason": "SOURCE_CHANGED_OR_REMOVED"
+          }
+        ]
+      }
+    },
+    {
+      "fact": 7,
+      "kind": "deleted",
+      "expected_reuse": false,
+      "previous_reused": true,
+      "revised_reused": false,
+      "source_evidence_id": "ev_1547a62f",
+      "diagnostics": {
+        "checked": 1,
+        "accepted": 0,
+        "rejected": [
+          {
+            "memory_id": "m_7",
+            "reason": "SOURCE_CHANGED_OR_REMOVED"
+          }
+        ]
+      }
+    },
+    {
+      "fact": 8,
+      "kind": "unchanged",
+      "expected_reuse": true,
+      "previous_reused": true,
+      "revised_reused": true,
+      "source_evidence_id": "ev_f043d057",
+      "diagnostics": {
+        "checked": 1,
+        "accepted": 1,
+        "rejected": []
+      }
+    },
+    {
+      "fact": 8,
+      "kind": "revised",
+      "expected_reuse": false,
+      "previous_reused": true,
+      "revised_reused": false,
+      "source_evidence_id": "ev_f043d057",
+      "diagnostics": {
+        "checked": 1,
+        "accepted": 0,
+        "rejected": [
+          {
+            "memory_id": "m_8",
+            "reason": "SOURCE_CHANGED_OR_REMOVED"
+          }
+        ]
+      }
+    },
+    {
+      "fact": 8,
+      "kind": "deleted",
+      "expected_reuse": false,
+      "previous_reused": true,
+      "revised_reused": false,
+      "source_evidence_id": "ev_f043d057",
+      "diagnostics": {
+        "checked": 1,
+        "accepted": 0,
+        "rejected": [
+          {
+            "memory_id": "m_8",
+            "reason": "SOURCE_CHANGED_OR_REMOVED"
+          }
+        ]
+      }
+    },
+    {
+      "fact": 9,
+      "kind": "unchanged",
+      "expected_reuse": true,
+      "previous_reused": true,
+      "revised_reused": true,
+      "source_evidence_id": "ev_ba186ab3",
+      "diagnostics": {
+        "checked": 1,
+        "accepted": 1,
+        "rejected": []
+      }
+    },
+    {
+      "fact": 9,
+      "kind": "revised",
+      "expected_reuse": false,
+      "previous_reused": true,
+      "revised_reused": false,
+      "source_evidence_id": "ev_ba186ab3",
+      "diagnostics": {
+        "checked": 1,
+        "accepted": 0,
+        "rejected": [
+          {
+            "memory_id": "m_9",
+            "reason": "SOURCE_CHANGED_OR_REMOVED"
+          }
+        ]
+      }
+    },
+    {
+      "fact": 9,
+      "kind": "deleted",
+      "expected_reuse": false,
+      "previous_reused": true,
+      "revised_reused": false,
+      "source_evidence_id": "ev_ba186ab3",
+      "diagnostics": {
+        "checked": 1,
+        "accepted": 0,
+        "rejected": [
+          {
+            "memory_id": "m_9",
+            "reason": "SOURCE_CHANGED_OR_REMOVED"
+          }
+        ]
+      }
+    },
+    {
+      "fact": 10,
+      "kind": "unchanged",
+      "expected_reuse": true,
+      "previous_reused": true,
+      "revised_reused": true,
+      "source_evidence_id": "ev_204e6bcb",
+      "diagnostics": {
+        "checked": 1,
+        "accepted": 1,
+        "rejected": []
+      }
+    },
+    {
+      "fact": 10,
+      "kind": "revised",
+      "expected_reuse": false,
+      "previous_reused": true,
+      "revised_reused": false,
+      "source_evidence_id": "ev_204e6bcb",
+      "diagnostics": {
+        "checked": 1,
+        "accepted": 0,
+        "rejected": [
+          {
+            "memory_id": "m_10",
+            "reason": "SOURCE_CHANGED_OR_REMOVED"
+          }
+        ]
+      }
+    },
+    {
+      "fact": 10,
+      "kind": "deleted",
+      "expected_reuse": false,
+      "previous_reused": true,
+      "revised_reused": false,
+      "source_evidence_id": "ev_204e6bcb",
+      "diagnostics": {
+        "checked": 1,
+        "accepted": 0,
+        "rejected": [
+          {
+            "memory_id": "m_10",
+            "reason": "SOURCE_CHANGED_OR_REMOVED"
+          }
+        ]
+      }
+    },
+    {
+      "fact": 11,
+      "kind": "unchanged",
+      "expected_reuse": true,
+      "previous_reused": true,
+      "revised_reused": true,
+      "source_evidence_id": "ev_3d4b0681",
+      "diagnostics": {
+        "checked": 1,
+        "accepted": 1,
+        "rejected": []
+      }
+    },
+    {
+      "fact": 11,
+      "kind": "revised",
+      "expected_reuse": false,
+      "previous_reused": true,
+      "revised_reused": false,
+      "source_evidence_id": "ev_3d4b0681",
+      "diagnostics": {
+        "checked": 1,
+        "accepted": 0,
+        "rejected": [
+          {
+            "memory_id": "m_11",
+            "reason": "SOURCE_CHANGED_OR_REMOVED"
+          }
+        ]
+      }
+    },
+    {
+      "fact": 11,
+      "kind": "deleted",
+      "expected_reuse": false,
+      "previous_reused": true,
+      "revised_reused": false,
+      "source_evidence_id": "ev_3d4b0681",
+      "diagnostics": {
+        "checked": 1,
+        "accepted": 0,
+        "rejected": [
+          {
+            "memory_id": "m_11",
+            "reason": "SOURCE_CHANGED_OR_REMOVED"
+          }
+        ]
+      }
+    },
+    {
+      "fact": 12,
+      "kind": "unchanged",
+      "expected_reuse": true,
+      "previous_reused": true,
+      "revised_reused": true,
+      "source_evidence_id": "ev_832245db",
+      "diagnostics": {
+        "checked": 1,
+        "accepted": 1,
+        "rejected": []
+      }
+    },
+    {
+      "fact": 12,
+      "kind": "revised",
+      "expected_reuse": false,
+      "previous_reused": true,
+      "revised_reused": false,
+      "source_evidence_id": "ev_832245db",
+      "diagnostics": {
+        "checked": 1,
+        "accepted": 0,
+        "rejected": [
+          {
+            "memory_id": "m_12",
+            "reason": "SOURCE_CHANGED_OR_REMOVED"
+          }
+        ]
+      }
+    },
+    {
+      "fact": 12,
+      "kind": "deleted",
+      "expected_reuse": false,
+      "previous_reused": true,
+      "revised_reused": false,
+      "source_evidence_id": "ev_832245db",
+      "diagnostics": {
+        "checked": 1,
+        "accepted": 0,
+        "rejected": [
+          {
+            "memory_id": "m_12",
+            "reason": "SOURCE_CHANGED_OR_REMOVED"
+          }
+        ]
+      }
+    },
+    {
+      "fact": 13,
+      "kind": "unchanged",
+      "expected_reuse": true,
+      "previous_reused": true,
+      "revised_reused": true,
+      "source_evidence_id": "ev_ffdcf76c",
+      "diagnostics": {
+        "checked": 1,
+        "accepted": 1,
+        "rejected": []
+      }
+    },
+    {
+      "fact": 13,
+      "kind": "revised",
+      "expected_reuse": false,
+      "previous_reused": true,
+      "revised_reused": false,
+      "source_evidence_id": "ev_ffdcf76c",
+      "diagnostics": {
+        "checked": 1,
+        "accepted": 0,
+        "rejected": [
+          {
+            "memory_id": "m_13",
+            "reason": "SOURCE_CHANGED_OR_REMOVED"
+          }
+        ]
+      }
+    },
+    {
+      "fact": 13,
+      "kind": "deleted",
+      "expected_reuse": false,
+      "previous_reused": true,
+      "revised_reused": false,
+      "source_evidence_id": "ev_ffdcf76c",
+      "diagnostics": {
+        "checked": 1,
+        "accepted": 0,
+        "rejected": [
+          {
+            "memory_id": "m_13",
+            "reason": "SOURCE_CHANGED_OR_REMOVED"
+          }
+        ]
+      }
+    },
+    {
+      "fact": 14,
+      "kind": "unchanged",
+      "expected_reuse": true,
+      "previous_reused": true,
+      "revised_reused": true,
+      "source_evidence_id": "ev_c54dd833",
+      "diagnostics": {
+        "checked": 1,
+        "accepted": 1,
+        "rejected": []
+      }
+    },
+    {
+      "fact": 14,
+      "kind": "revised",
+      "expected_reuse": false,
+      "previous_reused": true,
+      "revised_reused": false,
+      "source_evidence_id": "ev_c54dd833",
+      "diagnostics": {
+        "checked": 1,
+        "accepted": 0,
+        "rejected": [
+          {
+            "memory_id": "m_14",
+            "reason": "SOURCE_CHANGED_OR_REMOVED"
+          }
+        ]
+      }
+    },
+    {
+      "fact": 14,
+      "kind": "deleted",
+      "expected_reuse": false,
+      "previous_reused": true,
+      "revised_reused": false,
+      "source_evidence_id": "ev_c54dd833",
+      "diagnostics": {
+        "checked": 1,
+        "accepted": 0,
+        "rejected": [
+          {
+            "memory_id": "m_14",
+            "reason": "SOURCE_CHANGED_OR_REMOVED"
+          }
+        ]
+      }
+    },
+    {
+      "fact": 15,
+      "kind": "unchanged",
+      "expected_reuse": true,
+      "previous_reused": true,
+      "revised_reused": true,
+      "source_evidence_id": "ev_46f4f6f4",
+      "diagnostics": {
+        "checked": 1,
+        "accepted": 1,
+        "rejected": []
+      }
+    },
+    {
+      "fact": 15,
+      "kind": "revised",
+      "expected_reuse": false,
+      "previous_reused": true,
+      "revised_reused": false,
+      "source_evidence_id": "ev_46f4f6f4",
+      "diagnostics": {
+        "checked": 1,
+        "accepted": 0,
+        "rejected": [
+          {
+            "memory_id": "m_15",
+            "reason": "SOURCE_CHANGED_OR_REMOVED"
+          }
+        ]
+      }
+    },
+    {
+      "fact": 15,
+      "kind": "deleted",
+      "expected_reuse": false,
+      "previous_reused": true,
+      "revised_reused": false,
+      "source_evidence_id": "ev_46f4f6f4",
+      "diagnostics": {
+        "checked": 1,
+        "accepted": 0,
+        "rejected": [
+          {
+            "memory_id": "m_15",
+            "reason": "SOURCE_CHANGED_OR_REMOVED"
+          }
+        ]
+      }
+    },
+    {
+      "fact": 16,
+      "kind": "unchanged",
+      "expected_reuse": true,
+      "previous_reused": true,
+      "revised_reused": true,
+      "source_evidence_id": "ev_3231a68f",
+      "diagnostics": {
+        "checked": 1,
+        "accepted": 1,
+        "rejected": []
+      }
+    },
+    {
+      "fact": 16,
+      "kind": "revised",
+      "expected_reuse": false,
+      "previous_reused": true,
+      "revised_reused": false,
+      "source_evidence_id": "ev_3231a68f",
+      "diagnostics": {
+        "checked": 1,
+        "accepted": 0,
+        "rejected": [
+          {
+            "memory_id": "m_16",
+            "reason": "SOURCE_CHANGED_OR_REMOVED"
+          }
+        ]
+      }
+    },
+    {
+      "fact": 16,
+      "kind": "deleted",
+      "expected_reuse": false,
+      "previous_reused": true,
+      "revised_reused": false,
+      "source_evidence_id": "ev_3231a68f",
+      "diagnostics": {
+        "checked": 1,
+        "accepted": 0,
+        "rejected": [
+          {
+            "memory_id": "m_16",
+            "reason": "SOURCE_CHANGED_OR_REMOVED"
+          }
+        ]
+      }
+    },
+    {
+      "fact": 17,
+      "kind": "unchanged",
+      "expected_reuse": true,
+      "previous_reused": true,
+      "revised_reused": true,
+      "source_evidence_id": "ev_f9830647",
+      "diagnostics": {
+        "checked": 1,
+        "accepted": 1,
+        "rejected": []
+      }
+    },
+    {
+      "fact": 17,
+      "kind": "revised",
+      "expected_reuse": false,
+      "previous_reused": true,
+      "revised_reused": false,
+      "source_evidence_id": "ev_f9830647",
+      "diagnostics": {
+        "checked": 1,
+        "accepted": 0,
+        "rejected": [
+          {
+            "memory_id": "m_17",
+            "reason": "SOURCE_CHANGED_OR_REMOVED"
+          }
+        ]
+      }
+    },
+    {
+      "fact": 17,
+      "kind": "deleted",
+      "expected_reuse": false,
+      "previous_reused": true,
+      "revised_reused": false,
+      "source_evidence_id": "ev_f9830647",
+      "diagnostics": {
+        "checked": 1,
+        "accepted": 0,
+        "rejected": [
+          {
+            "memory_id": "m_17",
+            "reason": "SOURCE_CHANGED_OR_REMOVED"
+          }
+        ]
+      }
+    },
+    {
+      "fact": 18,
+      "kind": "unchanged",
+      "expected_reuse": true,
+      "previous_reused": true,
+      "revised_reused": true,
+      "source_evidence_id": "ev_8f73eafd",
+      "diagnostics": {
+        "checked": 1,
+        "accepted": 1,
+        "rejected": []
+      }
+    },
+    {
+      "fact": 18,
+      "kind": "revised",
+      "expected_reuse": false,
+      "previous_reused": true,
+      "revised_reused": false,
+      "source_evidence_id": "ev_8f73eafd",
+      "diagnostics": {
+        "checked": 1,
+        "accepted": 0,
+        "rejected": [
+          {
+            "memory_id": "m_18",
+            "reason": "SOURCE_CHANGED_OR_REMOVED"
+          }
+        ]
+      }
+    },
+    {
+      "fact": 18,
+      "kind": "deleted",
+      "expected_reuse": false,
+      "previous_reused": true,
+      "revised_reused": false,
+      "source_evidence_id": "ev_8f73eafd",
+      "diagnostics": {
+        "checked": 1,
+        "accepted": 0,
+        "rejected": [
+          {
+            "memory_id": "m_18",
+            "reason": "SOURCE_CHANGED_OR_REMOVED"
+          }
+        ]
+      }
+    },
+    {
+      "fact": 19,
+      "kind": "unchanged",
+      "expected_reuse": true,
+      "previous_reused": true,
+      "revised_reused": true,
+      "source_evidence_id": "ev_79ab6e83",
+      "diagnostics": {
+        "checked": 1,
+        "accepted": 1,
+        "rejected": []
+      }
+    },
+    {
+      "fact": 19,
+      "kind": "revised",
+      "expected_reuse": false,
+      "previous_reused": true,
+      "revised_reused": false,
+      "source_evidence_id": "ev_79ab6e83",
+      "diagnostics": {
+        "checked": 1,
+        "accepted": 0,
+        "rejected": [
+          {
+            "memory_id": "m_19",
+            "reason": "SOURCE_CHANGED_OR_REMOVED"
+          }
+        ]
+      }
+    },
+    {
+      "fact": 19,
+      "kind": "deleted",
+      "expected_reuse": false,
+      "previous_reused": true,
+      "revised_reused": false,
+      "source_evidence_id": "ev_79ab6e83",
+      "diagnostics": {
+        "checked": 1,
+        "accepted": 0,
+        "rejected": [
+          {
+            "memory_id": "m_19",
+            "reason": "SOURCE_CHANGED_OR_REMOVED"
+          }
+        ]
+      }
+    },
+    {
+      "fact": 20,
+      "kind": "unchanged",
+      "expected_reuse": true,
+      "previous_reused": true,
+      "revised_reused": true,
+      "source_evidence_id": "ev_e7753ac5",
+      "diagnostics": {
+        "checked": 1,
+        "accepted": 1,
+        "rejected": []
+      }
+    },
+    {
+      "fact": 20,
+      "kind": "revised",
+      "expected_reuse": false,
+      "previous_reused": true,
+      "revised_reused": false,
+      "source_evidence_id": "ev_e7753ac5",
+      "diagnostics": {
+        "checked": 1,
+        "accepted": 0,
+        "rejected": [
+          {
+            "memory_id": "m_20",
+            "reason": "SOURCE_CHANGED_OR_REMOVED"
+          }
+        ]
+      }
+    },
+    {
+      "fact": 20,
+      "kind": "deleted",
+      "expected_reuse": false,
+      "previous_reused": true,
+      "revised_reused": false,
+      "source_evidence_id": "ev_e7753ac5",
+      "diagnostics": {
+        "checked": 1,
+        "accepted": 0,
+        "rejected": [
+          {
+            "memory_id": "m_20",
+            "reason": "SOURCE_CHANGED_OR_REMOVED"
+          }
+        ]
+      }
+    },
+    {
+      "fact": 21,
+      "kind": "unchanged",
+      "expected_reuse": true,
+      "previous_reused": true,
+      "revised_reused": true,
+      "source_evidence_id": "ev_4f65f9ca",
+      "diagnostics": {
+        "checked": 1,
+        "accepted": 1,
+        "rejected": []
+      }
+    },
+    {
+      "fact": 21,
+      "kind": "revised",
+      "expected_reuse": false,
+      "previous_reused": true,
+      "revised_reused": false,
+      "source_evidence_id": "ev_4f65f9ca",
+      "diagnostics": {
+        "checked": 1,
+        "accepted": 0,
+        "rejected": [
+          {
+            "memory_id": "m_21",
+            "reason": "SOURCE_CHANGED_OR_REMOVED"
+          }
+        ]
+      }
+    },
+    {
+      "fact": 21,
+      "kind": "deleted",
+      "expected_reuse": false,
+      "previous_reused": true,
+      "revised_reused": false,
+      "source_evidence_id": "ev_4f65f9ca",
+      "diagnostics": {
+        "checked": 1,
+        "accepted": 0,
+        "rejected": [
+          {
+            "memory_id": "m_21",
+            "reason": "SOURCE_CHANGED_OR_REMOVED"
+          }
+        ]
+      }
+    },
+    {
+      "fact": 22,
+      "kind": "unchanged",
+      "expected_reuse": true,
+      "previous_reused": true,
+      "revised_reused": true,
+      "source_evidence_id": "ev_c31c7a6d",
+      "diagnostics": {
+        "checked": 1,
+        "accepted": 1,
+        "rejected": []
+      }
+    },
+    {
+      "fact": 22,
+      "kind": "revised",
+      "expected_reuse": false,
+      "previous_reused": true,
+      "revised_reused": false,
+      "source_evidence_id": "ev_c31c7a6d",
+      "diagnostics": {
+        "checked": 1,
+        "accepted": 0,
+        "rejected": [
+          {
+            "memory_id": "m_22",
+            "reason": "SOURCE_CHANGED_OR_REMOVED"
+          }
+        ]
+      }
+    },
+    {
+      "fact": 22,
+      "kind": "deleted",
+      "expected_reuse": false,
+      "previous_reused": true,
+      "revised_reused": false,
+      "source_evidence_id": "ev_c31c7a6d",
+      "diagnostics": {
+        "checked": 1,
+        "accepted": 0,
+        "rejected": [
+          {
+            "memory_id": "m_22",
+            "reason": "SOURCE_CHANGED_OR_REMOVED"
+          }
+        ]
+      }
+    },
+    {
+      "fact": 23,
+      "kind": "unchanged",
+      "expected_reuse": true,
+      "previous_reused": true,
+      "revised_reused": true,
+      "source_evidence_id": "ev_9347af95",
+      "diagnostics": {
+        "checked": 1,
+        "accepted": 1,
+        "rejected": []
+      }
+    },
+    {
+      "fact": 23,
+      "kind": "revised",
+      "expected_reuse": false,
+      "previous_reused": true,
+      "revised_reused": false,
+      "source_evidence_id": "ev_9347af95",
+      "diagnostics": {
+        "checked": 1,
+        "accepted": 0,
+        "rejected": [
+          {
+            "memory_id": "m_23",
+            "reason": "SOURCE_CHANGED_OR_REMOVED"
+          }
+        ]
+      }
+    },
+    {
+      "fact": 23,
+      "kind": "deleted",
+      "expected_reuse": false,
+      "previous_reused": true,
+      "revised_reused": false,
+      "source_evidence_id": "ev_9347af95",
+      "diagnostics": {
+        "checked": 1,
+        "accepted": 0,
+        "rejected": [
+          {
+            "memory_id": "m_23",
+            "reason": "SOURCE_CHANGED_OR_REMOVED"
+          }
+        ]
+      }
+    },
+    {
+      "fact": 24,
+      "kind": "unchanged",
+      "expected_reuse": true,
+      "previous_reused": true,
+      "revised_reused": true,
+      "source_evidence_id": "ev_be9e05f7",
+      "diagnostics": {
+        "checked": 1,
+        "accepted": 1,
+        "rejected": []
+      }
+    },
+    {
+      "fact": 24,
+      "kind": "revised",
+      "expected_reuse": false,
+      "previous_reused": true,
+      "revised_reused": false,
+      "source_evidence_id": "ev_be9e05f7",
+      "diagnostics": {
+        "checked": 1,
+        "accepted": 0,
+        "rejected": [
+          {
+            "memory_id": "m_24",
+            "reason": "SOURCE_CHANGED_OR_REMOVED"
+          }
+        ]
+      }
+    },
+    {
+      "fact": 24,
+      "kind": "deleted",
+      "expected_reuse": false,
+      "previous_reused": true,
+      "revised_reused": false,
+      "source_evidence_id": "ev_be9e05f7",
+      "diagnostics": {
+        "checked": 1,
+        "accepted": 0,
+        "rejected": [
+          {
+            "memory_id": "m_24",
+            "reason": "SOURCE_CHANGED_OR_REMOVED"
+          }
+        ]
+      }
+    },
+    {
+      "fact": 25,
+      "kind": "unchanged",
+      "expected_reuse": true,
+      "previous_reused": true,
+      "revised_reused": true,
+      "source_evidence_id": "ev_4fd4a94a",
+      "diagnostics": {
+        "checked": 1,
+        "accepted": 1,
+        "rejected": []
+      }
+    },
+    {
+      "fact": 25,
+      "kind": "revised",
+      "expected_reuse": false,
+      "previous_reused": true,
+      "revised_reused": false,
+      "source_evidence_id": "ev_4fd4a94a",
+      "diagnostics": {
+        "checked": 1,
+        "accepted": 0,
+        "rejected": [
+          {
+            "memory_id": "m_25",
+            "reason": "SOURCE_CHANGED_OR_REMOVED"
+          }
+        ]
+      }
+    },
+    {
+      "fact": 25,
+      "kind": "deleted",
+      "expected_reuse": false,
+      "previous_reused": true,
+      "revised_reused": false,
+      "source_evidence_id": "ev_4fd4a94a",
+      "diagnostics": {
+        "checked": 1,
+        "accepted": 0,
+        "rejected": [
+          {
+            "memory_id": "m_25",
+            "reason": "SOURCE_CHANGED_OR_REMOVED"
+          }
+        ]
+      }
+    },
+    {
+      "fact": 26,
+      "kind": "unchanged",
+      "expected_reuse": true,
+      "previous_reused": true,
+      "revised_reused": true,
+      "source_evidence_id": "ev_8ed8e9e0",
+      "diagnostics": {
+        "checked": 1,
+        "accepted": 1,
+        "rejected": []
+      }
+    },
+    {
+      "fact": 26,
+      "kind": "revised",
+      "expected_reuse": false,
+      "previous_reused": true,
+      "revised_reused": false,
+      "source_evidence_id": "ev_8ed8e9e0",
+      "diagnostics": {
+        "checked": 1,
+        "accepted": 0,
+        "rejected": [
+          {
+            "memory_id": "m_26",
+            "reason": "SOURCE_CHANGED_OR_REMOVED"
+          }
+        ]
+      }
+    },
+    {
+      "fact": 26,
+      "kind": "deleted",
+      "expected_reuse": false,
+      "previous_reused": true,
+      "revised_reused": false,
+      "source_evidence_id": "ev_8ed8e9e0",
+      "diagnostics": {
+        "checked": 1,
+        "accepted": 0,
+        "rejected": [
+          {
+            "memory_id": "m_26",
+            "reason": "SOURCE_CHANGED_OR_REMOVED"
+          }
+        ]
+      }
+    },
+    {
+      "fact": 27,
+      "kind": "unchanged",
+      "expected_reuse": true,
+      "previous_reused": true,
+      "revised_reused": true,
+      "source_evidence_id": "ev_61ac3414",
+      "diagnostics": {
+        "checked": 1,
+        "accepted": 1,
+        "rejected": []
+      }
+    },
+    {
+      "fact": 27,
+      "kind": "revised",
+      "expected_reuse": false,
+      "previous_reused": true,
+      "revised_reused": false,
+      "source_evidence_id": "ev_61ac3414",
+      "diagnostics": {
+        "checked": 1,
+        "accepted": 0,
+        "rejected": [
+          {
+            "memory_id": "m_27",
+            "reason": "SOURCE_CHANGED_OR_REMOVED"
+          }
+        ]
+      }
+    },
+    {
+      "fact": 27,
+      "kind": "deleted",
+      "expected_reuse": false,
+      "previous_reused": true,
+      "revised_reused": false,
+      "source_evidence_id": "ev_61ac3414",
+      "diagnostics": {
+        "checked": 1,
+        "accepted": 0,
+        "rejected": [
+          {
+            "memory_id": "m_27",
+            "reason": "SOURCE_CHANGED_OR_REMOVED"
+          }
+        ]
+      }
+    },
+    {
+      "fact": 28,
+      "kind": "unchanged",
+      "expected_reuse": true,
+      "previous_reused": true,
+      "revised_reused": true,
+      "source_evidence_id": "ev_ad119e1e",
+      "diagnostics": {
+        "checked": 1,
+        "accepted": 1,
+        "rejected": []
+      }
+    },
+    {
+      "fact": 28,
+      "kind": "revised",
+      "expected_reuse": false,
+      "previous_reused": true,
+      "revised_reused": false,
+      "source_evidence_id": "ev_ad119e1e",
+      "diagnostics": {
+        "checked": 1,
+        "accepted": 0,
+        "rejected": [
+          {
+            "memory_id": "m_28",
+            "reason": "SOURCE_CHANGED_OR_REMOVED"
+          }
+        ]
+      }
+    },
+    {
+      "fact": 28,
+      "kind": "deleted",
+      "expected_reuse": false,
+      "previous_reused": true,
+      "revised_reused": false,
+      "source_evidence_id": "ev_ad119e1e",
+      "diagnostics": {
+        "checked": 1,
+        "accepted": 0,
+        "rejected": [
+          {
+            "memory_id": "m_28",
+            "reason": "SOURCE_CHANGED_OR_REMOVED"
+          }
+        ]
+      }
+    },
+    {
+      "fact": 29,
+      "kind": "unchanged",
+      "expected_reuse": true,
+      "previous_reused": true,
+      "revised_reused": true,
+      "source_evidence_id": "ev_341f254c",
+      "diagnostics": {
+        "checked": 1,
+        "accepted": 1,
+        "rejected": []
+      }
+    },
+    {
+      "fact": 29,
+      "kind": "revised",
+      "expected_reuse": false,
+      "previous_reused": true,
+      "revised_reused": false,
+      "source_evidence_id": "ev_341f254c",
+      "diagnostics": {
+        "checked": 1,
+        "accepted": 0,
+        "rejected": [
+          {
+            "memory_id": "m_29",
+            "reason": "SOURCE_CHANGED_OR_REMOVED"
+          }
+        ]
+      }
+    },
+    {
+      "fact": 29,
+      "kind": "deleted",
+      "expected_reuse": false,
+      "previous_reused": true,
+      "revised_reused": false,
+      "source_evidence_id": "ev_341f254c",
+      "diagnostics": {
+        "checked": 1,
+        "accepted": 0,
+        "rejected": [
+          {
+            "memory_id": "m_29",
+            "reason": "SOURCE_CHANGED_OR_REMOVED"
+          }
+        ]
+      }
+    },
+    {
+      "fact": 30,
+      "kind": "unchanged",
+      "expected_reuse": true,
+      "previous_reused": true,
+      "revised_reused": true,
+      "source_evidence_id": "ev_5b1e9f3a",
+      "diagnostics": {
+        "checked": 1,
+        "accepted": 1,
+        "rejected": []
+      }
+    },
+    {
+      "fact": 30,
+      "kind": "revised",
+      "expected_reuse": false,
+      "previous_reused": true,
+      "revised_reused": false,
+      "source_evidence_id": "ev_5b1e9f3a",
+      "diagnostics": {
+        "checked": 1,
+        "accepted": 0,
+        "rejected": [
+          {
+            "memory_id": "m_30",
+            "reason": "SOURCE_CHANGED_OR_REMOVED"
+          }
+        ]
+      }
+    },
+    {
+      "fact": 30,
+      "kind": "deleted",
+      "expected_reuse": false,
+      "previous_reused": true,
+      "revised_reused": false,
+      "source_evidence_id": "ev_5b1e9f3a",
+      "diagnostics": {
+        "checked": 1,
+        "accepted": 0,
+        "rejected": [
+          {
+            "memory_id": "m_30",
+            "reason": "SOURCE_CHANGED_OR_REMOVED"
+          }
+        ]
+      }
+    },
+    {
+      "fact": 31,
+      "kind": "unchanged",
+      "expected_reuse": true,
+      "previous_reused": true,
+      "revised_reused": true,
+      "source_evidence_id": "ev_58f1efd0",
+      "diagnostics": {
+        "checked": 1,
+        "accepted": 1,
+        "rejected": []
+      }
+    },
+    {
+      "fact": 31,
+      "kind": "revised",
+      "expected_reuse": false,
+      "previous_reused": true,
+      "revised_reused": false,
+      "source_evidence_id": "ev_58f1efd0",
+      "diagnostics": {
+        "checked": 1,
+        "accepted": 0,
+        "rejected": [
+          {
+            "memory_id": "m_31",
+            "reason": "SOURCE_CHANGED_OR_REMOVED"
+          }
+        ]
+      }
+    },
+    {
+      "fact": 31,
+      "kind": "deleted",
+      "expected_reuse": false,
+      "previous_reused": true,
+      "revised_reused": false,
+      "source_evidence_id": "ev_58f1efd0",
+      "diagnostics": {
+        "checked": 1,
+        "accepted": 0,
+        "rejected": [
+          {
+            "memory_id": "m_31",
+            "reason": "SOURCE_CHANGED_OR_REMOVED"
+          }
+        ]
+      }
+    },
+    {
+      "fact": 32,
+      "kind": "unchanged",
+      "expected_reuse": true,
+      "previous_reused": true,
+      "revised_reused": true,
+      "source_evidence_id": "ev_2d23db3e",
+      "diagnostics": {
+        "checked": 1,
+        "accepted": 1,
+        "rejected": []
+      }
+    },
+    {
+      "fact": 32,
+      "kind": "revised",
+      "expected_reuse": false,
+      "previous_reused": true,
+      "revised_reused": false,
+      "source_evidence_id": "ev_2d23db3e",
+      "diagnostics": {
+        "checked": 1,
+        "accepted": 0,
+        "rejected": [
+          {
+            "memory_id": "m_32",
+            "reason": "SOURCE_CHANGED_OR_REMOVED"
+          }
+        ]
+      }
+    },
+    {
+      "fact": 32,
+      "kind": "deleted",
+      "expected_reuse": false,
+      "previous_reused": true,
+      "revised_reused": false,
+      "source_evidence_id": "ev_2d23db3e",
+      "diagnostics": {
+        "checked": 1,
+        "accepted": 0,
+        "rejected": [
+          {
+            "memory_id": "m_32",
+            "reason": "SOURCE_CHANGED_OR_REMOVED"
+          }
+        ]
+      }
+    },
+    {
+      "fact": 33,
+      "kind": "unchanged",
+      "expected_reuse": true,
+      "previous_reused": true,
+      "revised_reused": true,
+      "source_evidence_id": "ev_aea79c68",
+      "diagnostics": {
+        "checked": 1,
+        "accepted": 1,
+        "rejected": []
+      }
+    },
+    {
+      "fact": 33,
+      "kind": "revised",
+      "expected_reuse": false,
+      "previous_reused": true,
+      "revised_reused": false,
+      "source_evidence_id": "ev_aea79c68",
+      "diagnostics": {
+        "checked": 1,
+        "accepted": 0,
+        "rejected": [
+          {
+            "memory_id": "m_33",
+            "reason": "SOURCE_CHANGED_OR_REMOVED"
+          }
+        ]
+      }
+    },
+    {
+      "fact": 33,
+      "kind": "deleted",
+      "expected_reuse": false,
+      "previous_reused": true,
+      "revised_reused": false,
+      "source_evidence_id": "ev_aea79c68",
+      "diagnostics": {
+        "checked": 1,
+        "accepted": 0,
+        "rejected": [
+          {
+            "memory_id": "m_33",
+            "reason": "SOURCE_CHANGED_OR_REMOVED"
+          }
+        ]
+      }
+    },
+    {
+      "fact": 34,
+      "kind": "unchanged",
+      "expected_reuse": true,
+      "previous_reused": true,
+      "revised_reused": true,
+      "source_evidence_id": "ev_2a0568d7",
+      "diagnostics": {
+        "checked": 1,
+        "accepted": 1,
+        "rejected": []
+      }
+    },
+    {
+      "fact": 34,
+      "kind": "revised",
+      "expected_reuse": false,
+      "previous_reused": true,
+      "revised_reused": false,
+      "source_evidence_id": "ev_2a0568d7",
+      "diagnostics": {
+        "checked": 1,
+        "accepted": 0,
+        "rejected": [
+          {
+            "memory_id": "m_34",
+            "reason": "SOURCE_CHANGED_OR_REMOVED"
+          }
+        ]
+      }
+    },
+    {
+      "fact": 34,
+      "kind": "deleted",
+      "expected_reuse": false,
+      "previous_reused": true,
+      "revised_reused": false,
+      "source_evidence_id": "ev_2a0568d7",
+      "diagnostics": {
+        "checked": 1,
+        "accepted": 0,
+        "rejected": [
+          {
+            "memory_id": "m_34",
+            "reason": "SOURCE_CHANGED_OR_REMOVED"
+          }
+        ]
+      }
+    },
+    {
+      "fact": 35,
+      "kind": "unchanged",
+      "expected_reuse": true,
+      "previous_reused": true,
+      "revised_reused": true,
+      "source_evidence_id": "ev_975f39d0",
+      "diagnostics": {
+        "checked": 1,
+        "accepted": 1,
+        "rejected": []
+      }
+    },
+    {
+      "fact": 35,
+      "kind": "revised",
+      "expected_reuse": false,
+      "previous_reused": true,
+      "revised_reused": false,
+      "source_evidence_id": "ev_975f39d0",
+      "diagnostics": {
+        "checked": 1,
+        "accepted": 0,
+        "rejected": [
+          {
+            "memory_id": "m_35",
+            "reason": "SOURCE_CHANGED_OR_REMOVED"
+          }
+        ]
+      }
+    },
+    {
+      "fact": 35,
+      "kind": "deleted",
+      "expected_reuse": false,
+      "previous_reused": true,
+      "revised_reused": false,
+      "source_evidence_id": "ev_975f39d0",
+      "diagnostics": {
+        "checked": 1,
+        "accepted": 0,
+        "rejected": [
+          {
+            "memory_id": "m_35",
+            "reason": "SOURCE_CHANGED_OR_REMOVED"
+          }
+        ]
+      }
+    },
+    {
+      "fact": 36,
+      "kind": "unchanged",
+      "expected_reuse": true,
+      "previous_reused": true,
+      "revised_reused": true,
+      "source_evidence_id": "ev_e38227f6",
+      "diagnostics": {
+        "checked": 1,
+        "accepted": 1,
+        "rejected": []
+      }
+    },
+    {
+      "fact": 36,
+      "kind": "revised",
+      "expected_reuse": false,
+      "previous_reused": true,
+      "revised_reused": false,
+      "source_evidence_id": "ev_e38227f6",
+      "diagnostics": {
+        "checked": 1,
+        "accepted": 0,
+        "rejected": [
+          {
+            "memory_id": "m_36",
+            "reason": "SOURCE_CHANGED_OR_REMOVED"
+          }
+        ]
+      }
+    },
+    {
+      "fact": 36,
+      "kind": "deleted",
+      "expected_reuse": false,
+      "previous_reused": true,
+      "revised_reused": false,
+      "source_evidence_id": "ev_e38227f6",
+      "diagnostics": {
+        "checked": 1,
+        "accepted": 0,
+        "rejected": [
+          {
+            "memory_id": "m_36",
+            "reason": "SOURCE_CHANGED_OR_REMOVED"
+          }
+        ]
+      }
+    }
+  ],
+  "arithmetic_cases": [
+    {
+      "periods": [
+        "FY25Q1",
+        "FY25Q2"
+      ],
+      "expected_from_reported_prose": "6.097560975609756097560975610",
+      "previous_result": 6.0606060606060606,
+      "revised_result": null,
+      "revised_status": "INSUFFICIENT_INPUTS",
+      "revised_reason": "MISSING_OR_CONFLICTING_SOURCE_OPERAND",
+      "previous_exact": false,
+      "revised_exact": false
+    },
+    {
+      "periods": [
+        "FY25Q1",
+        "FY25Q3"
+      ],
+      "expected_from_reported_prose": "6.859756097560975609756097561",
+      "previous_result": 6.0606060606060606,
+      "revised_result": null,
+      "revised_status": "INSUFFICIENT_INPUTS",
+      "revised_reason": "MISSING_OR_CONFLICTING_SOURCE_OPERAND",
+      "previous_exact": false,
+      "revised_exact": false
+    },
+    {
+      "periods": [
+        "FY25Q1",
+        "FY25Q4"
+      ],
+      "expected_from_reported_prose": "16.46341463414634146341463415",
+      "previous_result": 15.151515151515152,
+      "revised_result": null,
+      "revised_status": "INSUFFICIENT_INPUTS",
+      "revised_reason": "MISSING_OR_CONFLICTING_SOURCE_OPERAND",
+      "previous_exact": false,
+      "revised_exact": false
+    },
+    {
+      "periods": [
+        "FY25Q2",
+        "FY25Q3"
+      ],
+      "expected_from_reported_prose": "0.7183908045977011494252873563",
+      "previous_result": 0.0,
+      "revised_result": null,
+      "revised_status": "INSUFFICIENT_INPUTS",
+      "revised_reason": "MISSING_OR_CONFLICTING_SOURCE_OPERAND",
+      "previous_exact": false,
+      "revised_exact": false
+    },
+    {
+      "periods": [
+        "FY25Q2",
+        "FY25Q4"
+      ],
+      "expected_from_reported_prose": "9.770114942528735632183908046",
+      "previous_result": 8.571428571428571,
+      "revised_result": null,
+      "revised_status": "INSUFFICIENT_INPUTS",
+      "revised_reason": "MISSING_OR_CONFLICTING_SOURCE_OPERAND",
+      "previous_exact": false,
+      "revised_exact": false
+    },
+    {
+      "periods": [
+        "FY25Q3",
+        "FY25Q4"
+      ],
+      "expected_from_reported_prose": "8.987161198288159771754636234",
+      "previous_result": 8.571428571428571,
+      "revised_result": null,
+      "revised_status": "INSUFFICIENT_INPUTS",
+      "revised_reason": "MISSING_OR_CONFLICTING_SOURCE_OPERAND",
+      "previous_exact": false,
+      "revised_exact": false
+    },
+    {
+      "periods": [
+        "FY26Q1",
+        "FY26Q2"
+      ],
+      "expected_from_reported_prose": "4.633204633204633204633204633",
+      "previous_result": 3.8461538461538463,
+      "revised_result": 4.633204633204633,
+      "revised_status": "SUCCESS",
+      "revised_reason": null,
+      "previous_exact": false,
+      "revised_exact": true
+    },
+    {
+      "periods": [
+        "FY26Q1",
+        "FY26Q3"
+      ],
+      "expected_from_reported_prose": "6.692406692406692406692406692",
+      "previous_result": 6.41025641025641,
+      "revised_result": 6.692406692406692,
+      "revised_status": "SUCCESS",
+      "revised_reason": null,
+      "previous_exact": false,
+      "revised_exact": true
+    },
+    {
+      "periods": [
+        "FY26Q1",
+        "FY26Q4"
+      ],
+      "expected_from_reported_prose": "15.83011583011583011583011583",
+      "previous_result": 15.384615384615385,
+      "revised_result": 15.83011583011583,
+      "revised_status": "SUCCESS",
+      "revised_reason": null,
+      "previous_exact": false,
+      "revised_exact": true
+    },
+    {
+      "periods": [
+        "FY26Q2",
+        "FY26Q3"
+      ],
+      "expected_from_reported_prose": "1.968019680196801968019680197",
+      "previous_result": 2.4691358024691357,
+      "revised_result": 1.968019680196802,
+      "revised_status": "SUCCESS",
+      "revised_reason": null,
+      "previous_exact": false,
+      "revised_exact": true
+    },
+    {
+      "periods": [
+        "FY26Q2",
+        "FY26Q4"
+      ],
+      "expected_from_reported_prose": "10.70110701107011070110701107",
+      "previous_result": 11.11111111111111,
+      "revised_result": 10.70110701107011,
+      "revised_status": "SUCCESS",
+      "revised_reason": null,
+      "previous_exact": false,
+      "revised_exact": true
+    },
+    {
+      "periods": [
+        "FY26Q3",
+        "FY26Q4"
+      ],
+      "expected_from_reported_prose": "8.564535585042219541616405308",
+      "previous_result": 8.433734939759036,
+      "revised_result": 8.56453558504222,
+      "revised_status": "SUCCESS",
+      "revised_reason": null,
+      "previous_exact": false,
+      "revised_exact": true
+    }
+  ],
+  "limitations": [
+    "In-memory source snapshots and stored-record fixtures; not a transactional PostgreSQL lifecycle test.",
+    "Financial revisions and operand rounding are constructed, not independent natural-error samples.",
+    "Arithmetic reference uses the reported prose precision, not higher-precision table gold.",
+    "This does not establish superiority over a published system or final QA improvement."
+  ],
+  "code_hashes": {
+    "scratch\\audit_production_source_binding.py": "57a7c8995ed09c79f28d4bf0843c7da0a01d9507d645632f9c36f59827bd4db9",
+    "finance-rag\\orchestration\\company_memory.py": "c38d4bc853ec2104b4d52c266f086b6a59f6c501f8cea62da678f1c6e1f7025a",
+    "finance-rag\\verification\\financial_calculation.py": "4becf05c2dc0aa911542daf7926759cf16fe0c6a025c58a8240c97499a81a4c0",
+    "eval_artifacts\\research_studies\\20261018T225157518299Z\\original_code_snapshot\\finance-rag\\orchestration\\company_memory.py": "48e4a666709e71dcc6a83460e07866b1b8762a0ffe627a7914a8dce64bf8ffca"
+  }
+}

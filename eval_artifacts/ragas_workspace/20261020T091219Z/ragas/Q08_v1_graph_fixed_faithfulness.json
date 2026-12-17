@@ -1,0 +1,43 @@
+{
+  "id": "Q08",
+  "system": "v1_graph_fixed",
+  "metric": "faithfulness",
+  "trace_sha256": "fea8b64bffa013a02a0db55d2736aec0f4a5d10d002e9f6dff6a7de211826540",
+  "score": null,
+  "status": "error",
+  "judge_calls": [
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    },
+    {
+      "status": "success",
+      "input_tokens": 791,
+      "output_tokens": 577,
+      "seconds": 62.01599999999962,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "06660c2924390312de4ac98577fbce3eec537aa1d67cc303e6fcdbe34666695c",
+      "completion": "{\n  \"statements\": [\n    \"The provided context does not contain total GAAP net income figures for all four quarters of FY26.\",\n    \"FY26 Q1 context only provides the impact of OpenAI investments on net income, a decrease of $3.1\u202fbillion, and does not state total GAAP net income for the quarter.\",\n    \"FY26 Q2 context states that net income on a GAAP basis was $38.5\u202fbillion.\",\n    \"FY26 Q3 context only provides the impact of OpenAI investments on net income, a decrease of $14\u202fmillion, and does not state total GAAP net income for the quarter.\",\n    \"FY26 Q4 context provides operating income of $40.6\u202fbillion and the impact of OpenAI investments, an increase of $480\u202fmillion, but does not explicitly state total GAAP net income for the quarter.\",\n    \"Because total GAAP net income is missing for Q1, Q3, and Q4, a complete comparison across all four quarters cannot be made.\",\n    \"Only the Q2 figure is explicitly provided as a total GAAP net income.\",\n    \"The evidence is insufficient to determine which quarter had the highest net income across all four quarters of FY26.\"\n  ]\n}",
+      "finish_reason": "stop"
+    },
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    },
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    },
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    }
+  ],
+  "human_review": false,
+  "error_class": "RateLimitError",
+  "wall_seconds": 194.39099999999962
+}

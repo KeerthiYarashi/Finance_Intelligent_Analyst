@@ -1,0 +1,131 @@
+{
+  "question_id": "DEV_06",
+  "question": "What was research and development expense in Q2 FY26 in millions of dollars?",
+  "answerable": true,
+  "gold_answer": "$7,489 million",
+  "generated_answer": "I can't provide a reliable answer because the generated answer could not be sufficiently validated against the retrieved evidence.",
+  "verdict": "False Abstention",
+  "is_valid": false,
+  "is_abstained": true,
+  "retrieved_candidates": [
+    {
+      "chunk_id": "chk_ac8305c24e9b922b",
+      "document_id": "msft_fy25_annual_annual",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "| (In millions, except percentages) Discussion & Analysis   | 2025     | 2024     | Percentage Change   |\n|-----------------------------------------------------------|----------|----------|---------------------|\n| Research and development                                  | $ 32,488 | $ 29,510 | 10%                 |\n| As a percent of revenue                                   | 12%      | 12%      | 0ppt                |",
+      "evidence_ids": [
+        "ev_44c3abf6"
+      ],
+      "section": null,
+      "page_start": 27,
+      "page_end": 27,
+      "chunk_type": "table",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.731940887330201,
+      "dense_rank": 4,
+      "dense_score": 0.731940887330201,
+      "bm25_rank": 4,
+      "rrf_score": 0.0359375,
+      "rank": 1
+    },
+    {
+      "chunk_id": "chk_5f70e2db4a651872",
+      "document_id": "msft_fy25_annual_annual",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "Research and development expenses include payroll, employee benefits, stock-based compensation expense, and other headcount-related expenses associated with product development. Research and development expenses also include third-party development and programming costs and the depreciation and amortization of assets used to conduct research and development. Such costs related to software development are included in research and development expense until the point that technological feasibility is reached, which for our software products is generally shortly before the products are released to production. Once technological feasibility is reached, such costs are capitalized and amortized to cost of revenue over the estimated lives of the products.\n\nCompensation expense for the employee stock purchase plan (\"ESPP\") is measured as the discount the employee is entitled to upon purchase and is recognized in the period of purchase.\n\n# Income Taxes\n\n# Investments\n\n# Stock-Based Compensation\n\nSales and marketing expenses include payroll, employee benefits, stock-based compensation expense, and other headcount-related expenses associated with sales and marketing personnel, and the costs of advertising, promotions, trade shows, seminars, and other programs. Advertising costs are expensed as incurred. Advertising expense was $2.1 billion, $1.7 billion, and $904 million in fiscal years 2025, 2024, and 2023, respectively.",
+      "evidence_ids": [
+        "ev_7aa31051",
+        "ev_968dc502",
+        "ev_a581a81f",
+        "ev_ae14390c",
+        "ev_b19bdfe3",
+        "ev_b4d40759"
+      ],
+      "section": null,
+      "page_start": 44,
+      "page_end": 44,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.734571965387831,
+      "dense_rank": 3,
+      "dense_score": 0.734571965387831,
+      "bm25_rank": 1,
+      "rrf_score": 0.032266458495966696,
+      "rank": 2
+    },
+    {
+      "chunk_id": "chk_f91c0cd90a469327",
+      "document_id": "msft_fy25_annual_annual",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "Research and development expenses increased $3.0 billion or 10% driven by investments in cloud and AI engineering and Gaming, including the impact of the Activision Blizzard acquisition.\n\n# General and Administrative\n\nFiscal Year 2025 Compared with Fiscal Year 2024\n\n# Annual Report 2025\n\nGeneral and administrative expenses include payroll, employee benefits, stock-based compensation expense, employee severance expense incurred as part of a corporate program, and other headcount-related expenses associated with finance, legal, facilities, certain human resources and other administrative personnel, certain taxes, and legal and other administrative fees.\n\n# Sales and Marketing\n\nFiscal Year 2025 Compared with Fiscal Year 2024\n\nResearch and Development",
+      "evidence_ids": [
+        "ev_560892fd",
+        "ev_5bdc4e55",
+        "ev_61d35561",
+        "ev_677c7f5d",
+        "ev_6b5d2984",
+        "ev_6d55e2f8",
+        "ev_9669f677",
+        "ev_9bd7ca67"
+      ],
+      "section": null,
+      "page_start": 27,
+      "page_end": 27,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.710815012454987,
+      "dense_rank": 10,
+      "dense_score": 0.710815012454987,
+      "bm25_rank": 5,
+      "rrf_score": 0.02967032967032967,
+      "rank": 3
+    },
+    {
+      "chunk_id": "chk_c41d3357de75cfd4",
+      "document_id": "msft_fy26_q2_investor",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "# Agenda\n\nOther income and expense was $10.0 billion driven by a gain as a result of the OpenAl recapitalization. On a nonGAAP basis, results were $(0.0) billion as interest income was offset by interest expense, losses on investments and derivatives, and foreign currency remeasurement.\n\n# Summary of Results\n\n# FY26 Q2 Financial Summary\n\nCost of revenue increased 19% (up 18% CC) driven by growth in Microsoft Cloud\n\nDiluted earnings per share was $5.16, up 60% (up 58% CC). On a non-GAAP basis, EPS was $4.14, up 24% (up 21% CC).\n\nOperating income grew 21% (up 19% CC)\n\nGross margin increased 16% (up 14% CC) with growth across all segments. Gross margin percentage decreased slightly driven by continued investments in Al infrastructure and growing Al product usage, partially offset by efficiency gains across the Microsoft Cloud and sales mix shift to higher margin businesses.\n\nRevenue increased 17% (up 15% CC) driven by Intelligent Cloud and Productivity and Business Processes, partially offset by More Personal Computing",
+      "evidence_ids": [
+        "ev_f7038bd2",
+        "ev_08808a4e",
+        "ev_262db1a6",
+        "ev_424dc3f9",
+        "ev_480a002c",
+        "ev_50f9463b",
+        "ev_602632f9",
+        "ev_62ea8c7f",
+        "ev_6435a909"
+      ],
+      "section": null,
+      "page_start": 3,
+      "page_end": 4,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.696827530860901,
+      "dense_rank": 17,
+      "dense_score": 0.696827530860901,
+      "bm25_rank": 6,
+      "rrf_score": 0.02673160173160173,
+      "rank": 4
+    }
+  ],
+  "latency": {
+    "total": 25.906508684158325,
+    "retrieval": 2.0145320892333984,
+    "expansion": 0.9344444274902344,
+    "generation": 22.956530332565308,
+    "validation": 0.0010018348693847656
+  }
+}

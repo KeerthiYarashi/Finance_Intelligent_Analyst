@@ -1,0 +1,32 @@
+{
+  "id": "Q03",
+  "system": "v1_no_ce",
+  "metric": "faithfulness",
+  "trace_sha256": "de14a45b4650023fce798539c5251c4c0beb68c4af7a90aa6018d11f5dcc240a",
+  "score": 0.375,
+  "status": "scored",
+  "judge_calls": [
+    {
+      "status": "success",
+      "input_tokens": 598,
+      "output_tokens": 631,
+      "seconds": 2.17200000000048,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "530be1fe2cc34c9d866e36ef84f5a47f50cbe134a00c1d58b181d9e09bb693a9",
+      "completion": "{\n  \"statements\": [\n    \"There is insufficient evidence in the provided context to determine the amount Microsoft returned to shareholders in Q2 FY26.\",\n    \"Source 1, Source 2, and Source 3 contain data about commercial bookings growth.\",\n    \"Source 1, Source 2, and Source 3 contain data about commercial remaining performance obligation (RPO).\",\n    \"Source 1, Source 2, and Source 3 contain data about Microsoft Cloud revenue and growth.\",\n    \"Source 1, Source 2, and Source 3 contain data about Microsoft Cloud gross margin.\",\n    \"Source 1, Source 2, and Source 3 contain data about specific product revenue growth for Microsoft 365, LinkedIn, and Dynamics 365.\",\n    \"The tables and text in the provided context do not include data on shareholder returns such as dividends paid, share repurchases, or total capital returned to shareholders.\",\n    \"The question cannot be answered using the verified facts provided.\"\n  ]\n}",
+      "finish_reason": "stop"
+    },
+    {
+      "status": "success",
+      "input_tokens": 2078,
+      "output_tokens": 821,
+      "seconds": 2.686999999999898,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "9da0f6c0382a4da5746815b2b7f10a46af8355fd672f90a5a7d4ec3c90493481",
+      "completion": "{\n  \"statements\": [\n    {\n      \"statement\": \"There is insufficient evidence in the provided context to determine the amount Microsoft returned to shareholders in Q2 FY26.\",\n      \"reason\": \"The context contains only financial metrics tables and does not mention any shareholder return figures such as dividends or share repurchases, so the amount cannot be determined.\",\n      \"verdict\": 1\n    },\n    {\n      \"statement\": \"Source 1, Source 2, and Source 3 contain data about commercial bookings growth.\",\n      \"reason\": \"The context provides tables but does not label them as Source 1, Source 2, or Source 3, so this cannot be directly inferred.\",\n      \"verdict\": 0\n    },\n    {\n      \"statement\": \"Source 1, Source 2, and Source 3 contain data about commercial remaining performance obligation (RPO).\",\n      \"reason\": \"The tables are not identified as distinct sources, so the statement cannot be inferred from the given context.\",\n      \"verdict\": 0\n    },\n    {\n      \"statement\": \"Source 1, Source 2, and Source 3 contain data about Microsoft Cloud revenue and growth.\",\n      \"reason\": \"The context does not specify separate sources named Source 1, Source 2, or Source 3, thus this cannot be inferred.\",\n      \"verdict\": 0\n    },\n    {\n      \"statement\": \"Source 1, Source 2, and Source 3 contain data about Microsoft Cloud gross margin.\",\n      \"reason\": \"No labeling of the tables as Source 1, Source 2, or Source 3 is present, so the claim cannot be directly inferred.\",\n      \"verdict\": 0\n    },\n    {\n      \"statement\": \"Source 1, Source 2, and Source 3 contain data about specific product revenue growth for Microsoft 365, LinkedIn, and Dynamics 365.\",\n      \"reason\": \"The context does not reference distinct sources with those labels, so this statement cannot be inferred.\",\n      \"verdict\": 0\n    },\n    {\n      \"statement\": \"The tables and text in the provided context do not include data on shareholder returns such as dividends paid, share repurchases, or total capital returned to shareholders.\",\n      \"reason\": \"A review of all presented tables shows no information about dividends, share buybacks, or total capital returned, confirming the absence of shareholder return data.\",\n      \"verdict\": 1\n    },\n    {\n      \"statement\": \"The question cannot be answered using the verified facts provided.\",\n      \"reason\": \"Since the context lacks any data on shareholder returns, the specific question about the amount returned to shareholders cannot be answered with the given facts.\",\n      \"verdict\": 1\n    }\n  ]\n}",
+      "finish_reason": "stop"
+    }
+  ],
+  "human_review": false,
+  "wall_seconds": 28.84400000000005
+}

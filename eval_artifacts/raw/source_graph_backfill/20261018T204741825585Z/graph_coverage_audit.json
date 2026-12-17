@@ -1,0 +1,430 @@
+{
+  "kind": "source_receipt_and_retrieval_reachability_audit",
+  "graph_available": true,
+  "source_fact_receipts_verified": 37,
+  "source_evidence_ids_rehydrated": 37,
+  "indexed_chunks_rehydrated": 28,
+  "metric_period_cases": 35,
+  "passed_cases": 35,
+  "checks": [
+    {
+      "metric": "cloud revenue",
+      "period": "FY26Q1",
+      "expected_evidence_ids": [
+        "ev_e7753ac5"
+      ],
+      "retrieved_evidence_ids": [
+        "ev_3231a68f",
+        "ev_e7753ac5"
+      ],
+      "all_expected_present": true
+    },
+    {
+      "metric": "cloud revenue",
+      "period": "FY26Q2",
+      "expected_evidence_ids": [
+        "ev_8ed8e9e0",
+        "ev_9347af95"
+      ],
+      "retrieved_evidence_ids": [
+        "ev_4f65f9ca",
+        "ev_8ed8e9e0",
+        "ev_9347af95"
+      ],
+      "all_expected_present": true
+    },
+    {
+      "metric": "cloud revenue",
+      "period": "FY26Q3",
+      "expected_evidence_ids": [
+        "ev_341f254c"
+      ],
+      "retrieved_evidence_ids": [
+        "ev_341f254c",
+        "ev_61ac3414"
+      ],
+      "all_expected_present": true
+    },
+    {
+      "metric": "cloud revenue",
+      "period": "FY26Q4",
+      "expected_evidence_ids": [
+        "ev_aea79c68",
+        "ev_e38227f6"
+      ],
+      "retrieved_evidence_ids": [
+        "ev_537fc293",
+        "ev_58f1efd0",
+        "ev_69a49a52",
+        "ev_6c4a12e2",
+        "ev_7466b2ba",
+        "ev_75d5b25f",
+        "ev_7af2efb7",
+        "ev_832245db",
+        "ev_8755cb02",
+        "ev_97c3708a",
+        "ev_9c522a98",
+        "ev_aea79c68",
+        "ev_bcfbe922",
+        "ev_e38227f6",
+        "ev_f601d653"
+      ],
+      "all_expected_present": true
+    },
+    {
+      "metric": "earnings per share",
+      "period": "FY25Q1",
+      "expected_evidence_ids": [
+        "ev_aa0ca6d5"
+      ],
+      "retrieved_evidence_ids": [
+        "ev_aa0ca6d5"
+      ],
+      "all_expected_present": true
+    },
+    {
+      "metric": "earnings per share",
+      "period": "FY25Q2",
+      "expected_evidence_ids": [
+        "ev_1547a62f"
+      ],
+      "retrieved_evidence_ids": [
+        "ev_1547a62f"
+      ],
+      "all_expected_present": true
+    },
+    {
+      "metric": "earnings per share",
+      "period": "FY25Q3",
+      "expected_evidence_ids": [
+        "ev_3d4b0681"
+      ],
+      "retrieved_evidence_ids": [
+        "ev_3d4b0681"
+      ],
+      "all_expected_present": true
+    },
+    {
+      "metric": "earnings per share",
+      "period": "FY25Q4",
+      "expected_evidence_ids": [
+        "ev_46f4f6f4"
+      ],
+      "retrieved_evidence_ids": [
+        "ev_46f4f6f4"
+      ],
+      "all_expected_present": true
+    },
+    {
+      "metric": "earnings per share",
+      "period": "FY26Q4",
+      "expected_evidence_ids": [
+        "ev_975f39d0"
+      ],
+      "retrieved_evidence_ids": [
+        "ev_975f39d0"
+      ],
+      "all_expected_present": true
+    },
+    {
+      "metric": "free cash flow",
+      "period": "FY26Q1",
+      "expected_evidence_ids": [
+        "ev_79ab6e83"
+      ],
+      "retrieved_evidence_ids": [
+        "ev_79ab6e83"
+      ],
+      "all_expected_present": true
+    },
+    {
+      "metric": "free cash flow",
+      "period": "FY26Q2",
+      "expected_evidence_ids": [
+        "ev_4fd4a94a"
+      ],
+      "retrieved_evidence_ids": [
+        "ev_4fd4a94a"
+      ],
+      "all_expected_present": true
+    },
+    {
+      "metric": "free cash flow",
+      "period": "FY26Q3",
+      "expected_evidence_ids": [
+        "ev_5b1e9f3a"
+      ],
+      "retrieved_evidence_ids": [
+        "ev_5b1e9f3a"
+      ],
+      "all_expected_present": true
+    },
+    {
+      "metric": "net income",
+      "period": "FY25Q1",
+      "expected_evidence_ids": [
+        "ev_d4f52c83"
+      ],
+      "retrieved_evidence_ids": [
+        "ev_d4f52c83"
+      ],
+      "all_expected_present": true
+    },
+    {
+      "metric": "net income",
+      "period": "FY25Q2",
+      "expected_evidence_ids": [
+        "ev_ef2576c3"
+      ],
+      "retrieved_evidence_ids": [
+        "ev_ef2576c3"
+      ],
+      "all_expected_present": true
+    },
+    {
+      "metric": "net income",
+      "period": "FY25Q3",
+      "expected_evidence_ids": [
+        "ev_204e6bcb"
+      ],
+      "retrieved_evidence_ids": [
+        "ev_204e6bcb"
+      ],
+      "all_expected_present": true
+    },
+    {
+      "metric": "net income",
+      "period": "FY25Q4",
+      "expected_evidence_ids": [
+        "ev_c54dd833"
+      ],
+      "retrieved_evidence_ids": [
+        "ev_c54dd833"
+      ],
+      "all_expected_present": true
+    },
+    {
+      "metric": "operating expenses",
+      "period": "FY26Q1",
+      "expected_evidence_ids": [
+        "ev_8f73eafd"
+      ],
+      "retrieved_evidence_ids": [
+        "ev_8f73eafd"
+      ],
+      "all_expected_present": true
+    },
+    {
+      "metric": "operating expenses",
+      "period": "FY26Q2",
+      "expected_evidence_ids": [
+        "ev_be9e05f7"
+      ],
+      "retrieved_evidence_ids": [
+        "ev_be9e05f7"
+      ],
+      "all_expected_present": true
+    },
+    {
+      "metric": "operating expenses",
+      "period": "FY26Q4",
+      "expected_evidence_ids": [
+        "ev_2a0568d7"
+      ],
+      "retrieved_evidence_ids": [
+        "ev_2a0568d7"
+      ],
+      "all_expected_present": true
+    },
+    {
+      "metric": "operating income",
+      "period": "FY25Q1",
+      "expected_evidence_ids": [
+        "ev_da0625d1"
+      ],
+      "retrieved_evidence_ids": [
+        "ev_da0625d1"
+      ],
+      "all_expected_present": true
+    },
+    {
+      "metric": "operating income",
+      "period": "FY25Q2",
+      "expected_evidence_ids": [
+        "ev_ae1b11f7"
+      ],
+      "retrieved_evidence_ids": [
+        "ev_ae1b11f7"
+      ],
+      "all_expected_present": true
+    },
+    {
+      "metric": "operating income",
+      "period": "FY25Q3",
+      "expected_evidence_ids": [
+        "ev_ba186ab3"
+      ],
+      "retrieved_evidence_ids": [
+        "ev_ba186ab3"
+      ],
+      "all_expected_present": true
+    },
+    {
+      "metric": "operating income",
+      "period": "FY25Q4",
+      "expected_evidence_ids": [
+        "ev_ffdcf76c"
+      ],
+      "retrieved_evidence_ids": [
+        "ev_ffdcf76c"
+      ],
+      "all_expected_present": true
+    },
+    {
+      "metric": "operating income",
+      "period": "FY26Q1",
+      "expected_evidence_ids": [
+        "ev_f9830647"
+      ],
+      "retrieved_evidence_ids": [
+        "ev_f9830647"
+      ],
+      "all_expected_present": true
+    },
+    {
+      "metric": "operating income",
+      "period": "FY26Q2",
+      "expected_evidence_ids": [
+        "ev_c31c7a6d"
+      ],
+      "retrieved_evidence_ids": [
+        "ev_c31c7a6d"
+      ],
+      "all_expected_present": true
+    },
+    {
+      "metric": "operating income",
+      "period": "FY26Q3",
+      "expected_evidence_ids": [
+        "ev_ad119e1e"
+      ],
+      "retrieved_evidence_ids": [
+        "ev_ad119e1e"
+      ],
+      "all_expected_present": true
+    },
+    {
+      "metric": "operating income",
+      "period": "FY26Q4",
+      "expected_evidence_ids": [
+        "ev_2d23db3e"
+      ],
+      "retrieved_evidence_ids": [
+        "ev_2d23db3e"
+      ],
+      "all_expected_present": true
+    },
+    {
+      "metric": "revenue",
+      "period": "FY25Q1",
+      "expected_evidence_ids": [
+        "ev_8a1bcca5"
+      ],
+      "retrieved_evidence_ids": [
+        "ev_8a1bcca5"
+      ],
+      "all_expected_present": true
+    },
+    {
+      "metric": "revenue",
+      "period": "FY25Q2",
+      "expected_evidence_ids": [
+        "ev_6ac62576"
+      ],
+      "retrieved_evidence_ids": [
+        "ev_6ac62576"
+      ],
+      "all_expected_present": true
+    },
+    {
+      "metric": "revenue",
+      "period": "FY25Q3",
+      "expected_evidence_ids": [
+        "ev_f043d057"
+      ],
+      "retrieved_evidence_ids": [
+        "ev_f043d057"
+      ],
+      "all_expected_present": true
+    },
+    {
+      "metric": "revenue",
+      "period": "FY25Q4",
+      "expected_evidence_ids": [
+        "ev_832245db"
+      ],
+      "retrieved_evidence_ids": [
+        "ev_832245db"
+      ],
+      "all_expected_present": true
+    },
+    {
+      "metric": "revenue",
+      "period": "FY26Q1",
+      "expected_evidence_ids": [
+        "ev_3231a68f"
+      ],
+      "retrieved_evidence_ids": [
+        "ev_3231a68f"
+      ],
+      "all_expected_present": true
+    },
+    {
+      "metric": "revenue",
+      "period": "FY26Q2",
+      "expected_evidence_ids": [
+        "ev_4f65f9ca"
+      ],
+      "retrieved_evidence_ids": [
+        "ev_4f65f9ca"
+      ],
+      "all_expected_present": true
+    },
+    {
+      "metric": "revenue",
+      "period": "FY26Q3",
+      "expected_evidence_ids": [
+        "ev_61ac3414"
+      ],
+      "retrieved_evidence_ids": [
+        "ev_61ac3414"
+      ],
+      "all_expected_present": true
+    },
+    {
+      "metric": "revenue",
+      "period": "FY26Q4",
+      "expected_evidence_ids": [
+        "ev_58f1efd0"
+      ],
+      "retrieved_evidence_ids": [
+        "ev_537fc293",
+        "ev_58f1efd0",
+        "ev_69a49a52",
+        "ev_6c4a12e2",
+        "ev_7466b2ba",
+        "ev_75d5b25f",
+        "ev_7af2efb7",
+        "ev_832245db",
+        "ev_8755cb02",
+        "ev_97c3708a",
+        "ev_9c522a98",
+        "ev_bcfbe922",
+        "ev_f601d653"
+      ],
+      "all_expected_present": true
+    }
+  ],
+  "independent_financial_accuracy_review": false,
+  "not_a_recall_mrr_benchmark": true
+}

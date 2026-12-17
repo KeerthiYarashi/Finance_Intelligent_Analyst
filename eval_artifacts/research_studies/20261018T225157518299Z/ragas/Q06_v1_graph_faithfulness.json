@@ -1,0 +1,32 @@
+{
+  "id": "Q06",
+  "system": "v1_graph",
+  "metric": "faithfulness",
+  "trace_sha256": "6615ff6e76890d04950d2dc7ceda6514c298a07ab9e1cfc5c0643d760cfb0988",
+  "score": 0.75,
+  "status": "scored",
+  "judge_calls": [
+    {
+      "status": "success",
+      "input_tokens": 849,
+      "output_tokens": 226,
+      "seconds": 0.8280000000004293,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "28b224f42486f45f8cea07e751baa869cb0c11cf8dae69188f2e5710c5ece6cf",
+      "completion": "{\"statements\":[\"The provided context does not contain enough evidence to determine the operating margin for FY26 Q1.\",\"The provided context does not contain enough evidence to determine the operating margin for FY26 Q2.\",\"The provided context does not contain enough evidence to determine the operating margin for FY26 Q3.\",\"The provided context does not contain enough evidence to determine the operating margin for FY26 Q4 beyond the stated 45% operating margin.\",\"The source for FY26 Q2 includes Operating Income of $38.3 billion and Revenue of $81.3 billion, but does not state the operating margin percentage.\",\"The source for FY26 Q3 mentions that operating margins increased but does not provide specific Operating Income or Revenue values.\",\"The source for FY26 Q4 provides Operating Income of $40.6 billion, Revenue of $90.0 billion, and an operating margin of 45%.\",\"Guidelines require stating insufficient evidence when verified data for requested fiscal periods is missing.\"]}",
+      "finish_reason": "stop"
+    },
+    {
+      "status": "success",
+      "input_tokens": 2770,
+      "output_tokens": 1179,
+      "seconds": 3.2349999999996726,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "a084d0d3c07bc3f727510ce2433ae7302333327f1b1b5c0a3c0d8b3421f37025",
+      "completion": "{\n  \"statements\": [\n    {\n      \"statement\": \"The provided context does not contain enough evidence to determine the operating margin for FY26 Q1.\",\n      \"reason\": \"The context does not provide any operating margin percentage for FY26 Q1.\",\n      \"verdict\": 1\n    },\n    {\n      \"statement\": \"The provided context does not contain enough evidence to determine the operating margin for FY26 Q2.\",\n      \"reason\": \"No operating margin percentage is given for FY26 Q2 in the context.\",\n      \"verdict\": 1\n    },\n    {\n      \"statement\": \"The provided context does not contain enough evidence to determine the operating margin for FY26 Q3.\",\n      \"reason\": \"The context only mentions that operating margins increased for FY26 Q3 but does not give a specific percentage.\",\n      \"verdict\": 1\n    },\n    {\n      \"statement\": \"The provided context does not contain enough evidence to determine the operating margin for FY26 Q4 beyond the stated 45% operating margin.\",\n      \"reason\": \"The context provides a specific operating margin of 45% for FY26 Q4 and no further detail, so there is insufficient evidence to determine any value beyond that.\",\n      \"verdict\": 1\n    },\n    {\n      \"statement\": \"The source for FY26 Q2 includes Operating Income of $38.3 billion and Revenue of $81.3 billion, but does not state the operating margin percentage.\",\n      \"reason\": \"The context does not clearly link $38.3\u202fbillion operating income and $81.3\u202fbillion revenue to FY26 Q2, so this cannot be directly inferred.\",\n      \"verdict\": 0\n    },\n    {\n      \"statement\": \"The source for FY26 Q3 mentions that operating margins increased but does not provide specific Operating Income or Revenue values.\",\n      \"reason\": \"The FY26 Q3 overview states that operating margins increased but gives no specific operating income or revenue figures.\",\n      \"verdict\": 1\n    },\n    {\n      \"statement\": \"The source for FY26 Q4 provides Operating Income of $40.6 billion, Revenue of $90.0 billion, and an operating margin of 45%.\",\n      \"reason\": \"The FY26 Q4 table lists Operating Income $40.6\u202fbillion, Revenue $90.0\u202fbillion, and an operating margin of 45%.\",\n      \"verdict\": 1\n    },\n    {\n      \"statement\": \"Guidelines require stating insufficient evidence when verified data for requested fiscal periods is missing.\",\n      \"reason\": \"This is a procedural guideline not mentioned in the provided context.\",\n      \"verdict\": 0\n    }\n  ]\n}",
+      "finish_reason": "stop"
+    }
+  ],
+  "human_review": false,
+  "wall_seconds": 28.032000000000153
+}

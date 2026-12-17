@@ -1,0 +1,22 @@
+{
+  "id": "Q07",
+  "system": "v1_hybrid",
+  "metric": "context_recall",
+  "trace_sha256": "568aa4628357bc07afb5c285c4331273b337a96eb4c632dc5100cd1805dc36cf",
+  "score": 1.0,
+  "status": "scored",
+  "judge_calls": [
+    {
+      "status": "success",
+      "input_tokens": 2440,
+      "output_tokens": 240,
+      "seconds": 1.1880000000001019,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "b654fc545973e639410a01b25405efda0873a59d45b4735ff44bed8bf4d65b0f",
+      "completion": "{\n  \"classifications\": [\n    {\n      \"statement\": \"18% ($90,007M vs $76,441M)\",\n      \"reason\": \"The context lists Revenue $90.0 (presumably $90,000M) with a growth rate of 18%, matching the 18% figure and the $90,000M revenue; the prior period figure $76,441M is implied by the 18% growth, so the statement is supported by the context.\",\n      \"attributed\": 1\n    }\n  ]\n}",
+      "finish_reason": "stop"
+    }
+  ],
+  "human_review": false,
+  "wall_seconds": 13.17200000000048
+}

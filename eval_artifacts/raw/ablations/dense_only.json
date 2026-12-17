@@ -1,0 +1,2922 @@
+[
+  {
+    "question_id": "Q01",
+    "retrieved_candidates": [
+      {
+        "rank": 1,
+        "chunk_id": "chk_1f9d39e1a45b0dc5",
+        "document_id": "msft_fy26_q4_earnings",
+        "source_file": "PressReleaseFY26Q4.pdf",
+        "similarity": 0.808838356068038
+      },
+      {
+        "rank": 2,
+        "chunk_id": "chk_409a0dda422040c0",
+        "document_id": "msft_fy25_q2_earnings",
+        "source_file": "msft_fy25_q2_earnings",
+        "similarity": 0.806025862693792
+      },
+      {
+        "rank": 3,
+        "chunk_id": "chk_cadf5075da1747ce",
+        "document_id": "msft_fy26_q2_earnings",
+        "source_file": "PressReleaseFY26Q2.pdf",
+        "similarity": 0.804525959761499
+      },
+      {
+        "rank": 4,
+        "chunk_id": "chk_1ff055032ee6916b",
+        "document_id": "msft_fy26_q4_investor",
+        "source_file": "FY26_Q4_Slides.pdf",
+        "similarity": 0.802845013395996
+      },
+      {
+        "rank": 5,
+        "chunk_id": "chk_2013fdd8ad971787",
+        "document_id": "msft_fy26_q2_investor",
+        "source_file": "FY26_Q2_Slides.pdf",
+        "similarity": 0.802614152431494
+      },
+      {
+        "rank": 6,
+        "chunk_id": "chk_6b15d84ae6124dcc",
+        "document_id": "msft_fy26_q4_investor",
+        "source_file": "FY26_Q4_Slides.pdf",
+        "similarity": 0.802501726299629
+      },
+      {
+        "rank": 7,
+        "chunk_id": "chk_8282b5dec1d09406",
+        "document_id": "msft_fy25_q3_earnings",
+        "source_file": "msft_fy25_q3_earnings",
+        "similarity": 0.800108480459959
+      },
+      {
+        "rank": 8,
+        "chunk_id": "chk_48dfa8488ec50446",
+        "document_id": "msft_fy25_q4_earnings",
+        "source_file": "msft_fy25_q4_earnings",
+        "similarity": 0.798955893392073
+      },
+      {
+        "rank": 9,
+        "chunk_id": "chk_af55eb0ea5ff2163",
+        "document_id": "msft_fy26_q4_investor",
+        "source_file": "FY26_Q4_Slides.pdf",
+        "similarity": 0.797965407371527
+      },
+      {
+        "rank": 10,
+        "chunk_id": "chk_6162dbb1c80fff90",
+        "document_id": "msft_fy26_q4_investor",
+        "source_file": "FY26_Q4_Slides.pdf",
+        "similarity": 0.795520710678144
+      },
+      {
+        "rank": 11,
+        "chunk_id": "chk_c41d3357de75cfd4",
+        "document_id": "msft_fy26_q2_investor",
+        "source_file": "FY26_Q2_Slides.pdf",
+        "similarity": 0.795183467577904
+      },
+      {
+        "rank": 12,
+        "chunk_id": "chk_40bdc511abf71880",
+        "document_id": "msft_fy25_q4_earnings",
+        "source_file": "msft_fy25_q4_earnings",
+        "similarity": 0.794908356211337
+      },
+      {
+        "rank": 13,
+        "chunk_id": "chk_82e3d285349e024d",
+        "document_id": "msft_fy26_q2_investor",
+        "source_file": "FY26_Q2_Slides.pdf",
+        "similarity": 0.792241287693913
+      },
+      {
+        "rank": 14,
+        "chunk_id": "chk_d4bc06211c765347",
+        "document_id": "msft_fy25_q1_earnings",
+        "source_file": "msft_fy25_q1_earnings",
+        "similarity": 0.788374781608587
+      },
+      {
+        "rank": 15,
+        "chunk_id": "chk_0475650e2f285da5",
+        "document_id": "msft_fy26_q3_investor",
+        "source_file": "FY26_Q3_Slides.pdf",
+        "similarity": 0.78441686490925
+      },
+      {
+        "rank": 16,
+        "chunk_id": "chk_2bc4db34f0b96bf2",
+        "document_id": "msft_fy25_annual_annual",
+        "source_file": "FY25_Annual_Report.pdf",
+        "similarity": 0.784323381443227
+      },
+      {
+        "rank": 17,
+        "chunk_id": "chk_251c68693e96373f",
+        "document_id": "msft_fy26_q1_investor",
+        "source_file": "FY26_Q1_Slides.pdf",
+        "similarity": 0.783501327037817
+      },
+      {
+        "rank": 18,
+        "chunk_id": "chk_2eed269032b79abf",
+        "document_id": "msft_fy25_q4_earnings",
+        "source_file": "msft_fy25_q4_earnings",
+        "similarity": 0.783282088236935
+      },
+      {
+        "rank": 19,
+        "chunk_id": "chk_cfeeed9d83fc8736",
+        "document_id": "msft_fy26_q1_earnings",
+        "source_file": "PressReleaseFY26Q1.pdf",
+        "similarity": 0.78198956143794
+      },
+      {
+        "rank": 20,
+        "chunk_id": "chk_c10e5e5e3a1e62bb",
+        "document_id": "msft_fy26_q3_investor",
+        "source_file": "FY26_Q3_Slides.pdf",
+        "similarity": 0.781975505050347
+      }
+    ],
+    "latency": 0.9750280380249023
+  },
+  {
+    "question_id": "Q02",
+    "retrieved_candidates": [
+      {
+        "rank": 1,
+        "chunk_id": "chk_6b15d84ae6124dcc",
+        "document_id": "msft_fy26_q4_investor",
+        "source_file": "FY26_Q4_Slides.pdf",
+        "similarity": 0.822007645488242
+      },
+      {
+        "rank": 2,
+        "chunk_id": "chk_ffbd084d422bcc0c",
+        "document_id": "msft_fy26_q2_investor",
+        "source_file": "FY26_Q2_Slides.pdf",
+        "similarity": 0.790823447157351
+      },
+      {
+        "rank": 3,
+        "chunk_id": "chk_c41d3357de75cfd4",
+        "document_id": "msft_fy26_q2_investor",
+        "source_file": "FY26_Q2_Slides.pdf",
+        "similarity": 0.758778021262767
+      },
+      {
+        "rank": 4,
+        "chunk_id": "chk_ebc7739a89e3aefb",
+        "document_id": "msft_fy26_q4_investor",
+        "source_file": "FY26_Q4_Slides.pdf",
+        "similarity": 0.75509530305863
+      },
+      {
+        "rank": 5,
+        "chunk_id": "chk_5e1ea560b98d87d5",
+        "document_id": "msft_fy26_q1_investor",
+        "source_file": "FY26_Q1_Slides.pdf",
+        "similarity": 0.740860625556746
+      },
+      {
+        "rank": 6,
+        "chunk_id": "chk_9f380a7319bba345",
+        "document_id": "msft_fy26_q4_investor",
+        "source_file": "FY26_Q4_Slides.pdf",
+        "similarity": 0.737749582923912
+      },
+      {
+        "rank": 7,
+        "chunk_id": "chk_26a0615694e0d15a",
+        "document_id": "msft_fy25_q4_earnings",
+        "source_file": "msft_fy25_q4_earnings",
+        "similarity": 0.733913675909431
+      },
+      {
+        "rank": 8,
+        "chunk_id": "chk_c581c841518fda26",
+        "document_id": "msft_fy26_q1_investor",
+        "source_file": "FY26_Q1_Slides.pdf",
+        "similarity": 0.733406966931251
+      },
+      {
+        "rank": 9,
+        "chunk_id": "chk_dc24a837076d61c1",
+        "document_id": "msft_fy26_q4_investor",
+        "source_file": "FY26_Q4_Slides.pdf",
+        "similarity": 0.73235987021684
+      },
+      {
+        "rank": 10,
+        "chunk_id": "chk_641b25bb841c21be",
+        "document_id": "msft_fy26_q2_earnings",
+        "source_file": "PressReleaseFY26Q2.pdf",
+        "similarity": 0.732130137935893
+      },
+      {
+        "rank": 11,
+        "chunk_id": "chk_1ff055032ee6916b",
+        "document_id": "msft_fy26_q4_investor",
+        "source_file": "FY26_Q4_Slides.pdf",
+        "similarity": 0.731979137537999
+      },
+      {
+        "rank": 12,
+        "chunk_id": "chk_101eb15ade7a4f5d",
+        "document_id": "msft_fy26_q2_investor",
+        "source_file": "FY26_Q2_Slides.pdf",
+        "similarity": 0.730378389358526
+      },
+      {
+        "rank": 13,
+        "chunk_id": "chk_a0ecee93cde37276",
+        "document_id": "msft_fy26_q2_investor",
+        "source_file": "FY26_Q2_Slides.pdf",
+        "similarity": 0.729916280202533
+      },
+      {
+        "rank": 14,
+        "chunk_id": "chk_7131a2c0d8da7550",
+        "document_id": "msft_fy26_q2_investor",
+        "source_file": "FY26_Q2_Slides.pdf",
+        "similarity": 0.729783697711451
+      },
+      {
+        "rank": 15,
+        "chunk_id": "chk_2c641d21eba4826f",
+        "document_id": "msft_fy25_q4_earnings",
+        "source_file": "msft_fy25_q4_earnings",
+        "similarity": 0.72961012897552
+      },
+      {
+        "rank": 16,
+        "chunk_id": "chk_5b69c5b5ae66fe3f",
+        "document_id": "msft_fy26_q1_earnings",
+        "source_file": "PressReleaseFY26Q1.pdf",
+        "similarity": 0.729384644590894
+      },
+      {
+        "rank": 17,
+        "chunk_id": "chk_3423d88d46f240f0",
+        "document_id": "msft_fy26_q2_investor",
+        "source_file": "FY26_Q2_Slides.pdf",
+        "similarity": 0.726604347819479
+      },
+      {
+        "rank": 18,
+        "chunk_id": "chk_af55eb0ea5ff2163",
+        "document_id": "msft_fy26_q4_investor",
+        "source_file": "FY26_Q4_Slides.pdf",
+        "similarity": 0.725974917411809
+      },
+      {
+        "rank": 19,
+        "chunk_id": "chk_635e7054e432c559",
+        "document_id": "msft_fy26_q2_earnings",
+        "source_file": "PressReleaseFY26Q2.pdf",
+        "similarity": 0.725798845291143
+      },
+      {
+        "rank": 20,
+        "chunk_id": "chk_fffc3ea242d3f33c",
+        "document_id": "msft_fy26_q2_earnings",
+        "source_file": "PressReleaseFY26Q2.pdf",
+        "similarity": 0.725705385208135
+      }
+    ],
+    "latency": 0.8732876777648926
+  },
+  {
+    "question_id": "Q03",
+    "retrieved_candidates": [
+      {
+        "rank": 1,
+        "chunk_id": "chk_c41d3357de75cfd4",
+        "document_id": "msft_fy26_q2_investor",
+        "source_file": "FY26_Q2_Slides.pdf",
+        "similarity": 0.809072446282362
+      },
+      {
+        "rank": 2,
+        "chunk_id": "chk_7131a2c0d8da7550",
+        "document_id": "msft_fy26_q2_investor",
+        "source_file": "FY26_Q2_Slides.pdf",
+        "similarity": 0.791482699425061
+      },
+      {
+        "rank": 3,
+        "chunk_id": "chk_0475650e2f285da5",
+        "document_id": "msft_fy26_q3_investor",
+        "source_file": "FY26_Q3_Slides.pdf",
+        "similarity": 0.78864512477383
+      },
+      {
+        "rank": 4,
+        "chunk_id": "chk_990f72efc8d0772a",
+        "document_id": "msft_fy25_annual_annual",
+        "source_file": "FY25_Annual_Report.pdf",
+        "similarity": 0.787909520393044
+      },
+      {
+        "rank": 5,
+        "chunk_id": "chk_9da0220014992458",
+        "document_id": "msft_fy26_q1_investor",
+        "source_file": "FY26_Q1_Slides.pdf",
+        "similarity": 0.78720004634857
+      },
+      {
+        "rank": 6,
+        "chunk_id": "chk_1ff055032ee6916b",
+        "document_id": "msft_fy26_q4_investor",
+        "source_file": "FY26_Q4_Slides.pdf",
+        "similarity": 0.787146306420976
+      },
+      {
+        "rank": 7,
+        "chunk_id": "chk_a0ecee93cde37276",
+        "document_id": "msft_fy26_q2_investor",
+        "source_file": "FY26_Q2_Slides.pdf",
+        "similarity": 0.785909033241602
+      },
+      {
+        "rank": 8,
+        "chunk_id": "chk_af55eb0ea5ff2163",
+        "document_id": "msft_fy26_q4_investor",
+        "source_file": "FY26_Q4_Slides.pdf",
+        "similarity": 0.785431529828128
+      },
+      {
+        "rank": 9,
+        "chunk_id": "chk_531a39448532c941",
+        "document_id": "msft_fy25_q3_earnings",
+        "source_file": "msft_fy25_q3_earnings",
+        "similarity": 0.784993840158354
+      },
+      {
+        "rank": 10,
+        "chunk_id": "chk_846b1420fe38db0f",
+        "document_id": "msft_fy26_q2_investor",
+        "source_file": "FY26_Q2_Slides.pdf",
+        "similarity": 0.784638000450255
+      },
+      {
+        "rank": 11,
+        "chunk_id": "chk_cadf5075da1747ce",
+        "document_id": "msft_fy26_q2_earnings",
+        "source_file": "PressReleaseFY26Q2.pdf",
+        "similarity": 0.782738400534488
+      },
+      {
+        "rank": 12,
+        "chunk_id": "chk_c10e5e5e3a1e62bb",
+        "document_id": "msft_fy26_q3_investor",
+        "source_file": "FY26_Q3_Slides.pdf",
+        "similarity": 0.782001935899324
+      },
+      {
+        "rank": 13,
+        "chunk_id": "chk_7a8dcc291e4bb1e1",
+        "document_id": "msft_fy26_q1_investor",
+        "source_file": "FY26_Q1_Slides.pdf",
+        "similarity": 0.781091511249548
+      },
+      {
+        "rank": 14,
+        "chunk_id": "chk_6162dbb1c80fff90",
+        "document_id": "msft_fy26_q4_investor",
+        "source_file": "FY26_Q4_Slides.pdf",
+        "similarity": 0.779611123823458
+      },
+      {
+        "rank": 15,
+        "chunk_id": "chk_1f9d39e1a45b0dc5",
+        "document_id": "msft_fy26_q4_earnings",
+        "source_file": "PressReleaseFY26Q4.pdf",
+        "similarity": 0.778937531773
+      },
+      {
+        "rank": 16,
+        "chunk_id": "chk_f80f1473673e64b9",
+        "document_id": "msft_fy26_q4_earnings",
+        "source_file": "PressReleaseFY26Q4.pdf",
+        "similarity": 0.778734710367357
+      },
+      {
+        "rank": 17,
+        "chunk_id": "chk_82e3d285349e024d",
+        "document_id": "msft_fy26_q2_investor",
+        "source_file": "FY26_Q2_Slides.pdf",
+        "similarity": 0.778046647659545
+      },
+      {
+        "rank": 18,
+        "chunk_id": "chk_47a2168df9dbe47c",
+        "document_id": "msft_fy26_q3_investor",
+        "source_file": "FY26_Q3_Slides.pdf",
+        "similarity": 0.777354922609935
+      },
+      {
+        "rank": 19,
+        "chunk_id": "chk_2013fdd8ad971787",
+        "document_id": "msft_fy26_q2_investor",
+        "source_file": "FY26_Q2_Slides.pdf",
+        "similarity": 0.776852038281913
+      },
+      {
+        "rank": 20,
+        "chunk_id": "chk_2fa29b96c7eb3c41",
+        "document_id": "msft_fy26_q3_investor",
+        "source_file": "FY26_Q3_Slides.pdf",
+        "similarity": 0.774946908662277
+      }
+    ],
+    "latency": 0.8806366920471191
+  },
+  {
+    "question_id": "Q04",
+    "retrieved_candidates": [
+      {
+        "rank": 1,
+        "chunk_id": "chk_409a0dda422040c0",
+        "document_id": "msft_fy25_q2_earnings",
+        "source_file": "msft_fy25_q2_earnings",
+        "similarity": 0.791399968183044
+      },
+      {
+        "rank": 2,
+        "chunk_id": "chk_1f9d39e1a45b0dc5",
+        "document_id": "msft_fy26_q4_earnings",
+        "source_file": "PressReleaseFY26Q4.pdf",
+        "similarity": 0.782328605651855
+      },
+      {
+        "rank": 3,
+        "chunk_id": "chk_cadf5075da1747ce",
+        "document_id": "msft_fy26_q2_earnings",
+        "source_file": "PressReleaseFY26Q2.pdf",
+        "similarity": 0.777065932750702
+      },
+      {
+        "rank": 4,
+        "chunk_id": "chk_8282b5dec1d09406",
+        "document_id": "msft_fy25_q3_earnings",
+        "source_file": "msft_fy25_q3_earnings",
+        "similarity": 0.776660203933716
+      },
+      {
+        "rank": 5,
+        "chunk_id": "chk_2013fdd8ad971787",
+        "document_id": "msft_fy26_q2_investor",
+        "source_file": "FY26_Q2_Slides.pdf",
+        "similarity": 0.776190115440482
+      },
+      {
+        "rank": 6,
+        "chunk_id": "chk_40bdc511abf71880",
+        "document_id": "msft_fy25_q4_earnings",
+        "source_file": "msft_fy25_q4_earnings",
+        "similarity": 0.769181632077147
+      },
+      {
+        "rank": 7,
+        "chunk_id": "chk_2bc4db34f0b96bf2",
+        "document_id": "msft_fy25_annual_annual",
+        "source_file": "FY25_Annual_Report.pdf",
+        "similarity": 0.769151449203491
+      },
+      {
+        "rank": 8,
+        "chunk_id": "chk_48dfa8488ec50446",
+        "document_id": "msft_fy25_q4_earnings",
+        "source_file": "msft_fy25_q4_earnings",
+        "similarity": 0.76813273239927
+      },
+      {
+        "rank": 9,
+        "chunk_id": "chk_e32681319ef39961",
+        "document_id": "msft_fy25_q1_earnings",
+        "source_file": "msft_fy25_q1_earnings",
+        "similarity": 0.763394616943438
+      },
+      {
+        "rank": 10,
+        "chunk_id": "chk_5061cfff58f1ad94",
+        "document_id": "msft_fy26_q3_investor",
+        "source_file": "FY26_Q3_Slides.pdf",
+        "similarity": 0.762973450510903
+      },
+      {
+        "rank": 11,
+        "chunk_id": "chk_82e3d285349e024d",
+        "document_id": "msft_fy26_q2_investor",
+        "source_file": "FY26_Q2_Slides.pdf",
+        "similarity": 0.762073008767013
+      },
+      {
+        "rank": 12,
+        "chunk_id": "chk_c41d3357de75cfd4",
+        "document_id": "msft_fy26_q2_investor",
+        "source_file": "FY26_Q2_Slides.pdf",
+        "similarity": 0.761341392993927
+      },
+      {
+        "rank": 13,
+        "chunk_id": "chk_2eed269032b79abf",
+        "document_id": "msft_fy25_q4_earnings",
+        "source_file": "msft_fy25_q4_earnings",
+        "similarity": 0.760939538478851
+      },
+      {
+        "rank": 14,
+        "chunk_id": "chk_d3905cdfb79bdcb8",
+        "document_id": "msft_fy26_q4_investor",
+        "source_file": "FY26_Q4_Slides.pdf",
+        "similarity": 0.760904669761658
+      },
+      {
+        "rank": 15,
+        "chunk_id": "chk_59cb9169fe10dfee",
+        "document_id": "msft_fy25_q3_earnings",
+        "source_file": "msft_fy25_q3_earnings",
+        "similarity": 0.760779857635498
+      },
+      {
+        "rank": 16,
+        "chunk_id": "chk_7d51d94d0795d580",
+        "document_id": "msft_fy26_q2_earnings",
+        "source_file": "PressReleaseFY26Q2.pdf",
+        "similarity": 0.76053786277771
+      },
+      {
+        "rank": 17,
+        "chunk_id": "chk_af55eb0ea5ff2163",
+        "document_id": "msft_fy26_q4_investor",
+        "source_file": "FY26_Q4_Slides.pdf",
+        "similarity": 0.75802893888778
+      },
+      {
+        "rank": 18,
+        "chunk_id": "chk_60ad1b3249650069",
+        "document_id": "msft_fy26_q3_investor",
+        "source_file": "FY26_Q3_Slides.pdf",
+        "similarity": 0.757971256021117
+      },
+      {
+        "rank": 19,
+        "chunk_id": "chk_8364132394537e75",
+        "document_id": "msft_fy25_q4_earnings",
+        "source_file": "msft_fy25_q4_earnings",
+        "similarity": 0.757069632832387
+      },
+      {
+        "rank": 20,
+        "chunk_id": "chk_531a39448532c941",
+        "document_id": "msft_fy25_q3_earnings",
+        "source_file": "msft_fy25_q3_earnings",
+        "similarity": 0.756679892539978
+      }
+    ],
+    "latency": 0.8585212230682373
+  },
+  {
+    "question_id": "Q05",
+    "retrieved_candidates": [
+      {
+        "rank": 1,
+        "chunk_id": "chk_409a0dda422040c0",
+        "document_id": "msft_fy25_q2_earnings",
+        "source_file": "msft_fy25_q2_earnings",
+        "similarity": 0.862493412197421
+      },
+      {
+        "rank": 2,
+        "chunk_id": "chk_b7514c8ae7f27c7b",
+        "document_id": "msft_fy26_q3_earnings",
+        "source_file": "PressReleaseFY26Q3.pdf",
+        "similarity": 0.838570375612929
+      },
+      {
+        "rank": 3,
+        "chunk_id": "chk_7d51d94d0795d580",
+        "document_id": "msft_fy26_q2_earnings",
+        "source_file": "PressReleaseFY26Q2.pdf",
+        "similarity": 0.811894726044255
+      },
+      {
+        "rank": 4,
+        "chunk_id": "chk_8364132394537e75",
+        "document_id": "msft_fy25_q4_earnings",
+        "source_file": "msft_fy25_q4_earnings",
+        "similarity": 0.811388731002813
+      },
+      {
+        "rank": 5,
+        "chunk_id": "chk_5061cfff58f1ad94",
+        "document_id": "msft_fy26_q3_investor",
+        "source_file": "FY26_Q3_Slides.pdf",
+        "similarity": 0.809846436683943
+      },
+      {
+        "rank": 6,
+        "chunk_id": "chk_8282b5dec1d09406",
+        "document_id": "msft_fy25_q3_earnings",
+        "source_file": "msft_fy25_q3_earnings",
+        "similarity": 0.776499225109863
+      },
+      {
+        "rank": 7,
+        "chunk_id": "chk_ae17e1a9aa466fb4",
+        "document_id": "msft_fy25_annual_annual",
+        "source_file": "FY25_Annual_Report.pdf",
+        "similarity": 0.770462109418983
+      },
+      {
+        "rank": 8,
+        "chunk_id": "chk_650762f2cdf38d84",
+        "document_id": "msft_fy26_q1_earnings",
+        "source_file": "PressReleaseFY26Q1.pdf",
+        "similarity": 0.769396080410715
+      },
+      {
+        "rank": 9,
+        "chunk_id": "chk_cadf5075da1747ce",
+        "document_id": "msft_fy26_q2_earnings",
+        "source_file": "PressReleaseFY26Q2.pdf",
+        "similarity": 0.767690314788205
+      },
+      {
+        "rank": 10,
+        "chunk_id": "chk_060e9a7106fbeac1",
+        "document_id": "msft_fy25_annual_annual",
+        "source_file": "FY25_Annual_Report.pdf",
+        "similarity": 0.766070632210895
+      },
+      {
+        "rank": 11,
+        "chunk_id": "chk_1ccc2bf59ec5081d",
+        "document_id": "msft_fy26_q3_earnings",
+        "source_file": "PressReleaseFY26Q3.pdf",
+        "similarity": 0.764044977305982
+      },
+      {
+        "rank": 12,
+        "chunk_id": "chk_9aaa05ce6ae2cb44",
+        "document_id": "msft_fy26_q4_earnings",
+        "source_file": "PressReleaseFY26Q4.pdf",
+        "similarity": 0.763109116183625
+      },
+      {
+        "rank": 13,
+        "chunk_id": "chk_cfb8f133e3c57010",
+        "document_id": "msft_fy26_q2_earnings",
+        "source_file": "PressReleaseFY26Q2.pdf",
+        "similarity": 0.762933089558299
+      },
+      {
+        "rank": 14,
+        "chunk_id": "chk_fd872f3486f98899",
+        "document_id": "msft_fy25_annual_annual",
+        "source_file": "FY25_Annual_Report.pdf",
+        "similarity": 0.761116757326321
+      },
+      {
+        "rank": 15,
+        "chunk_id": "chk_2c3b0cfc9570b298",
+        "document_id": "msft_fy26_q4_earnings",
+        "source_file": "PressReleaseFY26Q4.pdf",
+        "similarity": 0.759614169597631
+      },
+      {
+        "rank": 16,
+        "chunk_id": "chk_525772dad54080f4",
+        "document_id": "msft_fy25_annual_annual",
+        "source_file": "FY25_Annual_Report.pdf",
+        "similarity": 0.757272436781382
+      },
+      {
+        "rank": 17,
+        "chunk_id": "chk_7a135a2eaeb4cd48",
+        "document_id": "msft_fy25_q2_earnings",
+        "source_file": "msft_fy25_q2_earnings",
+        "similarity": 0.756183042753755
+      },
+      {
+        "rank": 18,
+        "chunk_id": "chk_82e3d285349e024d",
+        "document_id": "msft_fy26_q2_investor",
+        "source_file": "FY26_Q2_Slides.pdf",
+        "similarity": 0.753090008540749
+      },
+      {
+        "rank": 19,
+        "chunk_id": "chk_6a5c6413dcdf28e0",
+        "document_id": "msft_fy26_q1_earnings",
+        "source_file": "PressReleaseFY26Q1.pdf",
+        "similarity": 0.751684263248191
+      },
+      {
+        "rank": 20,
+        "chunk_id": "chk_0bb45f84be5ea332",
+        "document_id": "msft_fy25_q3_earnings",
+        "source_file": "msft_fy25_q3_earnings",
+        "similarity": 0.75069363411107
+      }
+    ],
+    "latency": 0.8654601573944092
+  },
+  {
+    "question_id": "Q06",
+    "retrieved_candidates": [
+      {
+        "rank": 1,
+        "chunk_id": "chk_ffbd084d422bcc0c",
+        "document_id": "msft_fy26_q2_investor",
+        "source_file": "FY26_Q2_Slides.pdf",
+        "similarity": 0.792975926189898
+      },
+      {
+        "rank": 2,
+        "chunk_id": "chk_6b15d84ae6124dcc",
+        "document_id": "msft_fy26_q4_investor",
+        "source_file": "FY26_Q4_Slides.pdf",
+        "similarity": 0.776898347642969
+      },
+      {
+        "rank": 3,
+        "chunk_id": "chk_9f380a7319bba345",
+        "document_id": "msft_fy26_q4_investor",
+        "source_file": "FY26_Q4_Slides.pdf",
+        "similarity": 0.739697321635325
+      },
+      {
+        "rank": 4,
+        "chunk_id": "chk_60ad1b3249650069",
+        "document_id": "msft_fy26_q3_investor",
+        "source_file": "FY26_Q3_Slides.pdf",
+        "similarity": 0.738119536210348
+      },
+      {
+        "rank": 5,
+        "chunk_id": "chk_a0ecee93cde37276",
+        "document_id": "msft_fy26_q2_investor",
+        "source_file": "FY26_Q2_Slides.pdf",
+        "similarity": 0.734935863908283
+      },
+      {
+        "rank": 6,
+        "chunk_id": "chk_af55eb0ea5ff2163",
+        "document_id": "msft_fy26_q4_investor",
+        "source_file": "FY26_Q4_Slides.pdf",
+        "similarity": 0.734833576237158
+      },
+      {
+        "rank": 7,
+        "chunk_id": "chk_be7b5f4d11f22e64",
+        "document_id": "msft_fy26_q4_investor",
+        "source_file": "FY26_Q4_Slides.pdf",
+        "similarity": 0.734705275419826
+      },
+      {
+        "rank": 8,
+        "chunk_id": "chk_77e3603e2a4f8e1d",
+        "document_id": "msft_fy26_q1_investor",
+        "source_file": "FY26_Q1_Slides.pdf",
+        "similarity": 0.732152565249954
+      },
+      {
+        "rank": 9,
+        "chunk_id": "chk_17ac22ddf377ccb6",
+        "document_id": "msft_fy26_q3_investor",
+        "source_file": "FY26_Q3_Slides.pdf",
+        "similarity": 0.728013016938778
+      },
+      {
+        "rank": 10,
+        "chunk_id": "chk_47a2168df9dbe47c",
+        "document_id": "msft_fy26_q3_investor",
+        "source_file": "FY26_Q3_Slides.pdf",
+        "similarity": 0.725667693446052
+      },
+      {
+        "rank": 11,
+        "chunk_id": "chk_dc24a837076d61c1",
+        "document_id": "msft_fy26_q4_investor",
+        "source_file": "FY26_Q4_Slides.pdf",
+        "similarity": 0.714956602899927
+      },
+      {
+        "rank": 12,
+        "chunk_id": "chk_101eb15ade7a4f5d",
+        "document_id": "msft_fy26_q2_investor",
+        "source_file": "FY26_Q2_Slides.pdf",
+        "similarity": 0.710047521887796
+      },
+      {
+        "rank": 13,
+        "chunk_id": "chk_ebc7739a89e3aefb",
+        "document_id": "msft_fy26_q4_investor",
+        "source_file": "FY26_Q4_Slides.pdf",
+        "similarity": 0.708049753068398
+      },
+      {
+        "rank": 14,
+        "chunk_id": "chk_8f55ed5481c4e38b",
+        "document_id": "msft_fy26_q3_investor",
+        "source_file": "FY26_Q3_Slides.pdf",
+        "similarity": 0.70725276193776
+      },
+      {
+        "rank": 15,
+        "chunk_id": "chk_a3d231209ee75576",
+        "document_id": "msft_fy26_q1_investor",
+        "source_file": "FY26_Q1_Slides.pdf",
+        "similarity": 0.70688285550126
+      },
+      {
+        "rank": 16,
+        "chunk_id": "chunk_vev_vev_82844ecf",
+        "document_id": "msft_fy25_annual_annual",
+        "source_file": "FY25_Annual_Report.pdf",
+        "similarity": 0.706626138288562
+      },
+      {
+        "rank": 17,
+        "chunk_id": "chunk_vev_vev_de11b8cb",
+        "document_id": "msft_fy25_annual_annual",
+        "source_file": "FY25_Annual_Report.pdf",
+        "similarity": 0.706626138288562
+      },
+      {
+        "rank": 18,
+        "chunk_id": "chunk_vev_vev_75f87990",
+        "document_id": "msft_fy25_annual_annual",
+        "source_file": "FY25_Annual_Report.pdf",
+        "similarity": 0.706626138288562
+      },
+      {
+        "rank": 19,
+        "chunk_id": "chk_1ff055032ee6916b",
+        "document_id": "msft_fy26_q4_investor",
+        "source_file": "FY26_Q4_Slides.pdf",
+        "similarity": 0.705275279597955
+      },
+      {
+        "rank": 20,
+        "chunk_id": "chk_2013fdd8ad971787",
+        "document_id": "msft_fy26_q2_investor",
+        "source_file": "FY26_Q2_Slides.pdf",
+        "similarity": 0.704046168802796
+      }
+    ],
+    "latency": 0.9488692283630371
+  },
+  {
+    "question_id": "Q07",
+    "retrieved_candidates": [
+      {
+        "rank": 1,
+        "chunk_id": "chk_6b15d84ae6124dcc",
+        "document_id": "msft_fy26_q4_investor",
+        "source_file": "FY26_Q4_Slides.pdf",
+        "similarity": 0.831568121910095
+      },
+      {
+        "rank": 2,
+        "chunk_id": "chk_dc24a837076d61c1",
+        "document_id": "msft_fy26_q4_investor",
+        "source_file": "FY26_Q4_Slides.pdf",
+        "similarity": 0.793632745742798
+      },
+      {
+        "rank": 3,
+        "chunk_id": "chk_ebc7739a89e3aefb",
+        "document_id": "msft_fy26_q4_investor",
+        "source_file": "FY26_Q4_Slides.pdf",
+        "similarity": 0.789294434231853
+      },
+      {
+        "rank": 4,
+        "chunk_id": "chk_af55eb0ea5ff2163",
+        "document_id": "msft_fy26_q4_investor",
+        "source_file": "FY26_Q4_Slides.pdf",
+        "similarity": 0.783493233710932
+      },
+      {
+        "rank": 5,
+        "chunk_id": "chk_1ff055032ee6916b",
+        "document_id": "msft_fy26_q4_investor",
+        "source_file": "FY26_Q4_Slides.pdf",
+        "similarity": 0.779642128337685
+      },
+      {
+        "rank": 6,
+        "chunk_id": "chk_8f55ed5481c4e38b",
+        "document_id": "msft_fy26_q3_investor",
+        "source_file": "FY26_Q3_Slides.pdf",
+        "similarity": 0.771877884864807
+      },
+      {
+        "rank": 7,
+        "chunk_id": "chk_101eb15ade7a4f5d",
+        "document_id": "msft_fy26_q2_investor",
+        "source_file": "FY26_Q2_Slides.pdf",
+        "similarity": 0.768000676155051
+      },
+      {
+        "rank": 8,
+        "chunk_id": "chk_a0ecee93cde37276",
+        "document_id": "msft_fy26_q2_investor",
+        "source_file": "FY26_Q2_Slides.pdf",
+        "similarity": 0.766633771855646
+      },
+      {
+        "rank": 9,
+        "chunk_id": "chk_6162dbb1c80fff90",
+        "document_id": "msft_fy26_q4_investor",
+        "source_file": "FY26_Q4_Slides.pdf",
+        "similarity": 0.766578555107117
+      },
+      {
+        "rank": 10,
+        "chunk_id": "chk_77e3603e2a4f8e1d",
+        "document_id": "msft_fy26_q1_investor",
+        "source_file": "FY26_Q1_Slides.pdf",
+        "similarity": 0.764627777475947
+      },
+      {
+        "rank": 11,
+        "chunk_id": "chk_47a2168df9dbe47c",
+        "document_id": "msft_fy26_q3_investor",
+        "source_file": "FY26_Q3_Slides.pdf",
+        "similarity": 0.760217740522759
+      },
+      {
+        "rank": 12,
+        "chunk_id": "chk_c10e5e5e3a1e62bb",
+        "document_id": "msft_fy26_q3_investor",
+        "source_file": "FY26_Q3_Slides.pdf",
+        "similarity": 0.75960029002431
+      },
+      {
+        "rank": 13,
+        "chunk_id": "chk_a3d231209ee75576",
+        "document_id": "msft_fy26_q1_investor",
+        "source_file": "FY26_Q1_Slides.pdf",
+        "similarity": 0.758588433265686
+      },
+      {
+        "rank": 14,
+        "chunk_id": "chk_7131a2c0d8da7550",
+        "document_id": "msft_fy26_q2_investor",
+        "source_file": "FY26_Q2_Slides.pdf",
+        "similarity": 0.757144927978516
+      },
+      {
+        "rank": 15,
+        "chunk_id": "chk_7a8dcc291e4bb1e1",
+        "document_id": "msft_fy26_q1_investor",
+        "source_file": "FY26_Q1_Slides.pdf",
+        "similarity": 0.75339286049562
+      },
+      {
+        "rank": 16,
+        "chunk_id": "chk_ffbd084d422bcc0c",
+        "document_id": "msft_fy26_q2_investor",
+        "source_file": "FY26_Q2_Slides.pdf",
+        "similarity": 0.752685129642487
+      },
+      {
+        "rank": 17,
+        "chunk_id": "chk_2fa29b96c7eb3c41",
+        "document_id": "msft_fy26_q3_investor",
+        "source_file": "FY26_Q3_Slides.pdf",
+        "similarity": 0.74632874174968
+      },
+      {
+        "rank": 18,
+        "chunk_id": "chk_77bb3a32b36ef1f9",
+        "document_id": "msft_fy25_q1_earnings",
+        "source_file": "msft_fy25_q1_earnings",
+        "similarity": 0.746232434882668
+      },
+      {
+        "rank": 19,
+        "chunk_id": "chk_846b1420fe38db0f",
+        "document_id": "msft_fy26_q2_investor",
+        "source_file": "FY26_Q2_Slides.pdf",
+        "similarity": 0.743611931800842
+      },
+      {
+        "rank": 20,
+        "chunk_id": "chk_132b9a70637713dc",
+        "document_id": "msft_fy26_q1_investor",
+        "source_file": "FY26_Q1_Slides.pdf",
+        "similarity": 0.738709330558777
+      }
+    ],
+    "latency": 1.0795834064483643
+  },
+  {
+    "question_id": "Q08",
+    "retrieved_candidates": [
+      {
+        "rank": 1,
+        "chunk_id": "chk_6b15d84ae6124dcc",
+        "document_id": "msft_fy26_q4_investor",
+        "source_file": "FY26_Q4_Slides.pdf",
+        "similarity": 0.792370676994324
+      },
+      {
+        "rank": 2,
+        "chunk_id": "chk_9f380a7319bba345",
+        "document_id": "msft_fy26_q4_investor",
+        "source_file": "FY26_Q4_Slides.pdf",
+        "similarity": 0.741478048011007
+      },
+      {
+        "rank": 3,
+        "chunk_id": "chk_ffbd084d422bcc0c",
+        "document_id": "msft_fy26_q2_investor",
+        "source_file": "FY26_Q2_Slides.pdf",
+        "similarity": 0.722616314888
+      },
+      {
+        "rank": 4,
+        "chunk_id": "chk_ebc7739a89e3aefb",
+        "document_id": "msft_fy26_q4_investor",
+        "source_file": "FY26_Q4_Slides.pdf",
+        "similarity": 0.717239635155224
+      },
+      {
+        "rank": 5,
+        "chunk_id": "chunk_vev_vev_2fa0dbf3",
+        "document_id": "msft_fy26_q1_investor",
+        "source_file": "FY26_Q1_Slides.pdf",
+        "similarity": 0.704296767711639
+      },
+      {
+        "rank": 6,
+        "chunk_id": "chunk_vev_vev_dab16109",
+        "document_id": "msft_fy26_q1_investor",
+        "source_file": "FY26_Q1_Slides.pdf",
+        "similarity": 0.704296767711639
+      },
+      {
+        "rank": 7,
+        "chunk_id": "chunk_vev_vev_2a62efec",
+        "document_id": "msft_fy26_q1_investor",
+        "source_file": "FY26_Q1_Slides.pdf",
+        "similarity": 0.704296767711639
+      },
+      {
+        "rank": 8,
+        "chunk_id": "chunk_vev_vev_e815c2ea",
+        "document_id": "msft_fy25_annual_annual",
+        "source_file": "FY25_Annual_Report.pdf",
+        "similarity": 0.699796578282016
+      },
+      {
+        "rank": 9,
+        "chunk_id": "chunk_vev_vev_5e159f0b",
+        "document_id": "msft_fy25_annual_annual",
+        "source_file": "FY25_Annual_Report.pdf",
+        "similarity": 0.699796578282016
+      },
+      {
+        "rank": 10,
+        "chunk_id": "chunk_vev_vev_4e6084c4",
+        "document_id": "msft_fy25_annual_annual",
+        "source_file": "FY25_Annual_Report.pdf",
+        "similarity": 0.699796578282016
+      },
+      {
+        "rank": 11,
+        "chunk_id": "chk_3607e2378a1fb509",
+        "document_id": "msft_fy25_q1_earnings",
+        "source_file": "msft_fy25_q1_earnings",
+        "similarity": 0.694746315479279
+      },
+      {
+        "rank": 12,
+        "chunk_id": "chk_f5e6bbf174b47547",
+        "document_id": "msft_fy25_annual_annual",
+        "source_file": "FY25_Annual_Report.pdf",
+        "similarity": 0.691117442713094
+      },
+      {
+        "rank": 13,
+        "chunk_id": "chk_3790237d753e999a",
+        "document_id": "msft_fy25_annual_annual",
+        "source_file": "FY25_Annual_Report.pdf",
+        "similarity": 0.68888781600522
+      },
+      {
+        "rank": 14,
+        "chunk_id": "chk_af55eb0ea5ff2163",
+        "document_id": "msft_fy26_q4_investor",
+        "source_file": "FY26_Q4_Slides.pdf",
+        "similarity": 0.688309807282103
+      },
+      {
+        "rank": 15,
+        "chunk_id": "chk_5e1ea560b98d87d5",
+        "document_id": "msft_fy26_q1_investor",
+        "source_file": "FY26_Q1_Slides.pdf",
+        "similarity": 0.687908887863159
+      },
+      {
+        "rank": 16,
+        "chunk_id": "chk_26a0615694e0d15a",
+        "document_id": "msft_fy25_q4_earnings",
+        "source_file": "msft_fy25_q4_earnings",
+        "similarity": 0.687683083095188
+      },
+      {
+        "rank": 17,
+        "chunk_id": "chk_dc24a837076d61c1",
+        "document_id": "msft_fy26_q4_investor",
+        "source_file": "FY26_Q4_Slides.pdf",
+        "similarity": 0.686392247676849
+      },
+      {
+        "rank": 18,
+        "chunk_id": "chk_c5cab68d22156aa1",
+        "document_id": "msft_fy26_q1_investor",
+        "source_file": "FY26_Q1_Slides.pdf",
+        "similarity": 0.685933828353882
+      },
+      {
+        "rank": 19,
+        "chunk_id": "chk_1ff055032ee6916b",
+        "document_id": "msft_fy26_q4_investor",
+        "source_file": "FY26_Q4_Slides.pdf",
+        "similarity": 0.683258971073001
+      },
+      {
+        "rank": 20,
+        "chunk_id": "chk_59cda54a2708062a",
+        "document_id": "msft_fy25_q4_earnings",
+        "source_file": "msft_fy25_q4_earnings",
+        "similarity": 0.682577769909965
+      }
+    ],
+    "latency": 0.8828794956207275
+  },
+  {
+    "question_id": "Q09",
+    "retrieved_candidates": [
+      {
+        "rank": 1,
+        "chunk_id": "chk_f294d31f5fdbd4cf",
+        "document_id": "msft_fy25_annual_annual",
+        "source_file": "FY25_Annual_Report.pdf",
+        "similarity": 0.797651410102844
+      },
+      {
+        "rank": 2,
+        "chunk_id": "chk_48dfa8488ec50446",
+        "document_id": "msft_fy25_q4_earnings",
+        "source_file": "msft_fy25_q4_earnings",
+        "similarity": 0.791731643183927
+      },
+      {
+        "rank": 3,
+        "chunk_id": "chk_bc8bfe1f5ae42f75",
+        "document_id": "msft_fy25_q2_earnings",
+        "source_file": "msft_fy25_q2_earnings",
+        "similarity": 0.77282178401947
+      },
+      {
+        "rank": 4,
+        "chunk_id": "chk_77bb3a32b36ef1f9",
+        "document_id": "msft_fy25_q1_earnings",
+        "source_file": "msft_fy25_q1_earnings",
+        "similarity": 0.767947063919728
+      },
+      {
+        "rank": 5,
+        "chunk_id": "chk_8282b5dec1d09406",
+        "document_id": "msft_fy25_q3_earnings",
+        "source_file": "msft_fy25_q3_earnings",
+        "similarity": 0.762851357460022
+      },
+      {
+        "rank": 6,
+        "chunk_id": "chk_18e38d603b439b01",
+        "document_id": "msft_fy26_q1_investor",
+        "source_file": "FY26_Q1_Slides.pdf",
+        "similarity": 0.759737074375153
+      },
+      {
+        "rank": 7,
+        "chunk_id": "chk_d4bc06211c765347",
+        "document_id": "msft_fy25_q1_earnings",
+        "source_file": "msft_fy25_q1_earnings",
+        "similarity": 0.753145351818482
+      },
+      {
+        "rank": 8,
+        "chunk_id": "chk_1bca43612e305ce9",
+        "document_id": "msft_fy25_q1_earnings",
+        "source_file": "msft_fy25_q1_earnings",
+        "similarity": 0.748202323913574
+      },
+      {
+        "rank": 9,
+        "chunk_id": "chk_a698817472896b48",
+        "document_id": "msft_fy25_q4_earnings",
+        "source_file": "msft_fy25_q4_earnings",
+        "similarity": 0.747480317800065
+      },
+      {
+        "rank": 10,
+        "chunk_id": "chk_6b15d84ae6124dcc",
+        "document_id": "msft_fy26_q4_investor",
+        "source_file": "FY26_Q4_Slides.pdf",
+        "similarity": 0.746786296367645
+      },
+      {
+        "rank": 11,
+        "chunk_id": "chk_ffbd084d422bcc0c",
+        "document_id": "msft_fy26_q2_investor",
+        "source_file": "FY26_Q2_Slides.pdf",
+        "similarity": 0.746546030044556
+      },
+      {
+        "rank": 12,
+        "chunk_id": "chk_e093d5d8121f791c",
+        "document_id": "msft_fy25_q4_earnings",
+        "source_file": "msft_fy25_q4_earnings",
+        "similarity": 0.745016172825328
+      },
+      {
+        "rank": 13,
+        "chunk_id": "chk_88c58b7ea20947f5",
+        "document_id": "msft_fy26_q3_investor",
+        "source_file": "FY26_Q3_Slides.pdf",
+        "similarity": 0.742759823799133
+      },
+      {
+        "rank": 14,
+        "chunk_id": "chk_209b735d4b70e0a8",
+        "document_id": "msft_fy26_q1_investor",
+        "source_file": "FY26_Q1_Slides.pdf",
+        "similarity": 0.740205071574601
+      },
+      {
+        "rank": 15,
+        "chunk_id": "chk_531a39448532c941",
+        "document_id": "msft_fy25_q3_earnings",
+        "source_file": "msft_fy25_q3_earnings",
+        "similarity": 0.738903045654297
+      },
+      {
+        "rank": 16,
+        "chunk_id": "chk_2950dc2abea3479e",
+        "document_id": "msft_fy26_q2_investor",
+        "source_file": "FY26_Q2_Slides.pdf",
+        "similarity": 0.73734724521637
+      },
+      {
+        "rank": 17,
+        "chunk_id": "chk_7d51d94d0795d580",
+        "document_id": "msft_fy26_q2_earnings",
+        "source_file": "PressReleaseFY26Q2.pdf",
+        "similarity": 0.737084329128265
+      },
+      {
+        "rank": 18,
+        "chunk_id": "chk_970bf558f4f2eef7",
+        "document_id": "msft_fy25_annual_annual",
+        "source_file": "FY25_Annual_Report.pdf",
+        "similarity": 0.735918283462524
+      },
+      {
+        "rank": 19,
+        "chunk_id": "chk_02498e701787fff7",
+        "document_id": "msft_fy26_q2_investor",
+        "source_file": "FY26_Q2_Slides.pdf",
+        "similarity": 0.732499122619629
+      },
+      {
+        "rank": 20,
+        "chunk_id": "chk_cadf5075da1747ce",
+        "document_id": "msft_fy26_q2_earnings",
+        "source_file": "PressReleaseFY26Q2.pdf",
+        "similarity": 0.732222497463226
+      }
+    ],
+    "latency": 0.9639983177185059
+  },
+  {
+    "question_id": "Q10",
+    "retrieved_candidates": [
+      {
+        "rank": 1,
+        "chunk_id": "chk_6b15d84ae6124dcc",
+        "document_id": "msft_fy26_q4_investor",
+        "source_file": "FY26_Q4_Slides.pdf",
+        "similarity": 0.819742847665719
+      },
+      {
+        "rank": 2,
+        "chunk_id": "chunk_vev_vev_2fa0dbf3",
+        "document_id": "msft_fy26_q1_investor",
+        "source_file": "FY26_Q1_Slides.pdf",
+        "similarity": 0.809800434696702
+      },
+      {
+        "rank": 3,
+        "chunk_id": "chunk_vev_vev_dab16109",
+        "document_id": "msft_fy26_q1_investor",
+        "source_file": "FY26_Q1_Slides.pdf",
+        "similarity": 0.809800434696702
+      },
+      {
+        "rank": 4,
+        "chunk_id": "chunk_vev_vev_2a62efec",
+        "document_id": "msft_fy26_q1_investor",
+        "source_file": "FY26_Q1_Slides.pdf",
+        "similarity": 0.809800434696702
+      },
+      {
+        "rank": 5,
+        "chunk_id": "chk_af55eb0ea5ff2163",
+        "document_id": "msft_fy26_q4_investor",
+        "source_file": "FY26_Q4_Slides.pdf",
+        "similarity": 0.788516700267797
+      },
+      {
+        "rank": 6,
+        "chunk_id": "chk_dc24a837076d61c1",
+        "document_id": "msft_fy26_q4_investor",
+        "source_file": "FY26_Q4_Slides.pdf",
+        "similarity": 0.784203754914032
+      },
+      {
+        "rank": 7,
+        "chunk_id": "chk_1ff055032ee6916b",
+        "document_id": "msft_fy26_q4_investor",
+        "source_file": "FY26_Q4_Slides.pdf",
+        "similarity": 0.781929980092941
+      },
+      {
+        "rank": 8,
+        "chunk_id": "chk_77e3603e2a4f8e1d",
+        "document_id": "msft_fy26_q1_investor",
+        "source_file": "FY26_Q1_Slides.pdf",
+        "similarity": 0.780208776611875
+      },
+      {
+        "rank": 9,
+        "chunk_id": "chk_a0ecee93cde37276",
+        "document_id": "msft_fy26_q2_investor",
+        "source_file": "FY26_Q2_Slides.pdf",
+        "similarity": 0.77679378778879
+      },
+      {
+        "rank": 10,
+        "chunk_id": "chk_6162dbb1c80fff90",
+        "document_id": "msft_fy26_q4_investor",
+        "source_file": "FY26_Q4_Slides.pdf",
+        "similarity": 0.771639393069709
+      },
+      {
+        "rank": 11,
+        "chunk_id": "chk_7a8dcc291e4bb1e1",
+        "document_id": "msft_fy26_q1_investor",
+        "source_file": "FY26_Q1_Slides.pdf",
+        "similarity": 0.771508904875386
+      },
+      {
+        "rank": 12,
+        "chunk_id": "chk_47a2168df9dbe47c",
+        "document_id": "msft_fy26_q3_investor",
+        "source_file": "FY26_Q3_Slides.pdf",
+        "similarity": 0.771420121192938
+      },
+      {
+        "rank": 13,
+        "chunk_id": "chk_7131a2c0d8da7550",
+        "document_id": "msft_fy26_q2_investor",
+        "source_file": "FY26_Q2_Slides.pdf",
+        "similarity": 0.771131621070602
+      },
+      {
+        "rank": 14,
+        "chunk_id": "chk_101eb15ade7a4f5d",
+        "document_id": "msft_fy26_q2_investor",
+        "source_file": "FY26_Q2_Slides.pdf",
+        "similarity": 0.769732117652899
+      },
+      {
+        "rank": 15,
+        "chunk_id": "chk_a3d231209ee75576",
+        "document_id": "msft_fy26_q1_investor",
+        "source_file": "FY26_Q1_Slides.pdf",
+        "similarity": 0.769505546659563
+      },
+      {
+        "rank": 16,
+        "chunk_id": "chk_c10e5e5e3a1e62bb",
+        "document_id": "msft_fy26_q3_investor",
+        "source_file": "FY26_Q3_Slides.pdf",
+        "similarity": 0.76932715912568
+      },
+      {
+        "rank": 17,
+        "chunk_id": "chk_8f55ed5481c4e38b",
+        "document_id": "msft_fy26_q3_investor",
+        "source_file": "FY26_Q3_Slides.pdf",
+        "similarity": 0.767268166975271
+      },
+      {
+        "rank": 18,
+        "chunk_id": "chk_ffbd084d422bcc0c",
+        "document_id": "msft_fy26_q2_investor",
+        "source_file": "FY26_Q2_Slides.pdf",
+        "similarity": 0.76363359472952
+      },
+      {
+        "rank": 19,
+        "chunk_id": "chk_132b9a70637713dc",
+        "document_id": "msft_fy26_q1_investor",
+        "source_file": "FY26_Q1_Slides.pdf",
+        "similarity": 0.761623308755358
+      },
+      {
+        "rank": 20,
+        "chunk_id": "chk_846b1420fe38db0f",
+        "document_id": "msft_fy26_q2_investor",
+        "source_file": "FY26_Q2_Slides.pdf",
+        "similarity": 0.760907099301047
+      }
+    ],
+    "latency": 0.8996949195861816
+  },
+  {
+    "question_id": "Q11",
+    "retrieved_candidates": [
+      {
+        "rank": 1,
+        "chunk_id": "chk_ffbd084d422bcc0c",
+        "document_id": "msft_fy26_q2_investor",
+        "source_file": "FY26_Q2_Slides.pdf",
+        "similarity": 0.757455065402088
+      },
+      {
+        "rank": 2,
+        "chunk_id": "chk_0168848020f40d36",
+        "document_id": "msft_fy26_q3_investor",
+        "source_file": "FY26_Q3_Slides.pdf",
+        "similarity": 0.756152942409937
+      },
+      {
+        "rank": 3,
+        "chunk_id": "chk_9f380a7319bba345",
+        "document_id": "msft_fy26_q4_investor",
+        "source_file": "FY26_Q4_Slides.pdf",
+        "similarity": 0.753611065339715
+      },
+      {
+        "rank": 4,
+        "chunk_id": "chk_ebc7739a89e3aefb",
+        "document_id": "msft_fy26_q4_investor",
+        "source_file": "FY26_Q4_Slides.pdf",
+        "similarity": 0.751075893512262
+      },
+      {
+        "rank": 5,
+        "chunk_id": "chk_6b15d84ae6124dcc",
+        "document_id": "msft_fy26_q4_investor",
+        "source_file": "FY26_Q4_Slides.pdf",
+        "similarity": 0.745328322331411
+      },
+      {
+        "rank": 6,
+        "chunk_id": "chk_c10e5e5e3a1e62bb",
+        "document_id": "msft_fy26_q3_investor",
+        "source_file": "FY26_Q3_Slides.pdf",
+        "similarity": 0.743583701359748
+      },
+      {
+        "rank": 7,
+        "chunk_id": "chk_8f55ed5481c4e38b",
+        "document_id": "msft_fy26_q3_investor",
+        "source_file": "FY26_Q3_Slides.pdf",
+        "similarity": 0.740624622069323
+      },
+      {
+        "rank": 8,
+        "chunk_id": "chk_1ff055032ee6916b",
+        "document_id": "msft_fy26_q4_investor",
+        "source_file": "FY26_Q4_Slides.pdf",
+        "similarity": 0.738528527661311
+      },
+      {
+        "rank": 9,
+        "chunk_id": "chk_47a2168df9dbe47c",
+        "document_id": "msft_fy26_q3_investor",
+        "source_file": "FY26_Q3_Slides.pdf",
+        "similarity": 0.737269313660942
+      },
+      {
+        "rank": 10,
+        "chunk_id": "chk_dc24a837076d61c1",
+        "document_id": "msft_fy26_q4_investor",
+        "source_file": "FY26_Q4_Slides.pdf",
+        "similarity": 0.736885920948631
+      },
+      {
+        "rank": 11,
+        "chunk_id": "chk_a0ecee93cde37276",
+        "document_id": "msft_fy26_q2_investor",
+        "source_file": "FY26_Q2_Slides.pdf",
+        "similarity": 0.736439563738124
+      },
+      {
+        "rank": 12,
+        "chunk_id": "chk_af55eb0ea5ff2163",
+        "document_id": "msft_fy26_q4_investor",
+        "source_file": "FY26_Q4_Slides.pdf",
+        "similarity": 0.735790105367886
+      },
+      {
+        "rank": 13,
+        "chunk_id": "chk_77e3603e2a4f8e1d",
+        "document_id": "msft_fy26_q1_investor",
+        "source_file": "FY26_Q1_Slides.pdf",
+        "similarity": 0.731735446103354
+      },
+      {
+        "rank": 14,
+        "chunk_id": "chk_101eb15ade7a4f5d",
+        "document_id": "msft_fy26_q2_investor",
+        "source_file": "FY26_Q2_Slides.pdf",
+        "similarity": 0.730037244553894
+      },
+      {
+        "rank": 15,
+        "chunk_id": "chk_7131a2c0d8da7550",
+        "document_id": "msft_fy26_q2_investor",
+        "source_file": "FY26_Q2_Slides.pdf",
+        "similarity": 0.729027466235909
+      },
+      {
+        "rank": 16,
+        "chunk_id": "chk_7a8dcc291e4bb1e1",
+        "document_id": "msft_fy26_q1_investor",
+        "source_file": "FY26_Q1_Slides.pdf",
+        "similarity": 0.725983500480657
+      },
+      {
+        "rank": 17,
+        "chunk_id": "chk_2fa29b96c7eb3c41",
+        "document_id": "msft_fy26_q3_investor",
+        "source_file": "FY26_Q3_Slides.pdf",
+        "similarity": 0.725685764726563
+      },
+      {
+        "rank": 18,
+        "chunk_id": "chk_6162dbb1c80fff90",
+        "document_id": "msft_fy26_q4_investor",
+        "source_file": "FY26_Q4_Slides.pdf",
+        "similarity": 0.722802595925178
+      },
+      {
+        "rank": 19,
+        "chunk_id": "chk_a3d231209ee75576",
+        "document_id": "msft_fy26_q1_investor",
+        "source_file": "FY26_Q1_Slides.pdf",
+        "similarity": 0.722456173750392
+      },
+      {
+        "rank": 20,
+        "chunk_id": "chk_60ad1b3249650069",
+        "document_id": "msft_fy26_q3_investor",
+        "source_file": "FY26_Q3_Slides.pdf",
+        "similarity": 0.719272127281644
+      }
+    ],
+    "latency": 0.9120681285858154
+  },
+  {
+    "question_id": "Q12",
+    "retrieved_candidates": [
+      {
+        "rank": 1,
+        "chunk_id": "chk_db26fb9bfab8e888",
+        "document_id": "msft_fy26_q1_investor",
+        "source_file": "FY26_Q1_Slides.pdf",
+        "similarity": 0.816299701222769
+      },
+      {
+        "rank": 2,
+        "chunk_id": "chk_af55eb0ea5ff2163",
+        "document_id": "msft_fy26_q4_investor",
+        "source_file": "FY26_Q4_Slides.pdf",
+        "similarity": 0.802294325691801
+      },
+      {
+        "rank": 3,
+        "chunk_id": "chk_47a2168df9dbe47c",
+        "document_id": "msft_fy26_q3_investor",
+        "source_file": "FY26_Q3_Slides.pdf",
+        "similarity": 0.78737599924946
+      },
+      {
+        "rank": 4,
+        "chunk_id": "chk_17ac22ddf377ccb6",
+        "document_id": "msft_fy26_q3_investor",
+        "source_file": "FY26_Q3_Slides.pdf",
+        "similarity": 0.782182706464369
+      },
+      {
+        "rank": 5,
+        "chunk_id": "chk_a74dd0d51ddd120a",
+        "document_id": "msft_fy25_annual_annual",
+        "source_file": "FY25_Annual_Report.pdf",
+        "similarity": 0.775103211402893
+      },
+      {
+        "rank": 6,
+        "chunk_id": "chk_a0ecee93cde37276",
+        "document_id": "msft_fy26_q2_investor",
+        "source_file": "FY26_Q2_Slides.pdf",
+        "similarity": 0.77253409542245
+      },
+      {
+        "rank": 7,
+        "chunk_id": "chk_cfeeed9d83fc8736",
+        "document_id": "msft_fy26_q1_earnings",
+        "source_file": "PressReleaseFY26Q1.pdf",
+        "similarity": 0.76803195476532
+      },
+      {
+        "rank": 8,
+        "chunk_id": "chk_77e3603e2a4f8e1d",
+        "document_id": "msft_fy26_q1_investor",
+        "source_file": "FY26_Q1_Slides.pdf",
+        "similarity": 0.767634653080543
+      },
+      {
+        "rank": 9,
+        "chunk_id": "chk_0cd5b1de3c9ed407",
+        "document_id": "msft_fy25_q2_earnings",
+        "source_file": "msft_fy25_q2_earnings",
+        "similarity": 0.757522702217102
+      },
+      {
+        "rank": 10,
+        "chunk_id": "chk_60ad1b3249650069",
+        "document_id": "msft_fy26_q3_investor",
+        "source_file": "FY26_Q3_Slides.pdf",
+        "similarity": 0.757386772944125
+      },
+      {
+        "rank": 11,
+        "chunk_id": "chk_e5c882d9e8611c66",
+        "document_id": "msft_fy26_q1_investor",
+        "source_file": "FY26_Q1_Slides.pdf",
+        "similarity": 0.754905760288239
+      },
+      {
+        "rank": 12,
+        "chunk_id": "chk_c15b59b64de5b451",
+        "document_id": "msft_fy26_q4_investor",
+        "source_file": "FY26_Q4_Slides.pdf",
+        "similarity": 0.754455529286132
+      },
+      {
+        "rank": 13,
+        "chunk_id": "chk_da5976b57b556709",
+        "document_id": "msft_fy26_q2_investor",
+        "source_file": "FY26_Q2_Slides.pdf",
+        "similarity": 0.752860546112061
+      },
+      {
+        "rank": 14,
+        "chunk_id": "chk_c5a4f77b1db99cad",
+        "document_id": "msft_fy26_q4_investor",
+        "source_file": "FY26_Q4_Slides.pdf",
+        "similarity": 0.75040851535848
+      },
+      {
+        "rank": 15,
+        "chunk_id": "chk_251c68693e96373f",
+        "document_id": "msft_fy26_q1_investor",
+        "source_file": "FY26_Q1_Slides.pdf",
+        "similarity": 0.74978299440247
+      },
+      {
+        "rank": 16,
+        "chunk_id": "chk_c91910e5da935c1e",
+        "document_id": "msft_fy25_annual_annual",
+        "source_file": "FY25_Annual_Report.pdf",
+        "similarity": 0.744051098823547
+      },
+      {
+        "rank": 17,
+        "chunk_id": "chk_6b15d84ae6124dcc",
+        "document_id": "msft_fy26_q4_investor",
+        "source_file": "FY26_Q4_Slides.pdf",
+        "similarity": 0.74396938085556
+      },
+      {
+        "rank": 18,
+        "chunk_id": "chk_ffbd084d422bcc0c",
+        "document_id": "msft_fy26_q2_investor",
+        "source_file": "FY26_Q2_Slides.pdf",
+        "similarity": 0.743380546569824
+      },
+      {
+        "rank": 19,
+        "chunk_id": "chk_59cb9169fe10dfee",
+        "document_id": "msft_fy25_q3_earnings",
+        "source_file": "msft_fy25_q3_earnings",
+        "similarity": 0.740913212299347
+      },
+      {
+        "rank": 20,
+        "chunk_id": "chk_2013fdd8ad971787",
+        "document_id": "msft_fy26_q2_investor",
+        "source_file": "FY26_Q2_Slides.pdf",
+        "similarity": 0.739708498733731
+      }
+    ],
+    "latency": 0.847893476486206
+  },
+  {
+    "question_id": "Q13",
+    "retrieved_candidates": [
+      {
+        "rank": 1,
+        "chunk_id": "chk_817ccd2ed5ee5da3",
+        "document_id": "msft_fy25_annual_annual",
+        "source_file": "FY25_Annual_Report.pdf",
+        "similarity": 0.718039035797124
+      },
+      {
+        "rank": 2,
+        "chunk_id": "chk_810ea47997385d14",
+        "document_id": "msft_fy25_annual_annual",
+        "source_file": "FY25_Annual_Report.pdf",
+        "similarity": 0.698272052252774
+      },
+      {
+        "rank": 3,
+        "chunk_id": "chk_ea706a6cbf82cbad",
+        "document_id": "msft_fy25_annual_annual",
+        "source_file": "FY25_Annual_Report.pdf",
+        "similarity": 0.689922649268957
+      },
+      {
+        "rank": 4,
+        "chunk_id": "chk_9e5246b619153a7c",
+        "document_id": "msft_fy25_annual_annual",
+        "source_file": "FY25_Annual_Report.pdf",
+        "similarity": 0.682302158016096
+      },
+      {
+        "rank": 5,
+        "chunk_id": "chk_b7514c8ae7f27c7b",
+        "document_id": "msft_fy26_q3_earnings",
+        "source_file": "PressReleaseFY26Q3.pdf",
+        "similarity": 0.681105136871343
+      },
+      {
+        "rank": 6,
+        "chunk_id": "chk_7fa20b808a2462a7",
+        "document_id": "msft_fy26_q3_earnings",
+        "source_file": "PressReleaseFY26Q3.pdf",
+        "similarity": 0.677243392303193
+      },
+      {
+        "rank": 7,
+        "chunk_id": "chk_023f3eb47596f2bd",
+        "document_id": "msft_fy25_q1_earnings",
+        "source_file": "msft_fy25_q1_earnings",
+        "similarity": 0.673074345175884
+      },
+      {
+        "rank": 8,
+        "chunk_id": "chk_e99bc2d83f135ed7",
+        "document_id": "msft_fy25_annual_annual",
+        "source_file": "FY25_Annual_Report.pdf",
+        "similarity": 0.66952721294923
+      },
+      {
+        "rank": 9,
+        "chunk_id": "chk_a2710ff8c1cbcc7c",
+        "document_id": "msft_fy25_annual_annual",
+        "source_file": "FY25_Annual_Report.pdf",
+        "similarity": 0.667322953502966
+      },
+      {
+        "rank": 10,
+        "chunk_id": "chk_349fb57c25eb614a",
+        "document_id": "msft_fy26_q4_earnings",
+        "source_file": "PressReleaseFY26Q4.pdf",
+        "similarity": 0.665424764156346
+      },
+      {
+        "rank": 11,
+        "chunk_id": "chk_7e65a2ec21e37d06",
+        "document_id": "msft_fy25_q1_earnings",
+        "source_file": "msft_fy25_q1_earnings",
+        "similarity": 0.66324108808408
+      },
+      {
+        "rank": 12,
+        "chunk_id": "chk_80c3e9145e4fe9ff",
+        "document_id": "msft_fy25_q4_earnings",
+        "source_file": "msft_fy25_q4_earnings",
+        "similarity": 0.662928700447087
+      },
+      {
+        "rank": 13,
+        "chunk_id": "chk_81d1192896605f67",
+        "document_id": "msft_fy25_annual_annual",
+        "source_file": "FY25_Annual_Report.pdf",
+        "similarity": 0.659581481776966
+      },
+      {
+        "rank": 14,
+        "chunk_id": "chk_315bfe95bdc6ff52",
+        "document_id": "msft_fy26_q1_earnings",
+        "source_file": "PressReleaseFY26Q1.pdf",
+        "similarity": 0.654216507328542
+      },
+      {
+        "rank": 15,
+        "chunk_id": "chk_7fe96358efd9df4e",
+        "document_id": "msft_fy25_annual_annual",
+        "source_file": "FY25_Annual_Report.pdf",
+        "similarity": 0.652226805686955
+      },
+      {
+        "rank": 16,
+        "chunk_id": "chk_f2e19a2128ca9603",
+        "document_id": "msft_fy25_q2_earnings",
+        "source_file": "msft_fy25_q2_earnings",
+        "similarity": 0.648586588929485
+      },
+      {
+        "rank": 17,
+        "chunk_id": "chk_2c3b0cfc9570b298",
+        "document_id": "msft_fy26_q4_earnings",
+        "source_file": "PressReleaseFY26Q4.pdf",
+        "similarity": 0.643979745385616
+      },
+      {
+        "rank": 18,
+        "chunk_id": "chk_ace11ed7ab9b6906",
+        "document_id": "msft_fy25_q2_earnings",
+        "source_file": "msft_fy25_q2_earnings",
+        "similarity": 0.642417249895685
+      },
+      {
+        "rank": 19,
+        "chunk_id": "chk_b5b3be36696138ac",
+        "document_id": "msft_fy25_annual_annual",
+        "source_file": "FY25_Annual_Report.pdf",
+        "similarity": 0.640439987182622
+      },
+      {
+        "rank": 20,
+        "chunk_id": "chk_cfb8f133e3c57010",
+        "document_id": "msft_fy26_q2_earnings",
+        "source_file": "PressReleaseFY26Q2.pdf",
+        "similarity": 0.634802200484408
+      }
+    ],
+    "latency": 1.003166913986206
+  },
+  {
+    "question_id": "Q14",
+    "retrieved_candidates": [
+      {
+        "rank": 1,
+        "chunk_id": "chk_0b8501dc00bff110",
+        "document_id": "msft_fy26_q2_earnings",
+        "source_file": "PressReleaseFY26Q2.pdf",
+        "similarity": 0.768285572528839
+      },
+      {
+        "rank": 2,
+        "chunk_id": "chk_fa672395b8ed1829",
+        "document_id": "msft_fy25_annual_annual",
+        "source_file": "FY25_Annual_Report.pdf",
+        "similarity": 0.743244767189026
+      },
+      {
+        "rank": 3,
+        "chunk_id": "chk_5cb328ae891d7512",
+        "document_id": "msft_fy25_q3_earnings",
+        "source_file": "msft_fy25_q3_earnings",
+        "similarity": 0.742817417215264
+      },
+      {
+        "rank": 4,
+        "chunk_id": "chk_69ac9a010c4bab24",
+        "document_id": "msft_fy25_q2_earnings",
+        "source_file": "msft_fy25_q2_earnings",
+        "similarity": 0.730540199908031
+      },
+      {
+        "rank": 5,
+        "chunk_id": "chk_3319f0309bbc3d3b",
+        "document_id": "msft_fy25_annual_annual",
+        "source_file": "FY25_Annual_Report.pdf",
+        "similarity": 0.716778240107842
+      },
+      {
+        "rank": 6,
+        "chunk_id": "chk_5b67917a267da4cc",
+        "document_id": "msft_fy26_q4_earnings",
+        "source_file": "PressReleaseFY26Q4.pdf",
+        "similarity": 0.711421234096363
+      },
+      {
+        "rank": 7,
+        "chunk_id": "chk_32a6d59f577a8d1f",
+        "document_id": "msft_fy26_q2_earnings",
+        "source_file": "PressReleaseFY26Q2.pdf",
+        "similarity": 0.706536075667622
+      },
+      {
+        "rank": 8,
+        "chunk_id": "chk_ec0962671bff4c2d",
+        "document_id": "msft_fy26_q3_earnings",
+        "source_file": "PressReleaseFY26Q3.pdf",
+        "similarity": 0.703173279762268
+      },
+      {
+        "rank": 9,
+        "chunk_id": "chk_253b6a6b5e57820f",
+        "document_id": "msft_fy26_q1_earnings",
+        "source_file": "PressReleaseFY26Q1.pdf",
+        "similarity": 0.703133404254913
+      },
+      {
+        "rank": 10,
+        "chunk_id": "chk_47e5ce67dcb1e67f",
+        "document_id": "msft_fy25_annual_annual",
+        "source_file": "FY25_Annual_Report.pdf",
+        "similarity": 0.702418327331543
+      },
+      {
+        "rank": 11,
+        "chunk_id": "chk_b8c56369c062666f",
+        "document_id": "msft_fy26_q1_earnings",
+        "source_file": "PressReleaseFY26Q1.pdf",
+        "similarity": 0.699826979616525
+      },
+      {
+        "rank": 12,
+        "chunk_id": "chk_74a2e0c1393c6067",
+        "document_id": "msft_fy25_q1_earnings",
+        "source_file": "msft_fy25_q1_earnings",
+        "similarity": 0.697952192899717
+      },
+      {
+        "rank": 13,
+        "chunk_id": "chk_f494b30b570c1c08",
+        "document_id": "msft_fy25_q4_earnings",
+        "source_file": "msft_fy25_q4_earnings",
+        "similarity": 0.696770113514074
+      },
+      {
+        "rank": 14,
+        "chunk_id": "chk_493e846045e246b1",
+        "document_id": "msft_fy26_q3_earnings",
+        "source_file": "PressReleaseFY26Q3.pdf",
+        "similarity": 0.694553572264102
+      },
+      {
+        "rank": 15,
+        "chunk_id": "chk_67cfdcc685885613",
+        "document_id": "msft_fy25_annual_annual",
+        "source_file": "FY25_Annual_Report.pdf",
+        "similarity": 0.68745744228363
+      },
+      {
+        "rank": 16,
+        "chunk_id": "chk_d0edec3e4afd36e2",
+        "document_id": "msft_fy25_q4_earnings",
+        "source_file": "msft_fy25_q4_earnings",
+        "similarity": 0.684122443199158
+      },
+      {
+        "rank": 17,
+        "chunk_id": "chk_d80808366ac8ebcb",
+        "document_id": "msft_fy25_q1_earnings",
+        "source_file": "msft_fy25_q1_earnings",
+        "similarity": 0.683729192129648
+      },
+      {
+        "rank": 18,
+        "chunk_id": "chk_452b7f61a93012dd",
+        "document_id": "msft_fy25_annual_annual",
+        "source_file": "FY25_Annual_Report.pdf",
+        "similarity": 0.683327514926941
+      },
+      {
+        "rank": 19,
+        "chunk_id": "chk_888bfe2fc3e2c502",
+        "document_id": "msft_fy25_annual_annual",
+        "source_file": "FY25_Annual_Report.pdf",
+        "similarity": 0.677937190409733
+      },
+      {
+        "rank": 20,
+        "chunk_id": "chk_4ad176bc8e03c418",
+        "document_id": "msft_fy25_q2_earnings",
+        "source_file": "msft_fy25_q2_earnings",
+        "similarity": 0.677489937319455
+      }
+    ],
+    "latency": 0.9629466533660889
+  },
+  {
+    "question_id": "Q15",
+    "retrieved_candidates": [
+      {
+        "rank": 1,
+        "chunk_id": "chk_6b15d84ae6124dcc",
+        "document_id": "msft_fy26_q4_investor",
+        "source_file": "FY26_Q4_Slides.pdf",
+        "similarity": 0.865066528320312
+      },
+      {
+        "rank": 2,
+        "chunk_id": "chk_9f380a7319bba345",
+        "document_id": "msft_fy26_q4_investor",
+        "source_file": "FY26_Q4_Slides.pdf",
+        "similarity": 0.800217056280883
+      },
+      {
+        "rank": 3,
+        "chunk_id": "chk_0168848020f40d36",
+        "document_id": "msft_fy26_q3_investor",
+        "source_file": "FY26_Q3_Slides.pdf",
+        "similarity": 0.770118653774261
+      },
+      {
+        "rank": 4,
+        "chunk_id": "chk_3e9c70e4e17b7406",
+        "document_id": "msft_fy26_q2_investor",
+        "source_file": "FY26_Q2_Slides.pdf",
+        "similarity": 0.762876771774196
+      },
+      {
+        "rank": 5,
+        "chunk_id": "chk_5ac911e72b81f37b",
+        "document_id": "msft_fy26_q4_investor",
+        "source_file": "FY26_Q4_Slides.pdf",
+        "similarity": 0.757896982368737
+      },
+      {
+        "rank": 6,
+        "chunk_id": "chk_ebc7739a89e3aefb",
+        "document_id": "msft_fy26_q4_investor",
+        "source_file": "FY26_Q4_Slides.pdf",
+        "similarity": 0.745198801446034
+      },
+      {
+        "rank": 7,
+        "chunk_id": "chk_f4a1a1629ff77f6f",
+        "document_id": "msft_fy26_q4_investor",
+        "source_file": "FY26_Q4_Slides.pdf",
+        "similarity": 0.741946637630463
+      },
+      {
+        "rank": 8,
+        "chunk_id": "chk_dcb8833c62b2ac74",
+        "document_id": "msft_fy25_q1_earnings",
+        "source_file": "msft_fy25_q1_earnings",
+        "similarity": 0.738744839355043
+      },
+      {
+        "rank": 9,
+        "chunk_id": "chk_1ff055032ee6916b",
+        "document_id": "msft_fy26_q4_investor",
+        "source_file": "FY26_Q4_Slides.pdf",
+        "similarity": 0.735445402128858
+      },
+      {
+        "rank": 10,
+        "chunk_id": "chk_c95d8361e2462aec",
+        "document_id": "msft_fy26_q1_earnings",
+        "source_file": "PressReleaseFY26Q1.pdf",
+        "similarity": 0.734461069107056
+      },
+      {
+        "rank": 11,
+        "chunk_id": "chk_09711ee5e0a83735",
+        "document_id": "msft_fy25_q4_earnings",
+        "source_file": "msft_fy25_q4_earnings",
+        "similarity": 0.732344210147858
+      },
+      {
+        "rank": 12,
+        "chunk_id": "chk_c10e5e5e3a1e62bb",
+        "document_id": "msft_fy26_q3_investor",
+        "source_file": "FY26_Q3_Slides.pdf",
+        "similarity": 0.731347864688745
+      },
+      {
+        "rank": 13,
+        "chunk_id": "chk_d43e712c571d5d76",
+        "document_id": "msft_fy26_q1_earnings",
+        "source_file": "PressReleaseFY26Q1.pdf",
+        "similarity": 0.729234993457794
+      },
+      {
+        "rank": 14,
+        "chunk_id": "chk_5e1ea560b98d87d5",
+        "document_id": "msft_fy26_q1_investor",
+        "source_file": "FY26_Q1_Slides.pdf",
+        "similarity": 0.727854549884796
+      },
+      {
+        "rank": 15,
+        "chunk_id": "chk_af55eb0ea5ff2163",
+        "document_id": "msft_fy26_q4_investor",
+        "source_file": "FY26_Q4_Slides.pdf",
+        "similarity": 0.724415974353793
+      },
+      {
+        "rank": 16,
+        "chunk_id": "chk_ffbd084d422bcc0c",
+        "document_id": "msft_fy26_q2_investor",
+        "source_file": "FY26_Q2_Slides.pdf",
+        "similarity": 0.723446846008301
+      },
+      {
+        "rank": 17,
+        "chunk_id": "chk_dc24a837076d61c1",
+        "document_id": "msft_fy26_q4_investor",
+        "source_file": "FY26_Q4_Slides.pdf",
+        "similarity": 0.720744132995605
+      },
+      {
+        "rank": 18,
+        "chunk_id": "chk_a1ac0c5c43998524",
+        "document_id": "msft_fy25_q4_earnings",
+        "source_file": "msft_fy25_q4_earnings",
+        "similarity": 0.718583643436432
+      },
+      {
+        "rank": 19,
+        "chunk_id": "chk_c5cab68d22156aa1",
+        "document_id": "msft_fy26_q1_investor",
+        "source_file": "FY26_Q1_Slides.pdf",
+        "similarity": 0.717959642410278
+      },
+      {
+        "rank": 20,
+        "chunk_id": "chk_47a2168df9dbe47c",
+        "document_id": "msft_fy26_q3_investor",
+        "source_file": "FY26_Q3_Slides.pdf",
+        "similarity": 0.717717843191753
+      }
+    ],
+    "latency": 0.8539843559265137
+  },
+  {
+    "question_id": "Q16",
+    "retrieved_candidates": [
+      {
+        "rank": 1,
+        "chunk_id": "chk_11ce5177d5b662a0",
+        "document_id": "msft_fy25_annual_annual",
+        "source_file": "FY25_Annual_Report.pdf",
+        "similarity": 0.848518568453959
+      },
+      {
+        "rank": 2,
+        "chunk_id": "chk_b1113666f5c459ad",
+        "document_id": "msft_fy25_annual_annual",
+        "source_file": "FY25_Annual_Report.pdf",
+        "similarity": 0.837040543556219
+      },
+      {
+        "rank": 3,
+        "chunk_id": "chk_d801ae8bf6197f95",
+        "document_id": "msft_fy25_annual_annual",
+        "source_file": "FY25_Annual_Report.pdf",
+        "similarity": 0.773893237113958
+      },
+      {
+        "rank": 4,
+        "chunk_id": "chk_7213e349cbaa2d5e",
+        "document_id": "msft_fy25_annual_annual",
+        "source_file": "FY25_Annual_Report.pdf",
+        "similarity": 0.766248969286803
+      },
+      {
+        "rank": 5,
+        "chunk_id": "chk_990f72efc8d0772a",
+        "document_id": "msft_fy25_annual_annual",
+        "source_file": "FY25_Annual_Report.pdf",
+        "similarity": 0.764268114312405
+      },
+      {
+        "rank": 6,
+        "chunk_id": "chk_ab9c7000aef708cb",
+        "document_id": "msft_fy25_annual_annual",
+        "source_file": "FY25_Annual_Report.pdf",
+        "similarity": 0.743933931354647
+      },
+      {
+        "rank": 7,
+        "chunk_id": "chk_0920c7f2b5601118",
+        "document_id": "msft_fy25_annual_annual",
+        "source_file": "FY25_Annual_Report.pdf",
+        "similarity": 0.74288155180922
+      },
+      {
+        "rank": 8,
+        "chunk_id": "chk_4c3ac3ce0b17f60d",
+        "document_id": "msft_fy25_q3_earnings",
+        "source_file": "msft_fy25_q3_earnings",
+        "similarity": 0.73758544735866
+      },
+      {
+        "rank": 9,
+        "chunk_id": "chk_f9a25f9845ffccfa",
+        "document_id": "msft_fy25_annual_annual",
+        "source_file": "FY25_Annual_Report.pdf",
+        "similarity": 0.735263677207985
+      },
+      {
+        "rank": 10,
+        "chunk_id": "chk_e341d50f89a663cf",
+        "document_id": "msft_fy25_annual_annual",
+        "source_file": "FY25_Annual_Report.pdf",
+        "similarity": 0.730854191456613
+      },
+      {
+        "rank": 11,
+        "chunk_id": "chk_82491fc118dabf94",
+        "document_id": "msft_fy25_annual_annual",
+        "source_file": "FY25_Annual_Report.pdf",
+        "similarity": 0.72810615729653
+      },
+      {
+        "rank": 12,
+        "chunk_id": "chk_3b1ed27f7e50b8db",
+        "document_id": "msft_fy25_q4_earnings",
+        "source_file": "msft_fy25_q4_earnings",
+        "similarity": 0.727759317889256
+      },
+      {
+        "rank": 13,
+        "chunk_id": "chk_9f45af261f729298",
+        "document_id": "msft_fy25_annual_annual",
+        "source_file": "FY25_Annual_Report.pdf",
+        "similarity": 0.721146557194405
+      },
+      {
+        "rank": 14,
+        "chunk_id": "chk_16d9dc9619a3c542",
+        "document_id": "msft_fy25_annual_annual",
+        "source_file": "FY25_Annual_Report.pdf",
+        "similarity": 0.721146557194405
+      },
+      {
+        "rank": 15,
+        "chunk_id": "chk_a160ae7f4eec1432",
+        "document_id": "msft_fy25_annual_annual",
+        "source_file": "FY25_Annual_Report.pdf",
+        "similarity": 0.720631854496489
+      },
+      {
+        "rank": 16,
+        "chunk_id": "chk_1a443fb49a133bb8",
+        "document_id": "msft_fy25_annual_annual",
+        "source_file": "FY25_Annual_Report.pdf",
+        "similarity": 0.719885745051931
+      },
+      {
+        "rank": 17,
+        "chunk_id": "chk_2256cff63a7d12a9",
+        "document_id": "msft_fy26_q4_earnings",
+        "source_file": "PressReleaseFY26Q4.pdf",
+        "similarity": 0.717438139991819
+      },
+      {
+        "rank": 18,
+        "chunk_id": "chk_c32fe08fbbd71eed",
+        "document_id": "msft_fy25_annual_annual",
+        "source_file": "FY25_Annual_Report.pdf",
+        "similarity": 0.71556106620299
+      },
+      {
+        "rank": 19,
+        "chunk_id": "chk_26a0615694e0d15a",
+        "document_id": "msft_fy25_q4_earnings",
+        "source_file": "msft_fy25_q4_earnings",
+        "similarity": 0.712370983534281
+      },
+      {
+        "rank": 20,
+        "chunk_id": "chk_e5d4ac2b020e8cf8",
+        "document_id": "msft_fy25_annual_annual",
+        "source_file": "FY25_Annual_Report.pdf",
+        "similarity": 0.711960154058925
+      }
+    ],
+    "latency": 0.8605682849884033
+  },
+  {
+    "question_id": "Q17",
+    "retrieved_candidates": [
+      {
+        "rank": 1,
+        "chunk_id": "chk_ab9c7000aef708cb",
+        "document_id": "msft_fy25_annual_annual",
+        "source_file": "FY25_Annual_Report.pdf",
+        "similarity": 0.681362152099609
+      },
+      {
+        "rank": 2,
+        "chunk_id": "chk_c32fe08fbbd71eed",
+        "document_id": "msft_fy25_annual_annual",
+        "source_file": "FY25_Annual_Report.pdf",
+        "similarity": 0.668594439709519
+      },
+      {
+        "rank": 3,
+        "chunk_id": "chk_f9a25f9845ffccfa",
+        "document_id": "msft_fy25_annual_annual",
+        "source_file": "FY25_Annual_Report.pdf",
+        "similarity": 0.667236765191749
+      },
+      {
+        "rank": 4,
+        "chunk_id": "chk_82491fc118dabf94",
+        "document_id": "msft_fy25_annual_annual",
+        "source_file": "FY25_Annual_Report.pdf",
+        "similarity": 0.666647851467133
+      },
+      {
+        "rank": 5,
+        "chunk_id": "chk_11ce5177d5b662a0",
+        "document_id": "msft_fy25_annual_annual",
+        "source_file": "FY25_Annual_Report.pdf",
+        "similarity": 0.664695223290014
+      },
+      {
+        "rank": 6,
+        "chunk_id": "chk_bf1ca4c8f7c112fd",
+        "document_id": "msft_fy25_q2_earnings",
+        "source_file": "msft_fy25_q2_earnings",
+        "similarity": 0.660699248313904
+      },
+      {
+        "rank": 7,
+        "chunk_id": "chk_9da0220014992458",
+        "document_id": "msft_fy26_q1_investor",
+        "source_file": "FY26_Q1_Slides.pdf",
+        "similarity": 0.659473478794098
+      },
+      {
+        "rank": 8,
+        "chunk_id": "chk_2c641d21eba4826f",
+        "document_id": "msft_fy25_q4_earnings",
+        "source_file": "msft_fy25_q4_earnings",
+        "similarity": 0.658709824085236
+      },
+      {
+        "rank": 9,
+        "chunk_id": "chk_56cb389453b2650e",
+        "document_id": "msft_fy25_q1_earnings",
+        "source_file": "msft_fy25_q1_earnings",
+        "similarity": 0.658384779595423
+      },
+      {
+        "rank": 10,
+        "chunk_id": "chk_0920c7f2b5601118",
+        "document_id": "msft_fy25_annual_annual",
+        "source_file": "FY25_Annual_Report.pdf",
+        "similarity": 0.658378660678864
+      },
+      {
+        "rank": 11,
+        "chunk_id": "chk_26a0615694e0d15a",
+        "document_id": "msft_fy25_q4_earnings",
+        "source_file": "msft_fy25_q4_earnings",
+        "similarity": 0.658217590067679
+      },
+      {
+        "rank": 12,
+        "chunk_id": "chk_810ea47997385d14",
+        "document_id": "msft_fy25_annual_annual",
+        "source_file": "FY25_Annual_Report.pdf",
+        "similarity": 0.658136625830431
+      },
+      {
+        "rank": 13,
+        "chunk_id": "chk_25aafeca52ce2e62",
+        "document_id": "msft_fy26_q1_earnings",
+        "source_file": "PressReleaseFY26Q1.pdf",
+        "similarity": 0.657652497291565
+      },
+      {
+        "rank": 14,
+        "chunk_id": "chk_c581c841518fda26",
+        "document_id": "msft_fy26_q1_investor",
+        "source_file": "FY26_Q1_Slides.pdf",
+        "similarity": 0.657516856715586
+      },
+      {
+        "rank": 15,
+        "chunk_id": "chk_9a332a49dc9ea050",
+        "document_id": "msft_fy25_q3_earnings",
+        "source_file": "msft_fy25_q3_earnings",
+        "similarity": 0.657362381062651
+      },
+      {
+        "rank": 16,
+        "chunk_id": "chk_7213e349cbaa2d5e",
+        "document_id": "msft_fy25_annual_annual",
+        "source_file": "FY25_Annual_Report.pdf",
+        "similarity": 0.657150527408689
+      },
+      {
+        "rank": 17,
+        "chunk_id": "chk_1222f5c904b3a2c6",
+        "document_id": "msft_fy26_q2_investor",
+        "source_file": "FY26_Q2_Slides.pdf",
+        "similarity": 0.655974110604877
+      },
+      {
+        "rank": 18,
+        "chunk_id": "chk_fffc3ea242d3f33c",
+        "document_id": "msft_fy26_q2_earnings",
+        "source_file": "PressReleaseFY26Q2.pdf",
+        "similarity": 0.653998574376192
+      },
+      {
+        "rank": 19,
+        "chunk_id": "chk_641b25bb841c21be",
+        "document_id": "msft_fy26_q2_earnings",
+        "source_file": "PressReleaseFY26Q2.pdf",
+        "similarity": 0.652064123872765
+      },
+      {
+        "rank": 20,
+        "chunk_id": "chk_0475650e2f285da5",
+        "document_id": "msft_fy26_q3_investor",
+        "source_file": "FY26_Q3_Slides.pdf",
+        "similarity": 0.651128490302816
+      }
+    ],
+    "latency": 0.9699540138244629
+  },
+  {
+    "question_id": "Q18",
+    "retrieved_candidates": [
+      {
+        "rank": 1,
+        "chunk_id": "chk_77bb3a32b36ef1f9",
+        "document_id": "msft_fy25_q1_earnings",
+        "source_file": "msft_fy25_q1_earnings",
+        "similarity": 0.771160244941717
+      },
+      {
+        "rank": 2,
+        "chunk_id": "chk_26bed40efe85564d",
+        "document_id": "msft_fy25_q1_earnings",
+        "source_file": "msft_fy25_q1_earnings",
+        "similarity": 0.758006408333398
+      },
+      {
+        "rank": 3,
+        "chunk_id": "chk_6f7e39b68d7f274b",
+        "document_id": "msft_fy25_q1_earnings",
+        "source_file": "msft_fy25_q1_earnings",
+        "similarity": 0.755243971631292
+      },
+      {
+        "rank": 4,
+        "chunk_id": "chk_186f1fec8e1a3bc2",
+        "document_id": "msft_fy25_q4_earnings",
+        "source_file": "msft_fy25_q4_earnings",
+        "similarity": 0.752565487760518
+      },
+      {
+        "rank": 5,
+        "chunk_id": "chk_15ac13295eb7c731",
+        "document_id": "msft_fy25_annual_annual",
+        "source_file": "FY25_Annual_Report.pdf",
+        "similarity": 0.740095988506319
+      },
+      {
+        "rank": 6,
+        "chunk_id": "chk_cb5bb3e9dfda4d25",
+        "document_id": "msft_fy25_annual_annual",
+        "source_file": "FY25_Annual_Report.pdf",
+        "similarity": 0.736900546047078
+      },
+      {
+        "rank": 7,
+        "chunk_id": "chk_20427e4ac4348b19",
+        "document_id": "msft_fy26_q3_investor",
+        "source_file": "FY26_Q3_Slides.pdf",
+        "similarity": 0.729355530181199
+      },
+      {
+        "rank": 8,
+        "chunk_id": "chk_a03a06cf277c8d6a",
+        "document_id": "msft_fy26_q4_earnings",
+        "source_file": "PressReleaseFY26Q4.pdf",
+        "similarity": 0.727649526140123
+      },
+      {
+        "rank": 9,
+        "chunk_id": "chk_a723d8e855c44074",
+        "document_id": "msft_fy26_q4_investor",
+        "source_file": "FY26_Q4_Slides.pdf",
+        "similarity": 0.727649526140123
+      },
+      {
+        "rank": 10,
+        "chunk_id": "chk_376f274d2f739681",
+        "document_id": "msft_fy26_q1_earnings",
+        "source_file": "PressReleaseFY26Q1.pdf",
+        "similarity": 0.724371270872876
+      },
+      {
+        "rank": 11,
+        "chunk_id": "chk_ebc7739a89e3aefb",
+        "document_id": "msft_fy26_q4_investor",
+        "source_file": "FY26_Q4_Slides.pdf",
+        "similarity": 0.722441408343147
+      },
+      {
+        "rank": 12,
+        "chunk_id": "chk_d692285ff2bfa36d",
+        "document_id": "msft_fy25_annual_annual",
+        "source_file": "FY25_Annual_Report.pdf",
+        "similarity": 0.720538794994359
+      },
+      {
+        "rank": 13,
+        "chunk_id": "chk_28514c57be3b7d3e",
+        "document_id": "msft_fy25_annual_annual",
+        "source_file": "FY25_Annual_Report.pdf",
+        "similarity": 0.718524234382855
+      },
+      {
+        "rank": 14,
+        "chunk_id": "chk_e4e85d6326e0ef51",
+        "document_id": "msft_fy25_annual_annual",
+        "source_file": "FY25_Annual_Report.pdf",
+        "similarity": 0.716841535756498
+      },
+      {
+        "rank": 15,
+        "chunk_id": "chk_663261b83fb35c8e",
+        "document_id": "msft_fy26_q2_earnings",
+        "source_file": "PressReleaseFY26Q2.pdf",
+        "similarity": 0.715527095927983
+      },
+      {
+        "rank": 16,
+        "chunk_id": "chk_21781689a8006ded",
+        "document_id": "msft_fy25_annual_annual",
+        "source_file": "FY25_Annual_Report.pdf",
+        "similarity": 0.708838658998094
+      },
+      {
+        "rank": 17,
+        "chunk_id": "chk_ac8305c24e9b922b",
+        "document_id": "msft_fy25_annual_annual",
+        "source_file": "FY25_Annual_Report.pdf",
+        "similarity": 0.708533444746335
+      },
+      {
+        "rank": 18,
+        "chunk_id": "chk_f41619cffd4b3b3a",
+        "document_id": "msft_fy25_q3_earnings",
+        "source_file": "msft_fy25_q3_earnings",
+        "similarity": 0.707281806847998
+      },
+      {
+        "rank": 19,
+        "chunk_id": "chk_6b15d84ae6124dcc",
+        "document_id": "msft_fy26_q4_investor",
+        "source_file": "FY26_Q4_Slides.pdf",
+        "similarity": 0.705479579837349
+      },
+      {
+        "rank": 20,
+        "chunk_id": "chk_fe0cadd5bf37821f",
+        "document_id": "msft_fy26_q1_investor",
+        "source_file": "FY26_Q1_Slides.pdf",
+        "similarity": 0.701324897925563
+      }
+    ],
+    "latency": 0.8350093364715576
+  },
+  {
+    "question_id": "Q19",
+    "retrieved_candidates": [
+      {
+        "rank": 1,
+        "chunk_id": "chk_435a360b303a6f78",
+        "document_id": "msft_fy25_annual_annual",
+        "source_file": "FY25_Annual_Report.pdf",
+        "similarity": 0.709351581892465
+      },
+      {
+        "rank": 2,
+        "chunk_id": "chk_85043607cf917623",
+        "document_id": "msft_fy25_annual_annual",
+        "source_file": "FY25_Annual_Report.pdf",
+        "similarity": 0.704250833518828
+      },
+      {
+        "rank": 3,
+        "chunk_id": "chk_4e8135188bd65093",
+        "document_id": "msft_fy26_q3_investor",
+        "source_file": "FY26_Q3_Slides.pdf",
+        "similarity": 0.695906799787688
+      },
+      {
+        "rank": 4,
+        "chunk_id": "chk_42c43ad98425d120",
+        "document_id": "msft_fy26_q3_earnings",
+        "source_file": "PressReleaseFY26Q3.pdf",
+        "similarity": 0.695669987926784
+      },
+      {
+        "rank": 5,
+        "chunk_id": "chk_ac8305c24e9b922b",
+        "document_id": "msft_fy25_annual_annual",
+        "source_file": "FY25_Annual_Report.pdf",
+        "similarity": 0.695631187893819
+      },
+      {
+        "rank": 6,
+        "chunk_id": "chk_d6354cba88176965",
+        "document_id": "msft_fy26_q1_investor",
+        "source_file": "FY26_Q1_Slides.pdf",
+        "similarity": 0.691945133333351
+      },
+      {
+        "rank": 7,
+        "chunk_id": "chk_6a7ae04f9593dd85",
+        "document_id": "msft_fy25_q4_earnings",
+        "source_file": "msft_fy25_q4_earnings",
+        "similarity": 0.689045706717801
+      },
+      {
+        "rank": 8,
+        "chunk_id": "chk_df8f5ba36933f45e",
+        "document_id": "msft_fy25_q2_earnings",
+        "source_file": "msft_fy25_q2_earnings",
+        "similarity": 0.689045706717801
+      },
+      {
+        "rank": 9,
+        "chunk_id": "chk_66643f6f01f82c65",
+        "document_id": "msft_fy25_q3_earnings",
+        "source_file": "msft_fy25_q3_earnings",
+        "similarity": 0.689045706717801
+      },
+      {
+        "rank": 10,
+        "chunk_id": "chk_392d86ffebe46a34",
+        "document_id": "msft_fy25_q1_earnings",
+        "source_file": "msft_fy25_q1_earnings",
+        "similarity": 0.689045706717801
+      },
+      {
+        "rank": 11,
+        "chunk_id": "chk_175aeb226a5b2838",
+        "document_id": "msft_fy25_annual_annual",
+        "source_file": "FY25_Annual_Report.pdf",
+        "similarity": 0.687152961279366
+      },
+      {
+        "rank": 12,
+        "chunk_id": "chk_a03a06cf277c8d6a",
+        "document_id": "msft_fy26_q4_earnings",
+        "source_file": "PressReleaseFY26Q4.pdf",
+        "similarity": 0.68331136355732
+      },
+      {
+        "rank": 13,
+        "chunk_id": "chk_a723d8e855c44074",
+        "document_id": "msft_fy26_q4_investor",
+        "source_file": "FY26_Q4_Slides.pdf",
+        "similarity": 0.68331136355732
+      },
+      {
+        "rank": 14,
+        "chunk_id": "chk_20427e4ac4348b19",
+        "document_id": "msft_fy26_q3_investor",
+        "source_file": "FY26_Q3_Slides.pdf",
+        "similarity": 0.68052425028456
+      },
+      {
+        "rank": 15,
+        "chunk_id": "chk_433c8148ea9bba96",
+        "document_id": "msft_fy25_annual_annual",
+        "source_file": "FY25_Annual_Report.pdf",
+        "similarity": 0.680452426685465
+      },
+      {
+        "rank": 16,
+        "chunk_id": "chk_5b822da743e1e3cd",
+        "document_id": "msft_fy25_annual_annual",
+        "source_file": "FY25_Annual_Report.pdf",
+        "similarity": 0.679473022238227
+      },
+      {
+        "rank": 17,
+        "chunk_id": "chk_2950dc2abea3479e",
+        "document_id": "msft_fy26_q2_investor",
+        "source_file": "FY26_Q2_Slides.pdf",
+        "similarity": 0.679462333901594
+      },
+      {
+        "rank": 18,
+        "chunk_id": "chk_7e61f37cc84f3e55",
+        "document_id": "msft_fy26_q2_investor",
+        "source_file": "FY26_Q2_Slides.pdf",
+        "similarity": 0.679330369214129
+      },
+      {
+        "rank": 19,
+        "chunk_id": "chk_ed20260e3cc00795",
+        "document_id": "msft_fy25_annual_annual",
+        "source_file": "FY25_Annual_Report.pdf",
+        "similarity": 0.678793569767284
+      },
+      {
+        "rank": 20,
+        "chunk_id": "chk_ffbd084d422bcc0c",
+        "document_id": "msft_fy26_q2_investor",
+        "source_file": "FY26_Q2_Slides.pdf",
+        "similarity": 0.678662081916991
+      }
+    ],
+    "latency": 0.9987733364105225
+  },
+  {
+    "question_id": "Q20",
+    "retrieved_candidates": [
+      {
+        "rank": 1,
+        "chunk_id": "chk_26a0615694e0d15a",
+        "document_id": "msft_fy25_q4_earnings",
+        "source_file": "msft_fy25_q4_earnings",
+        "similarity": 0.743167654087099
+      },
+      {
+        "rank": 2,
+        "chunk_id": "chk_bf1ca4c8f7c112fd",
+        "document_id": "msft_fy25_q2_earnings",
+        "source_file": "msft_fy25_q2_earnings",
+        "similarity": 0.742771312163552
+      },
+      {
+        "rank": 3,
+        "chunk_id": "chk_56cb389453b2650e",
+        "document_id": "msft_fy25_q1_earnings",
+        "source_file": "msft_fy25_q1_earnings",
+        "similarity": 0.741241841464262
+      },
+      {
+        "rank": 4,
+        "chunk_id": "chk_2c641d21eba4826f",
+        "document_id": "msft_fy25_q4_earnings",
+        "source_file": "msft_fy25_q4_earnings",
+        "similarity": 0.74117885477417
+      },
+      {
+        "rank": 5,
+        "chunk_id": "chk_fffc3ea242d3f33c",
+        "document_id": "msft_fy26_q2_earnings",
+        "source_file": "PressReleaseFY26Q2.pdf",
+        "similarity": 0.73817110061646
+      },
+      {
+        "rank": 6,
+        "chunk_id": "chk_9a332a49dc9ea050",
+        "document_id": "msft_fy25_q3_earnings",
+        "source_file": "msft_fy25_q3_earnings",
+        "similarity": 0.736296324288407
+      },
+      {
+        "rank": 7,
+        "chunk_id": "chk_3607e2378a1fb509",
+        "document_id": "msft_fy25_q1_earnings",
+        "source_file": "msft_fy25_q1_earnings",
+        "similarity": 0.735990329741857
+      },
+      {
+        "rank": 8,
+        "chunk_id": "chk_25aafeca52ce2e62",
+        "document_id": "msft_fy26_q1_earnings",
+        "source_file": "PressReleaseFY26Q1.pdf",
+        "similarity": 0.732804938125906
+      },
+      {
+        "rank": 9,
+        "chunk_id": "chk_c581c841518fda26",
+        "document_id": "msft_fy26_q1_investor",
+        "source_file": "FY26_Q1_Slides.pdf",
+        "similarity": 0.732468193692106
+      },
+      {
+        "rank": 10,
+        "chunk_id": "chk_ce2548686fbd3c2c",
+        "document_id": "msft_fy26_q3_investor",
+        "source_file": "FY26_Q3_Slides.pdf",
+        "similarity": 0.731426580633319
+      },
+      {
+        "rank": 11,
+        "chunk_id": "chk_cac8d0c554e73085",
+        "document_id": "msft_fy26_q2_investor",
+        "source_file": "FY26_Q2_Slides.pdf",
+        "similarity": 0.731426580633319
+      },
+      {
+        "rank": 12,
+        "chunk_id": "chk_641b25bb841c21be",
+        "document_id": "msft_fy26_q2_earnings",
+        "source_file": "PressReleaseFY26Q2.pdf",
+        "similarity": 0.731183854482633
+      },
+      {
+        "rank": 13,
+        "chunk_id": "chk_5b69c5b5ae66fe3f",
+        "document_id": "msft_fy26_q1_earnings",
+        "source_file": "PressReleaseFY26Q1.pdf",
+        "similarity": 0.727036757888602
+      },
+      {
+        "rank": 14,
+        "chunk_id": "chk_48dfa8488ec50446",
+        "document_id": "msft_fy25_q4_earnings",
+        "source_file": "msft_fy25_q4_earnings",
+        "similarity": 0.726029124978676
+      },
+      {
+        "rank": 15,
+        "chunk_id": "chk_a2c5883b6e15cff0",
+        "document_id": "msft_fy26_q1_investor",
+        "source_file": "FY26_Q1_Slides.pdf",
+        "similarity": 0.723015069961553
+      },
+      {
+        "rank": 16,
+        "chunk_id": "chk_c4a0c7af22cb02c4",
+        "document_id": "msft_fy25_annual_annual",
+        "source_file": "FY25_Annual_Report.pdf",
+        "similarity": 0.721238000466706
+      },
+      {
+        "rank": 17,
+        "chunk_id": "chk_ffbd084d422bcc0c",
+        "document_id": "msft_fy26_q2_investor",
+        "source_file": "FY26_Q2_Slides.pdf",
+        "similarity": 0.720692200701965
+      },
+      {
+        "rank": 18,
+        "chunk_id": "chk_02498e701787fff7",
+        "document_id": "msft_fy26_q2_investor",
+        "source_file": "FY26_Q2_Slides.pdf",
+        "similarity": 0.717531664224367
+      },
+      {
+        "rank": 19,
+        "chunk_id": "chk_1222f5c904b3a2c6",
+        "document_id": "msft_fy26_q2_investor",
+        "source_file": "FY26_Q2_Slides.pdf",
+        "similarity": 0.715017437934881
+      },
+      {
+        "rank": 20,
+        "chunk_id": "chk_d692285ff2bfa36d",
+        "document_id": "msft_fy25_annual_annual",
+        "source_file": "FY25_Annual_Report.pdf",
+        "similarity": 0.712413038303022
+      }
+    ],
+    "latency": 0.9936697483062744
+  }
+]

@@ -1,0 +1,52 @@
+{
+  "id": "Q05",
+  "system": "v1_graph",
+  "metric": "factual_correctness",
+  "trace_sha256": "2562546d77de5414cb85d9ea4b4fc1f0d352ab3b7a105e7046dcc4f7eab74740",
+  "score": 0.0,
+  "status": "scored",
+  "judge_calls": [
+    {
+      "status": "success",
+      "input_tokens": 396,
+      "output_tokens": 85,
+      "seconds": 0.75,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "6ed4e0aa1f1b947d832dae4bcab2aed3f89b577b89317d12218ffd526558111a",
+      "completion": "{\"claims\":[\"The amount is $37 billion.\",\"It increased by 123%.\"]}",
+      "finish_reason": "stop"
+    },
+    {
+      "status": "success",
+      "input_tokens": 535,
+      "output_tokens": 128,
+      "seconds": 0.9210000000002765,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "a318ce1e2703d5aef8a08eb0b3317571556469f477ebae5adfe1309b7a6cdcbe",
+      "completion": "{\"claims\":[\"Microsoft's AI business had an annual revenue run rate of $13\u202fbillion for the quarter ended December\u202f31\u202f2024 (FY25\u202fQ2).\",\"Microsoft's AI business had an annual revenue run rate of $37\u202fbillion for the quarter ended March\u202f31\u202f2026 (FY26\u202fQ3).\",\"Both verified figures are reported because the question did not specify a fiscal period.\"]}",
+      "finish_reason": "stop"
+    },
+    {
+      "status": "success",
+      "input_tokens": 970,
+      "output_tokens": 313,
+      "seconds": 1.6409999999996217,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "8e7e6f66f1152966c0c16dbbf77dde16f777e6229b614416623ebe7b55d0a615",
+      "completion": "{\n  \"statements\": [\n    {\n      \"statement\": \"Microsoft's AI business had an annual revenue run rate of $13\u202fbillion for the quarter ended December\u202f31\u202f2024 (FY25\u202fQ2).\",\n      \"reason\": \"The context only provides the figure \\\"$37 billion, up 123%\\\" without any reference to Microsoft, AI, time period, or $13\u202fbillion, so this statement cannot be inferred.\",\n      \"verdict\": 0\n    },\n    {\n      \"statement\": \"Microsoft's AI business had an annual revenue run rate of $37\u202fbillion for the quarter ended March\u202f31\u202f2026 (FY26\u202fQ3).\",\n      \"reason\": \"Although the context mentions \\\"$37 billion\\\", it gives no information about Microsoft, AI, or a specific fiscal quarter, so the statement cannot be directly inferred.\",\n      \"verdict\": 0\n    },\n    {\n      \"statement\": \"Both verified figures are reported because the question did not specify a fiscal period.\",\n      \"reason\": \"The context does not discuss any figures being verified or reasons for reporting them, nor does it mention a question or fiscal period, so this statement cannot be inferred.\",\n      \"verdict\": 0\n    }\n  ]\n}",
+      "finish_reason": "stop"
+    },
+    {
+      "status": "success",
+      "input_tokens": 1038,
+      "output_tokens": 285,
+      "seconds": 1.8280000000004293,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "4deec0dacf7a025c9f826e05e6df5f9a22bc881241dfbfb3855006491928a04e",
+      "completion": "{\n  \"statements\": [\n    {\n      \"statement\": \"The amount is $37 billion.\",\n      \"reason\": \"The context provides two possible annual revenue run rates ($13\u202fbillion and $37\u202fbillion) depending on the fiscal period, so the specific amount cannot be uniquely inferred.\",\n      \"verdict\": 0\n    },\n    {\n      \"statement\": \"It increased by 123%.\",\n      \"reason\": \"The context explicitly states that for the quarter ended March 31, 2026 (FY26 Q3) the AI business surpassed an annual revenue run rate of $37\u202fbillion, up 123% year\u2011over\u2011year.\",\n      \"verdict\": 1\n    }\n  ]\n}",
+      "finish_reason": "stop"
+    }
+  ],
+  "human_review": false,
+  "wall_seconds": 26.54700000000048
+}

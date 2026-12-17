@@ -1,0 +1,62 @@
+{
+  "accepted": [
+    {
+      "chunk_id": "chk_5ef62f13a8eeb3b0",
+      "metric": "income",
+      "metric_name": "U.S. income before income taxes",
+      "period": "FY25",
+      "value": "$69.2 billion",
+      "unit": "billion",
+      "quote": "In fiscal year 2025, our U.S. income before income taxes was $69.2 billion",
+      "document_id": "msft_fy25_annual_annual",
+      "evidence_ids": [
+        "ev_ec90f8a1",
+        "ev_f4d7cf3c"
+      ]
+    }
+  ],
+  "rejected": [
+    {
+      "fact": {
+        "chunk_id": "chk_ac8305c24e9b922b",
+        "metric": "expense",
+        "metric_name": "Research and development",
+        "period": "FY25",
+        "value": "$ 32,488",
+        "unit": "millions",
+        "quote": "Research and development | $ 32,488 | $ 29,510 | 10%"
+      },
+      "reason": "unsupported_quote_or_value"
+    },
+    {
+      "fact": {
+        "chunk_id": "chk_e4e85d6326e0ef51",
+        "metric": "expense",
+        "metric_name": "Sales and marketing",
+        "period": "FY25",
+        "value": "$ 25,654",
+        "unit": "millions",
+        "quote": "Sales and marketing | $ 25,654 | $ 24,456 | 5%"
+      },
+      "reason": "unsupported_quote_or_value"
+    },
+    {
+      "fact": {
+        "chunk_id": "chk_34841800c66088fd",
+        "metric": "expense",
+        "metric_name": "General and administrative",
+        "period": "FY25",
+        "value": "$ 7,223",
+        "unit": "millions",
+        "quote": "General and administrative | $ 7,223 | $ 7,609 | (5)%"
+      },
+      "reason": "unsupported_quote_or_value"
+    }
+  ],
+  "raw_response": "{\n  \"facts\": [\n    {\n      \"chunk_id\": \"chk_ac8305c24e9b922b\",\n      \"metric\": \"expense\",\n      \"metric_name\": \"Research and development\",\n      \"period\": \"FY25\",\n      \"value\": \"$ 32,488\",\n      \"unit\": \"millions\",\n      \"quote\": \"Research and development | $ 32,488 | $ 29,510 | 10%\"\n    },\n    {\n      \"chunk_id\": \"chk_e4e85d6326e0ef51\",\n      \"metric\": \"expense\",\n      \"metric_name\": \"Sales and marketing\",\n      \"period\": \"FY25\",\n      \"value\": \"$ 25,654\",\n      \"unit\": \"millions\",\n      \"quote\": \"Sales and marketing | $ 25,654 | $ 24,456 | 5%\"\n    },\n    {\n      \"chunk_id\": \"chk_34841800c66088fd\",\n      \"metric\": \"expense\",\n      \"metric_name\": \"General and administrative\",\n      \"period\": \"FY25\",\n      \"value\": \"$ 7,223\",\n      \"unit\": \"millions\",\n      \"quote\": \"General and administrative | $ 7,223 | $ 7,609 | (5)%\"\n    },\n    {\n      \"chunk_id\": \"chk_5ef62f13a8eeb3b0\",\n      \"metric\": \"income\",\n      \"metric_name\": \"U.S. income before income taxes\",\n      \"period\": \"FY25\",\n      \"value\": \"$69.2 billion\",\n      \"unit\": \"billion\",\n      \"quote\": \"In fiscal year 2025, our U.S. income before income taxes was $69.2 billion\"\n    }\n  ]\n}",
+  "usage": {
+    "input_tokens": 4492,
+    "output_tokens": 467,
+    "total_tokens": 4959
+  }
+}

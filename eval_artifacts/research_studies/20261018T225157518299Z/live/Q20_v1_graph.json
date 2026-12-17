@@ -1,0 +1,27 @@
+{
+  "id": "Q20",
+  "question": "What was net income in the most recent quarter?",
+  "answer": "Error: An internal error occurred: failed to resolve host 'db.rashlwdpgfpvbftpqogp.supabase.co': [Errno 11001] getaddrinfo failed",
+  "sources": [],
+  "query": "",
+  "retrieved_chunks": 0,
+  "error": true,
+  "usage": {
+    "calls": [],
+    "api_attempts": 0,
+    "token_usage_complete": true,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "wall_seconds": 0.018186000001151115,
+    "cost_usd": null,
+    "cost_status": "requires_versioned_price_schedule"
+  },
+  "system": "v1_graph",
+  "latency_seconds": 0.018236300002172356,
+  "quota_wait_seconds": 0.0,
+  "service_latency_excluding_quota_wait_seconds": 0.018236300002172356,
+  "model_call_budget_used": 0,
+  "review_status": "pending_human_review",
+  "standard_list_price_estimate_usd": 0.0,
+  "graph_execution_error": null
+}

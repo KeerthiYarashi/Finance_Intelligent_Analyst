@@ -1,0 +1,1297 @@
+{
+  "id": "Q12",
+  "question": "What was the revenue change for Windows OEM and Devices in Q4 FY26?",
+  "query": "What was the revenue change for Windows OEM and Devices in Q4 FY26?",
+  "analysis": {
+    "query": "What was the revenue change for Windows OEM and Devices in Q4 FY26?",
+    "query_type": "NUMERICAL",
+    "fiscal_periods": [
+      "Q4 FY26"
+    ],
+    "fiscal_periods_inferred": false,
+    "target_metrics": [
+      "revenue"
+    ],
+    "document_preference": "earnings",
+    "requires_calculation": true,
+    "direct_fact_lookup": false,
+    "requires_visual_reasoning": false,
+    "requires_multi_document": false,
+    "is_conversational": false,
+    "is_conceptual": false,
+    "is_summary": false
+  },
+  "sources": [
+    {
+      "chunk_id": "chk_9aaa05ce6ae2cb44",
+      "document_id": "msft_fy26_q4_earnings",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "Operating income was $40.6 billion and increased 18%\n\nThe following table adjusts for the impact from investments in OpenAI and reconciles our financial results reported in accordance with generally accepted accounting principles (GAAP) to non-GAAP financial results. Additional information regarding our non-GAAP definition is provided below. All growth comparisons relate to the corresponding period in the last fiscal year.\n\nRevenue was $90.0 billion and increased 18% (up 17% in constant currency)\n\nREDMOND, Wash. - July 29, 2026 - Microsoft Corp. today announced the following results for the quarter ended June 30, 2026, as compared to the corresponding period of last fiscal year:\n\n\"We delivered a strong quarter to close out the fiscal year, highlighted by Microsoft Cloud revenue of $59.3 billion, up 27% year-over-year,\" said Amy Hood, executive vice president and chief financial officer of Microsoft.\n\nThree Months Ended June 30,\n\nNon-GAAP results exclude the impact from investments in OpenAI, explained in the Non-GAAP Definition section below\n\n# Microsoft Cloud and AI Strength Fuels Fourth Quarter Results\n\n# Business Highlights\n\nSeveral discrete items impacted our financial results in the quarter when compared to our forwardlooking guidance provided on April 29, 2026, resulting in a benefit of $0.27 on diluted earnings per share. These include a $3.2 billion gain from our investment in Anthropic and lower-than-expected expenses related to the Voluntary Retirement Program which were partially offset by severance expense and impairment charges in XBOX. When adjusting for these items, we exceeded expectations across revenue, operating income, and diluted earnings per share.",
+      "evidence_ids": [
+        "ev_2d23db3e",
+        "ev_4b0cff89",
+        "ev_58f1efd0",
+        "ev_7036240b",
+        "ev_8650476d",
+        "ev_8efdaf6c",
+        "ev_938b55ae",
+        "ev_b72e28d8",
+        "ev_e9937e8d",
+        "ev_f2e69855"
+      ],
+      "page_start": 1,
+      "page_end": 1,
+      "section": null,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "retrieval_source": "comparison_coverage",
+      "expansion_type": "retrieved",
+      "expansion_sources": [
+        "retrieved"
+      ],
+      "page": 1,
+      "rank": 1
+    },
+    {
+      "chunk_id": "chk_af55eb0ea5ff2163",
+      "document_id": "msft_fy26_q4_investor",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "| Investor Metrics                                 | FY25 Q4   | FY26 Q1   | FY26 Q2     | FY26 Q3     | FY26 Q4   |\n|--------------------------------------------------|-----------|-----------|-------------|-------------|-----------|\n| Windows OEM and Devices revenue growth (y/y)     | 3%        | 6%        | 1%/0%       | (2)% / (3)% | (7)%      |\n| XBOX content and services revenue growth (y/y)   | 13%/12%   | 1%/0%     | (5)% / (6)% | (5)% / (7)% | (10)%     |\n| Search advertising revenue (ex TAC) growth (y/y) | 21%/20%   | 16%/15%   | 10%/9%      | 12%/9%      | 10%/9%    |",
+      "evidence_ids": [
+        "ev_d51df7c7"
+      ],
+      "section": null,
+      "page_start": 13,
+      "page_end": 13,
+      "chunk_type": "table",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.802294325691801,
+      "dense_rank": 2,
+      "dense_score": 0.802294325691801,
+      "bm25_rank": 1,
+      "rrf_score": 0.037400846113167636,
+      "rank": 2,
+      "evidence_selection_score": 3.7,
+      "expansion_type": "retrieved",
+      "expansion_sources": [
+        "retrieved"
+      ],
+      "page": 13
+    },
+    {
+      "chunk_id": "chk_f4a1a1629ff77f6f",
+      "document_id": "msft_fy26_q4_investor",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "# FY26 Q4 Segment Highlights: More Personal Computing\n\n# Windows OEM and Devices\n\n# Search\n\n# Appendix\n\nCash flow reconciliation\n\nConstant currency reconciliations\n\nThe following slides provide reconciliations between the GAAP and non-GAAP financial measures presented:\n\nImpact from investments in OpenAl\n\nReconciliation of GAAP and Non-GAAP Financial Measures Our presentation of fourth-quarter performance includes non-GAAP financial measures.\n\n# Three Months Ended June 30,\n\n*Adjustment is the impact from investments in OpenAl",
+      "evidence_ids": [
+        "ev_d6a411cd",
+        "ev_dbb5ba91",
+        "ev_f951e7e7",
+        "ev_5545e11b",
+        "ev_38d0acc6",
+        "ev_51e4ba4b",
+        "ev_6e56b646",
+        "ev_813c6c08",
+        "ev_8a24188e",
+        "ev_41a60549",
+        "ev_b19f8633"
+      ],
+      "page_start": 13,
+      "page_end": 16,
+      "section": null,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "bm25_score": 20.238284613799195,
+      "bm25_rank": 4,
+      "rrf_score": 0.01484375,
+      "rank": 3,
+      "dense_rank": null,
+      "evidence_selection_score": 3.21,
+      "expansion_type": "retrieved",
+      "expansion_sources": [
+        "retrieved"
+      ],
+      "page": 13
+    },
+    {
+      "chunk_id": "chk_1ff055032ee6916b",
+      "document_id": "msft_fy26_q4_investor",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "| Investor Metrics                                          | FY25 Q4   | FY26 Q1   | FY26 Q2    | FY26 Q3     | FY26 Q4   |\n|-----------------------------------------------------------|-----------|-----------|------------|-------------|-----------|\n| Commercial bookings growth (y/y)                          | 37%/30%   | 112%/111% | 230% /228% | (4)% / (6)% | 10%/11%   |\n| Commercial remaining performance obligation (in billions) | $368      | $392      | $625       | $627        | $678      |\n| Microsoft Cloud revenue (in billions)                     | $46.7     | $49.1     | $51.5      | $54.5       | $59.3     |\n| Microsoft Cloud revenue growth (y/y)                      | 27% / 25% | 26%/25%   | 26% / 24%  | 29% /25%    | 27%       |\n| Microsoft Cloud gross margin percentage                   | 68%       | 68%       | 67%        | 66%         | 65%       |",
+      "evidence_ids": [
+        "ev_f601d653"
+      ],
+      "page_start": 7,
+      "page_end": 7,
+      "section": null,
+      "chunk_type": "table",
+      "metadata": {
+        "version": "v1"
+      },
+      "retrieval_source": "graph",
+      "evidence_selection_score": 2.4058823529411764,
+      "expansion_type": "retrieved",
+      "expansion_sources": [
+        "retrieved"
+      ],
+      "page": 7,
+      "rank": 4
+    },
+    {
+      "chunk_id": "chk_6162dbb1c80fff90",
+      "document_id": "msft_fy26_q4_investor",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "| Investor Metrics                                    | FY25 Q4   | FY26 Q1   | FY26 Q2   | FY26 Q3   | FY26 Q4   |\n|-----------------------------------------------------|-----------|-----------|-----------|-----------|-----------|\n| Microsoft 365 Commercial cloud revenue growth (y/y) | 18%/16%   | 17%/15%   | 17%/14%   | 19%/15%   | 14%       |\n| Microsoft 365 Commercial seat growth (y/y)          | 6%        | 6%        | 6%        | 6%        | 6%        |\n| Microsoft 365 Consumer cloud revenue growth (y/y)   | 20%       | 26%/25%   | 29%/27%   | 33%/29%   | 24%/22%   |\n| LinkedIn revenue growth (y/y)                       | 9% / 8%   | 10%/9%    | 11%/10%   | 12%/9%    | 12%/10%   |\n| Dynamics 365 revenue growth (y/y)                   | 23%/21%   | 18%/16%   | 19%/17%   | 22%/17%   | 13%/12%   |",
+      "evidence_ids": [
+        "ev_537fc293"
+      ],
+      "page_start": 9,
+      "page_end": 9,
+      "section": null,
+      "chunk_type": "table",
+      "metadata": {
+        "version": "v1"
+      },
+      "retrieval_source": "graph",
+      "evidence_selection_score": 2.4055555555555554,
+      "expansion_type": "retrieved",
+      "expansion_sources": [
+        "retrieved"
+      ],
+      "page": 9,
+      "rank": 5
+    },
+    {
+      "chunk_id": "chk_a74dd0d51ddd120a",
+      "document_id": "msft_fy25_annual_annual",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "The Windows operating system is designed to deliver a more personal computing experience for users by enabling consistency of experience, applications, and information across their devices. Windows OEM revenue is impacted significantly by the number of Windows operating system licenses purchased by OEMs, which they pre-install on the devices they sell. In addition to computing device market volume, Windows OEM revenue is impacted by:\n\n# Windows and Devices\n\nOur Enterprise and partner services business competes with a wide range of companies that provide strategy and business planning, application development, and infrastructure services, including multinational consulting firms and small niche businesses focused on specific technologies. Discussion & Analysis\n\ncornerstone of Xbox Game Pass, a subscription service and gaming community with access to a curated\n\ng",
+      "evidence_ids": [
+        "ev_f8eaea41",
+        "ev_f906aed2",
+        "ev_f9b25eb2",
+        "ev_029cbc90",
+        "ev_07e77e5c"
+      ],
+      "section": null,
+      "page_start": 14,
+      "page_end": 15,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.775103211402893,
+      "dense_rank": 5,
+      "dense_score": 0.775103211402893,
+      "bm25_rank": 11,
+      "rrf_score": 0.02946912242686891,
+      "rank": 6,
+      "evidence_selection_score": 1.775,
+      "expansion_type": "retrieved",
+      "expansion_sources": [
+        "retrieved"
+      ],
+      "page": 14
+    },
+    {
+      "chunk_id": "chk_40bdc511abf71880",
+      "document_id": "msft_fy25_q4_earnings",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "# Fiscal Year 2025 Results\n\nDynamics products and cloud services revenue increased 18% (up 17% in constant currency) driven by Dynamics 365 revenue growth of 23% (up 21% in constant currency)\n\nRevenue in Intelligent Cloud was $29.9 billion and increased 26% (up 25% in constant currency), with the following business highlights:\n\nMicrosoft returned $9.4 billion to shareholders in the form of dividends and share repurchases in the fourth quarter of fiscal year 2025.\n\n# Earnings Release FY25 Q4\n\nRevenue was $76.4 billion and increased 18% (up 17% in constant currency)\n\nGO\n\n\"We closed out the fiscal year with a strong quarter, highlighted by Microsoft Cloud revenue reaching $46.7 billion, up 27% (up 25% in constant currency) year-over-year, \" said Amy Hood, executive vice president and chief financial officer of Microsoft.\n\nWindows OEM and Devices revenue increased 3%",
+      "evidence_ids": [
+        "ev_69a49a52",
+        "ev_6c4a12e2",
+        "ev_7466b2ba",
+        "ev_75d5b25f",
+        "ev_7af2efb7",
+        "ev_832245db",
+        "ev_8755cb02",
+        "ev_97c3708a",
+        "ev_9c522a98"
+      ],
+      "page_start": 1,
+      "page_end": 1,
+      "section": null,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "bm25_score": 18.231068010236406,
+      "bm25_rank": 9,
+      "rrf_score": 0.01594202898550725,
+      "rank": 7,
+      "dense_rank": null,
+      "evidence_selection_score": 1.761111111111111,
+      "expansion_type": "retrieved",
+      "expansion_sources": [
+        "retrieved"
+      ],
+      "page": 1
+    },
+    {
+      "chunk_id": "chk_cfeeed9d83fc8736",
+      "document_id": "msft_fy26_q1_earnings",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "Windows OEM and Devices revenue increased 6%\n\n# Business Outlook\n\nRevenue in More Personal Computing was $13.8 billion and increased 4%, with the following business highlights:\n\nThis momentum is reflected in stories that showcase how our technology is shaping industries and driving customer success. We share innovation updates on our product blogs across Azure, Microsoft 365, and more on our Official Microsoft blog.\n\nMicrosoft will provide forward-looking guidance in connection with this quarterly earnings announcement on its earnings conference call and webcast.\n\n# Webcast Details\n\nSatya Nadella, chairman and chief executive officer, Amy Hood, executive vice president and chief financial officer, Alice Jolla, chief accounting officer, Keith Dolliver, corporate secretary and deputy general counsel, and Jonathan Neilson, vice president of investor relations, will host a conference call and webcast at 2:30 p.m. Pacific time (5:30 p.m. Eastern time) today to discuss details of the company's performance for the quarter and certain forward-looking information. The session may be accessed at http://www.microsoft.com/en-us/investor. The webcast will be available for replay through the close of business on September 30, 2026.",
+      "evidence_ids": [
+        "ev_1dafaf97",
+        "ev_3a4c8d55",
+        "ev_3c2e54fa",
+        "ev_51637175",
+        "ev_6bf6e97b",
+        "ev_6f2aeeab",
+        "ev_94e89422"
+      ],
+      "section": null,
+      "page_start": 2,
+      "page_end": 2,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.76803195476532,
+      "dense_rank": 7,
+      "dense_score": 0.76803195476532,
+      "rrf_score": 0.013955223880597015,
+      "rank": 8,
+      "bm25_rank": null,
+      "evidence_selection_score": 1.759090909090909,
+      "expansion_type": "retrieved",
+      "expansion_sources": [
+        "retrieved"
+      ],
+      "page": 2
+    }
+  ],
+  "answer_origin": "model_generation",
+  "retrieved_chunks": 8,
+  "validation": {
+    "status": "PASS",
+    "question": "What was the revenue change for Windows OEM and Devices in Q4 FY26?",
+    "citation_results": [],
+    "numerical_validation": {
+      "status": "PASS",
+      "issues": []
+    },
+    "period_validation": {
+      "status": "PASS",
+      "issues": []
+    },
+    "fact_validation": {
+      "status": "PASS",
+      "issues": [],
+      "checked_claims": 0
+    },
+    "evidence_grounding": "PASS",
+    "issues": [],
+    "validated_evidence_ids": [
+      "ev_f9b25eb2",
+      "ev_f906aed2",
+      "ev_51637175",
+      "ev_8a24188e",
+      "ev_832245db",
+      "ev_2d23db3e",
+      "ev_813c6c08",
+      "ev_d6a411cd",
+      "ev_f601d653",
+      "ev_6f2aeeab",
+      "ev_4b0cff89",
+      "ev_f951e7e7",
+      "ev_8efdaf6c",
+      "ev_8650476d",
+      "ev_7af2efb7",
+      "ev_938b55ae",
+      "ev_58f1efd0",
+      "ev_41a60549",
+      "ev_75d5b25f",
+      "ev_3c2e54fa",
+      "ev_6e56b646",
+      "ev_94e89422",
+      "ev_6c4a12e2",
+      "ev_029cbc90",
+      "ev_69a49a52",
+      "ev_e9937e8d",
+      "ev_1dafaf97",
+      "ev_6bf6e97b",
+      "ev_b19f8633",
+      "ev_9c522a98",
+      "ev_8755cb02",
+      "ev_07e77e5c",
+      "ev_51e4ba4b",
+      "ev_f8eaea41",
+      "ev_dbb5ba91",
+      "ev_38d0acc6",
+      "ev_5545e11b",
+      "ev_f2e69855",
+      "ev_7466b2ba",
+      "ev_97c3708a",
+      "ev_3a4c8d55",
+      "ev_537fc293",
+      "ev_b72e28d8",
+      "ev_d51df7c7",
+      "ev_7036240b"
+    ]
+  },
+  "answer": "Based on the provided context, the revenue change for Windows OEM and Devices in Q4 FY26 was a **decrease of 7%** (reported as **(7)%** year-over-year).\n\n**Source:**\n*   **Source 2** (Primary Financial Table, `msft_fy26_q4_investor`, Page 13) explicitly lists \"Windows OEM and Devices revenue growth (y/y)\" for **FY26 Q4** as **(7)%**.\n*   This is consistent with the trend shown in the same table, where growth declined from 6% in FY26 Q1 to negative growth in subsequent quarters.",
+  "abstained": false,
+  "abstention": {
+    "abstained": false,
+    "reason": "NONE",
+    "message": "",
+    "final_validation_status": "PASS",
+    "original_answer": "Based on the provided context, the revenue change for Windows OEM and Devices in Q4 FY26 was a **decrease of 7%** (reported as **(7)%** year-over-year).\n\n**Source:**\n*   **Source 2** (Primary Financial Table, `msft_fy26_q4_investor`, Page 13) explicitly lists \"Windows OEM and Devices revenue growth (y/y)\" for **FY26 Q4** as **(7)%**.\n*   This is consistent with the trend shown in the same table, where growth declined from 6% in FY26 Q1 to negative growth in subsequent quarters."
+  },
+  "cache": {
+    "hit": false
+  },
+  "conversation_id": "conv_f146826bd6bc",
+  "usage": {
+    "calls": [
+      {
+        "stage": "calculate",
+        "provider": "groq",
+        "model": "qwen/qwen3.8-27b",
+        "status": "success",
+        "seconds": 0.3909434999986843,
+        "input_tokens": 3237,
+        "output_tokens": 18,
+        "cached_input_tokens": null
+      },
+      {
+        "stage": "generate",
+        "provider": "groq",
+        "model": "qwen/qwen3.8-27b",
+        "status": "success",
+        "seconds": 62.68809079999846,
+        "input_tokens": 2903,
+        "output_tokens": 137,
+        "cached_input_tokens": null
+      }
+    ],
+    "api_attempts": 2,
+    "token_usage_complete": true,
+    "cached_input_tokens": null,
+    "input_tokens": 6140,
+    "output_tokens": 155,
+    "wall_seconds": 64.62364850000085,
+    "cost_usd": null,
+    "cost_status": "requires_versioned_price_schedule"
+  },
+  "workflow": {
+    "engine": "langgraph",
+    "version": "v1-source-bound-3",
+    "request_id": "6bb05cd362a84fd4acbbc7089d126bcb",
+    "route": "rag",
+    "nodes": [
+      "load_memory",
+      "analyze",
+      "cag",
+      "answer_cache",
+      "rewrite",
+      "hybrid_retrieve",
+      "knowledge_retrieve",
+      "select_context",
+      "prepare_context",
+      "calculate",
+      "generate",
+      "validate",
+      "finalize",
+      "persist_memory"
+    ],
+    "stage_seconds": {
+      "load_memory": 0.00010449999899719842,
+      "analyze": 0.00015929999790387228,
+      "cag": 1.2900000001536682e-05,
+      "answer_cache": 1.4599998394260183e-05,
+      "rewrite": 9.799998224480078e-06,
+      "hybrid_retrieve": 0.7586210999979812,
+      "knowledge_retrieve": 0.7026427999990119,
+      "select_context": 0.034471000002668006,
+      "prepare_context": 0.0013536000005842652,
+      "calculate": 0.39160009999977774,
+      "generate": 62.68841099999918,
+      "validate": 0.032126899997820146,
+      "finalize": 4.3399999412940815e-05
+    },
+    "knowledge_diagnostics": {
+      "company_memory": {
+        "evidence_ids": [],
+        "rehydrated_chunks": 0,
+        "new_candidates": 0
+      },
+      "graph": {
+        "evidence_ids": [
+          "ev_537fc293",
+          "ev_58f1efd0",
+          "ev_69a49a52",
+          "ev_6c4a12e2",
+          "ev_7466b2ba",
+          "ev_75d5b25f",
+          "ev_7af2efb7",
+          "ev_832245db",
+          "ev_8755cb02",
+          "ev_97c3708a",
+          "ev_9c522a98",
+          "ev_bcfbe922",
+          "ev_f601d653"
+        ],
+        "rehydrated_chunks": 5,
+        "new_candidates": 4
+      },
+      "selected_sources_with_graph_evidence": 4
+    }
+  },
+  "retrieved_candidates": [
+    {
+      "chunk_id": "chk_af55eb0ea5ff2163",
+      "document_id": "msft_fy26_q4_investor",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "| Investor Metrics                                 | FY25 Q4   | FY26 Q1   | FY26 Q2     | FY26 Q3     | FY26 Q4   |\n|--------------------------------------------------|-----------|-----------|-------------|-------------|-----------|\n| Windows OEM and Devices revenue growth (y/y)     | 3%        | 6%        | 1%/0%       | (2)% / (3)% | (7)%      |\n| XBOX content and services revenue growth (y/y)   | 13%/12%   | 1%/0%     | (5)% / (6)% | (5)% / (7)% | (10)%     |\n| Search advertising revenue (ex TAC) growth (y/y) | 21%/20%   | 16%/15%   | 10%/9%      | 12%/9%      | 10%/9%    |",
+      "evidence_ids": [
+        "ev_d51df7c7"
+      ],
+      "section": null,
+      "page_start": 13,
+      "page_end": 13,
+      "chunk_type": "table",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.802294325691801,
+      "dense_rank": 2,
+      "dense_score": 0.802294325691801,
+      "bm25_rank": 1,
+      "rrf_score": 0.037400846113167636,
+      "rank": 1
+    },
+    {
+      "chunk_id": "chk_47a2168df9dbe47c",
+      "document_id": "msft_fy26_q3_investor",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "| Investor Metrics                                 | FY25 Q3   | FY25 Q4   | FY26 Q1   | FY26 Q2     | FY26 Q3     |\n|--------------------------------------------------|-----------|-----------|-----------|-------------|-------------|\n| Windows OEM and Devices revenue growth (y/y)     | 3%        | 3%        | 6%        | 1%/0%       | (2)% / (3)% |\n| Xbox content and services revenue growth (y/y)   | 8%/9%     | 13%/12%   | 1%/0%     | (5)% / (6)% | (5)% /(7)%  |\n| Search advertising revenue (ex TAC) growth (y/y) | 21%/23%   | 21%/20%   | 16%/15%   | 10%/9%      | 12%/9%      |",
+      "evidence_ids": [
+        "ev_6e8f8c5d"
+      ],
+      "section": null,
+      "page_start": 12,
+      "page_end": 12,
+      "chunk_type": "table",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.78737599924946,
+      "dense_rank": 3,
+      "dense_score": 0.78737599924946,
+      "bm25_rank": 2,
+      "rrf_score": 0.03128200204813108,
+      "rank": 2
+    },
+    {
+      "chunk_id": "chk_a0ecee93cde37276",
+      "document_id": "msft_fy26_q2_investor",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "| Investor Metrics                                          | FY25 Q2   | FY25 Q3   | FY25 Q4   | FY26 Q1   | FY26 Q2     |\n|-----------------------------------------------------------|-----------|-----------|-----------|-----------|-------------|\n| Windows OEM and Devices revenue growth (y/y)              | 4%        | 3%        | 3%        | 6%        | 1%/0%       |\n| Xbox content and services revenue growth (y/y)            | 2%        | 8%/9%     | 13%/12%   | 1%/ 0%    | (5)% / (6)% |\n| Search and news advertising revenue (ex TAC) growth (y/y) | 21%/20%   | 21% / 23% | 21%/20%   | 16%/15%   | 10%/9%      |",
+      "evidence_ids": [
+        "ev_3526e18f"
+      ],
+      "section": null,
+      "page_start": 12,
+      "page_end": 12,
+      "chunk_type": "table",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.77253409542245,
+      "dense_rank": 6,
+      "dense_score": 0.77253409542245,
+      "bm25_rank": 3,
+      "rrf_score": 0.030326479076479073,
+      "rank": 3
+    },
+    {
+      "chunk_id": "chk_a74dd0d51ddd120a",
+      "document_id": "msft_fy25_annual_annual",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "The Windows operating system is designed to deliver a more personal computing experience for users by enabling consistency of experience, applications, and information across their devices. Windows OEM revenue is impacted significantly by the number of Windows operating system licenses purchased by OEMs, which they pre-install on the devices they sell. In addition to computing device market volume, Windows OEM revenue is impacted by:\n\n# Windows and Devices\n\nOur Enterprise and partner services business competes with a wide range of companies that provide strategy and business planning, application development, and infrastructure services, including multinational consulting firms and small niche businesses focused on specific technologies. Discussion & Analysis\n\ncornerstone of Xbox Game Pass, a subscription service and gaming community with access to a curated\n\ng",
+      "evidence_ids": [
+        "ev_f8eaea41",
+        "ev_f906aed2",
+        "ev_f9b25eb2",
+        "ev_029cbc90",
+        "ev_07e77e5c"
+      ],
+      "section": null,
+      "page_start": 14,
+      "page_end": 15,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.775103211402893,
+      "dense_rank": 5,
+      "dense_score": 0.775103211402893,
+      "bm25_rank": 11,
+      "rrf_score": 0.02946912242686891,
+      "rank": 4
+    },
+    {
+      "chunk_id": "chk_77e3603e2a4f8e1d",
+      "document_id": "msft_fy26_q1_investor",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "| Investor Metrics                                          | FY25 Q1   | FY25 Q2   | FY25 Q3   | FY25 Q4   | FY26 Q1   |\n|-----------------------------------------------------------|-----------|-----------|-----------|-----------|-----------|\n| Windows OEM and Devices revenue growth (y/y)              | 2%        | 4%        | 3%        | 3%        | 6%        |\n| Xbox content and services revenue growth (y/y)            | 61%       | 2%        | 8%/9%     | 13% /12%  | 1%/0%     |\n| Search and news advertising revenue (ex TAC) growth (y/y) | 18% /19%  | 21% /20%  | 21%/23%   | 21%/20%   | 16%/15%   |",
+      "evidence_ids": [
+        "ev_63e1ec71"
+      ],
+      "section": null,
+      "page_start": 12,
+      "page_end": 12,
+      "chunk_type": "table",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.767634653080543,
+      "dense_rank": 8,
+      "dense_score": 0.767634653080543,
+      "bm25_rank": 5,
+      "rrf_score": 0.029413461538461538,
+      "rank": 5
+    },
+    {
+      "chunk_id": "chk_db26fb9bfab8e888",
+      "document_id": "msft_fy26_q1_investor",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "Xbox hardware revenue declined 29% (down 30% CC)\n\n# Gaming\n\nWindows OEM and Devices revenue grew 6% driven by Windows OEM growth of 18% with demand ahead of Windows 10 end of support and inventory levels that remained elevated, partially offset by a decline in Devices\n\n# Windows OEM and Devices\n\n# Appendix\n\nOur presentation of first-quarter performance includes non-GAAP financial measures.",
+      "evidence_ids": [
+        "ev_6660ae7a",
+        "ev_b30f3512",
+        "ev_b694572f",
+        "ev_e090bb91",
+        "ev_c3291026",
+        "ev_52f482d9"
+      ],
+      "section": null,
+      "page_start": 12,
+      "page_end": 14,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.816299701222769,
+      "dense_rank": 1,
+      "dense_score": 0.816299701222769,
+      "bm25_rank": 6,
+      "rrf_score": 0.025472553402881275,
+      "rank": 6
+    },
+    {
+      "chunk_id": "chk_17ac22ddf377ccb6",
+      "document_id": "msft_fy26_q3_investor",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "Gross margin dollars grew 6% (up 4% CC) and gross margin percentage increased, driven by sales mix shift to higher margin businesses\n\n# Results\n\nCost of revenue declined 10% (down 11% CC) with lower hardware sales\n\n# Windows OEM and Devices\n\nWindows OEM and Devices declined 2% (down 3% CC) driven by a decline in Devices, partially offset by growth in Windows OEM as OEM partners continued to build inventory due to increasing memory pricing\n\n# Gaming\n\n# Search Advertising",
+      "evidence_ids": [
+        "ev_a00ae23b",
+        "ev_c04d35e2",
+        "ev_e620ae04",
+        "ev_0e6cc735",
+        "ev_35d4c4cf",
+        "ev_4ad670ac",
+        "ev_526c89c7"
+      ],
+      "section": null,
+      "page_start": 11,
+      "page_end": 12,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.782182706464369,
+      "dense_rank": 4,
+      "dense_score": 0.782182706464369,
+      "bm25_rank": 8,
+      "rrf_score": 0.0244921875,
+      "rank": 7
+    },
+    {
+      "chunk_id": "chk_da5976b57b556709",
+      "document_id": "msft_fy26_q2_investor",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "Growth rates include non-GAAP CC growth (GAAP % / CC %).\n\n# Gaming\n\n# WindowsOEM and Devices\n\nXbox hardware revenue declined 32%\n\n# Search and News Advertising\n\n# FY26 Q2 Segment Highlights: More Personal Computing\n\nWindows OEM and Devices revenue grew 1% (relatively unchanged in CC) driven by Windows OEM growth of 5% with continued benefit from Windows 10 end of support and inventory levels that remained elevated, partially offset by a decline in Devices\n\nSad-r      s r  i (o  dun  e s os t  n s s  rt . partnerships\n\n# Appendix\n\n# Reconciliation of GAAP and Non-GAAP Financial Measures\n\nConstant currency reconciliations\n\nThe following slides provide reconciliations between the GAAP and non-GAAP financial measures presented:\n\nOur presentation of second-quarter performance includes non-G\u00c0AP financial measures.",
+      "evidence_ids": [
+        "ev_544c3415",
+        "ev_6d424c16",
+        "ev_90986019",
+        "ev_b4ea8124",
+        "ev_b7685aa6",
+        "ev_c20746ac",
+        "ev_c880ac3b",
+        "ev_f6d600cd",
+        "ev_aee2e6fb",
+        "ev_13fd2e42",
+        "ev_2047b734",
+        "ev_4f4c3b0e",
+        "ev_a901b86b"
+      ],
+      "section": null,
+      "page_start": 12,
+      "page_end": 14,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.752860546112061,
+      "dense_rank": 13,
+      "dense_score": 0.752860546112061,
+      "bm25_rank": 7,
+      "rrf_score": 0.023113882641586588,
+      "rank": 8
+    },
+    {
+      "chunk_id": "chk_40bdc511abf71880",
+      "document_id": "msft_fy25_q4_earnings",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "# Fiscal Year 2025 Results\n\nDynamics products and cloud services revenue increased 18% (up 17% in constant currency) driven by Dynamics 365 revenue growth of 23% (up 21% in constant currency)\n\nRevenue in Intelligent Cloud was $29.9 billion and increased 26% (up 25% in constant currency), with the following business highlights:\n\nMicrosoft returned $9.4 billion to shareholders in the form of dividends and share repurchases in the fourth quarter of fiscal year 2025.\n\n# Earnings Release FY25 Q4\n\nRevenue was $76.4 billion and increased 18% (up 17% in constant currency)\n\nGO\n\n\"We closed out the fiscal year with a strong quarter, highlighted by Microsoft Cloud revenue reaching $46.7 billion, up 27% (up 25% in constant currency) year-over-year, \" said Amy Hood, executive vice president and chief financial officer of Microsoft.\n\nWindows OEM and Devices revenue increased 3%",
+      "evidence_ids": [
+        "ev_69a49a52",
+        "ev_6c4a12e2",
+        "ev_7466b2ba",
+        "ev_75d5b25f",
+        "ev_7af2efb7",
+        "ev_832245db",
+        "ev_8755cb02",
+        "ev_97c3708a",
+        "ev_9c522a98"
+      ],
+      "page_start": 1,
+      "page_end": 1,
+      "section": null,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "bm25_score": 18.231068010236406,
+      "bm25_rank": 9,
+      "rrf_score": 0.01594202898550725,
+      "rank": 9,
+      "dense_rank": null
+    },
+    {
+      "chunk_id": "chk_f4a1a1629ff77f6f",
+      "document_id": "msft_fy26_q4_investor",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "# FY26 Q4 Segment Highlights: More Personal Computing\n\n# Windows OEM and Devices\n\n# Search\n\n# Appendix\n\nCash flow reconciliation\n\nConstant currency reconciliations\n\nThe following slides provide reconciliations between the GAAP and non-GAAP financial measures presented:\n\nImpact from investments in OpenAl\n\nReconciliation of GAAP and Non-GAAP Financial Measures Our presentation of fourth-quarter performance includes non-GAAP financial measures.\n\n# Three Months Ended June 30,\n\n*Adjustment is the impact from investments in OpenAl",
+      "evidence_ids": [
+        "ev_d6a411cd",
+        "ev_dbb5ba91",
+        "ev_f951e7e7",
+        "ev_5545e11b",
+        "ev_38d0acc6",
+        "ev_51e4ba4b",
+        "ev_6e56b646",
+        "ev_813c6c08",
+        "ev_8a24188e",
+        "ev_41a60549",
+        "ev_b19f8633"
+      ],
+      "page_start": 13,
+      "page_end": 16,
+      "section": null,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "bm25_score": 20.238284613799195,
+      "bm25_rank": 4,
+      "rrf_score": 0.01484375,
+      "rank": 10,
+      "dense_rank": null
+    },
+    {
+      "chunk_id": "chk_cfeeed9d83fc8736",
+      "document_id": "msft_fy26_q1_earnings",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "Windows OEM and Devices revenue increased 6%\n\n# Business Outlook\n\nRevenue in More Personal Computing was $13.8 billion and increased 4%, with the following business highlights:\n\nThis momentum is reflected in stories that showcase how our technology is shaping industries and driving customer success. We share innovation updates on our product blogs across Azure, Microsoft 365, and more on our Official Microsoft blog.\n\nMicrosoft will provide forward-looking guidance in connection with this quarterly earnings announcement on its earnings conference call and webcast.\n\n# Webcast Details\n\nSatya Nadella, chairman and chief executive officer, Amy Hood, executive vice president and chief financial officer, Alice Jolla, chief accounting officer, Keith Dolliver, corporate secretary and deputy general counsel, and Jonathan Neilson, vice president of investor relations, will host a conference call and webcast at 2:30 p.m. Pacific time (5:30 p.m. Eastern time) today to discuss details of the company's performance for the quarter and certain forward-looking information. The session may be accessed at http://www.microsoft.com/en-us/investor. The webcast will be available for replay through the close of business on September 30, 2026.",
+      "evidence_ids": [
+        "ev_1dafaf97",
+        "ev_3a4c8d55",
+        "ev_3c2e54fa",
+        "ev_51637175",
+        "ev_6bf6e97b",
+        "ev_6f2aeeab",
+        "ev_94e89422"
+      ],
+      "section": null,
+      "page_start": 2,
+      "page_end": 2,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.76803195476532,
+      "dense_rank": 7,
+      "dense_score": 0.76803195476532,
+      "rrf_score": 0.013955223880597015,
+      "rank": 11,
+      "bm25_rank": null
+    },
+    {
+      "chunk_id": "chk_a41557cdb7f13a29",
+      "document_id": "msft_fy25_annual_annual",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "We design and sell devices, such as Surface (including Copilot+ PCs) and PC accessories. Our devices are designed to enable people and organizations to connect to the people and content that matter most using Windows and integrated Microsoft products and services. Surface is designed to help organizations, students, and consumers be more productive. Growth in Devices is dependent on total PC shipments, the ability to attract new customers, our product roadmap, and expanding into new categories.\n\nChanges in inventory levels in the OEM channel.\n\nMicrosoft is expanding how billions of people globally access and play video games on PC, console, mobile, and cloud. Our game content is developed through a collection of first-party studios creating iconic and differentiated gaming experiences. We continue to invest in gaming studios and content to expand our intellectual property roadmap and leverage new content creators. These unique gaming experiences are the p p y\n\n# Gaming\n\nWindows and Devices, including Windows OEM licensing (Windows Pro and non-Pro licenses sold through the OEM channel) and Devices, comprising Surface and PC accessories.",
+      "evidence_ids": [
+        "ev_693bf04a",
+        "ev_69f55dcb",
+        "ev_6db4d11c",
+        "ev_872c8b60",
+        "ev_9256d208"
+      ],
+      "page_start": 14,
+      "page_end": 14,
+      "section": null,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "bm25_score": 16.851813297125503,
+      "bm25_rank": 12,
+      "rrf_score": 0.013888888888888888,
+      "rank": 12,
+      "dense_rank": null
+    },
+    {
+      "chunk_id": "chk_f48845e3e76488c7",
+      "document_id": "msft_fy25_annual_annual",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "$\n\nDynamics products and cloud services revenue increased $996 million or 15% driven by growth in Dynamics 365, offset in part by a decline in Dynamics on-premises products. Dynamics 365 revenue grew 19% with growth across all workloads.\n\n$\n\n120,810\n\n13%\n\nRevenue\n\nProductivity and Business Processes\n\nReportable Segments\n\n106,820\n\nRevenue increased $14.0 billion or 13%.\n\nLinkedIn revenue increased $1.4 billion or 9% with growth across all lines of business.\n\nMicrosoft 365 Commercial products and cloud services revenue increased $10.8 billion or 14%. Microsoft 365 Commercial cloud revenue grew 15% with Microsoft 365 Commercial seat growth of 6% driven by small and medium businesses and frontline worker offerings, as well as growth in revenue per user. Microsoft 365 Commercial products revenue grew 7% driven by the Windows Commercial on-premises components of Microsoft 365 suite sales and an increase in Office transactional purchasing with the launch of Office 2024.\n\nWindows and Devices revenue increased $288 million or 2%. Windows OEM and Devices revenue increased 3% driven by growth in Windows OEM, offset in part by a decline in Devices.",
+      "evidence_ids": [
+        "ev_5af19efe",
+        "ev_81aab4b1",
+        "ev_99964587",
+        "ev_b37e1241",
+        "ev_ba739ddf",
+        "ev_d20cf6c3",
+        "ev_d4225ae0",
+        "ev_d637aa41",
+        "ev_e27f8e67",
+        "ev_e56333c8",
+        "ev_e59097d5",
+        "ev_f613848f",
+        "ev_040177eb"
+      ],
+      "page_start": 25,
+      "page_end": 26,
+      "section": null,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "bm25_score": 16.554074385361734,
+      "bm25_rank": 13,
+      "rrf_score": 0.0136986301369863,
+      "rank": 13,
+      "dense_rank": null
+    },
+    {
+      "chunk_id": "chk_0cd5b1de3c9ed407",
+      "document_id": "msft_fy25_q2_earnings",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "# Business Outlook\n\nWindows OEM and Devices revenue increased 4%\n\nTo learn more about Microsoft's corporate governance and our environmental and social practices, please visit our investor relations Board and ESG website and reporting at Microsoft.com/transparency.\n\nEvery quarter Microsoft delivers hundreds of products, either as new releases, services, or enhancements to current products and services. These releases are a result of significant research and development investments, made over multiple years, designed to help customers be more productive and secure and to deliver differentiated value across the cloud and the edge.\n\nServer products and cloud services revenue increased 21% driven by Azure and other cloud services revenue growth of 31%\n\n# Microsoft\n\nSatya Nadella, chairman and chief executive officer, Amy Hood, executive vice president and chief financial officer, Alice Jolla, chief accounting officer, Keith Dolliver, corporate secretary and deputy general counsel, and Brett Iversen, vice president of investor relations, will host a conference call and webcast at 2:30 p.m. Pacific time (5:30 p.m. Eastern time) today to discuss details of the company's performance for the quarter and certain forward-looking information. The session may be accessed at http://www.microsoft.com/enus/investor. The webcast will be available for replay through the close of business on January 29, 2026.",
+      "evidence_ids": [
+        "ev_364d29c3",
+        "ev_3817ae6b",
+        "ev_3a414351",
+        "ev_432dc211",
+        "ev_57440568",
+        "ev_5b908ae0",
+        "ev_5d76c987"
+      ],
+      "section": null,
+      "page_start": 1,
+      "page_end": 1,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.757522702217102,
+      "dense_rank": 9,
+      "dense_score": 0.757522702217102,
+      "rrf_score": 0.01355072463768116,
+      "rank": 14,
+      "bm25_rank": null
+    },
+    {
+      "chunk_id": "chk_ca3f54748ee22e6b",
+      "document_id": "msft_fy26_q3_earnings",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "Dynamics 365 revenue increased 22% (up 17% in constant currency)\n\nXbox content and services revenue decreased 5% (down 7% in constant currency)\n\n# Business Outlook\n\n# Webcast Details\n\nRevenue in More Personal Computing was $13.2 billion and decreased 1% (down 3% in constant currency), with the following business highlights:\n\nWindows OEM and Devices revenue decreased 2% (down 3% in constant currency)\n\n# Constant Currency",
+      "evidence_ids": [
+        "ev_bb1939e3",
+        "ev_c419add8",
+        "ev_cb7e78f1",
+        "ev_cc9e5bcc",
+        "ev_debf58c8",
+        "ev_ed8f37b5",
+        "ev_1f071b74"
+      ],
+      "page_start": 2,
+      "page_end": 3,
+      "section": null,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "bm25_score": 18.11624800945984,
+      "bm25_rank": 10,
+      "rrf_score": 0.013357142857142857,
+      "rank": 15,
+      "dense_rank": null
+    },
+    {
+      "chunk_id": "chk_c10e5e5e3a1e62bb",
+      "document_id": "msft_fy26_q3_investor",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "| Investor Metrics                                          | FY25 Q3   | FY25 Q4   | FY26 Q1   | FY26 Q2   | FY26 Q3     |\n|-----------------------------------------------------------|-----------|-----------|-----------|-----------|-------------|\n| Commercial bookings growth (y/y)                          | 18%/17%   | 37% / 30% | 112%/111% | 230%/228% | (4)% / (6)% |\n| Commercial remaining performance obligation (in billions) | $315      | $368      | $392      | $625      | $627        |\n| Microsoft Cloud revenue (in billions)                     | $42.4     | $46.7     | $49.1     | $51.5     | $54.5       |\n| Microsoft Cloud revenue growth (y/y)                      | 20%/22%   | 27% /25%  | 26%/25%   | 26% /24%  | 29%/25%     |\n| Microsoft Cloud gross margin percentage                   | %69       | 68%       | 68%       | 67%       | 66%         |",
+      "evidence_ids": [
+        "ev_bcfbe922"
+      ],
+      "page_start": 6,
+      "page_end": 6,
+      "section": null,
+      "chunk_type": "table",
+      "metadata": {
+        "version": "v1"
+      },
+      "retrieval_source": "graph"
+    },
+    {
+      "chunk_id": "chk_1ff055032ee6916b",
+      "document_id": "msft_fy26_q4_investor",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "| Investor Metrics                                          | FY25 Q4   | FY26 Q1   | FY26 Q2    | FY26 Q3     | FY26 Q4   |\n|-----------------------------------------------------------|-----------|-----------|------------|-------------|-----------|\n| Commercial bookings growth (y/y)                          | 37%/30%   | 112%/111% | 230% /228% | (4)% / (6)% | 10%/11%   |\n| Commercial remaining performance obligation (in billions) | $368      | $392      | $625       | $627        | $678      |\n| Microsoft Cloud revenue (in billions)                     | $46.7     | $49.1     | $51.5      | $54.5       | $59.3     |\n| Microsoft Cloud revenue growth (y/y)                      | 27% / 25% | 26%/25%   | 26% / 24%  | 29% /25%    | 27%       |\n| Microsoft Cloud gross margin percentage                   | 68%       | 68%       | 67%        | 66%         | 65%       |",
+      "evidence_ids": [
+        "ev_f601d653"
+      ],
+      "page_start": 7,
+      "page_end": 7,
+      "section": null,
+      "chunk_type": "table",
+      "metadata": {
+        "version": "v1"
+      },
+      "retrieval_source": "graph"
+    },
+    {
+      "chunk_id": "chk_6162dbb1c80fff90",
+      "document_id": "msft_fy26_q4_investor",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "| Investor Metrics                                    | FY25 Q4   | FY26 Q1   | FY26 Q2   | FY26 Q3   | FY26 Q4   |\n|-----------------------------------------------------|-----------|-----------|-----------|-----------|-----------|\n| Microsoft 365 Commercial cloud revenue growth (y/y) | 18%/16%   | 17%/15%   | 17%/14%   | 19%/15%   | 14%       |\n| Microsoft 365 Commercial seat growth (y/y)          | 6%        | 6%        | 6%        | 6%        | 6%        |\n| Microsoft 365 Consumer cloud revenue growth (y/y)   | 20%       | 26%/25%   | 29%/27%   | 33%/29%   | 24%/22%   |\n| LinkedIn revenue growth (y/y)                       | 9% / 8%   | 10%/9%    | 11%/10%   | 12%/9%    | 12%/10%   |\n| Dynamics 365 revenue growth (y/y)                   | 23%/21%   | 18%/16%   | 19%/17%   | 22%/17%   | 13%/12%   |",
+      "evidence_ids": [
+        "ev_537fc293"
+      ],
+      "page_start": 9,
+      "page_end": 9,
+      "section": null,
+      "chunk_type": "table",
+      "metadata": {
+        "version": "v1"
+      },
+      "retrieval_source": "graph"
+    },
+    {
+      "chunk_id": "chk_9aaa05ce6ae2cb44",
+      "document_id": "msft_fy26_q4_earnings",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "Operating income was $40.6 billion and increased 18%\n\nThe following table adjusts for the impact from investments in OpenAI and reconciles our financial results reported in accordance with generally accepted accounting principles (GAAP) to non-GAAP financial results. Additional information regarding our non-GAAP definition is provided below. All growth comparisons relate to the corresponding period in the last fiscal year.\n\nRevenue was $90.0 billion and increased 18% (up 17% in constant currency)\n\nREDMOND, Wash. - July 29, 2026 - Microsoft Corp. today announced the following results for the quarter ended June 30, 2026, as compared to the corresponding period of last fiscal year:\n\n\"We delivered a strong quarter to close out the fiscal year, highlighted by Microsoft Cloud revenue of $59.3 billion, up 27% year-over-year,\" said Amy Hood, executive vice president and chief financial officer of Microsoft.\n\nThree Months Ended June 30,\n\nNon-GAAP results exclude the impact from investments in OpenAI, explained in the Non-GAAP Definition section below\n\n# Microsoft Cloud and AI Strength Fuels Fourth Quarter Results\n\n# Business Highlights\n\nSeveral discrete items impacted our financial results in the quarter when compared to our forwardlooking guidance provided on April 29, 2026, resulting in a benefit of $0.27 on diluted earnings per share. These include a $3.2 billion gain from our investment in Anthropic and lower-than-expected expenses related to the Voluntary Retirement Program which were partially offset by severance expense and impairment charges in XBOX. When adjusting for these items, we exceeded expectations across revenue, operating income, and diluted earnings per share.",
+      "evidence_ids": [
+        "ev_2d23db3e",
+        "ev_4b0cff89",
+        "ev_58f1efd0",
+        "ev_7036240b",
+        "ev_8650476d",
+        "ev_8efdaf6c",
+        "ev_938b55ae",
+        "ev_b72e28d8",
+        "ev_e9937e8d",
+        "ev_f2e69855"
+      ],
+      "page_start": 1,
+      "page_end": 1,
+      "section": null,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "retrieval_source": "graph"
+    }
+  ],
+  "context_candidates": [
+    {
+      "chunk_id": "chk_9aaa05ce6ae2cb44",
+      "document_id": "msft_fy26_q4_earnings",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "Operating income was $40.6 billion and increased 18%\n\nThe following table adjusts for the impact from investments in OpenAI and reconciles our financial results reported in accordance with generally accepted accounting principles (GAAP) to non-GAAP financial results. Additional information regarding our non-GAAP definition is provided below. All growth comparisons relate to the corresponding period in the last fiscal year.\n\nRevenue was $90.0 billion and increased 18% (up 17% in constant currency)\n\nREDMOND, Wash. - July 29, 2026 - Microsoft Corp. today announced the following results for the quarter ended June 30, 2026, as compared to the corresponding period of last fiscal year:\n\n\"We delivered a strong quarter to close out the fiscal year, highlighted by Microsoft Cloud revenue of $59.3 billion, up 27% year-over-year,\" said Amy Hood, executive vice president and chief financial officer of Microsoft.\n\nThree Months Ended June 30,\n\nNon-GAAP results exclude the impact from investments in OpenAI, explained in the Non-GAAP Definition section below\n\n# Microsoft Cloud and AI Strength Fuels Fourth Quarter Results\n\n# Business Highlights\n\nSeveral discrete items impacted our financial results in the quarter when compared to our forwardlooking guidance provided on April 29, 2026, resulting in a benefit of $0.27 on diluted earnings per share. These include a $3.2 billion gain from our investment in Anthropic and lower-than-expected expenses related to the Voluntary Retirement Program which were partially offset by severance expense and impairment charges in XBOX. When adjusting for these items, we exceeded expectations across revenue, operating income, and diluted earnings per share.",
+      "evidence_ids": [
+        "ev_2d23db3e",
+        "ev_4b0cff89",
+        "ev_58f1efd0",
+        "ev_7036240b",
+        "ev_8650476d",
+        "ev_8efdaf6c",
+        "ev_938b55ae",
+        "ev_b72e28d8",
+        "ev_e9937e8d",
+        "ev_f2e69855"
+      ],
+      "page_start": 1,
+      "page_end": 1,
+      "section": null,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "retrieval_source": "comparison_coverage",
+      "expansion_type": "retrieved",
+      "expansion_sources": [
+        "retrieved"
+      ]
+    },
+    {
+      "chunk_id": "chk_af55eb0ea5ff2163",
+      "document_id": "msft_fy26_q4_investor",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "| Investor Metrics                                 | FY25 Q4   | FY26 Q1   | FY26 Q2     | FY26 Q3     | FY26 Q4   |\n|--------------------------------------------------|-----------|-----------|-------------|-------------|-----------|\n| Windows OEM and Devices revenue growth (y/y)     | 3%        | 6%        | 1%/0%       | (2)% / (3)% | (7)%      |\n| XBOX content and services revenue growth (y/y)   | 13%/12%   | 1%/0%     | (5)% / (6)% | (5)% / (7)% | (10)%     |\n| Search advertising revenue (ex TAC) growth (y/y) | 21%/20%   | 16%/15%   | 10%/9%      | 12%/9%      | 10%/9%    |",
+      "evidence_ids": [
+        "ev_d51df7c7"
+      ],
+      "section": null,
+      "page_start": 13,
+      "page_end": 13,
+      "chunk_type": "table",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.802294325691801,
+      "dense_rank": 2,
+      "dense_score": 0.802294325691801,
+      "bm25_rank": 1,
+      "rrf_score": 0.037400846113167636,
+      "rank": 1,
+      "evidence_selection_score": 3.7,
+      "expansion_type": "retrieved",
+      "expansion_sources": [
+        "retrieved"
+      ]
+    },
+    {
+      "chunk_id": "chk_f4a1a1629ff77f6f",
+      "document_id": "msft_fy26_q4_investor",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "# FY26 Q4 Segment Highlights: More Personal Computing\n\n# Windows OEM and Devices\n\n# Search\n\n# Appendix\n\nCash flow reconciliation\n\nConstant currency reconciliations\n\nThe following slides provide reconciliations between the GAAP and non-GAAP financial measures presented:\n\nImpact from investments in OpenAl\n\nReconciliation of GAAP and Non-GAAP Financial Measures Our presentation of fourth-quarter performance includes non-GAAP financial measures.\n\n# Three Months Ended June 30,\n\n*Adjustment is the impact from investments in OpenAl",
+      "evidence_ids": [
+        "ev_d6a411cd",
+        "ev_dbb5ba91",
+        "ev_f951e7e7",
+        "ev_5545e11b",
+        "ev_38d0acc6",
+        "ev_51e4ba4b",
+        "ev_6e56b646",
+        "ev_813c6c08",
+        "ev_8a24188e",
+        "ev_41a60549",
+        "ev_b19f8633"
+      ],
+      "page_start": 13,
+      "page_end": 16,
+      "section": null,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "bm25_score": 20.238284613799195,
+      "bm25_rank": 4,
+      "rrf_score": 0.01484375,
+      "rank": 10,
+      "dense_rank": null,
+      "evidence_selection_score": 3.21,
+      "expansion_type": "retrieved",
+      "expansion_sources": [
+        "retrieved"
+      ]
+    },
+    {
+      "chunk_id": "chk_1ff055032ee6916b",
+      "document_id": "msft_fy26_q4_investor",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "| Investor Metrics                                          | FY25 Q4   | FY26 Q1   | FY26 Q2    | FY26 Q3     | FY26 Q4   |\n|-----------------------------------------------------------|-----------|-----------|------------|-------------|-----------|\n| Commercial bookings growth (y/y)                          | 37%/30%   | 112%/111% | 230% /228% | (4)% / (6)% | 10%/11%   |\n| Commercial remaining performance obligation (in billions) | $368      | $392      | $625       | $627        | $678      |\n| Microsoft Cloud revenue (in billions)                     | $46.7     | $49.1     | $51.5      | $54.5       | $59.3     |\n| Microsoft Cloud revenue growth (y/y)                      | 27% / 25% | 26%/25%   | 26% / 24%  | 29% /25%    | 27%       |\n| Microsoft Cloud gross margin percentage                   | 68%       | 68%       | 67%        | 66%         | 65%       |",
+      "evidence_ids": [
+        "ev_f601d653"
+      ],
+      "page_start": 7,
+      "page_end": 7,
+      "section": null,
+      "chunk_type": "table",
+      "metadata": {
+        "version": "v1"
+      },
+      "retrieval_source": "graph",
+      "evidence_selection_score": 2.4058823529411764,
+      "expansion_type": "retrieved",
+      "expansion_sources": [
+        "retrieved"
+      ]
+    },
+    {
+      "chunk_id": "chk_6162dbb1c80fff90",
+      "document_id": "msft_fy26_q4_investor",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "| Investor Metrics                                    | FY25 Q4   | FY26 Q1   | FY26 Q2   | FY26 Q3   | FY26 Q4   |\n|-----------------------------------------------------|-----------|-----------|-----------|-----------|-----------|\n| Microsoft 365 Commercial cloud revenue growth (y/y) | 18%/16%   | 17%/15%   | 17%/14%   | 19%/15%   | 14%       |\n| Microsoft 365 Commercial seat growth (y/y)          | 6%        | 6%        | 6%        | 6%        | 6%        |\n| Microsoft 365 Consumer cloud revenue growth (y/y)   | 20%       | 26%/25%   | 29%/27%   | 33%/29%   | 24%/22%   |\n| LinkedIn revenue growth (y/y)                       | 9% / 8%   | 10%/9%    | 11%/10%   | 12%/9%    | 12%/10%   |\n| Dynamics 365 revenue growth (y/y)                   | 23%/21%   | 18%/16%   | 19%/17%   | 22%/17%   | 13%/12%   |",
+      "evidence_ids": [
+        "ev_537fc293"
+      ],
+      "page_start": 9,
+      "page_end": 9,
+      "section": null,
+      "chunk_type": "table",
+      "metadata": {
+        "version": "v1"
+      },
+      "retrieval_source": "graph",
+      "evidence_selection_score": 2.4055555555555554,
+      "expansion_type": "retrieved",
+      "expansion_sources": [
+        "retrieved"
+      ]
+    },
+    {
+      "chunk_id": "chk_a74dd0d51ddd120a",
+      "document_id": "msft_fy25_annual_annual",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "The Windows operating system is designed to deliver a more personal computing experience for users by enabling consistency of experience, applications, and information across their devices. Windows OEM revenue is impacted significantly by the number of Windows operating system licenses purchased by OEMs, which they pre-install on the devices they sell. In addition to computing device market volume, Windows OEM revenue is impacted by:\n\n# Windows and Devices\n\nOur Enterprise and partner services business competes with a wide range of companies that provide strategy and business planning, application development, and infrastructure services, including multinational consulting firms and small niche businesses focused on specific technologies. Discussion & Analysis\n\ncornerstone of Xbox Game Pass, a subscription service and gaming community with access to a curated\n\ng",
+      "evidence_ids": [
+        "ev_f8eaea41",
+        "ev_f906aed2",
+        "ev_f9b25eb2",
+        "ev_029cbc90",
+        "ev_07e77e5c"
+      ],
+      "section": null,
+      "page_start": 14,
+      "page_end": 15,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.775103211402893,
+      "dense_rank": 5,
+      "dense_score": 0.775103211402893,
+      "bm25_rank": 11,
+      "rrf_score": 0.02946912242686891,
+      "rank": 4,
+      "evidence_selection_score": 1.775,
+      "expansion_type": "retrieved",
+      "expansion_sources": [
+        "retrieved"
+      ]
+    },
+    {
+      "chunk_id": "chk_40bdc511abf71880",
+      "document_id": "msft_fy25_q4_earnings",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "# Fiscal Year 2025 Results\n\nDynamics products and cloud services revenue increased 18% (up 17% in constant currency) driven by Dynamics 365 revenue growth of 23% (up 21% in constant currency)\n\nRevenue in Intelligent Cloud was $29.9 billion and increased 26% (up 25% in constant currency), with the following business highlights:\n\nMicrosoft returned $9.4 billion to shareholders in the form of dividends and share repurchases in the fourth quarter of fiscal year 2025.\n\n# Earnings Release FY25 Q4\n\nRevenue was $76.4 billion and increased 18% (up 17% in constant currency)\n\nGO\n\n\"We closed out the fiscal year with a strong quarter, highlighted by Microsoft Cloud revenue reaching $46.7 billion, up 27% (up 25% in constant currency) year-over-year, \" said Amy Hood, executive vice president and chief financial officer of Microsoft.\n\nWindows OEM and Devices revenue increased 3%",
+      "evidence_ids": [
+        "ev_69a49a52",
+        "ev_6c4a12e2",
+        "ev_7466b2ba",
+        "ev_75d5b25f",
+        "ev_7af2efb7",
+        "ev_832245db",
+        "ev_8755cb02",
+        "ev_97c3708a",
+        "ev_9c522a98"
+      ],
+      "page_start": 1,
+      "page_end": 1,
+      "section": null,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "bm25_score": 18.231068010236406,
+      "bm25_rank": 9,
+      "rrf_score": 0.01594202898550725,
+      "rank": 9,
+      "dense_rank": null,
+      "evidence_selection_score": 1.761111111111111,
+      "expansion_type": "retrieved",
+      "expansion_sources": [
+        "retrieved"
+      ]
+    },
+    {
+      "chunk_id": "chk_cfeeed9d83fc8736",
+      "document_id": "msft_fy26_q1_earnings",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "Windows OEM and Devices revenue increased 6%\n\n# Business Outlook\n\nRevenue in More Personal Computing was $13.8 billion and increased 4%, with the following business highlights:\n\nThis momentum is reflected in stories that showcase how our technology is shaping industries and driving customer success. We share innovation updates on our product blogs across Azure, Microsoft 365, and more on our Official Microsoft blog.\n\nMicrosoft will provide forward-looking guidance in connection with this quarterly earnings announcement on its earnings conference call and webcast.\n\n# Webcast Details\n\nSatya Nadella, chairman and chief executive officer, Amy Hood, executive vice president and chief financial officer, Alice Jolla, chief accounting officer, Keith Dolliver, corporate secretary and deputy general counsel, and Jonathan Neilson, vice president of investor relations, will host a conference call and webcast at 2:30 p.m. Pacific time (5:30 p.m. Eastern time) today to discuss details of the company's performance for the quarter and certain forward-looking information. The session may be accessed at http://www.microsoft.com/en-us/investor. The webcast will be available for replay through the close of business on September 30, 2026.",
+      "evidence_ids": [
+        "ev_1dafaf97",
+        "ev_3a4c8d55",
+        "ev_3c2e54fa",
+        "ev_51637175",
+        "ev_6bf6e97b",
+        "ev_6f2aeeab",
+        "ev_94e89422"
+      ],
+      "section": null,
+      "page_start": 2,
+      "page_end": 2,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.76803195476532,
+      "dense_rank": 7,
+      "dense_score": 0.76803195476532,
+      "rrf_score": 0.013955223880597015,
+      "rank": 11,
+      "bm25_rank": null,
+      "evidence_selection_score": 1.759090909090909,
+      "expansion_type": "retrieved",
+      "expansion_sources": [
+        "retrieved"
+      ]
+    }
+  ],
+  "model_settings": {
+    "model": "qwen/qwen3.8-27b",
+    "provider": "groq",
+    "temperature": 0,
+    "max_tokens": 1024,
+    "use_cross_encoder": false,
+    "memory_regime": "cold_no_memory_no_answer_cache",
+    "indexed_chunks": 782,
+    "documents": 13,
+    "corpus_sha256": "1c19ddac99a3206a16267c346b024bc18a1ca4328e9120312540bb6172b40e94",
+    "benchmark_sha256": "9ada95f637bf8ee5ef63369e3bd743bfb211ff06f29a350634cfad12059e14dd",
+    "code_hashes": {
+      "finance-rag\\orchestration\\abstention.py": "fc44f16f04af6889c3f50eeb5890b97d7b7d6d7706cf398004a3731c71bf6827",
+      "finance-rag\\orchestration\\cag.py": "290b30eacab48cd823b8104f11fc1afb983f36dcfb74192f882e36e034b0d984",
+      "finance-rag\\orchestration\\cag_api.py": "d72f7e9f3af168b93fb570037a44a6fa36b4c7c2afb16f71aff0ec9ffca18594",
+      "finance-rag\\orchestration\\calculator.py": "04b4b9738d37c44a34e85a76c5d9c32ac86eb70274ddeee87040f2426a0d0a35",
+      "finance-rag\\orchestration\\company_memory.py": "c38d4bc853ec2104b4d52c266f086b6a59f6c501f8cea62da678f1c6e1f7025a",
+      "finance-rag\\orchestration\\context_builder.py": "5dfdf2f80b3dbcf8ef8c9f4559b280b070ec445bc5fb8ed3b190c752aa649c2d",
+      "finance-rag\\orchestration\\context_expansion.py": "4d51dd2c414d81eaab653e3f9aafefdc8959387ba7e63c82dd9b5e5163ce671f",
+      "finance-rag\\orchestration\\conversation_memory.py": "1a00bc5cbe6bb1e818a1c8047e85b7c0c8ab3bfc8fbb70e56a089e3aebd43366",
+      "finance-rag\\orchestration\\direct_fact_answer.py": "52f2ef35c99eb4f7cc103cd59fad005503b3aeabd01f5267b33b94a2f6e95172",
+      "finance-rag\\orchestration\\document_scope.py": "4cf63e9bac85e3ac68054afef086a5bf2ed94c5b8c6447d1b4182c991fb5b457",
+      "finance-rag\\orchestration\\evidence_selection.py": "1b98e1ac1b297a65da4c199f79a1689cee7216c7d2ab8d53f220a653b4754054",
+      "finance-rag\\orchestration\\financial_facts.py": "b521212c7f06009eecf7c82ba177e4bdc23ab141add737a70dd15297dd30d050",
+      "finance-rag\\orchestration\\fiscal_periods.py": "5976c71a45c0ed5c636180b0266150c22f57a5b037380096dbf1b1ccace12c18",
+      "finance-rag\\orchestration\\llm_gateway.py": "46e7abe64f89ab732b198587815c21ae0dcc01b091a3061eaa121bb9ccd265be",
+      "finance-rag\\orchestration\\mmr.py": "cdaf32224884293c0061ce1d36b559c4b650efe4bead1574fc7e64e0324237d6",
+      "finance-rag\\orchestration\\query_analyzer.py": "bb3600bf83c8d6c191a56f4611af3d8aa5cbb879ab3573449dbd26cd2ad9b820",
+      "finance-rag\\orchestration\\query_orchestrator.py": "950fa8805b6ef065550896e43c49f2d77001abc4025bf944cf52ec2e34f42037",
+      "finance-rag\\orchestration\\query_rewrite.py": "59ba34e22305818028c0205949bb3f5e7a781bf33cedec4ee77feb24e20e647e",
+      "finance-rag\\orchestration\\self_correction.py": "2d22c444a9e95018c787d65293d19551b2c6ba070aeba6a0a746e04673499db7",
+      "finance-rag\\orchestration\\semantic_cache.py": "5e9fb9078da3cdfb34ebbc45e04dc905b68c90f0543b624f12484ddf3efd195c",
+      "finance-rag\\orchestration\\targeted_retry.py": "d9c3b0c46b06940445df06748333054d7e1a9af9b2a31598980fabb4e6330c31",
+      "finance-rag\\orchestration\\usage_tracking.py": "42ce60d221b9e1a50694b251050549c555401fb1c33cbd3317ee8b819a0bc32f",
+      "finance-rag\\orchestration\\validator.py": "366b721d57cfa4decfee937199685e43789623e566fa2a14a98e23d62395ca3a",
+      "finance-rag\\orchestration\\workflow.py": "cf6761281f2869a4fe663d504dcddc167a49de9b0b80feac0a9baa3cfd0c7e74",
+      "finance-rag\\retrieval\\bm25_retriever.py": "729e73889439c72afa4e70eea77c26a88994ac84aa338687e8265767ff3106b3",
+      "finance-rag\\retrieval\\chunker.py": "f3b50b1fd34fd2b48af7b67f0ab2e6cc700ef2059033fc0be7127626fedef714",
+      "finance-rag\\retrieval\\cross_encoder_reranker.py": "78d666b94ea090d3f0bb7634c6380d42ca587084717da3eb52e691f87ef4d64a",
+      "finance-rag\\retrieval\\hybrid_retriever.py": "769a38cb9ff56740fb1d087347828feb8dab16f17334c2b3b3f1aff6eda99637",
+      "finance-rag\\retrieval\\rrf.py": "bee31118cf77acb6319b68fc666d8b03346b9adbfdb4c4f7e8995a74952216d3",
+      "finance-rag\\verification\\financial_calculation.py": "4becf05c2dc0aa911542daf7926759cf16fe0c6a025c58a8240c97499a81a4c0",
+      "finance-rag\\verification\\operand_binding.py": "7b345287d76c99078f8b079d340e727c153770266c3c45162daf7684ed4e10de",
+      "finance-rag\\verification\\statement_reader.py": "62fa3bca9bbfbbe41ae14931a41ca9728e62bec895333bd5d86947d5ed9e4853",
+      "finance-rag\\verification\\__init__.py": "0cde5bfda09a36436d55c8d5d6173ac1cc0d6618e58a1b47cf3b3602028c77f9",
+      "finance-rag\\graph\\graph_builder.py": "cf480b0a3b5ef1f90695a847f66875a9781d54ce33736c2d1d07cfc35fe14b2f",
+      "finance-rag\\graph\\graph_retriever.py": "8b33a724b7bba9a99992d6b26af4f93b4f53cbcc1e135a1b5fd112c017791e3b",
+      "finance-rag\\graph\\llm_experiment.py": "0cade437a916947cb7eaa00fa6ce6c3cf990063765297e581c5ff9606d3ba892",
+      "finance-rag\\graph\\neo4j_client.py": "396c97771a2aac8a8470bf9817b7d3d3d2647cb880627938d4229d3b6e0bedc8",
+      "finance-rag\\graph\\source_fact_backfill.py": "c3c2341c963deab76c5d282aa8de18376dffe3da46e06f21809b8556865c9d1d",
+      "finance-rag\\graph\\__init__.py": "c0b227fe42cd8468e02c0dc562c559aec0422790982182b85fb45d2fb97c5a64"
+    },
+    "status": "running",
+    "questions": 20,
+    "question_ids": null,
+    "not_held_out": true,
+    "quota_pacing": {
+      "input_tokens_per_window": 8000,
+      "window_seconds": 62,
+      "reservation": "conservative character estimate; observed receipts used after each call"
+    },
+    "statement_tool": "Explicit duration columns and unit captions; up to four statements read as tool evidence separately from the LLM context budget. Exact cells and hashes retained."
+  },
+  "latency_seconds": 64.62372459999824,
+  "quota_wait_seconds": 62.0,
+  "service_latency_excluding_quota_wait_seconds": 2.6237245999982406,
+  "retrieval_telemetry": {
+    "indexed_chunks": 782,
+    "dense_count": 15,
+    "sparse_count": 15,
+    "hybrid_count": 15,
+    "selected_count": 8,
+    "retrieval_latency_ms": 758.0552101135254,
+    "retrieval_calls": [
+      {
+        "counts": {
+          "dense_candidates": 15,
+          "bm25_candidates": 15,
+          "fused_total": 15
+        },
+        "latency": {
+          "dense": 0.7400670051574707,
+          "bm25": 0.017988204956054688,
+          "rrf": 0.0,
+          "total": 0.7580552101135254
+        }
+      }
+    ],
+    "reranker_enabled": false
+  },
+  "review_status": "pending_human_review",
+  "standard_list_price_estimate_usd": 0.005532
+}

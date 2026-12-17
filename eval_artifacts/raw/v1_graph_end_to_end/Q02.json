@@ -1,0 +1,463 @@
+{
+  "question_id": "Q02",
+  "run_id": 1,
+  "config": "v1_hybrid_no_ce",
+  "git_commit_hash": "1891c9a7395451dc8c686f5b110f49be8fa81d6e",
+  "timestamp": "2026-10-14T16:05:11.443384",
+  "query": "What was net income in Q2 FY26?",
+  "category": "direct_factual",
+  "answerable": true,
+  "expected_answer": "$38.458 billion ($38,458 million)",
+  "acceptable_keywords": [
+    "38.458",
+    "38,458",
+    "38.5"
+  ],
+  "relevant_sources": [
+    "PressReleaseFY26Q2.pdf"
+  ],
+  "required_quarters": [
+    "Q2"
+  ],
+  "analysis": {
+    "query": "What was net income in Q2 FY26?",
+    "query_type": "NUMERICAL",
+    "fiscal_periods": [
+      "Q2 FY26"
+    ],
+    "fiscal_periods_inferred": false,
+    "target_metrics": [
+      "net income"
+    ],
+    "document_preference": "earnings",
+    "requires_calculation": true,
+    "requires_visual_reasoning": false,
+    "requires_multi_document": false,
+    "is_conversational": false,
+    "is_conceptual": false
+  },
+  "rewritten_query": "What was net income in Q2 FY26?",
+  "retrieved_candidates_count": 20,
+  "graph_enabled": true,
+  "graph_added_candidates": 0,
+  "retrieved_candidates": [
+    {
+      "rank": 1,
+      "chunk_id": "chk_7131a2c0d8da7550",
+      "document_id": "msft_fy26_q2_investor",
+      "source_file": "msft_fy26_q2_investor",
+      "page": 6,
+      "dense_rank": 14,
+      "bm25_rank": 1,
+      "rrf_score": 0.034392999556933986,
+      "content_preview": "| Investor Metrics                                          | FY25 Q2   | FY25 Q3   | FY25 Q4   | FY26 Q1    | FY26 Q2  "
+    },
+    {
+      "rank": 2,
+      "chunk_id": "chk_a0ecee93cde37276",
+      "document_id": "msft_fy26_q2_investor",
+      "source_file": "msft_fy26_q2_investor",
+      "page": 12,
+      "dense_rank": 13,
+      "bm25_rank": 10,
+      "rrf_score": 0.03218199608610567,
+      "content_preview": "| Investor Metrics                                          | FY25 Q2   | FY25 Q3   | FY25 Q4   | FY26 Q1   | FY26 Q2   "
+    },
+    {
+      "rank": 3,
+      "chunk_id": "chk_101eb15ade7a4f5d",
+      "document_id": "msft_fy26_q2_investor",
+      "source_file": "msft_fy26_q2_investor",
+      "page": 10,
+      "dense_rank": 12,
+      "bm25_rank": 11,
+      "rrf_score": 0.03216940532081377,
+      "content_preview": "| Investor Metrics                                     | FY25 Q2   | FY25 Q3     | FY25 Q4     | FY26 Q1   | FY26 Q2   |"
+    },
+    {
+      "rank": 4,
+      "chunk_id": "chk_c41d3357de75cfd4",
+      "document_id": "msft_fy26_q2_investor",
+      "source_file": "msft_fy26_q2_investor",
+      "page": 3,
+      "dense_rank": 3,
+      "bm25_rank": 2,
+      "rrf_score": 0.030401945724526366,
+      "content_preview": "# Agenda\n\nOther income and expense was $10.0 billion driven by a gain as a result of the OpenAl recapitalization. On a n"
+    },
+    {
+      "rank": 5,
+      "chunk_id": "chk_9f380a7319bba345",
+      "document_id": "msft_fy26_q4_investor",
+      "source_file": "msft_fy26_q4_investor",
+      "page": 6,
+      "dense_rank": 6,
+      "bm25_rank": 3,
+      "rrf_score": 0.030326479076479073,
+      "content_preview": "| Trended Financial Highlights                       | FY25 Q4   | FY26 Q1   | FY26 Q2   | FY26 Q3   | FY26 Q4   |\n|----"
+    },
+    {
+      "rank": 6,
+      "chunk_id": "chk_1ff055032ee6916b",
+      "document_id": "msft_fy26_q4_investor",
+      "source_file": "msft_fy26_q4_investor",
+      "page": 7,
+      "dense_rank": 11,
+      "bm25_rank": 6,
+      "rrf_score": 0.028578211694408877,
+      "content_preview": "| Investor Metrics                                          | FY25 Q4   | FY26 Q1   | FY26 Q2    | FY26 Q3     | FY26 Q4"
+    },
+    {
+      "rank": 7,
+      "chunk_id": "chk_dc24a837076d61c1",
+      "document_id": "msft_fy26_q4_investor",
+      "source_file": "msft_fy26_q4_investor",
+      "page": 11,
+      "dense_rank": 9,
+      "bm25_rank": 19,
+      "rrf_score": 0.026540084388185652,
+      "content_preview": "| Investor Metrics                                     | FY25 Q4     | FY26 Q1   | FY26 Q2   | FY26 Q3   | FY26 Q4   |\n|"
+    },
+    {
+      "rank": 8,
+      "chunk_id": "chk_3423d88d46f240f0",
+      "document_id": "msft_fy26_q2_investor",
+      "source_file": "msft_fy26_q2_investor",
+      "page": 5,
+      "dense_rank": 17,
+      "bm25_rank": 9,
+      "rrf_score": 0.026105778279691322,
+      "content_preview": "Free cash flow was $5.9 billion, down 9%, reflecting higher capital expenditures to support our cloud and Al offerings\n\n"
+    },
+    {
+      "rank": 9,
+      "chunk_id": "chk_af55eb0ea5ff2163",
+      "document_id": "msft_fy26_q4_investor",
+      "source_file": "msft_fy26_q4_investor",
+      "page": 13,
+      "dense_rank": 18,
+      "bm25_rank": 17,
+      "rrf_score": 0.025226856476856477,
+      "content_preview": "| Investor Metrics                                 | FY25 Q4   | FY26 Q1   | FY26 Q2     | FY26 Q3     | FY26 Q4   |\n|--"
+    },
+    {
+      "rank": 10,
+      "chunk_id": "chk_a0219db616702530",
+      "document_id": "msft_fy26_q2_investor",
+      "source_file": "msft_fy26_q2_investor",
+      "page": 4,
+      "dense_rank": null,
+      "bm25_rank": 5,
+      "rrf_score": 0.01769230769230769,
+      "content_preview": "|                                           | GAAP and CC results   | GAAP and CC results   | GAAP and CC results   | No"
+    },
+    {
+      "rank": 11,
+      "chunk_id": "chk_7a135a2eaeb4cd48",
+      "document_id": "msft_fy25_q2_earnings",
+      "source_file": "msft_fy25_q2_earnings",
+      "page": 1,
+      "dense_rank": null,
+      "bm25_rank": 4,
+      "rrf_score": 0.0171875,
+      "content_preview": "Microsoft 365 Consumer products and cloud services revenue increased 8% driven by Microsoft 365 Consumer cloud revenue g"
+    },
+    {
+      "rank": 12,
+      "chunk_id": "chk_641b25bb841c21be",
+      "document_id": "msft_fy26_q2_earnings",
+      "source_file": "PressReleaseFY26Q2.pdf",
+      "page": 1,
+      "dense_rank": 10,
+      "bm25_rank": null,
+      "rrf_score": 0.016428571428571428,
+      "content_preview": "| ($ in millions, except per share amounts)          | Net Income   | Diluted Earnings per Share   |\n|------------------"
+    },
+    {
+      "rank": 13,
+      "chunk_id": "chk_ffbd084d422bcc0c",
+      "document_id": "msft_fy26_q2_investor",
+      "source_file": "msft_fy26_q2_investor",
+      "page": 11,
+      "dense_rank": 2,
+      "bm25_rank": null,
+      "rrf_score": 0.01532258064516129,
+      "content_preview": "# FY26 Q2 Segment Overview: More Personal Computing\n\n# Results\n\nGross margin dollars grew 2% (increased 1% CC) and gross"
+    },
+    {
+      "rank": 14,
+      "chunk_id": "chk_ebc7739a89e3aefb",
+      "document_id": "msft_fy26_q4_investor",
+      "source_file": "msft_fy26_q4_investor",
+      "page": 4,
+      "dense_rank": 4,
+      "bm25_rank": null,
+      "rrf_score": 0.015273437499999999,
+      "content_preview": "| ($ in billions, except per share amounts)   | FY26 Q4   | Growth   | CC Growth*   |\n|---------------------------------"
+    },
+    {
+      "rank": 15,
+      "chunk_id": "chk_5ef62f13a8eeb3b0",
+      "document_id": "msft_fy25_annual_annual",
+      "source_file": "msft_fy25_annual_annual",
+      "page": 28,
+      "dense_rank": null,
+      "bm25_rank": 7,
+      "rrf_score": 0.014925373134328358,
+      "content_preview": "Interest and dividends income decreased primarily due to lower portfolio balances. Interest expense decreased primarily "
+    },
+    {
+      "rank": 16,
+      "chunk_id": "chk_26a0615694e0d15a",
+      "document_id": "msft_fy25_q4_earnings",
+      "source_file": "msft_fy25_q4_earnings",
+      "page": 2,
+      "dense_rank": 7,
+      "bm25_rank": null,
+      "rrf_score": 0.014589552238805968,
+      "content_preview": "| ($ in millions, except per share amounts)   | Revenue   | Operating Income   | Net Income   | Diluted Earnings per Sha"
+    },
+    {
+      "rank": 17,
+      "chunk_id": "chk_c581c841518fda26",
+      "document_id": "msft_fy26_q1_investor",
+      "source_file": "msft_fy26_q1_investor",
+      "page": 15,
+      "dense_rank": 8,
+      "bm25_rank": null,
+      "rrf_score": 0.014374999999999999,
+      "content_preview": "| ($ in millions, except per share amounts)          | Other Income and Expense   | Effective Tax Rate   | Net Income   "
+    },
+    {
+      "rank": 18,
+      "chunk_id": "chk_fffc3ea242d3f33c",
+      "document_id": "msft_fy26_q2_earnings",
+      "source_file": "PressReleaseFY26Q2.pdf",
+      "page": 3,
+      "dense_rank": 20,
+      "bm25_rank": null,
+      "rrf_score": 0.014374999999999999,
+      "content_preview": "| ($ in millions, except per share amounts)   | Revenue   | Operating Income   | Net Income   | Diluted Earnings per Sha"
+    },
+    {
+      "rank": 19,
+      "chunk_id": "chk_c10e5e5e3a1e62bb",
+      "document_id": "msft_fy26_q3_investor",
+      "source_file": "msft_fy26_q3_investor",
+      "page": 6,
+      "dense_rank": null,
+      "bm25_rank": 8,
+      "rrf_score": 0.014374999999999999,
+      "content_preview": "| Investor Metrics                                          | FY25 Q3   | FY25 Q4   | FY26 Q1   | FY26 Q2   | FY26 Q3   "
+    },
+    {
+      "rank": 20,
+      "chunk_id": "chk_635e7054e432c559",
+      "document_id": "msft_fy26_q2_earnings",
+      "source_file": "PressReleaseFY26Q2.pdf",
+      "page": 3,
+      "dense_rank": 19,
+      "bm25_rank": null,
+      "rrf_score": 0.013924050632911394,
+      "content_preview": "Impact from investments in OpenAI. In the second quarter of fiscal year 2026, net income and diluted earnings per share "
+    }
+  ],
+  "reranked_chunks": [
+    {
+      "rank": 1,
+      "chunk_id": "chk_7131a2c0d8da7550",
+      "document_id": "msft_fy26_q2_investor",
+      "source_file": "msft_fy26_q2_investor",
+      "page": 6,
+      "cross_encoder_score": null,
+      "content_preview": "| Investor Metrics                                          | FY25 Q2   | FY25 Q3   | FY25 Q4   | FY26 Q1    | FY26 Q2  "
+    },
+    {
+      "rank": 2,
+      "chunk_id": "chk_a0ecee93cde37276",
+      "document_id": "msft_fy26_q2_investor",
+      "source_file": "msft_fy26_q2_investor",
+      "page": 12,
+      "cross_encoder_score": null,
+      "content_preview": "| Investor Metrics                                          | FY25 Q2   | FY25 Q3   | FY25 Q4   | FY26 Q1   | FY26 Q2   "
+    },
+    {
+      "rank": 3,
+      "chunk_id": "chk_101eb15ade7a4f5d",
+      "document_id": "msft_fy26_q2_investor",
+      "source_file": "msft_fy26_q2_investor",
+      "page": 10,
+      "cross_encoder_score": null,
+      "content_preview": "| Investor Metrics                                     | FY25 Q2   | FY25 Q3     | FY25 Q4     | FY26 Q1   | FY26 Q2   |"
+    },
+    {
+      "rank": 4,
+      "chunk_id": "chk_c41d3357de75cfd4",
+      "document_id": "msft_fy26_q2_investor",
+      "source_file": "msft_fy26_q2_investor",
+      "page": 3,
+      "cross_encoder_score": null,
+      "content_preview": "# Agenda\n\nOther income and expense was $10.0 billion driven by a gain as a result of the OpenAl recapitalization. On a n"
+    }
+  ],
+  "expanded_context": "SOURCE 1 [Directly Retrieved | Type: Primary Financial Table]\nEvidence IDs: ev_9efb0e31\nDocument: msft_fy26_q2_investor\nPage: 6\nSection: None\nContent:\n| Investor Metrics                                          | FY25 Q2   | FY25 Q3   | FY25 Q4   | FY26 Q1    | FY26 Q2    |\n|-----------------------------------------------------------|-----------|-----------|-----------|------------|------------|\n| Commercial bookings growth (y/y)                          | 67% / 75% | 18% /17%  | 37% / 30% | 112% /111% | 230%/ 228% |\n| Commercial remaining performance obligation (in billions) | $298      | $315      | $368      | $392       | $625       |\n| Microsoft Cloud revenue (in billions)                     | $40.9     | $42.4     | $46.7     | $49.1      | $51.5      |\n| Microsoft Cloud revenue growth (y/y)                      | 21%       | 20%/22%   | 27% / 25% | 26% /25%   | 26%/24%    |\n| Microsoft Cloud gross margin percentage                   | 70%       | %69       | 68%       | 68%        | 67%        |\n\nSOURCE 2 [Directly Retrieved | Type: Primary Financial Table]\nEvidence IDs: ev_78c01124\nDocument: msft_fy26_q2_investor\nPage: 10\nSection: None\nContent:\n| Investor Metrics                                     | FY25 Q2   | FY25 Q3     | FY25 Q4     | FY26 Q1   | FY26 Q2   |\n|------------------------------------------------------|-----------|-------------|-------------|-----------|-----------|\n| Azure and other cloud services revenue growth (y/y)  | 31%       | 33% /35%    | 39%         | 40%/39%   | 39%/38%   |\n| Trended Revenue Growth                               |           |             |             |           |           |\n| Server products revenue growth (y/y)                 | (3)%      | (6)% / (4)% | (2)% / (3)% | 1%/0%     | 2%/1%     |\n| Enterprise and partner services revenue growth (y/y) | (1)%      | 5%/6%       | 7%/6%       | 5%/3%     | 8% / 7%   |\n\nSOURCE 3 [Directly Retrieved | Type: Investor Presentation Slide]\nEvidence IDs: ev_f7038bd2, ev_08808a4e, ev_262db1a6, ev_424dc3f9, ev_480a002c, ev_50f9463b, ev_602632f9, ev_62ea8c7f, ev_6435a909\nDocument: msft_fy26_q2_investor\nPage: 3\nSection: None\nContent:\n# Agenda\n\nOther income and expense was $10.0 billion driven by a gain as a result of the OpenAl recapitalization. On a nonGAAP basis, results were $(0.0) billion as interest income was offset by interest expense, losses on investments and derivatives, and foreign currency remeasurement.\n\n# Summary of Results\n\n# FY26 Q2 Financial Summary\n\nCost of revenue increased 19% (up 18% CC) driven by growth in Microsoft Cloud\n\nDiluted earnings per share was $5.16, up 60% (up 58% CC). On a non-GAAP basis, EPS was $4.14, up 24% (up 21% CC).\n\nOperating income grew 21% (up 19% CC)\n\nGross margin increased 16% (up 14% CC) with growth across all segments. Gross margin percentage decreased slightly driven by continued investments in Al infrastructure and growing Al product usage, partially offset by efficiency gains across the Microsoft Cloud and sales mix shift to higher margin businesses.\n\nRevenue increased 17% (up 15% CC) driven by Intelligent Cloud and Productivity and Business Processes, partially offset by More Personal Computing\n",
+  "sources": [
+    {
+      "chunk_id": "chk_7131a2c0d8da7550",
+      "document_id": "msft_fy26_q2_investor",
+      "file": "msft_fy26_q2_investor.pdf",
+      "page": 6,
+      "section": null,
+      "content": "| Investor Metrics                                          | FY25 Q2   | FY25 Q3   | FY25 Q4   | FY26 Q1    | FY26 Q2    |\n|-----------------------------------------------------------|-----------|-----------|-----------|------------|------------|\n| Commercial bookings growth (y/y)                          | 67% / 75% | 18% /17%  | 37% / 30% | 112% /111% | 230%/ 228% |\n| Commercial remaining performance obligation (in billions) | $298      | $315      | $368      | $392       | $625       |\n| Microsoft Cloud revenue (in billions)                     | $40.9     | $42.4     | $46.7     | $49.1      | $51.5      |\n| Microsoft Cloud revenue growth (y/y)                      | 21%       | 20%/22%   | 27% / 25% | 26% /25%   | 26%/24%    |\n| Microsoft Cloud gross margin percentage                   | 70%       | %69       | 68%       | 68%        | 67%        |",
+      "evidence_ids": [
+        "ev_9efb0e31"
+      ]
+    },
+    {
+      "chunk_id": "chk_a0ecee93cde37276",
+      "document_id": "msft_fy26_q2_investor",
+      "file": "msft_fy26_q2_investor.pdf",
+      "page": 12,
+      "section": null,
+      "content": "| Investor Metrics                                          | FY25 Q2   | FY25 Q3   | FY25 Q4   | FY26 Q1   | FY26 Q2     |\n|-----------------------------------------------------------|-----------|-----------|-----------|-----------|-------------|\n| Windows OEM and Devices revenue growth (y/y)              | 4%        | 3%        | 3%        | 6%        | 1%/0%       |\n| Xbox content and services revenue growth (y/y)            | 2%        | 8%/9%     | 13%/12%   | 1%/ 0%    | (5)% / (6)% |\n| Search and news advertising revenue (ex TAC) growth (y/y) | 21%/20%   | 21% / 23% | 21%/20%   | 16%/15%   | 10%/9%      |",
+      "evidence_ids": [
+        "ev_3526e18f"
+      ]
+    },
+    {
+      "chunk_id": "chk_101eb15ade7a4f5d",
+      "document_id": "msft_fy26_q2_investor",
+      "file": "msft_fy26_q2_investor.pdf",
+      "page": 10,
+      "section": null,
+      "content": "| Investor Metrics                                     | FY25 Q2   | FY25 Q3     | FY25 Q4     | FY26 Q1   | FY26 Q2   |\n|------------------------------------------------------|-----------|-------------|-------------|-----------|-----------|\n| Azure and other cloud services revenue growth (y/y)  | 31%       | 33% /35%    | 39%         | 40%/39%   | 39%/38%   |\n| Trended Revenue Growth                               |           |             |             |           |           |\n| Server products revenue growth (y/y)                 | (3)%      | (6)% / (4)% | (2)% / (3)% | 1%/0%     | 2%/1%     |\n| Enterprise and partner services revenue growth (y/y) | (1)%      | 5%/6%       | 7%/6%       | 5%/3%     | 8% / 7%   |",
+      "evidence_ids": [
+        "ev_78c01124"
+      ]
+    },
+    {
+      "chunk_id": "chk_c41d3357de75cfd4",
+      "document_id": "msft_fy26_q2_investor",
+      "file": "msft_fy26_q2_investor.pdf",
+      "page": 3,
+      "section": null,
+      "content": "# Agenda\n\nOther income and expense was $10.0 billion driven by a gain as a result of the OpenAl recapitalization. On a nonGAAP basis, results were $(0.0) billion as interest income was offset by interest expense, losses on investments and derivatives, and foreign currency remeasurement.\n\n# Summary of Results\n\n# FY26 Q2 Financial Summary\n\nCost of revenue increased 19% (up 18% CC) driven by growth in Microsoft Cloud\n\nDiluted earnings per share was $5.16, up 60% (up 58% CC). On a non-GAAP basis, EPS was $4.14, up 24% (up 21% CC).\n\nOperating income grew 21% (up 19% CC)\n\nGross margin increased 16% (up 14% CC) with growth across all segments. Gross margin percentage decreased slightly driven by continued investments in Al infrastructure and growing Al product usage, partially offset by efficiency gains across the Microsoft Cloud and sales mix shift to higher margin businesses.\n\nRevenue increased 17% (up 15% CC) driven by Intelligent Cloud and Productivity and Business Processes, partially offset by More Personal Computing",
+      "evidence_ids": [
+        "ev_f7038bd2",
+        "ev_08808a4e",
+        "ev_262db1a6",
+        "ev_424dc3f9",
+        "ev_480a002c",
+        "ev_50f9463b",
+        "ev_602632f9",
+        "ev_62ea8c7f",
+        "ev_6435a909"
+      ]
+    }
+  ],
+  "calculation_plan": {
+    "operation": "none",
+    "inputs": {}
+  },
+  "generated_answer": "I can't provide a reliable answer because the available evidence does not sufficiently support the requested claim.",
+  "citations": [
+    {
+      "chunk_id": "chk_7131a2c0d8da7550",
+      "document_id": "msft_fy26_q2_investor",
+      "file": "msft_fy26_q2_investor.pdf",
+      "page": 6,
+      "section": null,
+      "content": "| Investor Metrics                                          | FY25 Q2   | FY25 Q3   | FY25 Q4   | FY26 Q1    | FY26 Q2    |\n|-----------------------------------------------------------|-----------|-----------|-----------|------------|------------|\n| Commercial bookings growth (y/y)                          | 67% / 75% | 18% /17%  | 37% / 30% | 112% /111% | 230%/ 228% |\n| Commercial remaining performance obligation (in billions) | $298      | $315      | $368      | $392       | $625       |\n| Microsoft Cloud revenue (in billions)                     | $40.9     | $42.4     | $46.7     | $49.1      | $51.5      |\n| Microsoft Cloud revenue growth (y/y)                      | 21%       | 20%/22%   | 27% / 25% | 26% /25%   | 26%/24%    |\n| Microsoft Cloud gross margin percentage                   | 70%       | %69       | 68%       | 68%        | 67%        |",
+      "evidence_ids": [
+        "ev_9efb0e31"
+      ]
+    },
+    {
+      "chunk_id": "chk_a0ecee93cde37276",
+      "document_id": "msft_fy26_q2_investor",
+      "file": "msft_fy26_q2_investor.pdf",
+      "page": 12,
+      "section": null,
+      "content": "| Investor Metrics                                          | FY25 Q2   | FY25 Q3   | FY25 Q4   | FY26 Q1   | FY26 Q2     |\n|-----------------------------------------------------------|-----------|-----------|-----------|-----------|-------------|\n| Windows OEM and Devices revenue growth (y/y)              | 4%        | 3%        | 3%        | 6%        | 1%/0%       |\n| Xbox content and services revenue growth (y/y)            | 2%        | 8%/9%     | 13%/12%   | 1%/ 0%    | (5)% / (6)% |\n| Search and news advertising revenue (ex TAC) growth (y/y) | 21%/20%   | 21% / 23% | 21%/20%   | 16%/15%   | 10%/9%      |",
+      "evidence_ids": [
+        "ev_3526e18f"
+      ]
+    },
+    {
+      "chunk_id": "chk_101eb15ade7a4f5d",
+      "document_id": "msft_fy26_q2_investor",
+      "file": "msft_fy26_q2_investor.pdf",
+      "page": 10,
+      "section": null,
+      "content": "| Investor Metrics                                     | FY25 Q2   | FY25 Q3     | FY25 Q4     | FY26 Q1   | FY26 Q2   |\n|------------------------------------------------------|-----------|-------------|-------------|-----------|-----------|\n| Azure and other cloud services revenue growth (y/y)  | 31%       | 33% /35%    | 39%         | 40%/39%   | 39%/38%   |\n| Trended Revenue Growth                               |           |             |             |           |           |\n| Server products revenue growth (y/y)                 | (3)%      | (6)% / (4)% | (2)% / (3)% | 1%/0%     | 2%/1%     |\n| Enterprise and partner services revenue growth (y/y) | (1)%      | 5%/6%       | 7%/6%       | 5%/3%     | 8% / 7%   |",
+      "evidence_ids": [
+        "ev_78c01124"
+      ]
+    },
+    {
+      "chunk_id": "chk_c41d3357de75cfd4",
+      "document_id": "msft_fy26_q2_investor",
+      "file": "msft_fy26_q2_investor.pdf",
+      "page": 3,
+      "section": null,
+      "content": "# Agenda\n\nOther income and expense was $10.0 billion driven by a gain as a result of the OpenAl recapitalization. On a nonGAAP basis, results were $(0.0) billion as interest income was offset by interest expense, losses on investments and derivatives, and foreign currency remeasurement.\n\n# Summary of Results\n\n# FY26 Q2 Financial Summary\n\nCost of revenue increased 19% (up 18% CC) driven by growth in Microsoft Cloud\n\nDiluted earnings per share was $5.16, up 60% (up 58% CC). On a non-GAAP basis, EPS was $4.14, up 24% (up 21% CC).\n\nOperating income grew 21% (up 19% CC)\n\nGross margin increased 16% (up 14% CC) with growth across all segments. Gross margin percentage decreased slightly driven by continued investments in Al infrastructure and growing Al product usage, partially offset by efficiency gains across the Microsoft Cloud and sales mix shift to higher margin businesses.\n\nRevenue increased 17% (up 15% CC) driven by Intelligent Cloud and Productivity and Business Processes, partially offset by More Personal Computing",
+      "evidence_ids": [
+        "ev_f7038bd2",
+        "ev_08808a4e",
+        "ev_262db1a6",
+        "ev_424dc3f9",
+        "ev_480a002c",
+        "ev_50f9463b",
+        "ev_602632f9",
+        "ev_62ea8c7f",
+        "ev_6435a909"
+      ]
+    }
+  ],
+  "validation": {
+    "status": "PASS",
+    "question": "What was net income in Q2 FY26?",
+    "citation_results": [],
+    "numerical_validation": {
+      "status": "PASS",
+      "issues": []
+    },
+    "period_validation": {
+      "status": "PASS",
+      "issues": []
+    },
+    "evidence_grounding": "PASS",
+    "issues": [],
+    "validated_evidence_ids": [
+      "ev_602632f9",
+      "ev_6435a909",
+      "ev_f7038bd2",
+      "ev_50f9463b",
+      "ev_3526e18f",
+      "ev_480a002c",
+      "ev_9efb0e31",
+      "ev_262db1a6",
+      "ev_78c01124",
+      "ev_62ea8c7f",
+      "ev_424dc3f9",
+      "ev_08808a4e"
+    ]
+  },
+  "retry_count": 1,
+  "abstention": {
+    "abstained": true,
+    "reason": "INSUFFICIENT_EVIDENCE",
+    "message": "I can't provide a reliable answer because the available evidence does not sufficiently support the requested claim.",
+    "final_validation_status": "PASS",
+    "original_answer": "Insufficient evidence to answer this question."
+  },
+  "is_abstained": true,
+  "latency": {
+    "retrieval": 2.265611410140991,
+    "reranking": 0.0,
+    "expansion": 0.9261353015899658,
+    "generation": 0.805431604385376,
+    "validation": 10.315105199813843,
+    "total": 14.313071250915527
+  }
+}

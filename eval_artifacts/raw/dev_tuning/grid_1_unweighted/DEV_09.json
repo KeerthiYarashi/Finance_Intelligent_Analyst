@@ -1,0 +1,125 @@
+{
+  "question_id": "DEV_09",
+  "question": "What was Amazon Web Services (AWS) revenue in Q2 FY26?",
+  "answerable": false,
+  "gold_answer": "Not available in corpus",
+  "generated_answer": "The provided context does not contain verified data regarding Amazon Web Services (AWS) revenue. The documents exclusively cover Microsoft's financial performance (e.g., Azure, Microsoft Cloud, Microsoft 365). Therefore, the evidence is insufficient to answer this question.",
+  "verdict": "Incorrect",
+  "is_valid": false,
+  "is_abstained": false,
+  "retrieved_candidates": [
+    {
+      "chunk_id": "chk_101eb15ade7a4f5d",
+      "document_id": "msft_fy26_q2_investor",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "| Investor Metrics                                     | FY25 Q2   | FY25 Q3     | FY25 Q4     | FY26 Q1   | FY26 Q2   |\n|------------------------------------------------------|-----------|-------------|-------------|-----------|-----------|\n| Azure and other cloud services revenue growth (y/y)  | 31%       | 33% /35%    | 39%         | 40%/39%   | 39%/38%   |\n| Trended Revenue Growth                               |           |             |             |           |           |\n| Server products revenue growth (y/y)                 | (3)%      | (6)% / (4)% | (2)% / (3)% | 1%/0%     | 2%/1%     |\n| Enterprise and partner services revenue growth (y/y) | (1)%      | 5%/6%       | 7%/6%       | 5%/3%     | 8% / 7%   |",
+      "evidence_ids": [
+        "ev_78c01124"
+      ],
+      "section": null,
+      "page_start": 10,
+      "page_end": 10,
+      "chunk_type": "table",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.767148343664605,
+      "dense_rank": 2,
+      "dense_score": 0.767148343664605,
+      "bm25_rank": 1,
+      "rrf_score": 0.037400846113167636,
+      "rank": 1
+    },
+    {
+      "chunk_id": "chk_7131a2c0d8da7550",
+      "document_id": "msft_fy26_q2_investor",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "| Investor Metrics                                          | FY25 Q2   | FY25 Q3   | FY25 Q4   | FY26 Q1    | FY26 Q2    |\n|-----------------------------------------------------------|-----------|-----------|-----------|------------|------------|\n| Commercial bookings growth (y/y)                          | 67% / 75% | 18% /17%  | 37% / 30% | 112% /111% | 230%/ 228% |\n| Commercial remaining performance obligation (in billions) | $298      | $315      | $368      | $392       | $625       |\n| Microsoft Cloud revenue (in billions)                     | $40.9     | $42.4     | $46.7     | $49.1      | $51.5      |\n| Microsoft Cloud revenue growth (y/y)                      | 21%       | 20%/22%   | 27% / 25% | 26% /25%   | 26%/24%    |\n| Microsoft Cloud gross margin percentage                   | 70%       | %69       | 68%       | 68%        | 67%        |",
+      "evidence_ids": [
+        "ev_9efb0e31"
+      ],
+      "section": null,
+      "page_start": 6,
+      "page_end": 6,
+      "chunk_type": "table",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.746665194829394,
+      "dense_rank": 7,
+      "dense_score": 0.746665194829394,
+      "bm25_rank": 4,
+      "rrf_score": 0.035132929104477614,
+      "rank": 2
+    },
+    {
+      "chunk_id": "chk_7a135a2eaeb4cd48",
+      "document_id": "msft_fy25_q2_earnings",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "Microsoft 365 Consumer products and cloud services revenue increased 8% driven by Microsoft 365 Consumer cloud revenue growth of 8%\n\n# Earnings Release FY25 Q2\n\nDynamics products and cloud services revenue increased 15% (up 14% in constant currency) driven by Dynamics 365 revenue growth of 19% (up 18% in constant currency)\n\nOperating income was $31.7 billion and increased 17% (up 16% in constant currency)\n\n# Browse Prior Earnings Releases:\n\n# Environmental, Social, and Governance (ESG)\n\nLinkedIn revenue increased 9%\n\nRevenue in Intelligent Cloud was $25.5 billion and increased 19%, with the following business highlights:\n\nRESET FILTER\n\nInvestor Relations \ue70d\n\nMicrosoft returned $9.7 billion to shareholders in the form of dividends and share repurchases in the second quarter of fiscal year 2025.\n\nGO\n\n# Constant Currency\n\nNet income was $24.1 billion and increased 10%\n\n\"This quarter Microsoft Cloud revenue was $40.9 billion, up 21% year-over-year, \" said Amy Hood, executive vice president and chief financial officer of Microsoft. \"We remain committed to balancing operational discipline with continued investments in our cloud and AI infrastructure. \"",
+      "evidence_ids": [
+        "ev_8fb74920",
+        "ev_9d6e3731",
+        "ev_a7c906c6",
+        "ev_ae1b11f7",
+        "ev_af01b45c",
+        "ev_af8a2658",
+        "ev_b396d152",
+        "ev_b4438c0c",
+        "ev_bcaffef6",
+        "ev_c663d0f7",
+        "ev_cb8f2f70",
+        "ev_d32d6cce",
+        "ev_e18ca8db",
+        "ev_ef2576c3",
+        "ev_fe8c90c9"
+      ],
+      "section": null,
+      "page_start": 1,
+      "page_end": 1,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.742382184125056,
+      "dense_rank": 10,
+      "dense_score": 0.742382184125056,
+      "bm25_rank": 9,
+      "rrf_score": 0.031656314699792965,
+      "rank": 3
+    },
+    {
+      "chunk_id": "chk_dc24a837076d61c1",
+      "document_id": "msft_fy26_q4_investor",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "| Investor Metrics                                     | FY25 Q4     | FY26 Q1   | FY26 Q2   | FY26 Q3   | FY26 Q4   |\n|------------------------------------------------------|-------------|-----------|-----------|-----------|-----------|\n| Azure and other cloud services revenue growth (y/y)  | 39%         | 40%/39%   | 39% / 38% | 40%/39%   | 43%       |\n| Trended Revenue Growth                               |             |           |           |           |           |\n| Server products revenue growth (y/y)                 | (2)% / (3)% | 1%/0%     | 2%/1%     | 1% / (3)% | 0% /(1)%  |\n| Enterprise and partner services revenue growth (y/y) | 7%/6%       | 5%/3%     | 8% / 7%   | 7% / 4%   | 6%/5%     |",
+      "evidence_ids": [
+        "ev_08b88cb3"
+      ],
+      "section": null,
+      "page_start": 11,
+      "page_end": 11,
+      "chunk_type": "table",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.769011272846982,
+      "dense_rank": 1,
+      "dense_score": 0.769011272846982,
+      "bm25_rank": 3,
+      "rrf_score": 0.031540463179807444,
+      "rank": 4
+    }
+  ],
+  "latency": {
+    "total": 29.126559019088745,
+    "retrieval": 2.0208451747894287,
+    "expansion": 0.7761280536651611,
+    "generation": 26.329585790634155,
+    "validation": 0.0
+  }
+}

@@ -1,0 +1,1183 @@
+{
+  "id": "Q16",
+  "question": "Was a per-share dividend amount and record date declared?",
+  "query": "Was a per-share dividend amount and record date declared?",
+  "analysis": {
+    "query": "Was a per-share dividend amount and record date declared?",
+    "query_type": "FACTUAL",
+    "fiscal_periods": [],
+    "fiscal_periods_inferred": false,
+    "target_metrics": [],
+    "document_preference": "any",
+    "requires_calculation": false,
+    "direct_fact_lookup": false,
+    "requires_visual_reasoning": false,
+    "requires_multi_document": false,
+    "is_conversational": false,
+    "is_conceptual": false,
+    "is_summary": false
+  },
+  "sources": [
+    {
+      "chunk_id": "chk_11ce5177d5b662a0",
+      "document_id": "msft_fy25_annual_annual",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "| Declaration Date   | Record Date       | Payment Date      | Dividend Per Share   | Amount        |\n|--------------------|-------------------|-------------------|----------------------|---------------|\n| Fiscal Year 2025   |                   |                   |                      | (In millions) |\n| September 16, 2024 | November 21, 2024 | December 12, 2024 | $ 0.83               | $ 6,170       |\n| December 3, 2024   | February 20, 2025 | March 13, 2025    | 0.83                 | 6,169         |\n| March 11, 2025     | May 15, 2025      | June 12, 2025     | 0.83                 | 6,169         |",
+      "evidence_ids": [
+        "ev_b4809cc0"
+      ],
+      "section": null,
+      "page_start": 66,
+      "page_end": 66,
+      "chunk_type": "table",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.848518568453959,
+      "dense_rank": 1,
+      "dense_score": 0.848518568453959,
+      "bm25_rank": 1,
+      "rrf_score": 0.03770491803278688,
+      "rank": 1,
+      "evidence_selection_score": 1.75,
+      "expansion_type": "retrieved",
+      "expansion_sources": [
+        "retrieved"
+      ],
+      "page": 66
+    },
+    {
+      "chunk_id": "chk_b1113666f5c459ad",
+      "document_id": "msft_fy25_annual_annual",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "| Declaration Date   | Record Date       | Payment Date       | Dividend Per Share   | Amount        |\n|--------------------|-------------------|--------------------|----------------------|---------------|\n| Fiscal Year 2025   |                   |                    |                      | (In millions) |\n| September 16, 2024 | November 21, 2024 | December 12, 2024  | $ 0.83               | $ 6,170       |\n| December 3, 2024   | February 20, 2025 | March 13, 2025     | 0.83                 | 6,169         |\n| March 11, 2025     | May 15, 2025      | June 12, 2025      | 0.83                 | 6,169         |\n| June 10, 2025      | August 21, 2025   | September 11, 2025 | 0.83                 | 6,170         |\n| Total              |                   |                    | $ 3.32               | $ 24,678      |\n| Fiscal Year 2024   |                   |                    |                      |               |\n| September 19, 2023 | November 16, 2023 | December 14, 2023  | $ 0.75               | $ 5,574       |\n| November 28, 2023  | February 15, 2024 | March 14, 2024     | 0.75                 | 5,573         |\n| March 12, 2024     | May 16, 2024      | June 13, 2024      | 0.75                 | 5,574         |\n| June 12, 2024      | August 15, 2024   | September 12, 2024 | 0.75                 | 5,574         |\n| Total              |                   |                    | $ 3.00               | $ 22,295      |",
+      "evidence_ids": [
+        "ev_d125e2f2"
+      ],
+      "section": null,
+      "page_start": 7,
+      "page_end": 7,
+      "chunk_type": "table",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.837040543556219,
+      "dense_rank": 2,
+      "dense_score": 0.837040543556219,
+      "bm25_rank": 3,
+      "rrf_score": 0.036802355350742444,
+      "rank": 2,
+      "evidence_selection_score": 1.7,
+      "expansion_type": "retrieved",
+      "expansion_sources": [
+        "retrieved"
+      ],
+      "page": 7
+    },
+    {
+      "chunk_id": "chk_990f72efc8d0772a",
+      "document_id": "msft_fy25_annual_annual",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "During fiscal years 2025 and 2024, our Board of Directors declared dividends totaling $24.7 billion and $22.3 billion, respectively. We intend to continue returning capital to shareholders in the form of dividends, subject to declaration by our Board of Directors. Refer to Note 15 - Stockholders' Equity of the Notes to Financial Statements.\n\n# Share Repurchases\n\n# Microsoft Experience Centers, and certain equipment. We have not engaged in any related party transactions Annual Report 2025\n\nOur products are generally sold with a right of return, we may provide other credits or incentives, and in certain instances we estimate customer usage of our products and services, which are accounted for as variable consideration when determining the amount of revenue to recognize. Returns and credits are estimated at contract inception and updated at the end of each reporting period if additional information becomes available. Changes to our estimated variable consideration were not material for the periods presented.",
+      "evidence_ids": [
+        "ev_e562d42e",
+        "ev_eb075c8d",
+        "ev_083cf7cb",
+        "ev_1de67653"
+      ],
+      "section": null,
+      "page_start": 31,
+      "page_end": 32,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.764268114312405,
+      "dense_rank": 5,
+      "dense_score": 0.764268114312405,
+      "bm25_rank": 5,
+      "rrf_score": 0.03076923076923077,
+      "rank": 3,
+      "evidence_selection_score": 1.1749999999999998,
+      "expansion_type": "retrieved",
+      "expansion_sources": [
+        "retrieved"
+      ],
+      "page": 31
+    },
+    {
+      "chunk_id": "chk_f9a25f9845ffccfa",
+      "document_id": "msft_fy25_annual_annual",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "All repurchases were made using cash resources. Shares repurchased during the fourth quarter of fiscal year 2025 were under the share repurchase programs approved on September 14, 2021 and September 16, 2024. All other shares repurchased were under the share repurchase program approved on September 14, 2021. The above table excludes shares repurchased to settle employee tax withholding related to the vesting of stock awards of $5.4 billion, $5.3 billion, and $3.8 billion for fiscal years 2025, 2024, and 2023, respectively.\n\nOn September 16, 2024, our Board of Directors approved a share repurchase program authorizing up to\n\nThe dividend declared on June 10, 2025 was included in other current liabilities as of June 30, 2025.\n\n# STOCK PERFORMANCE",
+      "evidence_ids": [
+        "ev_79581435",
+        "ev_9bfd7bce",
+        "ev_c3c63c19",
+        "ev_c7ec60d5"
+      ],
+      "section": null,
+      "page_start": 7,
+      "page_end": 7,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.735263677207985,
+      "dense_rank": 9,
+      "dense_score": 0.735263677207985,
+      "bm25_rank": 4,
+      "rrf_score": 0.030117753623188408,
+      "rank": 4,
+      "evidence_selection_score": 1.17,
+      "expansion_type": "retrieved",
+      "expansion_sources": [
+        "retrieved"
+      ],
+      "page": 7
+    },
+    {
+      "chunk_id": "chk_c36d6a20632873e2",
+      "document_id": "msft_fy25_annual_annual",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "Computershare also administers a direct stock purchase plan and a dividend reinvestment program for the company.\n\nDate: Friday, December 5, 2025\n\n# Registered Shareholder Services\n\n# Investor Relations Annual Report 2025\n\nYou can e-mail the transfer agent at: web.queries@computershare.com\n\nYou can also send mail to the transfer agent at:\n\nAdditional administrative services\n\n# Submit Your Question\n\nShareholders can sign up for electronic alerts to access the annual report and proxy statement online. The service gets you the information you need faster and also gives you the power and convenience of online proxy voting. To sign up for this free service, visit the Annual Report site on the Investor Relations website at: http://www.microsoft.com/investor/AnnualReports/default.aspx\n\n# Environmental, Social, and Governance (ESG)/Corporate Social Responsibility\n\nWe invite you to submit any questions via the proxy voting site at www.proxyvote.com. We will include as many of your questions as possible during the Q&A session of the meeting and will provide answers to questions on the Microsoft Investor Relations website under the Annual Meeting page.",
+      "evidence_ids": [
+        "ev_5c5729b3",
+        "ev_6fbba7d4",
+        "ev_726da5b7",
+        "ev_79884ea5",
+        "ev_8a8198a8",
+        "ev_8faa7405",
+        "ev_9a421587",
+        "ev_a471c378",
+        "ev_ac980d10",
+        "ev_ada73d25",
+        "ev_be4a1769"
+      ],
+      "page_start": 79,
+      "page_end": 79,
+      "section": null,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "bm25_score": 9.366831543628587,
+      "bm25_rank": 6,
+      "rrf_score": 0.015151515151515152,
+      "rank": 5,
+      "dense_rank": null,
+      "evidence_selection_score": 0.9071428571428571,
+      "expansion_type": "retrieved",
+      "expansion_sources": [
+        "retrieved"
+      ],
+      "page": 79
+    },
+    {
+      "chunk_id": "chk_d13cdf4059014f77",
+      "document_id": "msft_fy25_annual_annual",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "Judgment is required to determine the SSP for each distinct performance obligation. We use a single amount to estimate SSP for items that are not sold separately, including on-premises licenses sold with SA or software updates provided at no additional charge. We use a range of amounts to estimate SSP when we sell each of the products and services separately and need to determine whether there is a discount to be allocated based on the relative SSP of the various products and services.\n\n# combined with Software Assurance (\"SA\"). SA conveys rights to new software and upgrades released over Annual Report 2025\n\nRefer to Note 18 - Segment Information and Geographic Data for further information, including revenue by significant product and service offering.\n\n# Significant Judgments\n\nWe record financing receivables when we offer certain customers the option to acquire our software products and services offerings through a financing program in a limited number of countries. As of June 30, 2025 and 2024, our financing receivables, net were $4.3 billion and $4.5 billion, respectively, for short-term and long-term financing receivables, which are included in other current assets and other long-term assets in our consolidated balance sheets.",
+      "evidence_ids": [
+        "ev_c30d1432",
+        "ev_c8289bdb",
+        "ev_cc3d2e3a",
+        "ev_cc61ec79",
+        "ev_1317e7b8"
+      ],
+      "page_start": 42,
+      "page_end": 43,
+      "section": null,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "bm25_score": 9.30547904797459,
+      "bm25_rank": 7,
+      "rrf_score": 0.014925373134328358,
+      "rank": 6,
+      "dense_rank": null,
+      "evidence_selection_score": 0.9066666666666667,
+      "expansion_type": "retrieved",
+      "expansion_sources": [
+        "retrieved"
+      ],
+      "page": 42
+    },
+    {
+      "chunk_id": "chk_d801ae8bf6197f95",
+      "document_id": "msft_fy25_annual_annual",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "Our Board of Directors declared the following dividends:\n\n# Dividends\n\nThe following table summarizes the changes in accumulated other comprehensive income (loss) by component:\n\nSeptember 11, 2025\n\n6,170\n\n# NOTE 16 - ACCUMULATED OTHER COMPREHENSIVE INCOME (LOSS)\n\nThe dividend declared on June 10, 2025 was included in other current liabilities as of June 30, 2025.",
+      "evidence_ids": [
+        "ev_ccd55801",
+        "ev_db2a0751",
+        "ev_0fa1254f",
+        "ev_1c1cf93e",
+        "ev_45e39a3c",
+        "ev_753c2f81",
+        "ev_774029bb"
+      ],
+      "section": null,
+      "page_start": 66,
+      "page_end": 67,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.773893237113958,
+      "dense_rank": 3,
+      "dense_score": 0.773893237113958,
+      "bm25_rank": 2,
+      "rrf_score": 0.03200204813108039,
+      "rank": 7,
+      "evidence_selection_score": 0.6833333333333333,
+      "expansion_type": "retrieved",
+      "expansion_sources": [
+        "retrieved"
+      ],
+      "page": 66
+    },
+    {
+      "chunk_id": "chk_0920c7f2b5601118",
+      "document_id": "msft_fy25_annual_annual",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "| (In millions, except per share amounts) Year Ended June 30,   | 2025      | 2024     | 2023     |\n|---------------------------------------------------------------|-----------|----------|----------|\n| Common stock and paid-in capital                              |           |          |          |\n| Balance, beginning of period                                  | $ 100,923 | $ 93,718 | $ 86,939 |\n| Common stock issued                                           | 2,056     | 2,002    | 1,866    |\n| Common stock repurchased                                      | (5,856)   | (5,712)  | (4,696)  |\n| Stock-based compensation expense                              | 11,974    | 10,734   | 9,611    |",
+      "evidence_ids": [
+        "ev_2c25d353"
+      ],
+      "section": null,
+      "page_start": 39,
+      "page_end": 39,
+      "chunk_type": "table",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.74288155180922,
+      "dense_rank": 7,
+      "dense_score": 0.74288155180922,
+      "rrf_score": 0.01716417910447761,
+      "rank": 8,
+      "bm25_rank": null,
+      "evidence_selection_score": 0.6642857142857143,
+      "expansion_type": "retrieved",
+      "expansion_sources": [
+        "retrieved"
+      ],
+      "page": 39
+    }
+  ],
+  "retrieved_chunks": 8,
+  "validation": {
+    "status": "FAIL",
+    "question": "Was a per-share dividend amount and record date declared?",
+    "citation_results": [],
+    "numerical_validation": {
+      "status": "NOT_APPLICABLE"
+    },
+    "period_validation": {
+      "status": "PASS",
+      "issues": []
+    },
+    "fact_validation": {
+      "status": "PASS",
+      "issues": [],
+      "checked_claims": 0
+    },
+    "evidence_grounding": "PASS",
+    "issues": [
+      {
+        "level": "numerical",
+        "severity": "hard_fail",
+        "claim": "$0.83 per share",
+        "detail": "Explicit financial quantity '$0.83 per share' is not supported with the same unit and currency."
+      }
+    ],
+    "validated_evidence_ids": [
+      "ev_753c2f81",
+      "ev_e562d42e",
+      "ev_c3c63c19",
+      "ev_c7ec60d5",
+      "ev_0fa1254f",
+      "ev_1de67653",
+      "ev_8faa7405",
+      "ev_9a421587",
+      "ev_45e39a3c",
+      "ev_ada73d25",
+      "ev_5c5729b3",
+      "ev_b4809cc0",
+      "ev_8a8198a8",
+      "ev_a471c378",
+      "ev_2c25d353",
+      "ev_1c1cf93e",
+      "ev_cc3d2e3a",
+      "ev_083cf7cb",
+      "ev_6fbba7d4",
+      "ev_79581435",
+      "ev_1317e7b8",
+      "ev_d125e2f2",
+      "ev_be4a1769",
+      "ev_ccd55801",
+      "ev_db2a0751",
+      "ev_ac980d10",
+      "ev_9bfd7bce",
+      "ev_cc61ec79",
+      "ev_eb075c8d",
+      "ev_c8289bdb",
+      "ev_774029bb",
+      "ev_79884ea5",
+      "ev_c30d1432",
+      "ev_726da5b7"
+    ]
+  },
+  "answer": "I can't provide a reliable answer because the generated answer could not be sufficiently validated against the retrieved evidence.",
+  "abstained": true,
+  "abstention": {
+    "abstained": true,
+    "reason": "RECOVERY_EXHAUSTED",
+    "message": "I can't provide a reliable answer because the generated answer could not be sufficiently validated against the retrieved evidence.",
+    "final_validation_status": "FAIL",
+    "original_answer": "Yes, a per-share dividend amount and record date were declared.\n\nAccording to the primary financial tables in the Microsoft FY25 Annual Report (Source 2 and Source 1), the Board of Directors declared dividends with the following details for Fiscal Year 2025:\n\n*   **Per-Share Dividend Amount:** $0.83 per share for each of the four quarterly declarations.\n*   **Record Dates:**\n    *   November 21, 2024\n    *   February 20, 2025\n    *   May 15, 2025\n    *   August 21, 2025\n\nThe total dividend per share for Fiscal Year 2025 was $3.32."
+  },
+  "cache": {
+    "hit": false
+  },
+  "self_correction": {
+    "corrected": false,
+    "corrected_answer": null,
+    "correction_prompt_used": null,
+    "attempts": 1,
+    "original_answer": "Yes, a per-share dividend amount and record date were declared.\n\nAccording to the primary financial tables in the Microsoft FY25 Annual Report (Source 2 and Source 1), the Board of Directors declared dividends with the following details for Fiscal Year 2025:\n\n*   **Per-Share Dividend Amount:** $0.83 per share for each of the four quarterly declarations.\n*   **Record Dates:**\n    *   November 21, 2024\n    *   February 20, 2025\n    *   May 15, 2025\n    *   August 21, 2025\n\nThe total dividend per share for Fiscal Year 2025 was $3.32.",
+    "error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m4xkba1qerybpz94v8gwdaaz` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199857, Requested 3134. Please try again in 21m32.111999999s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+  },
+  "targeted_retry": {
+    "retried": false,
+    "failure_type": "NUMERICAL_ERROR",
+    "strategy": "NumericalRetryStrategy",
+    "retry_answer": null,
+    "pre_retry_validation": {
+      "status": "FAIL",
+      "question": "Was a per-share dividend amount and record date declared?",
+      "citation_results": [],
+      "numerical_validation": {
+        "status": "NOT_APPLICABLE"
+      },
+      "period_validation": {
+        "status": "PASS",
+        "issues": []
+      },
+      "fact_validation": {
+        "status": "PASS",
+        "issues": [],
+        "checked_claims": 0
+      },
+      "evidence_grounding": "PASS",
+      "issues": [
+        {
+          "level": "numerical",
+          "severity": "hard_fail",
+          "claim": "$0.83 per share",
+          "detail": "Explicit financial quantity '$0.83 per share' is not supported with the same unit and currency."
+        }
+      ],
+      "validated_evidence_ids": [
+        "ev_753c2f81",
+        "ev_e562d42e",
+        "ev_c3c63c19",
+        "ev_c7ec60d5",
+        "ev_0fa1254f",
+        "ev_1de67653",
+        "ev_8faa7405",
+        "ev_9a421587",
+        "ev_45e39a3c",
+        "ev_ada73d25",
+        "ev_5c5729b3",
+        "ev_b4809cc0",
+        "ev_8a8198a8",
+        "ev_a471c378",
+        "ev_2c25d353",
+        "ev_1c1cf93e",
+        "ev_cc3d2e3a",
+        "ev_083cf7cb",
+        "ev_6fbba7d4",
+        "ev_79581435",
+        "ev_1317e7b8",
+        "ev_d125e2f2",
+        "ev_be4a1769",
+        "ev_ccd55801",
+        "ev_db2a0751",
+        "ev_ac980d10",
+        "ev_9bfd7bce",
+        "ev_cc61ec79",
+        "ev_eb075c8d",
+        "ev_c8289bdb",
+        "ev_774029bb",
+        "ev_79884ea5",
+        "ev_c30d1432",
+        "ev_726da5b7"
+      ]
+    },
+    "pre_retry_answer": "Yes, a per-share dividend amount and record date were declared.\n\nAccording to the primary financial tables in the Microsoft FY25 Annual Report (Source 2 and Source 1), the Board of Directors declared dividends with the following details for Fiscal Year 2025:\n\n*   **Per-Share Dividend Amount:** $0.83 per share for each of the four quarterly declarations.\n*   **Record Dates:**\n    *   November 21, 2024\n    *   February 20, 2025\n    *   May 15, 2025\n    *   August 21, 2025\n\nThe total dividend per share for Fiscal Year 2025 was $3.32.",
+    "attempts": 1,
+    "error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m4xkba1qerybpz94v8gwdaaz` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199713, Requested 2968. Please try again in 19m18.192s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+  },
+  "conversation_id": "conv_47fad0946574",
+  "usage": {
+    "calls": [
+      {
+        "stage": "generate",
+        "provider": "groq",
+        "model": "qwen/qwen3.8-27b",
+        "status": "error",
+        "seconds": 60.829931000000215,
+        "input_tokens": null,
+        "output_tokens": null,
+        "cached_input_tokens": null
+      },
+      {
+        "stage": "generate",
+        "provider": "groq",
+        "model": "qwen/qwen3.8-27b",
+        "status": "success",
+        "seconds": 0.7696044000003894,
+        "input_tokens": 2799,
+        "output_tokens": 167,
+        "cached_input_tokens": null
+      },
+      {
+        "stage": "self_correct",
+        "provider": "groq",
+        "model": "qwen/qwen3.8-27b",
+        "status": "error",
+        "seconds": 62.10932250000042,
+        "input_tokens": null,
+        "output_tokens": null,
+        "cached_input_tokens": null
+      },
+      {
+        "stage": "targeted_retry",
+        "provider": "groq",
+        "model": "qwen/qwen3.8-27b",
+        "status": "error",
+        "seconds": 62.1027095999998,
+        "input_tokens": null,
+        "output_tokens": null,
+        "cached_input_tokens": null
+      }
+    ],
+    "api_attempts": 4,
+    "token_usage_complete": false,
+    "input_tokens": null,
+    "output_tokens": null,
+    "wall_seconds": 1203.7101839000006,
+    "cost_usd": null,
+    "cost_status": "requires_versioned_price_schedule"
+  },
+  "workflow": {
+    "engine": "langgraph",
+    "version": "v1-shared-1",
+    "request_id": "15a7b6d07430463c8572c46af214dfed",
+    "route": "rag",
+    "nodes": [
+      "load_memory",
+      "analyze",
+      "cag",
+      "answer_cache",
+      "rewrite",
+      "hybrid_retrieve",
+      "knowledge_retrieve",
+      "select_context",
+      "prepare_context",
+      "calculate",
+      "generate",
+      "validate",
+      "self_correct",
+      "validate",
+      "targeted_retry",
+      "validate",
+      "finalize",
+      "persist_memory"
+    ],
+    "stage_seconds": {
+      "load_memory": 9.160000081465114e-05,
+      "analyze": 0.00010090000068885274,
+      "cag": 1.2500000593718141e-05,
+      "answer_cache": 1.2700000297627412e-05,
+      "rewrite": 9.299999874201603e-06,
+      "hybrid_retrieve": 1.0862854000006337,
+      "knowledge_retrieve": 0.0001083999995898921,
+      "select_context": 0.0012055000006512273,
+      "prepare_context": 0.001362400000289199,
+      "calculate": 1.1600001016631722e-05,
+      "generate": 1078.3691144999993,
+      "validate": 0.021450500000355532,
+      "self_correct": 62.112863399999696,
+      "targeted_retry": 62.10490310000023,
+      "finalize": 1.720000000204891e-05
+    },
+    "knowledge_diagnostics": {
+      "company_memory": {
+        "evidence_ids": [],
+        "rehydrated_chunks": 0,
+        "new_candidates": 0
+      },
+      "graph": {
+        "evidence_ids": [],
+        "rehydrated_chunks": 0,
+        "new_candidates": 0
+      },
+      "selected_sources_with_graph_evidence": 0
+    }
+  },
+  "retrieved_candidates": [
+    {
+      "chunk_id": "chk_11ce5177d5b662a0",
+      "document_id": "msft_fy25_annual_annual",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "| Declaration Date   | Record Date       | Payment Date      | Dividend Per Share   | Amount        |\n|--------------------|-------------------|-------------------|----------------------|---------------|\n| Fiscal Year 2025   |                   |                   |                      | (In millions) |\n| September 16, 2024 | November 21, 2024 | December 12, 2024 | $ 0.83               | $ 6,170       |\n| December 3, 2024   | February 20, 2025 | March 13, 2025    | 0.83                 | 6,169         |\n| March 11, 2025     | May 15, 2025      | June 12, 2025     | 0.83                 | 6,169         |",
+      "evidence_ids": [
+        "ev_b4809cc0"
+      ],
+      "section": null,
+      "page_start": 66,
+      "page_end": 66,
+      "chunk_type": "table",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.848518568453959,
+      "dense_rank": 1,
+      "dense_score": 0.848518568453959,
+      "bm25_rank": 1,
+      "rrf_score": 0.03770491803278688,
+      "rank": 1
+    },
+    {
+      "chunk_id": "chk_b1113666f5c459ad",
+      "document_id": "msft_fy25_annual_annual",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "| Declaration Date   | Record Date       | Payment Date       | Dividend Per Share   | Amount        |\n|--------------------|-------------------|--------------------|----------------------|---------------|\n| Fiscal Year 2025   |                   |                    |                      | (In millions) |\n| September 16, 2024 | November 21, 2024 | December 12, 2024  | $ 0.83               | $ 6,170       |\n| December 3, 2024   | February 20, 2025 | March 13, 2025     | 0.83                 | 6,169         |\n| March 11, 2025     | May 15, 2025      | June 12, 2025      | 0.83                 | 6,169         |\n| June 10, 2025      | August 21, 2025   | September 11, 2025 | 0.83                 | 6,170         |\n| Total              |                   |                    | $ 3.32               | $ 24,678      |\n| Fiscal Year 2024   |                   |                    |                      |               |\n| September 19, 2023 | November 16, 2023 | December 14, 2023  | $ 0.75               | $ 5,574       |\n| November 28, 2023  | February 15, 2024 | March 14, 2024     | 0.75                 | 5,573         |\n| March 12, 2024     | May 16, 2024      | June 13, 2024      | 0.75                 | 5,574         |\n| June 12, 2024      | August 15, 2024   | September 12, 2024 | 0.75                 | 5,574         |\n| Total              |                   |                    | $ 3.00               | $ 22,295      |",
+      "evidence_ids": [
+        "ev_d125e2f2"
+      ],
+      "section": null,
+      "page_start": 7,
+      "page_end": 7,
+      "chunk_type": "table",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.837040543556219,
+      "dense_rank": 2,
+      "dense_score": 0.837040543556219,
+      "bm25_rank": 3,
+      "rrf_score": 0.036802355350742444,
+      "rank": 2
+    },
+    {
+      "chunk_id": "chk_d801ae8bf6197f95",
+      "document_id": "msft_fy25_annual_annual",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "Our Board of Directors declared the following dividends:\n\n# Dividends\n\nThe following table summarizes the changes in accumulated other comprehensive income (loss) by component:\n\nSeptember 11, 2025\n\n6,170\n\n# NOTE 16 - ACCUMULATED OTHER COMPREHENSIVE INCOME (LOSS)\n\nThe dividend declared on June 10, 2025 was included in other current liabilities as of June 30, 2025.",
+      "evidence_ids": [
+        "ev_ccd55801",
+        "ev_db2a0751",
+        "ev_0fa1254f",
+        "ev_1c1cf93e",
+        "ev_45e39a3c",
+        "ev_753c2f81",
+        "ev_774029bb"
+      ],
+      "section": null,
+      "page_start": 66,
+      "page_end": 67,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.773893237113958,
+      "dense_rank": 3,
+      "dense_score": 0.773893237113958,
+      "bm25_rank": 2,
+      "rrf_score": 0.03200204813108039,
+      "rank": 3
+    },
+    {
+      "chunk_id": "chk_990f72efc8d0772a",
+      "document_id": "msft_fy25_annual_annual",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "During fiscal years 2025 and 2024, our Board of Directors declared dividends totaling $24.7 billion and $22.3 billion, respectively. We intend to continue returning capital to shareholders in the form of dividends, subject to declaration by our Board of Directors. Refer to Note 15 - Stockholders' Equity of the Notes to Financial Statements.\n\n# Share Repurchases\n\n# Microsoft Experience Centers, and certain equipment. We have not engaged in any related party transactions Annual Report 2025\n\nOur products are generally sold with a right of return, we may provide other credits or incentives, and in certain instances we estimate customer usage of our products and services, which are accounted for as variable consideration when determining the amount of revenue to recognize. Returns and credits are estimated at contract inception and updated at the end of each reporting period if additional information becomes available. Changes to our estimated variable consideration were not material for the periods presented.",
+      "evidence_ids": [
+        "ev_e562d42e",
+        "ev_eb075c8d",
+        "ev_083cf7cb",
+        "ev_1de67653"
+      ],
+      "section": null,
+      "page_start": 31,
+      "page_end": 32,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.764268114312405,
+      "dense_rank": 5,
+      "dense_score": 0.764268114312405,
+      "bm25_rank": 5,
+      "rrf_score": 0.03076923076923077,
+      "rank": 4
+    },
+    {
+      "chunk_id": "chk_f9a25f9845ffccfa",
+      "document_id": "msft_fy25_annual_annual",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "All repurchases were made using cash resources. Shares repurchased during the fourth quarter of fiscal year 2025 were under the share repurchase programs approved on September 14, 2021 and September 16, 2024. All other shares repurchased were under the share repurchase program approved on September 14, 2021. The above table excludes shares repurchased to settle employee tax withholding related to the vesting of stock awards of $5.4 billion, $5.3 billion, and $3.8 billion for fiscal years 2025, 2024, and 2023, respectively.\n\nOn September 16, 2024, our Board of Directors approved a share repurchase program authorizing up to\n\nThe dividend declared on June 10, 2025 was included in other current liabilities as of June 30, 2025.\n\n# STOCK PERFORMANCE",
+      "evidence_ids": [
+        "ev_79581435",
+        "ev_9bfd7bce",
+        "ev_c3c63c19",
+        "ev_c7ec60d5"
+      ],
+      "section": null,
+      "page_start": 7,
+      "page_end": 7,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.735263677207985,
+      "dense_rank": 9,
+      "dense_score": 0.735263677207985,
+      "bm25_rank": 4,
+      "rrf_score": 0.030117753623188408,
+      "rank": 5
+    },
+    {
+      "chunk_id": "chk_7213e349cbaa2d5e",
+      "document_id": "msft_fy25_annual_annual",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "Our Board of Directors declared the following dividends:\n\n# Among Microsoft Corporation, the S&P 500 Index and the NASDAQ Computer Index Annual Report 2025\n\n$100 invested on 6/30/20 in stock or index, including reinvestment of dividends. Fiscal year ending June 30. *",
+      "evidence_ids": [
+        "ev_f53aea65",
+        "ev_2ee2ecb0",
+        "ev_3b1b7053"
+      ],
+      "section": null,
+      "page_start": 7,
+      "page_end": 8,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.766248969286803,
+      "dense_rank": 4,
+      "dense_score": 0.766248969286803,
+      "bm25_rank": 11,
+      "rrf_score": 0.029709507042253523,
+      "rank": 6
+    },
+    {
+      "chunk_id": "chk_0920c7f2b5601118",
+      "document_id": "msft_fy25_annual_annual",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "| (In millions, except per share amounts) Year Ended June 30,   | 2025      | 2024     | 2023     |\n|---------------------------------------------------------------|-----------|----------|----------|\n| Common stock and paid-in capital                              |           |          |          |\n| Balance, beginning of period                                  | $ 100,923 | $ 93,718 | $ 86,939 |\n| Common stock issued                                           | 2,056     | 2,002    | 1,866    |\n| Common stock repurchased                                      | (5,856)   | (5,712)  | (4,696)  |\n| Stock-based compensation expense                              | 11,974    | 10,734   | 9,611    |",
+      "evidence_ids": [
+        "ev_2c25d353"
+      ],
+      "section": null,
+      "page_start": 39,
+      "page_end": 39,
+      "chunk_type": "table",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.74288155180922,
+      "dense_rank": 7,
+      "dense_score": 0.74288155180922,
+      "rrf_score": 0.01716417910447761,
+      "rank": 7,
+      "bm25_rank": null
+    },
+    {
+      "chunk_id": "chk_4c3ac3ce0b17f60d",
+      "document_id": "msft_fy25_q3_earnings",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "|                                            | March 31, 2025   | June 30, 2024   |\n|--------------------------------------------|------------------|-----------------|\n| Total stockholders' equity                 | 321,891          | 268,477         |\n| Total liabilities and stockholders' equity | $562,624         | $512,163        |",
+      "evidence_ids": [
+        "ev_3fb1c051"
+      ],
+      "section": null,
+      "page_start": 6,
+      "page_end": 6,
+      "chunk_type": "table",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.73758544735866,
+      "dense_rank": 8,
+      "dense_score": 0.73758544735866,
+      "rrf_score": 0.016911764705882352,
+      "rank": 8,
+      "bm25_rank": null
+    },
+    {
+      "chunk_id": "chk_e341d50f89a663cf",
+      "document_id": "msft_fy25_annual_annual",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "| Year Ended June 30,                     | 2025          | 2024          | 2023          |\n|-----------------------------------------|---------------|---------------|---------------|\n| Dividends per share (quarterly amounts) | $ 0.75 - 0.83 | $ 0.68 - 0.75 | $ 0.62 - 0.68 |\n| Interest rates                          | 3.4% - 5.5%   | 3.8% - 5.6%   | 2.0% - 5.4%   |",
+      "evidence_ids": [
+        "ev_fbe4dd3f"
+      ],
+      "section": null,
+      "page_start": 68,
+      "page_end": 68,
+      "chunk_type": "table",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.730854191456613,
+      "dense_rank": 10,
+      "dense_score": 0.730854191456613,
+      "rrf_score": 0.016428571428571428,
+      "rank": 9,
+      "bm25_rank": null
+    },
+    {
+      "chunk_id": "chk_9f45af261f729298",
+      "document_id": "msft_fy25_annual_annual",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "| (In millions)       |   Shares | Amount   |   Shares | Amount   |   Shares | Amount   |\n|---------------------|----------|----------|----------|----------|----------|----------|\n| Year Ended June 30, |          | 2025     |          | 2024     |          | 2023     |\n| First Quarter       |        7 | $ 2,800  |       11 | $ 3,560  |       17 | $ 4,600  |\n| Second Quarter      |        8 | 3,500    |        7 | 2,800    |       20 | 4,600    |\n| Third Quarter       |        8 | 3,500    |        7 | 2,800    |       18 | 4,600    |\n| Fourth Quarter      |        8 | 3,200    |        7 | 2,800    |       14 | 4,600    |\n| Total               |       31 | $ 13,000 |       32 | $ 11,960 |       69 | $ 18,400 |",
+      "evidence_ids": [
+        "ev_a6aa96f8"
+      ],
+      "section": null,
+      "page_start": 66,
+      "page_end": 66,
+      "chunk_type": "table",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.721146557194405,
+      "dense_rank": 13,
+      "dense_score": 0.721146557194405,
+      "rrf_score": 0.015753424657534244,
+      "rank": 10,
+      "bm25_rank": null
+    },
+    {
+      "chunk_id": "chk_16d9dc9619a3c542",
+      "document_id": "msft_fy25_annual_annual",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "| (In millions)       |   Shares | Amount   |   Shares | Amount   |   Shares | Amount   |\n|---------------------|----------|----------|----------|----------|----------|----------|\n| Year Ended June 30, |          | 2025     |          | 2024     |          | 2023     |\n| First Quarter       |        7 | $ 2,800  |       11 | $ 3,560  |       17 | $ 4,600  |\n| Second Quarter      |        8 | 3,500    |        7 | 2,800    |       20 | 4,600    |\n| Third Quarter       |        8 | 3,500    |        7 | 2,800    |       18 | 4,600    |\n| Fourth Quarter      |        8 | 3,200    |        7 | 2,800    |       14 | 4,600    |\n| Total               |       31 | $ 13,000 |       32 | $ 11,960 |       69 | $ 18,400 |",
+      "evidence_ids": [
+        "ev_ec99221c"
+      ],
+      "section": null,
+      "page_start": 7,
+      "page_end": 7,
+      "chunk_type": "table",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.721146557194405,
+      "dense_rank": 14,
+      "dense_score": 0.721146557194405,
+      "rrf_score": 0.01554054054054054,
+      "rank": 11,
+      "bm25_rank": null
+    },
+    {
+      "chunk_id": "chk_3b1ed27f7e50b8db",
+      "document_id": "msft_fy25_q4_earnings",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "XBRL \ue76c\n\n10K\n\nSegment Results\ue76c\n\nFinancial Statements \ue76c\n\nCustomer & Partner Highlights\ue76c\n\nWe have recast certain prior period amounts to conform to the way we internally manage and monitor our business.\n\nIMPORTANT NOTICE TO USERS (summary only, click here for full text of notice); All information is unaudited unless otherwise noted or accompanied by an audit opinion and is subject to the more comprehensive information contained in our SEC reports and filings. We do not endorse third-party information. All information speaks as of the last fiscal quarter or year for which we have filed a Form 10-K or 10-Q, or for historical information the date or period expressly indicated in or with such information. We undertake no duty to update the information. Forward-looking statements are subject to risks and uncertainties described in our Forms 10-Q and 10-K.\n\n# Related Information",
+      "evidence_ids": [
+        "ev_5690baaf",
+        "ev_653b94cc",
+        "ev_6cecfcb7",
+        "ev_7aa414b0",
+        "ev_81de7d6b",
+        "ev_8358b232",
+        "ev_8b56df7d",
+        "ev_926807fe"
+      ],
+      "section": null,
+      "page_start": 8,
+      "page_end": 8,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.727759317889256,
+      "dense_rank": 12,
+      "dense_score": 0.727759317889256,
+      "rrf_score": 0.015277777777777779,
+      "rank": 12,
+      "bm25_rank": null
+    },
+    {
+      "chunk_id": "chk_ab9c7000aef708cb",
+      "document_id": "msft_fy25_annual_annual",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "I asked our team: What are you working on today that, 15 years from now, you will look back on and say, \"we got it right\"? Hundreds of answers poured in spanning near-term priorities and long-term ambitions alike: Discussion & Analysis\n\nOn September 14, 2021, our Board of Directors approved a share repurchase program authorizing up to $60.0 billion in share repurchases. This share repurchase program commenced in November 2021 and was completed in April 2025.\n\n# SHARE REPURCHASES AND DIVIDENDS\n\n# Dividends\n\n# $60.0 billion in share repurchases. This share repurchase program commenced in April 2025, following Annual Report 2025\n\nWe repurchased the following shares of common stock under the share repurchase programs:",
+      "evidence_ids": [
+        "ev_e8b7ccf4",
+        "ev_ec5da34c",
+        "ev_f6407f1d",
+        "ev_2187b4d9",
+        "ev_4021f946",
+        "ev_54b75d7f"
+      ],
+      "section": null,
+      "page_start": 6,
+      "page_end": 7,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.743933931354647,
+      "dense_rank": 6,
+      "dense_score": 0.743933931354647,
+      "rrf_score": 0.015151515151515152,
+      "rank": 13,
+      "bm25_rank": null
+    },
+    {
+      "chunk_id": "chk_c36d6a20632873e2",
+      "document_id": "msft_fy25_annual_annual",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "Computershare also administers a direct stock purchase plan and a dividend reinvestment program for the company.\n\nDate: Friday, December 5, 2025\n\n# Registered Shareholder Services\n\n# Investor Relations Annual Report 2025\n\nYou can e-mail the transfer agent at: web.queries@computershare.com\n\nYou can also send mail to the transfer agent at:\n\nAdditional administrative services\n\n# Submit Your Question\n\nShareholders can sign up for electronic alerts to access the annual report and proxy statement online. The service gets you the information you need faster and also gives you the power and convenience of online proxy voting. To sign up for this free service, visit the Annual Report site on the Investor Relations website at: http://www.microsoft.com/investor/AnnualReports/default.aspx\n\n# Environmental, Social, and Governance (ESG)/Corporate Social Responsibility\n\nWe invite you to submit any questions via the proxy voting site at www.proxyvote.com. We will include as many of your questions as possible during the Q&A session of the meeting and will provide answers to questions on the Microsoft Investor Relations website under the Annual Meeting page.",
+      "evidence_ids": [
+        "ev_5c5729b3",
+        "ev_6fbba7d4",
+        "ev_726da5b7",
+        "ev_79884ea5",
+        "ev_8a8198a8",
+        "ev_8faa7405",
+        "ev_9a421587",
+        "ev_a471c378",
+        "ev_ac980d10",
+        "ev_ada73d25",
+        "ev_be4a1769"
+      ],
+      "page_start": 79,
+      "page_end": 79,
+      "section": null,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "bm25_score": 9.366831543628587,
+      "bm25_rank": 6,
+      "rrf_score": 0.015151515151515152,
+      "rank": 14,
+      "dense_rank": null
+    },
+    {
+      "chunk_id": "chk_d13cdf4059014f77",
+      "document_id": "msft_fy25_annual_annual",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "Judgment is required to determine the SSP for each distinct performance obligation. We use a single amount to estimate SSP for items that are not sold separately, including on-premises licenses sold with SA or software updates provided at no additional charge. We use a range of amounts to estimate SSP when we sell each of the products and services separately and need to determine whether there is a discount to be allocated based on the relative SSP of the various products and services.\n\n# combined with Software Assurance (\"SA\"). SA conveys rights to new software and upgrades released over Annual Report 2025\n\nRefer to Note 18 - Segment Information and Geographic Data for further information, including revenue by significant product and service offering.\n\n# Significant Judgments\n\nWe record financing receivables when we offer certain customers the option to acquire our software products and services offerings through a financing program in a limited number of countries. As of June 30, 2025 and 2024, our financing receivables, net were $4.3 billion and $4.5 billion, respectively, for short-term and long-term financing receivables, which are included in other current assets and other long-term assets in our consolidated balance sheets.",
+      "evidence_ids": [
+        "ev_c30d1432",
+        "ev_c8289bdb",
+        "ev_cc3d2e3a",
+        "ev_cc61ec79",
+        "ev_1317e7b8"
+      ],
+      "page_start": 42,
+      "page_end": 43,
+      "section": null,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "bm25_score": 9.30547904797459,
+      "bm25_rank": 7,
+      "rrf_score": 0.014925373134328358,
+      "rank": 15,
+      "dense_rank": null
+    }
+  ],
+  "context_candidates": [
+    {
+      "chunk_id": "chk_11ce5177d5b662a0",
+      "document_id": "msft_fy25_annual_annual",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "| Declaration Date   | Record Date       | Payment Date      | Dividend Per Share   | Amount        |\n|--------------------|-------------------|-------------------|----------------------|---------------|\n| Fiscal Year 2025   |                   |                   |                      | (In millions) |\n| September 16, 2024 | November 21, 2024 | December 12, 2024 | $ 0.83               | $ 6,170       |\n| December 3, 2024   | February 20, 2025 | March 13, 2025    | 0.83                 | 6,169         |\n| March 11, 2025     | May 15, 2025      | June 12, 2025     | 0.83                 | 6,169         |",
+      "evidence_ids": [
+        "ev_b4809cc0"
+      ],
+      "section": null,
+      "page_start": 66,
+      "page_end": 66,
+      "chunk_type": "table",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.848518568453959,
+      "dense_rank": 1,
+      "dense_score": 0.848518568453959,
+      "bm25_rank": 1,
+      "rrf_score": 0.03770491803278688,
+      "rank": 1,
+      "evidence_selection_score": 1.75,
+      "expansion_type": "retrieved",
+      "expansion_sources": [
+        "retrieved"
+      ]
+    },
+    {
+      "chunk_id": "chk_b1113666f5c459ad",
+      "document_id": "msft_fy25_annual_annual",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "| Declaration Date   | Record Date       | Payment Date       | Dividend Per Share   | Amount        |\n|--------------------|-------------------|--------------------|----------------------|---------------|\n| Fiscal Year 2025   |                   |                    |                      | (In millions) |\n| September 16, 2024 | November 21, 2024 | December 12, 2024  | $ 0.83               | $ 6,170       |\n| December 3, 2024   | February 20, 2025 | March 13, 2025     | 0.83                 | 6,169         |\n| March 11, 2025     | May 15, 2025      | June 12, 2025      | 0.83                 | 6,169         |\n| June 10, 2025      | August 21, 2025   | September 11, 2025 | 0.83                 | 6,170         |\n| Total              |                   |                    | $ 3.32               | $ 24,678      |\n| Fiscal Year 2024   |                   |                    |                      |               |\n| September 19, 2023 | November 16, 2023 | December 14, 2023  | $ 0.75               | $ 5,574       |\n| November 28, 2023  | February 15, 2024 | March 14, 2024     | 0.75                 | 5,573         |\n| March 12, 2024     | May 16, 2024      | June 13, 2024      | 0.75                 | 5,574         |\n| June 12, 2024      | August 15, 2024   | September 12, 2024 | 0.75                 | 5,574         |\n| Total              |                   |                    | $ 3.00               | $ 22,295      |",
+      "evidence_ids": [
+        "ev_d125e2f2"
+      ],
+      "section": null,
+      "page_start": 7,
+      "page_end": 7,
+      "chunk_type": "table",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.837040543556219,
+      "dense_rank": 2,
+      "dense_score": 0.837040543556219,
+      "bm25_rank": 3,
+      "rrf_score": 0.036802355350742444,
+      "rank": 2,
+      "evidence_selection_score": 1.7,
+      "expansion_type": "retrieved",
+      "expansion_sources": [
+        "retrieved"
+      ]
+    },
+    {
+      "chunk_id": "chk_990f72efc8d0772a",
+      "document_id": "msft_fy25_annual_annual",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "During fiscal years 2025 and 2024, our Board of Directors declared dividends totaling $24.7 billion and $22.3 billion, respectively. We intend to continue returning capital to shareholders in the form of dividends, subject to declaration by our Board of Directors. Refer to Note 15 - Stockholders' Equity of the Notes to Financial Statements.\n\n# Share Repurchases\n\n# Microsoft Experience Centers, and certain equipment. We have not engaged in any related party transactions Annual Report 2025\n\nOur products are generally sold with a right of return, we may provide other credits or incentives, and in certain instances we estimate customer usage of our products and services, which are accounted for as variable consideration when determining the amount of revenue to recognize. Returns and credits are estimated at contract inception and updated at the end of each reporting period if additional information becomes available. Changes to our estimated variable consideration were not material for the periods presented.",
+      "evidence_ids": [
+        "ev_e562d42e",
+        "ev_eb075c8d",
+        "ev_083cf7cb",
+        "ev_1de67653"
+      ],
+      "section": null,
+      "page_start": 31,
+      "page_end": 32,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.764268114312405,
+      "dense_rank": 5,
+      "dense_score": 0.764268114312405,
+      "bm25_rank": 5,
+      "rrf_score": 0.03076923076923077,
+      "rank": 4,
+      "evidence_selection_score": 1.1749999999999998,
+      "expansion_type": "retrieved",
+      "expansion_sources": [
+        "retrieved"
+      ]
+    },
+    {
+      "chunk_id": "chk_f9a25f9845ffccfa",
+      "document_id": "msft_fy25_annual_annual",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "All repurchases were made using cash resources. Shares repurchased during the fourth quarter of fiscal year 2025 were under the share repurchase programs approved on September 14, 2021 and September 16, 2024. All other shares repurchased were under the share repurchase program approved on September 14, 2021. The above table excludes shares repurchased to settle employee tax withholding related to the vesting of stock awards of $5.4 billion, $5.3 billion, and $3.8 billion for fiscal years 2025, 2024, and 2023, respectively.\n\nOn September 16, 2024, our Board of Directors approved a share repurchase program authorizing up to\n\nThe dividend declared on June 10, 2025 was included in other current liabilities as of June 30, 2025.\n\n# STOCK PERFORMANCE",
+      "evidence_ids": [
+        "ev_79581435",
+        "ev_9bfd7bce",
+        "ev_c3c63c19",
+        "ev_c7ec60d5"
+      ],
+      "section": null,
+      "page_start": 7,
+      "page_end": 7,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.735263677207985,
+      "dense_rank": 9,
+      "dense_score": 0.735263677207985,
+      "bm25_rank": 4,
+      "rrf_score": 0.030117753623188408,
+      "rank": 5,
+      "evidence_selection_score": 1.17,
+      "expansion_type": "retrieved",
+      "expansion_sources": [
+        "retrieved"
+      ]
+    },
+    {
+      "chunk_id": "chk_c36d6a20632873e2",
+      "document_id": "msft_fy25_annual_annual",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "Computershare also administers a direct stock purchase plan and a dividend reinvestment program for the company.\n\nDate: Friday, December 5, 2025\n\n# Registered Shareholder Services\n\n# Investor Relations Annual Report 2025\n\nYou can e-mail the transfer agent at: web.queries@computershare.com\n\nYou can also send mail to the transfer agent at:\n\nAdditional administrative services\n\n# Submit Your Question\n\nShareholders can sign up for electronic alerts to access the annual report and proxy statement online. The service gets you the information you need faster and also gives you the power and convenience of online proxy voting. To sign up for this free service, visit the Annual Report site on the Investor Relations website at: http://www.microsoft.com/investor/AnnualReports/default.aspx\n\n# Environmental, Social, and Governance (ESG)/Corporate Social Responsibility\n\nWe invite you to submit any questions via the proxy voting site at www.proxyvote.com. We will include as many of your questions as possible during the Q&A session of the meeting and will provide answers to questions on the Microsoft Investor Relations website under the Annual Meeting page.",
+      "evidence_ids": [
+        "ev_5c5729b3",
+        "ev_6fbba7d4",
+        "ev_726da5b7",
+        "ev_79884ea5",
+        "ev_8a8198a8",
+        "ev_8faa7405",
+        "ev_9a421587",
+        "ev_a471c378",
+        "ev_ac980d10",
+        "ev_ada73d25",
+        "ev_be4a1769"
+      ],
+      "page_start": 79,
+      "page_end": 79,
+      "section": null,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "bm25_score": 9.366831543628587,
+      "bm25_rank": 6,
+      "rrf_score": 0.015151515151515152,
+      "rank": 14,
+      "dense_rank": null,
+      "evidence_selection_score": 0.9071428571428571,
+      "expansion_type": "retrieved",
+      "expansion_sources": [
+        "retrieved"
+      ]
+    },
+    {
+      "chunk_id": "chk_d13cdf4059014f77",
+      "document_id": "msft_fy25_annual_annual",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "Judgment is required to determine the SSP for each distinct performance obligation. We use a single amount to estimate SSP for items that are not sold separately, including on-premises licenses sold with SA or software updates provided at no additional charge. We use a range of amounts to estimate SSP when we sell each of the products and services separately and need to determine whether there is a discount to be allocated based on the relative SSP of the various products and services.\n\n# combined with Software Assurance (\"SA\"). SA conveys rights to new software and upgrades released over Annual Report 2025\n\nRefer to Note 18 - Segment Information and Geographic Data for further information, including revenue by significant product and service offering.\n\n# Significant Judgments\n\nWe record financing receivables when we offer certain customers the option to acquire our software products and services offerings through a financing program in a limited number of countries. As of June 30, 2025 and 2024, our financing receivables, net were $4.3 billion and $4.5 billion, respectively, for short-term and long-term financing receivables, which are included in other current assets and other long-term assets in our consolidated balance sheets.",
+      "evidence_ids": [
+        "ev_c30d1432",
+        "ev_c8289bdb",
+        "ev_cc3d2e3a",
+        "ev_cc61ec79",
+        "ev_1317e7b8"
+      ],
+      "page_start": 42,
+      "page_end": 43,
+      "section": null,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "bm25_score": 9.30547904797459,
+      "bm25_rank": 7,
+      "rrf_score": 0.014925373134328358,
+      "rank": 15,
+      "dense_rank": null,
+      "evidence_selection_score": 0.9066666666666667,
+      "expansion_type": "retrieved",
+      "expansion_sources": [
+        "retrieved"
+      ]
+    },
+    {
+      "chunk_id": "chk_d801ae8bf6197f95",
+      "document_id": "msft_fy25_annual_annual",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "Our Board of Directors declared the following dividends:\n\n# Dividends\n\nThe following table summarizes the changes in accumulated other comprehensive income (loss) by component:\n\nSeptember 11, 2025\n\n6,170\n\n# NOTE 16 - ACCUMULATED OTHER COMPREHENSIVE INCOME (LOSS)\n\nThe dividend declared on June 10, 2025 was included in other current liabilities as of June 30, 2025.",
+      "evidence_ids": [
+        "ev_ccd55801",
+        "ev_db2a0751",
+        "ev_0fa1254f",
+        "ev_1c1cf93e",
+        "ev_45e39a3c",
+        "ev_753c2f81",
+        "ev_774029bb"
+      ],
+      "section": null,
+      "page_start": 66,
+      "page_end": 67,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.773893237113958,
+      "dense_rank": 3,
+      "dense_score": 0.773893237113958,
+      "bm25_rank": 2,
+      "rrf_score": 0.03200204813108039,
+      "rank": 3,
+      "evidence_selection_score": 0.6833333333333333,
+      "expansion_type": "retrieved",
+      "expansion_sources": [
+        "retrieved"
+      ]
+    },
+    {
+      "chunk_id": "chk_0920c7f2b5601118",
+      "document_id": "msft_fy25_annual_annual",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "| (In millions, except per share amounts) Year Ended June 30,   | 2025      | 2024     | 2023     |\n|---------------------------------------------------------------|-----------|----------|----------|\n| Common stock and paid-in capital                              |           |          |          |\n| Balance, beginning of period                                  | $ 100,923 | $ 93,718 | $ 86,939 |\n| Common stock issued                                           | 2,056     | 2,002    | 1,866    |\n| Common stock repurchased                                      | (5,856)   | (5,712)  | (4,696)  |\n| Stock-based compensation expense                              | 11,974    | 10,734   | 9,611    |",
+      "evidence_ids": [
+        "ev_2c25d353"
+      ],
+      "section": null,
+      "page_start": 39,
+      "page_end": 39,
+      "chunk_type": "table",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.74288155180922,
+      "dense_rank": 7,
+      "dense_score": 0.74288155180922,
+      "rrf_score": 0.01716417910447761,
+      "rank": 7,
+      "bm25_rank": null,
+      "evidence_selection_score": 0.6642857142857143,
+      "expansion_type": "retrieved",
+      "expansion_sources": [
+        "retrieved"
+      ]
+    }
+  ],
+  "system": "v1_graph",
+  "latency_seconds": 1203.7102424000004,
+  "quota_wait_seconds": 184.70399999999972,
+  "service_latency_excluding_quota_wait_seconds": 1019.0062424000007,
+  "model_call_budget_used": 4,
+  "review_status": "pending_human_review",
+  "standard_list_price_estimate_usd": null,
+  "graph_execution_error": null
+}

@@ -1,0 +1,747 @@
+{
+  "id": "Q12",
+  "question": "What was the revenue change for Windows OEM and Devices in Q4 FY26?",
+  "answer": "Based on the provided context from the Microsoft fiscal year 2026 Q4 earnings report, the revenue for **Windows OEM and Devices decreased by 7%** in the fourth quarter of fiscal year 2026.\n\n**Source:**\n- Document: `msft_fy26_q4_earnings`\n- Evidence ID: `ev_74349d74` (and others listed in Source 1)\n- Specific statement: \"Windows OEM and Devices revenue decreased 7%\"",
+  "abstained": false,
+  "sources": [
+    {
+      "chunk_id": "chk_1f9d39e1a45b0dc5",
+      "document_id": "msft_fy26_q4_earnings",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "Microsoft returned $10.2 billion to shareholders in the form of dividends and share repurchases in the fourth quarter of fiscal year 2026.\n\nMicrosoft 365 Consumer cloud revenue increased 24% (up 22% in constant currency)\n\nMicrosoft 365 Commercial cloud revenue increased 16% when adjusted for the prior year comparable that benefited from 2 points of in-period revenue recognition. On a reported basis, Microsoft 365 Commercial cloud revenue increased 14%.\n\nSearch advertising revenue excluding traffic acquisition costs increased 10% (up 9% in constant currency)\n\nAzure and other cloud services revenue increased 43%\n\nMicrosoft Cloud revenue was $59.3 billion and increased 27%, and commercial remaining performance obligation increased 84% to $678 billion.\n\nWindows OEM and Devices revenue decreased 7%\n\nDynamics 365 revenue increased 13% (up 12% in constant currency)\n\nNet income was $133.7 billion and increased 31% on a GAAP basis, and increased 22% (up 20% in constant currency) on a non-GAAP basis\n\nMicrosoft Corp. today announced the following results for the fiscal year ended June 30, 2026, as compared to the corresponding period of last fiscal year:",
+      "evidence_ids": [
+        "ev_74349d74",
+        "ev_7616eb66",
+        "ev_894937c3",
+        "ev_a3784530",
+        "ev_a8b74020",
+        "ev_aea79c68",
+        "ev_b98f940c",
+        "ev_c94b8652",
+        "ev_da02fa3f",
+        "ev_de43eecb"
+      ],
+      "section": null,
+      "page_start": 2,
+      "page_end": 2,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.731951653957367,
+      "dense_rank": 2,
+      "dense_score": 0.731951653957367,
+      "bm25_rank": 8,
+      "rrf_score": 0.033918406072106264,
+      "rank": 2
+    }
+  ],
+  "system": "hirec_adaptation",
+  "faithful_paper_reproduction": false,
+  "rounds": [
+    {
+      "iteration": 1,
+      "retrieval": {
+        "query": "Windows OEM and Devices revenue change Q4 FY26",
+        "selected_documents": [
+          "msft_fy25_q2_earnings",
+          "msft_fy25_q4_earnings",
+          "msft_fy26_q2_earnings",
+          "msft_fy25_q1_earnings",
+          "msft_fy26_q3_earnings"
+        ]
+      },
+      "candidate_chunk_ids": [
+        "chk_40bdc511abf71880",
+        "chk_08858f84c7486442",
+        "chk_7eb5660c7ec1c319",
+        "chk_0cd5b1de3c9ed407",
+        "chk_cadf5075da1747ce",
+        "chk_ca3f54748ee22e6b",
+        "chk_186f1fec8e1a3bc2"
+      ],
+      "selected_chunk_ids": [],
+      "decision": {
+        "selected_source_numbers": [],
+        "is_answerable": false,
+        "missing_information": "Revenue change for Windows OEM and Devices in Q4 FY26",
+        "complementary_query": "Microsoft Q4 FY26 earnings Windows OEM and Devices revenue change"
+      }
+    },
+    {
+      "iteration": 2,
+      "retrieval": {
+        "query": "Microsoft Q4 FY26 Windows OEM and Devices revenue change",
+        "selected_documents": [
+          "msft_fy25_q2_earnings",
+          "msft_fy25_q4_earnings",
+          "msft_fy26_q2_earnings",
+          "msft_fy26_q4_earnings",
+          "msft_fy26_q3_earnings"
+        ]
+      },
+      "candidate_chunk_ids": [
+        "chk_40bdc511abf71880",
+        "chk_1f9d39e1a45b0dc5",
+        "chk_0cd5b1de3c9ed407",
+        "chk_08858f84c7486442",
+        "chk_7eb5660c7ec1c319",
+        "chk_ca3f54748ee22e6b",
+        "chk_784dcee6f2ffd363"
+      ],
+      "selected_chunk_ids": [
+        "chk_1f9d39e1a45b0dc5"
+      ],
+      "decision": {
+        "selected_source_numbers": [
+          2
+        ],
+        "is_answerable": true,
+        "missing_information": "",
+        "complementary_query": ""
+      }
+    }
+  ],
+  "retrieved_candidates": [
+    {
+      "chunk_id": "chk_40bdc511abf71880",
+      "document_id": "msft_fy25_q4_earnings",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "# Fiscal Year 2025 Results\n\nDynamics products and cloud services revenue increased 18% (up 17% in constant currency) driven by Dynamics 365 revenue growth of 23% (up 21% in constant currency)\n\nRevenue in Intelligent Cloud was $29.9 billion and increased 26% (up 25% in constant currency), with the following business highlights:\n\nMicrosoft returned $9.4 billion to shareholders in the form of dividends and share repurchases in the fourth quarter of fiscal year 2025.\n\n# Earnings Release FY25 Q4\n\nRevenue was $76.4 billion and increased 18% (up 17% in constant currency)\n\nGO\n\n\"We closed out the fiscal year with a strong quarter, highlighted by Microsoft Cloud revenue reaching $46.7 billion, up 27% (up 25% in constant currency) year-over-year, \" said Amy Hood, executive vice president and chief financial officer of Microsoft.\n\nWindows OEM and Devices revenue increased 3%",
+      "evidence_ids": [
+        "ev_69a49a52",
+        "ev_6c4a12e2",
+        "ev_7466b2ba",
+        "ev_75d5b25f",
+        "ev_7af2efb7",
+        "ev_832245db",
+        "ev_8755cb02",
+        "ev_97c3708a",
+        "ev_9c522a98"
+      ],
+      "section": null,
+      "page_start": 1,
+      "page_end": 1,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.729938095504472,
+      "dense_rank": 4,
+      "dense_score": 0.729938095504472,
+      "bm25_rank": 2,
+      "rrf_score": 0.03492943548387097,
+      "rank": 1
+    },
+    {
+      "chunk_id": "chk_08858f84c7486442",
+      "document_id": "msft_fy25_q4_earnings",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "|                                                                 | (GAAP)   | Impact   | Percentage Change Y/Y Constant Currency   |\n|-----------------------------------------------------------------|----------|----------|-------------------------------------------|\n| Microsoft Cloud                                                 | 27%      | (2)%     | 25%                                       |\n| Microsoft 365 Commercial products and cloud services            | 16%      | (1)%     | 15%                                       |\n| Microsoft 365 Commercial cloud                                  | 18%      | (2)%     | 16%                                       |\n| Microsoft 365 Consumer products and cloud services              | 21%      | 0%       | 21%                                       |\n| Microsoft 365 Consumer cloud                                    | 20%      | 0%       | 20%                                       |\n| LinkedIn                                                        | 9%       | (1)%     | 8%                                        |\n| Dynamics products and cloud services                            | 18%      | (1)%     | 17%                                       |\n| Dynamics 365                                                    | 23%      | (2)%     | 21%                                       |\n| Server products and cloud services                              | 27%      | 0%       | 27%                                       |\n| Azure and other cloud services                                  | 39%      | 0%       | 39%                                       |\n| Windows OEM and Devices                                         | 3%       | 0%       | 3%                                        |\n| Xbox content and services                                       | 13%      | (1)%     | 12%                                       |\n| Search and news advertising excluding traffic acquisition costs | 21%      | (1)%     | 20%                                       |",
+      "evidence_ids": [
+        "ev_1705201c"
+      ],
+      "section": null,
+      "page_start": 3,
+      "page_end": 3,
+      "chunk_type": "table",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.722851557901596,
+      "dense_rank": 6,
+      "dense_score": 0.722851557901596,
+      "bm25_rank": 7,
+      "rrf_score": 0.034588421528720034,
+      "rank": 2
+    },
+    {
+      "chunk_id": "chk_7eb5660c7ec1c319",
+      "document_id": "msft_fy26_q3_earnings",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "|                                                                | Percentage Change Y/Y (GAAP)   | Constant Currency Impact   | Percentage Change Y/Y Constant Currency   |\n|----------------------------------------------------------------|--------------------------------|----------------------------|-------------------------------------------|\n| Microsoft Cloud revenue                                        | 29%                            | (4)%                       | 25%                                       |\n| Commercial remaining performance obligation                    | 99%                            | 0%                         | 99%                                       |\n| Microsoft 365 Commercial cloud revenue                         | 19%                            | (4)%                       | 15%                                       |\n| Microsoft 365 Consumer cloud revenue                           | 33%                            | (4)%                       | 29%                                       |\n| LinkedIn revenue                                               | 12%                            | (3)%                       | 9%                                        |\n| Dynamics 365 revenue                                           | 22%                            | (5)%                       | 17%                                       |\n| Azure and other cloud services revenue                         | 40%                            | (1)%                       | 39%                                       |\n| Windows OEM and Devices revenue                                | (2)%                           | (1)%                       | (3)%                                      |\n| Xbox content and services revenue                              | (5)%                           | (2)%                       | (7)%                                      |\n| Search advertising revenue excluding traffic acquisition costs | 12%                            | (3)%                       | 9%                                        |",
+      "evidence_ids": [
+        "ev_1e271ec4"
+      ],
+      "section": null,
+      "page_start": 4,
+      "page_end": 4,
+      "chunk_type": "table",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.708375317357501,
+      "dense_rank": 14,
+      "dense_score": 0.708375317357501,
+      "bm25_rank": 1,
+      "rrf_score": 0.034392999556933986,
+      "rank": 3
+    },
+    {
+      "chunk_id": "chk_0cd5b1de3c9ed407",
+      "document_id": "msft_fy25_q2_earnings",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "# Business Outlook\n\nWindows OEM and Devices revenue increased 4%\n\nTo learn more about Microsoft's corporate governance and our environmental and social practices, please visit our investor relations Board and ESG website and reporting at Microsoft.com/transparency.\n\nEvery quarter Microsoft delivers hundreds of products, either as new releases, services, or enhancements to current products and services. These releases are a result of significant research and development investments, made over multiple years, designed to help customers be more productive and secure and to deliver differentiated value across the cloud and the edge.\n\nServer products and cloud services revenue increased 21% driven by Azure and other cloud services revenue growth of 31%\n\n# Microsoft\n\nSatya Nadella, chairman and chief executive officer, Amy Hood, executive vice president and chief financial officer, Alice Jolla, chief accounting officer, Keith Dolliver, corporate secretary and deputy general counsel, and Brett Iversen, vice president of investor relations, will host a conference call and webcast at 2:30 p.m. Pacific time (5:30 p.m. Eastern time) today to discuss details of the company's performance for the quarter and certain forward-looking information. The session may be accessed at http://www.microsoft.com/enus/investor. The webcast will be available for replay through the close of business on January 29, 2026.",
+      "evidence_ids": [
+        "ev_364d29c3",
+        "ev_3817ae6b",
+        "ev_3a414351",
+        "ev_432dc211",
+        "ev_57440568",
+        "ev_5b908ae0",
+        "ev_5d76c987"
+      ],
+      "section": null,
+      "page_start": 1,
+      "page_end": 1,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.763484463899403,
+      "dense_rank": 1,
+      "dense_score": 0.763484463899403,
+      "bm25_rank": 10,
+      "rrf_score": 0.03374707259953162,
+      "rank": 4
+    },
+    {
+      "chunk_id": "chk_cadf5075da1747ce",
+      "document_id": "msft_fy26_q2_earnings",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "Revenue in More Personal Computing was $14.3 billion and decreased 3%, with the following business highlights:\n\nRevenue in Productivity and Business Processes was $34.1 billion and increased 16% (up 14% in constant currency), with the following business highlights:\n\nLinkedIn revenue increased 11% (up 10% in constant currency)\n\n# Webcast Details\n\n# Business Outlook\n\nThis momentum is reflected in stories that showcase how our technology is shaping industries and driving customer success. We share innovation updates on our product blogs across Azure, Microsoft 365, and more on our Official Microsoft blog.\n\nMicrosoft returned $12.7 billion to shareholders in the form of dividends and share repurchases in the second quarter of fiscal year 2026, an increase of 32% compared to the second quarter of fiscal year 2025.\n\nMicrosoft 365 Commercial cloud revenue increased 17% (up 14% in constant currency)\n\nRevenue in Intelligent Cloud was $32.9 billion and increased 29% (up 28% in constant currency), with the following business highlights:\n\n# Quarterly Highlights, Product Releases, and Customer Stories\n\nWindows OEM and Devices revenue increased 1% (relatively unchanged in constant currency)\n\nThree Months Ended December 31,",
+      "evidence_ids": [
+        "ev_6550fd6b",
+        "ev_6d88958a",
+        "ev_72cb72e0",
+        "ev_7661eaec",
+        "ev_8a1e2a68",
+        "ev_9dad65f5",
+        "ev_b3e6ace3",
+        "ev_b3f7cf36",
+        "ev_b45ff33e",
+        "ev_b9b61a6d",
+        "ev_eeb6297e",
+        "ev_0c526fb7"
+      ],
+      "section": null,
+      "page_start": 2,
+      "page_end": 3,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.737602516269835,
+      "dense_rank": 2,
+      "dense_score": 0.737602516269835,
+      "bm25_rank": 9,
+      "rrf_score": 0.03368396446937822,
+      "rank": 5
+    },
+    {
+      "chunk_id": "chk_ca3f54748ee22e6b",
+      "document_id": "msft_fy26_q3_earnings",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "Dynamics 365 revenue increased 22% (up 17% in constant currency)\n\nXbox content and services revenue decreased 5% (down 7% in constant currency)\n\n# Business Outlook\n\n# Webcast Details\n\nRevenue in More Personal Computing was $13.2 billion and decreased 1% (down 3% in constant currency), with the following business highlights:\n\nWindows OEM and Devices revenue decreased 2% (down 3% in constant currency)\n\n# Constant Currency",
+      "evidence_ids": [
+        "ev_bb1939e3",
+        "ev_c419add8",
+        "ev_cb7e78f1",
+        "ev_cc9e5bcc",
+        "ev_debf58c8",
+        "ev_ed8f37b5",
+        "ev_1f071b74"
+      ],
+      "section": null,
+      "page_start": 2,
+      "page_end": 3,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.721518993377691,
+      "dense_rank": 7,
+      "dense_score": 0.721518993377691,
+      "bm25_rank": 4,
+      "rrf_score": 0.0336054104477612,
+      "rank": 6
+    },
+    {
+      "chunk_id": "chk_5fae1a4d23ade550",
+      "document_id": "msft_fy26_q2_earnings",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "|                                                                 | Percentage Change Y/Y (GAAP)   | Constant Currency Impact   | Percentage Change Y/Y Constant Currency   |\n|-----------------------------------------------------------------|--------------------------------|----------------------------|-------------------------------------------|\n| Microsoft Cloud                                                 | 26%                            | (2)%                       | 24%                                       |\n| Commercial remaining performance obligation                     | 110%                           | 0%                         | 110%                                      |\n| Microsoft 365 Commercial cloud                                  | 17%                            | (3)%                       | 14%                                       |\n| Microsoft 365 Consumer cloud                                    | 29%                            | (2)%                       | 27%                                       |\n| LinkedIn                                                        | 11%                            | (1)%                       | 10%                                       |\n| Dynamics 365                                                    | 19%                            | (2)%                       | 17%                                       |\n| Azure and other cloud services                                  | 39%                            | (1)%                       | 38%                                       |\n| Windows OEM and Devices                                         | 1%                             | (1)%                       | 0%                                        |\n| Xbox content and services                                       | (5)%                           | (1)%                       | (6)%                                      |\n| Search and news advertising excluding traffic acquisition costs | 10%                            | (1)%                       | 9%                                        |",
+      "evidence_ids": [
+        "ev_caeff1ea"
+      ],
+      "page_start": 4,
+      "page_end": 4,
+      "section": null,
+      "chunk_type": "table",
+      "metadata": {
+        "version": "v1"
+      },
+      "bm25_score": 12.565189623189896,
+      "bm25_rank": 3,
+      "rrf_score": 0.01825396825396825,
+      "rank": 7,
+      "dense_rank": null
+    },
+    {
+      "chunk_id": "chk_0e78c26c42537879",
+      "document_id": "msft_fy25_q2_earnings",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "|                                                                 | Percentage Change Y/Y (GAAP)   | Constant Currency Impact   | Percentage Change Y/Y Constant Currency   |\n|-----------------------------------------------------------------|--------------------------------|----------------------------|-------------------------------------------|\n| Microsoft Cloud                                                 | 21%                            | 0%                         | 21%                                       |\n| Microsoft 365 Commercial products and cloud services            | 15%                            | 0%                         | 15%                                       |\n| Microsoft 365 Commercial cloud                                  | 16%                            | (1)%                       | 15%                                       |\n| Microsoft 365 Consumer products and cloud services              | 8%                             | 0%                         | 8%                                        |\n| Microsoft 365 Consumer cloud                                    | 8%                             | 0%                         | 8%                                        |\n| LinkedIn                                                        | 9%                             | 0%                         | 9%                                        |\n| Dynamics products and cloud services                            | 15%                            | (1)%                       | 14%                                       |\n| Dynamics 365                                                    | 19%                            | (1)%                       | 18%                                       |\n| Server products and cloud services                              | 21%                            | 0%                         | 21%                                       |\n| Azure and other cloud services                                  | 31%                            | 0%                         | 31%                                       |\n| Windows OEM and Devices                                         | 4%                             | 0%                         | 4%                                        |\n| Xbox content and services                                       | 2%                             | 0%                         | 2%                                        |\n| Search and news advertising excluding traffic acquisition costs | 21%                            | (1)%                       | 20%                                       |",
+      "evidence_ids": [
+        "ev_88279701"
+      ],
+      "page_start": 2,
+      "page_end": 2,
+      "section": null,
+      "chunk_type": "table",
+      "metadata": {
+        "version": "v1"
+      },
+      "bm25_score": 11.425465984201532,
+      "bm25_rank": 5,
+      "rrf_score": 0.01769230769230769,
+      "rank": 8,
+      "dense_rank": null
+    },
+    {
+      "chunk_id": "chk_2eed269032b79abf",
+      "document_id": "msft_fy25_q4_earnings",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "# Press Release & Webcast\n\nMicrosoft 365 Consumer products and cloud services revenue increased 21% driven by Microsoft 365 Consumer cloud revenue growth of 20%\n\nXbox content and services revenue increased 13% (up 12% in constant currency)\n\nRESET FILTER\n\nBrowse Prior Earnings Releases:\n\nOperating income was $34.3 billion and increased 23% (up 22% in constant currency)\n\nThree Months Ended June 30,\n\nTwelve Months Ended June 30,\n\n# Selected Product and Service Revenue Constant Currency Reconciliation",
+      "evidence_ids": [
+        "ev_d692c2aa",
+        "ev_e19a8fef",
+        "ev_e3a6db64",
+        "ev_f7af381e",
+        "ev_fad657db",
+        "ev_ffdcf76c",
+        "ev_09ed38af",
+        "ev_1484ccec",
+        "ev_3f363d0f"
+      ],
+      "section": null,
+      "page_start": 1,
+      "page_end": 2,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.732865734867201,
+      "dense_rank": 3,
+      "dense_score": 0.732865734867201,
+      "rrf_score": 0.01746031746031746,
+      "rank": 9,
+      "bm25_rank": null
+    },
+    {
+      "chunk_id": "chk_4b43ea55c94ac2f0",
+      "document_id": "msft_fy25_q1_earnings",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "|                                                                 | Percentage Change Y/Y (GAAP)   | Constant Currency Impact   | Percentage Change Y/Y Constant Currency   |\n|-----------------------------------------------------------------|--------------------------------|----------------------------|-------------------------------------------|\n| Microsoft Cloud                                                 | 22%                            | 0%                         | 22%                                       |\n| Microsoft 365 Commercial products and cloud services            | 13%                            | 1%                         | 14%                                       |\n| Microsoft 365 Commercial cloud                                  | 15%                            | 1%                         | 16%                                       |\n| Microsoft 365 Consumer products and cloud services              | 5%                             | 1%                         | 6%                                        |\n| Microsoft 365 Consumer cloud                                    | 6%                             | 1%                         | 7%                                        |\n| LinkedIn                                                        | 10%                            | (1)%                       | 9%                                        |\n| Dynamics products and cloud services                            | 14%                            | 0%                         | 14%                                       |\n| Dynamics 365                                                    | 18%                            | 1%                         | 19%                                       |\n| Server products and cloud services                              | 23%                            | 0%                         | 23%                                       |\n| Azure and other cloud services                                  | 33%                            | 1%                         | 34%                                       |\n| Windows OEM and Devices                                         | 2%                             | 0%                         | 2%                                        |\n| Xbox content and services                                       | 61%                            | 0%                         | 61%                                       |\n| Search and news advertising excluding traffic acquisition costs | 18%                            | 1%                         | 19%                                       |",
+      "evidence_ids": [
+        "ev_765380f5"
+      ],
+      "page_start": 2,
+      "page_end": 2,
+      "section": null,
+      "chunk_type": "table",
+      "metadata": {
+        "version": "v1"
+      },
+      "bm25_score": 11.425465984201532,
+      "bm25_rank": 6,
+      "rrf_score": 0.017424242424242422,
+      "rank": 10,
+      "dense_rank": null
+    },
+    {
+      "chunk_id": "chk_1bca43612e305ce9",
+      "document_id": "msft_fy25_q1_earnings",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "Revenue in More Personal Computing was $13.2 billion and increased 17%, with the following business highlights:\n\nStatements in this release that are \"forward-looking statements\" are based on current expectations and assumptions that are subject to risks and uncertainties. Actual results could differ materially because of factors such as:\n\n# Segment Revenue Constant Currency Reconciliation\n\nintense competition in all of our markets that may adversely affect our results of operations;\n\n# Three Months Ended September 30,\n\n# Selected Product and Service Revenue Constant Currency Reconciliation",
+      "evidence_ids": [
+        "ev_fab32174",
+        "ev_18c98080",
+        "ev_1c70434e",
+        "ev_1ee2601c",
+        "ev_1ef82cf0",
+        "ev_2a7c45a5"
+      ],
+      "section": null,
+      "page_start": 1,
+      "page_end": 2,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.72941009577573,
+      "dense_rank": 5,
+      "dense_score": 0.72941009577573,
+      "rrf_score": 0.016923076923076926,
+      "rank": 11,
+      "bm25_rank": null
+    },
+    {
+      "chunk_id": "chk_186f1fec8e1a3bc2",
+      "document_id": "msft_fy25_q4_earnings",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "|                         | 2025    | 2024    | 2025     | 2024     |\n|-------------------------|---------|---------|----------|----------|\n| More Personal Computing | 3,190   | 2,384   | 14,166   | 11,959   |\n| Total                   | $34,323 | $27,925 | $128,528 | $109,433 |",
+      "evidence_ids": [
+        "ev_0c3eb095"
+      ],
+      "section": null,
+      "page_start": 8,
+      "page_end": 8,
+      "chunk_type": "table",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.719263749166515,
+      "dense_rank": 8,
+      "dense_score": 0.719263749166515,
+      "rrf_score": 0.016911764705882352,
+      "rank": 12,
+      "bm25_rank": null
+    },
+    {
+      "chunk_id": "chk_7e65a2ec21e37d06",
+      "document_id": "msft_fy25_q1_earnings",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "\"AI-driven transformation is changing work, work artifacts, and workflow across every role, function, and business process, \" said Satya Nadella, chairman and chief executive officer of Microsoft. \"We are expanding our opportunity and winning new customers as we help them apply our AI platforms and tools to drive new growth and operating leverage. \"\n\nWindows OEM and Devices revenue increased 2%\n\nHere are the major product releases and other highlights for the quarter, organized by product categories, to help illustrate how we are accelerating innovation across our businesses while expanding our market opportunities.",
+      "evidence_ids": [
+        "ev_41b7b495",
+        "ev_432c3635",
+        "ev_49b4f4df"
+      ],
+      "page_start": 1,
+      "page_end": 1,
+      "section": null,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "bm25_score": 10.486446921924413,
+      "bm25_rank": 8,
+      "rrf_score": 0.016176470588235296,
+      "rank": 13,
+      "dense_rank": null
+    },
+    {
+      "chunk_id": "chk_6f7e39b68d7f274b",
+      "document_id": "msft_fy25_q1_earnings",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "|                                     | 2024    | 2023    |\n|-------------------------------------|---------|---------|\n| More Personal Computing             | 13,176  | 11,278  |\n| Total                               | $65,585 | $56,517 |\n| Operating Income                    |         |         |\n| Productivity and Business Processes | $16,516 | $14,297 |\n| Intelligent Cloud                   | 10,503  | 8,908   |\n| More Personal Computing             | 3,533   | 3,690   |\n| Total                               | $30,552 | $26,895 |",
+      "evidence_ids": [
+        "ev_796936e8"
+      ],
+      "section": null,
+      "page_start": 7,
+      "page_end": 7,
+      "chunk_type": "table",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.713355941376445,
+      "dense_rank": 12,
+      "dense_score": 0.713355941376445,
+      "rrf_score": 0.01597222222222222,
+      "rank": 14,
+      "bm25_rank": null
+    },
+    {
+      "chunk_id": "chk_d4bc06211c765347",
+      "document_id": "msft_fy25_q1_earnings",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "Search and news advertising revenue excluding traffic acquisition costs increased 18% (up 19% in constant currency)\n\n# Financial Performance Constant Currency Reconciliation\n\nREDMOND, Wash. - October 30, 2024 - Microsoft Corp. today announced the following results for the quarter ended September 30, 2024, as compared to the corresponding period of last fiscal year:\n\n# Quarterly Highlights, Product Releases, and Enhancements\n\nRevenue in Productivity and Business Processes was $28.3 billion and increased 12% (up 13% in constant currency), with the following business highlights:\n\nRESET FILTER\n\nRevenue was $65.6 billion and increased 16%\n\nServer products and cloud services revenue increased 23% driven by Azure and other cloud services revenue growth of 33% (up 34% in constant currency)",
+      "evidence_ids": [
+        "ev_652b268c",
+        "ev_66b22053",
+        "ev_6c1554ef",
+        "ev_701d8342",
+        "ev_7b521597",
+        "ev_7c14bcc5",
+        "ev_8a1bcca5",
+        "ev_8ca23e96"
+      ],
+      "section": null,
+      "page_start": 1,
+      "page_end": 1,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.71859216690064,
+      "dense_rank": 9,
+      "dense_score": 0.71859216690064,
+      "rrf_score": 0.01594202898550725,
+      "rank": 15,
+      "bm25_rank": null
+    },
+    {
+      "chunk_id": "chk_1f9d39e1a45b0dc5",
+      "document_id": "msft_fy26_q4_earnings",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "Microsoft returned $10.2 billion to shareholders in the form of dividends and share repurchases in the fourth quarter of fiscal year 2026.\n\nMicrosoft 365 Consumer cloud revenue increased 24% (up 22% in constant currency)\n\nMicrosoft 365 Commercial cloud revenue increased 16% when adjusted for the prior year comparable that benefited from 2 points of in-period revenue recognition. On a reported basis, Microsoft 365 Commercial cloud revenue increased 14%.\n\nSearch advertising revenue excluding traffic acquisition costs increased 10% (up 9% in constant currency)\n\nAzure and other cloud services revenue increased 43%\n\nMicrosoft Cloud revenue was $59.3 billion and increased 27%, and commercial remaining performance obligation increased 84% to $678 billion.\n\nWindows OEM and Devices revenue decreased 7%\n\nDynamics 365 revenue increased 13% (up 12% in constant currency)\n\nNet income was $133.7 billion and increased 31% on a GAAP basis, and increased 22% (up 20% in constant currency) on a non-GAAP basis\n\nMicrosoft Corp. today announced the following results for the fiscal year ended June 30, 2026, as compared to the corresponding period of last fiscal year:",
+      "evidence_ids": [
+        "ev_74349d74",
+        "ev_7616eb66",
+        "ev_894937c3",
+        "ev_a3784530",
+        "ev_a8b74020",
+        "ev_aea79c68",
+        "ev_b98f940c",
+        "ev_c94b8652",
+        "ev_da02fa3f",
+        "ev_de43eecb"
+      ],
+      "section": null,
+      "page_start": 2,
+      "page_end": 2,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.731951653957367,
+      "dense_rank": 2,
+      "dense_score": 0.731951653957367,
+      "bm25_rank": 8,
+      "rrf_score": 0.033918406072106264,
+      "rank": 2
+    },
+    {
+      "chunk_id": "chk_2b096685085acc98",
+      "document_id": "msft_fy25_q2_earnings",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "Earnings Call Slides\n\nFY25Q2 Product Release List\n\n+$4.73 (+0.92%)\n\n# Download Earnings Related Files\n\n# Earnings Release Pages\n\nMetrics \ue76c\n\nQuotes delayed by up to 15 minutes.\n\n$517.53\n\nSegment Results\ue76c\n\nMicrosoft Developer\n\nYour Privacy Choices\n\nDynamics 365\n\nMicrosoft Teams\n\nf\n\nSustainability\n\nMicrosoft Security\n\nEnglish (United States)\n\nMicrosoft 365\n\nShare this page\n\nAzure\n\nCareers\n\n# Business\n\nWindows 11 apps Account profile Download Center Microsoft Store support Returns Order tracking Certified Refurbished Microsoft Store Promise Flexible Payments Microsoft in education Devices for education Microsoft Teams for Education Microsoft 365 Education How to buy for your school Educator training and development Deals for students and parents AI for education\n\n# What's new\n\nSurface Laptop\n\nin\n\nSurface Pro",
+      "evidence_ids": [
+        "ev_a6e0e239",
+        "ev_b1a06e79",
+        "ev_bebe071b",
+        "ev_c2e6f14a",
+        "ev_c7ed7e00",
+        "ev_d16ccf86",
+        "ev_fa28a9e4",
+        "ev_fdb210a1",
+        "ev_fff75e70",
+        "ev_02e4a42a",
+        "ev_0518ff88",
+        "ev_05578311",
+        "ev_17202308",
+        "ev_192eb983",
+        "ev_29ff17ff",
+        "ev_2ace9c89",
+        "ev_2d675e0a",
+        "ev_2efae1d3",
+        "ev_31880394",
+        "ev_336918f2",
+        "ev_33afa01e",
+        "ev_3de821ef",
+        "ev_43e0d23b",
+        "ev_45ee4d18",
+        "ev_476d82a3",
+        "ev_4858cac2",
+        "ev_4b13ba8a"
+      ],
+      "section": null,
+      "page_start": 8,
+      "page_end": 9,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.716613173484802,
+      "dense_rank": 4,
+      "dense_score": 0.716613173484802,
+      "bm25_rank": 11,
+      "rrf_score": 0.032680457746478875,
+      "rank": 8
+    },
+    {
+      "chunk_id": "chk_acaf2be89d0f7da2",
+      "document_id": "msft_fy25_q4_earnings",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "FY25Q4 Product Release List\n\nInformation contained in these documents is current as of the earnings date, and not restated for new accounting standards\n\nDeals for students and parents\n\nFollow us\n\n+$4.73 (+0.92%)\n\nMicrosoft Store support\n\nAI for education\n\nOrder tracking\n\n# 2025 ANNUAL REPORT\n\nX\n\n# Microsoft Corp (MSFT)\n\n# Company\n\n# Education\n\n# Business\n\nMicrosoft AI\n\nCertified Refurbished\n\nMicrosoft Security\n\nAccount profile\n\nQuotes delayed by up to 15 minutes.\n\nMicrosoft Teams\n\nin\n\nSurface Laptop Ultra\n\nDOWNLOAD NOW \ue896\n\nWindows 11 apps\n\nMicrosoft Power Platform",
+      "evidence_ids": [
+        "ev_eaaf6e75",
+        "ev_ec90fd65",
+        "ev_02872b2b",
+        "ev_066aab32",
+        "ev_08c6a8e4",
+        "ev_098343c4",
+        "ev_0d06def9",
+        "ev_0fa1fce9",
+        "ev_1240fec1",
+        "ev_159691d6",
+        "ev_16904f91",
+        "ev_1b5def70",
+        "ev_21f7334a",
+        "ev_242e29be",
+        "ev_2decb8e9",
+        "ev_301e7fb0",
+        "ev_3820fec0",
+        "ev_39dfdde0",
+        "ev_3cf6eb57",
+        "ev_4232fd36",
+        "ev_489c2191",
+        "ev_4937f7a9",
+        "ev_4c7e4b02",
+        "ev_4cb87b8e",
+        "ev_538c61f7"
+      ],
+      "section": null,
+      "page_start": 8,
+      "page_end": 9,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.712539774926889,
+      "dense_rank": 7,
+      "dense_score": 0.712539774926889,
+      "bm25_rank": 13,
+      "rrf_score": 0.03148640359844613,
+      "rank": 9
+    },
+    {
+      "chunk_id": "chk_6c7304e9ddca327c",
+      "document_id": "msft_fy26_q4_earnings",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "|                                                                | Percentage Change Y/Y (GAAP)   | Constant Currency Impact   | Percentage Change Y/Y Constant Currency   |\n|----------------------------------------------------------------|--------------------------------|----------------------------|-------------------------------------------|\n| Microsoft Cloud revenue                                        | 27%                            | 0%                         | 27%                                       |\n| Commercial remaining performance obligation                    | 84%                            | 0%                         | 84%                                       |\n| Microsoft 365 Commercial cloud revenue                         | 14%                            | 0%                         | 14%                                       |\n| Microsoft 365 Consumer cloud revenue                           | 24%                            | (2)%                       | 22%                                       |\n| LinkedIn revenue                                               | 12%                            | (2)%                       | 10%                                       |\n| Dynamics 365 revenue                                           | 13%                            | (1)%                       | 12%                                       |\n| Azure and other cloud services revenue                         | 43%                            | 0%                         | 43%                                       |\n| Windows OEM and Devices revenue                                | (7)%                           | 0%                         | (7)%                                      |\n| XBOX content and services revenue                              | (10)%                          | 0%                         | (10)%                                     |\n| Search advertising revenue excluding traffic acquisition costs | 10%                            | (1)%                       | 9%                                        |",
+      "evidence_ids": [
+        "ev_ddb6ba31"
+      ],
+      "page_start": 5,
+      "page_end": 5,
+      "section": null,
+      "chunk_type": "table",
+      "metadata": {
+        "version": "v1"
+      },
+      "bm25_score": 13.587083342865391,
+      "bm25_rank": 2,
+      "rrf_score": 0.018548387096774192,
+      "rank": 10,
+      "dense_rank": null
+    },
+    {
+      "chunk_id": "chk_784dcee6f2ffd363",
+      "document_id": "msft_fy25_q4_earnings",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "in\n\nSurface Laptop\n\nf\n\n$517.31\n\nDynamics 365\n\nSitemap Contact Microsoft Privacy Terms of use Trademarks Safety & eco Recycling About our ads \u00a9 Microsoft 2026",
+      "evidence_ids": [
+        "ev_e9577e5f",
+        "ev_eb4d9002",
+        "ev_ef6e7b39",
+        "ev_efb794f8",
+        "ev_f76ef9cd",
+        "ev_5c8ef0f5"
+      ],
+      "section": null,
+      "page_start": 9,
+      "page_end": 10,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.701816362250828,
+      "dense_rank": 9,
+      "dense_score": 0.701816362250828,
+      "rrf_score": 0.01594202898550725,
+      "rank": 14,
+      "bm25_rank": null
+    }
+  ],
+  "usage": {
+    "calls": [
+      {
+        "stage": "hirec_retrieve",
+        "provider": "groq",
+        "model": "qwen/qwen3.8-27b",
+        "status": "success",
+        "seconds": 0.1890717999995104,
+        "input_tokens": 61,
+        "output_tokens": 12,
+        "cached_input_tokens": null
+      },
+      {
+        "stage": "hirec_curate",
+        "provider": "groq",
+        "model": "qwen/qwen3.8-27b",
+        "status": "success",
+        "seconds": 61.255265699999654,
+        "input_tokens": 2513,
+        "output_tokens": 59,
+        "cached_input_tokens": null
+      },
+      {
+        "stage": "hirec_retrieve",
+        "provider": "groq",
+        "model": "qwen/qwen3.8-27b",
+        "status": "success",
+        "seconds": 0.34127489999991667,
+        "input_tokens": 57,
+        "output_tokens": 13,
+        "cached_input_tokens": null
+      },
+      {
+        "stage": "hirec_curate",
+        "provider": "groq",
+        "model": "qwen/qwen3.8-27b",
+        "status": "success",
+        "seconds": 61.42251419999957,
+        "input_tokens": 2472,
+        "output_tokens": 35,
+        "cached_input_tokens": null
+      },
+      {
+        "stage": "generate",
+        "provider": "groq",
+        "model": "qwen/qwen3.8-27b",
+        "status": "success",
+        "seconds": 0.44367500000043947,
+        "input_tokens": 587,
+        "output_tokens": 109,
+        "cached_input_tokens": null
+      }
+    ],
+    "api_attempts": 5,
+    "token_usage_complete": true,
+    "input_tokens": 5690,
+    "output_tokens": 228,
+    "wall_seconds": 125.61407179999969,
+    "cost_usd": null,
+    "cost_status": "requires_versioned_price_schedule"
+  },
+  "latency_seconds": 125.61457960000007,
+  "quota_wait_seconds": 121.40599999999995,
+  "service_latency_excluding_quota_wait_seconds": 4.208579600000121,
+  "model_call_budget_used": 5,
+  "review_status": "pending_human_review",
+  "standard_list_price_estimate_usd": 0.005464
+}

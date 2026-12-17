@@ -1,0 +1,1171 @@
+{
+  "metadata": {
+    "description": "Visual chart and figure extraction from corporate presentation slide decks",
+    "source_directory": "data\\raw\\v1\\microsoft\\earning",
+    "output_directory": "data\\extracted_figures"
+  },
+  "figures": [
+    {
+      "figure_id": "FIG_FY26_Q1_Slides_P01",
+      "document": "FY26_Q1_Slides.pdf",
+      "page": 1,
+      "image_path": "data\\extracted_figures\\FY26_Q1_Slides_slide_01.png",
+      "resolution": [
+        1920,
+        1080
+      ],
+      "size_bytes": 43553,
+      "is_financial_chart": false,
+      "skip_reason": "Title slide cover image (no financial data)"
+    },
+    {
+      "figure_id": "FIG_FY26_Q1_Slides_P02",
+      "document": "FY26_Q1_Slides.pdf",
+      "page": 2,
+      "image_path": "data\\extracted_figures\\FY26_Q1_Slides_slide_02.png",
+      "resolution": [
+        1920,
+        1080
+      ],
+      "size_bytes": 81800,
+      "is_financial_chart": false,
+      "skip_reason": "Forward-looking safe harbor legal disclaimer"
+    },
+    {
+      "figure_id": "FIG_FY26_Q1_Slides_P03",
+      "document": "FY26_Q1_Slides.pdf",
+      "page": 3,
+      "image_path": "data\\extracted_figures\\FY26_Q1_Slides_slide_03.png",
+      "resolution": [
+        1920,
+        1080
+      ],
+      "size_bytes": 50828,
+      "is_financial_chart": true,
+      "skip_reason": null
+    },
+    {
+      "figure_id": "FIG_FY26_Q1_Slides_P04",
+      "document": "FY26_Q1_Slides.pdf",
+      "page": 4,
+      "image_path": "data\\extracted_figures\\FY26_Q1_Slides_slide_04.png",
+      "resolution": [
+        1920,
+        1080
+      ],
+      "size_bytes": 214147,
+      "is_financial_chart": true,
+      "skip_reason": null
+    },
+    {
+      "figure_id": "FIG_FY26_Q1_Slides_P05",
+      "document": "FY26_Q1_Slides.pdf",
+      "page": 5,
+      "image_path": "data\\extracted_figures\\FY26_Q1_Slides_slide_05.png",
+      "resolution": [
+        1920,
+        1080
+      ],
+      "size_bytes": 148495,
+      "is_financial_chart": true,
+      "skip_reason": null
+    },
+    {
+      "figure_id": "FIG_FY26_Q1_Slides_P06",
+      "document": "FY26_Q1_Slides.pdf",
+      "page": 6,
+      "image_path": "data\\extracted_figures\\FY26_Q1_Slides_slide_06.png",
+      "resolution": [
+        1920,
+        1080
+      ],
+      "size_bytes": 144421,
+      "is_financial_chart": true,
+      "skip_reason": null
+    },
+    {
+      "figure_id": "FIG_FY26_Q1_Slides_P07",
+      "document": "FY26_Q1_Slides.pdf",
+      "page": 7,
+      "image_path": "data\\extracted_figures\\FY26_Q1_Slides_slide_07.png",
+      "resolution": [
+        1920,
+        1080
+      ],
+      "size_bytes": 112770,
+      "is_financial_chart": true,
+      "skip_reason": null
+    },
+    {
+      "figure_id": "FIG_FY26_Q1_Slides_P08",
+      "document": "FY26_Q1_Slides.pdf",
+      "page": 8,
+      "image_path": "data\\extracted_figures\\FY26_Q1_Slides_slide_08.png",
+      "resolution": [
+        1920,
+        1080
+      ],
+      "size_bytes": 150012,
+      "is_financial_chart": true,
+      "skip_reason": null
+    },
+    {
+      "figure_id": "FIG_FY26_Q1_Slides_P09",
+      "document": "FY26_Q1_Slides.pdf",
+      "page": 9,
+      "image_path": "data\\extracted_figures\\FY26_Q1_Slides_slide_09.png",
+      "resolution": [
+        1920,
+        1080
+      ],
+      "size_bytes": 101923,
+      "is_financial_chart": true,
+      "skip_reason": null
+    },
+    {
+      "figure_id": "FIG_FY26_Q1_Slides_P10",
+      "document": "FY26_Q1_Slides.pdf",
+      "page": 10,
+      "image_path": "data\\extracted_figures\\FY26_Q1_Slides_slide_10.png",
+      "resolution": [
+        1920,
+        1080
+      ],
+      "size_bytes": 104687,
+      "is_financial_chart": true,
+      "skip_reason": null
+    },
+    {
+      "figure_id": "FIG_FY26_Q1_Slides_P11",
+      "document": "FY26_Q1_Slides.pdf",
+      "page": 11,
+      "image_path": "data\\extracted_figures\\FY26_Q1_Slides_slide_11.png",
+      "resolution": [
+        1920,
+        1080
+      ],
+      "size_bytes": 105766,
+      "is_financial_chart": true,
+      "skip_reason": null
+    },
+    {
+      "figure_id": "FIG_FY26_Q1_Slides_P12",
+      "document": "FY26_Q1_Slides.pdf",
+      "page": 12,
+      "image_path": "data\\extracted_figures\\FY26_Q1_Slides_slide_12.png",
+      "resolution": [
+        1920,
+        1080
+      ],
+      "size_bytes": 123713,
+      "is_financial_chart": true,
+      "skip_reason": null
+    },
+    {
+      "figure_id": "FIG_FY26_Q1_Slides_P13",
+      "document": "FY26_Q1_Slides.pdf",
+      "page": 13,
+      "image_path": "data\\extracted_figures\\FY26_Q1_Slides_slide_13.png",
+      "resolution": [
+        1920,
+        1080
+      ],
+      "size_bytes": 14346,
+      "is_financial_chart": true,
+      "skip_reason": null
+    },
+    {
+      "figure_id": "FIG_FY26_Q1_Slides_P14",
+      "document": "FY26_Q1_Slides.pdf",
+      "page": 14,
+      "image_path": "data\\extracted_figures\\FY26_Q1_Slides_slide_14.png",
+      "resolution": [
+        1920,
+        1080
+      ],
+      "size_bytes": 77737,
+      "is_financial_chart": true,
+      "skip_reason": null
+    },
+    {
+      "figure_id": "FIG_FY26_Q1_Slides_P15",
+      "document": "FY26_Q1_Slides.pdf",
+      "page": 15,
+      "image_path": "data\\extracted_figures\\FY26_Q1_Slides_slide_15.png",
+      "resolution": [
+        1920,
+        1080
+      ],
+      "size_bytes": 120578,
+      "is_financial_chart": true,
+      "skip_reason": null
+    },
+    {
+      "figure_id": "FIG_FY26_Q1_Slides_P16",
+      "document": "FY26_Q1_Slides.pdf",
+      "page": 16,
+      "image_path": "data\\extracted_figures\\FY26_Q1_Slides_slide_16.png",
+      "resolution": [
+        1920,
+        1080
+      ],
+      "size_bytes": 143687,
+      "is_financial_chart": true,
+      "skip_reason": null
+    },
+    {
+      "figure_id": "FIG_FY26_Q1_Slides_P17",
+      "document": "FY26_Q1_Slides.pdf",
+      "page": 17,
+      "image_path": "data\\extracted_figures\\FY26_Q1_Slides_slide_17.png",
+      "resolution": [
+        1920,
+        1080
+      ],
+      "size_bytes": 103835,
+      "is_financial_chart": true,
+      "skip_reason": null
+    },
+    {
+      "figure_id": "FIG_FY26_Q1_Slides_P18",
+      "document": "FY26_Q1_Slides.pdf",
+      "page": 18,
+      "image_path": "data\\extracted_figures\\FY26_Q1_Slides_slide_18.png",
+      "resolution": [
+        1920,
+        1080
+      ],
+      "size_bytes": 125389,
+      "is_financial_chart": true,
+      "skip_reason": null
+    },
+    {
+      "figure_id": "FIG_FY26_Q1_Slides_P19",
+      "document": "FY26_Q1_Slides.pdf",
+      "page": 19,
+      "image_path": "data\\extracted_figures\\FY26_Q1_Slides_slide_19.png",
+      "resolution": [
+        1920,
+        1080
+      ],
+      "size_bytes": 125188,
+      "is_financial_chart": true,
+      "skip_reason": null
+    },
+    {
+      "figure_id": "FIG_FY26_Q1_Slides_P20",
+      "document": "FY26_Q1_Slides.pdf",
+      "page": 20,
+      "image_path": "data\\extracted_figures\\FY26_Q1_Slides_slide_20.png",
+      "resolution": [
+        1920,
+        1080
+      ],
+      "size_bytes": 143869,
+      "is_financial_chart": true,
+      "skip_reason": null
+    },
+    {
+      "figure_id": "FIG_FY26_Q1_Slides_P21",
+      "document": "FY26_Q1_Slides.pdf",
+      "page": 21,
+      "image_path": "data\\extracted_figures\\FY26_Q1_Slides_slide_21.png",
+      "resolution": [
+        1920,
+        1080
+      ],
+      "size_bytes": 67107,
+      "is_financial_chart": true,
+      "skip_reason": null
+    },
+    {
+      "figure_id": "FIG_FY26_Q1_Slides_P22",
+      "document": "FY26_Q1_Slides.pdf",
+      "page": 22,
+      "image_path": "data\\extracted_figures\\FY26_Q1_Slides_slide_22.png",
+      "resolution": [
+        1920,
+        1080
+      ],
+      "size_bytes": 17919,
+      "is_financial_chart": false,
+      "skip_reason": "Appendix / closing slide"
+    },
+    {
+      "figure_id": "FIG_FY26_Q2_Slides_P01",
+      "document": "FY26_Q2_Slides.pdf",
+      "page": 1,
+      "image_path": "data\\extracted_figures\\FY26_Q2_Slides_slide_01.png",
+      "resolution": [
+        1920,
+        1080
+      ],
+      "size_bytes": 46020,
+      "is_financial_chart": false,
+      "skip_reason": "Title slide cover image (no financial data)"
+    },
+    {
+      "figure_id": "FIG_FY26_Q2_Slides_P02",
+      "document": "FY26_Q2_Slides.pdf",
+      "page": 2,
+      "image_path": "data\\extracted_figures\\FY26_Q2_Slides_slide_02.png",
+      "resolution": [
+        1920,
+        1080
+      ],
+      "size_bytes": 81784,
+      "is_financial_chart": false,
+      "skip_reason": "Forward-looking safe harbor legal disclaimer"
+    },
+    {
+      "figure_id": "FIG_FY26_Q2_Slides_P03",
+      "document": "FY26_Q2_Slides.pdf",
+      "page": 3,
+      "image_path": "data\\extracted_figures\\FY26_Q2_Slides_slide_03.png",
+      "resolution": [
+        1920,
+        1080
+      ],
+      "size_bytes": 50833,
+      "is_financial_chart": true,
+      "skip_reason": null
+    },
+    {
+      "figure_id": "FIG_FY26_Q2_Slides_P04",
+      "document": "FY26_Q2_Slides.pdf",
+      "page": 4,
+      "image_path": "data\\extracted_figures\\FY26_Q2_Slides_slide_04.png",
+      "resolution": [
+        1920,
+        1080
+      ],
+      "size_bytes": 227275,
+      "is_financial_chart": true,
+      "skip_reason": null
+    },
+    {
+      "figure_id": "FIG_FY26_Q2_Slides_P05",
+      "document": "FY26_Q2_Slides.pdf",
+      "page": 5,
+      "image_path": "data\\extracted_figures\\FY26_Q2_Slides_slide_05.png",
+      "resolution": [
+        1920,
+        1080
+      ],
+      "size_bytes": 144702,
+      "is_financial_chart": true,
+      "skip_reason": null
+    },
+    {
+      "figure_id": "FIG_FY26_Q2_Slides_P06",
+      "document": "FY26_Q2_Slides.pdf",
+      "page": 6,
+      "image_path": "data\\extracted_figures\\FY26_Q2_Slides_slide_06.png",
+      "resolution": [
+        1920,
+        1080
+      ],
+      "size_bytes": 155563,
+      "is_financial_chart": true,
+      "skip_reason": null
+    },
+    {
+      "figure_id": "FIG_FY26_Q2_Slides_P07",
+      "document": "FY26_Q2_Slides.pdf",
+      "page": 7,
+      "image_path": "data\\extracted_figures\\FY26_Q2_Slides_slide_07.png",
+      "resolution": [
+        1920,
+        1080
+      ],
+      "size_bytes": 111146,
+      "is_financial_chart": true,
+      "skip_reason": null
+    },
+    {
+      "figure_id": "FIG_FY26_Q2_Slides_P08",
+      "document": "FY26_Q2_Slides.pdf",
+      "page": 8,
+      "image_path": "data\\extracted_figures\\FY26_Q2_Slides_slide_08.png",
+      "resolution": [
+        1920,
+        1080
+      ],
+      "size_bytes": 149938,
+      "is_financial_chart": true,
+      "skip_reason": null
+    },
+    {
+      "figure_id": "FIG_FY26_Q2_Slides_P09",
+      "document": "FY26_Q2_Slides.pdf",
+      "page": 9,
+      "image_path": "data\\extracted_figures\\FY26_Q2_Slides_slide_09.png",
+      "resolution": [
+        1920,
+        1080
+      ],
+      "size_bytes": 108984,
+      "is_financial_chart": true,
+      "skip_reason": null
+    },
+    {
+      "figure_id": "FIG_FY26_Q2_Slides_P10",
+      "document": "FY26_Q2_Slides.pdf",
+      "page": 10,
+      "image_path": "data\\extracted_figures\\FY26_Q2_Slides_slide_10.png",
+      "resolution": [
+        1920,
+        1080
+      ],
+      "size_bytes": 106820,
+      "is_financial_chart": true,
+      "skip_reason": null
+    },
+    {
+      "figure_id": "FIG_FY26_Q2_Slides_P11",
+      "document": "FY26_Q2_Slides.pdf",
+      "page": 11,
+      "image_path": "data\\extracted_figures\\FY26_Q2_Slides_slide_11.png",
+      "resolution": [
+        1920,
+        1080
+      ],
+      "size_bytes": 103649,
+      "is_financial_chart": true,
+      "skip_reason": null
+    },
+    {
+      "figure_id": "FIG_FY26_Q2_Slides_P12",
+      "document": "FY26_Q2_Slides.pdf",
+      "page": 12,
+      "image_path": "data\\extracted_figures\\FY26_Q2_Slides_slide_12.png",
+      "resolution": [
+        1920,
+        1080
+      ],
+      "size_bytes": 121059,
+      "is_financial_chart": true,
+      "skip_reason": null
+    },
+    {
+      "figure_id": "FIG_FY26_Q2_Slides_P13",
+      "document": "FY26_Q2_Slides.pdf",
+      "page": 13,
+      "image_path": "data\\extracted_figures\\FY26_Q2_Slides_slide_13.png",
+      "resolution": [
+        1920,
+        1080
+      ],
+      "size_bytes": 14346,
+      "is_financial_chart": true,
+      "skip_reason": null
+    },
+    {
+      "figure_id": "FIG_FY26_Q2_Slides_P14",
+      "document": "FY26_Q2_Slides.pdf",
+      "page": 14,
+      "image_path": "data\\extracted_figures\\FY26_Q2_Slides_slide_14.png",
+      "resolution": [
+        1920,
+        1080
+      ],
+      "size_bytes": 77964,
+      "is_financial_chart": true,
+      "skip_reason": null
+    },
+    {
+      "figure_id": "FIG_FY26_Q2_Slides_P15",
+      "document": "FY26_Q2_Slides.pdf",
+      "page": 15,
+      "image_path": "data\\extracted_figures\\FY26_Q2_Slides_slide_15.png",
+      "resolution": [
+        1920,
+        1080
+      ],
+      "size_bytes": 122630,
+      "is_financial_chart": true,
+      "skip_reason": null
+    },
+    {
+      "figure_id": "FIG_FY26_Q2_Slides_P16",
+      "document": "FY26_Q2_Slides.pdf",
+      "page": 16,
+      "image_path": "data\\extracted_figures\\FY26_Q2_Slides_slide_16.png",
+      "resolution": [
+        1920,
+        1080
+      ],
+      "size_bytes": 142115,
+      "is_financial_chart": true,
+      "skip_reason": null
+    },
+    {
+      "figure_id": "FIG_FY26_Q2_Slides_P17",
+      "document": "FY26_Q2_Slides.pdf",
+      "page": 17,
+      "image_path": "data\\extracted_figures\\FY26_Q2_Slides_slide_17.png",
+      "resolution": [
+        1920,
+        1080
+      ],
+      "size_bytes": 104849,
+      "is_financial_chart": true,
+      "skip_reason": null
+    },
+    {
+      "figure_id": "FIG_FY26_Q2_Slides_P18",
+      "document": "FY26_Q2_Slides.pdf",
+      "page": 18,
+      "image_path": "data\\extracted_figures\\FY26_Q2_Slides_slide_18.png",
+      "resolution": [
+        1920,
+        1080
+      ],
+      "size_bytes": 124875,
+      "is_financial_chart": true,
+      "skip_reason": null
+    },
+    {
+      "figure_id": "FIG_FY26_Q2_Slides_P19",
+      "document": "FY26_Q2_Slides.pdf",
+      "page": 19,
+      "image_path": "data\\extracted_figures\\FY26_Q2_Slides_slide_19.png",
+      "resolution": [
+        1920,
+        1080
+      ],
+      "size_bytes": 125444,
+      "is_financial_chart": true,
+      "skip_reason": null
+    },
+    {
+      "figure_id": "FIG_FY26_Q2_Slides_P20",
+      "document": "FY26_Q2_Slides.pdf",
+      "page": 20,
+      "image_path": "data\\extracted_figures\\FY26_Q2_Slides_slide_20.png",
+      "resolution": [
+        1920,
+        1080
+      ],
+      "size_bytes": 143982,
+      "is_financial_chart": true,
+      "skip_reason": null
+    },
+    {
+      "figure_id": "FIG_FY26_Q2_Slides_P21",
+      "document": "FY26_Q2_Slides.pdf",
+      "page": 21,
+      "image_path": "data\\extracted_figures\\FY26_Q2_Slides_slide_21.png",
+      "resolution": [
+        1920,
+        1080
+      ],
+      "size_bytes": 66820,
+      "is_financial_chart": true,
+      "skip_reason": null
+    },
+    {
+      "figure_id": "FIG_FY26_Q2_Slides_P22",
+      "document": "FY26_Q2_Slides.pdf",
+      "page": 22,
+      "image_path": "data\\extracted_figures\\FY26_Q2_Slides_slide_22.png",
+      "resolution": [
+        1920,
+        1080
+      ],
+      "size_bytes": 17919,
+      "is_financial_chart": false,
+      "skip_reason": "Appendix / closing slide"
+    },
+    {
+      "figure_id": "FIG_FY26_Q3_Slides_P01",
+      "document": "FY26_Q3_Slides.pdf",
+      "page": 1,
+      "image_path": "data\\extracted_figures\\FY26_Q3_Slides_slide_01.png",
+      "resolution": [
+        1920,
+        1080
+      ],
+      "size_bytes": 42572,
+      "is_financial_chart": false,
+      "skip_reason": "Title slide cover image (no financial data)"
+    },
+    {
+      "figure_id": "FIG_FY26_Q3_Slides_P02",
+      "document": "FY26_Q3_Slides.pdf",
+      "page": 2,
+      "image_path": "data\\extracted_figures\\FY26_Q3_Slides_slide_02.png",
+      "resolution": [
+        1920,
+        1080
+      ],
+      "size_bytes": 82498,
+      "is_financial_chart": false,
+      "skip_reason": "Forward-looking safe harbor legal disclaimer"
+    },
+    {
+      "figure_id": "FIG_FY26_Q3_Slides_P03",
+      "document": "FY26_Q3_Slides.pdf",
+      "page": 3,
+      "image_path": "data\\extracted_figures\\FY26_Q3_Slides_slide_03.png",
+      "resolution": [
+        1920,
+        1080
+      ],
+      "size_bytes": 51133,
+      "is_financial_chart": true,
+      "skip_reason": null
+    },
+    {
+      "figure_id": "FIG_FY26_Q3_Slides_P04",
+      "document": "FY26_Q3_Slides.pdf",
+      "page": 4,
+      "image_path": "data\\extracted_figures\\FY26_Q3_Slides_slide_04.png",
+      "resolution": [
+        1920,
+        1080
+      ],
+      "size_bytes": 216808,
+      "is_financial_chart": true,
+      "skip_reason": null
+    },
+    {
+      "figure_id": "FIG_FY26_Q3_Slides_P05",
+      "document": "FY26_Q3_Slides.pdf",
+      "page": 5,
+      "image_path": "data\\extracted_figures\\FY26_Q3_Slides_slide_05.png",
+      "resolution": [
+        1920,
+        1080
+      ],
+      "size_bytes": 152984,
+      "is_financial_chart": true,
+      "skip_reason": null
+    },
+    {
+      "figure_id": "FIG_FY26_Q3_Slides_P06",
+      "document": "FY26_Q3_Slides.pdf",
+      "page": 6,
+      "image_path": "data\\extracted_figures\\FY26_Q3_Slides_slide_06.png",
+      "resolution": [
+        1920,
+        1080
+      ],
+      "size_bytes": 189966,
+      "is_financial_chart": true,
+      "skip_reason": null
+    },
+    {
+      "figure_id": "FIG_FY26_Q3_Slides_P07",
+      "document": "FY26_Q3_Slides.pdf",
+      "page": 7,
+      "image_path": "data\\extracted_figures\\FY26_Q3_Slides_slide_07.png",
+      "resolution": [
+        1920,
+        1080
+      ],
+      "size_bytes": 123888,
+      "is_financial_chart": true,
+      "skip_reason": null
+    },
+    {
+      "figure_id": "FIG_FY26_Q3_Slides_P08",
+      "document": "FY26_Q3_Slides.pdf",
+      "page": 8,
+      "image_path": "data\\extracted_figures\\FY26_Q3_Slides_slide_08.png",
+      "resolution": [
+        1920,
+        1080
+      ],
+      "size_bytes": 143591,
+      "is_financial_chart": true,
+      "skip_reason": null
+    },
+    {
+      "figure_id": "FIG_FY26_Q3_Slides_P09",
+      "document": "FY26_Q3_Slides.pdf",
+      "page": 9,
+      "image_path": "data\\extracted_figures\\FY26_Q3_Slides_slide_09.png",
+      "resolution": [
+        1920,
+        1080
+      ],
+      "size_bytes": 114165,
+      "is_financial_chart": true,
+      "skip_reason": null
+    },
+    {
+      "figure_id": "FIG_FY26_Q3_Slides_P10",
+      "document": "FY26_Q3_Slides.pdf",
+      "page": 10,
+      "image_path": "data\\extracted_figures\\FY26_Q3_Slides_slide_10.png",
+      "resolution": [
+        1920,
+        1080
+      ],
+      "size_bytes": 113125,
+      "is_financial_chart": true,
+      "skip_reason": null
+    },
+    {
+      "figure_id": "FIG_FY26_Q3_Slides_P11",
+      "document": "FY26_Q3_Slides.pdf",
+      "page": 11,
+      "image_path": "data\\extracted_figures\\FY26_Q3_Slides_slide_11.png",
+      "resolution": [
+        1920,
+        1080
+      ],
+      "size_bytes": 113154,
+      "is_financial_chart": true,
+      "skip_reason": null
+    },
+    {
+      "figure_id": "FIG_FY26_Q3_Slides_P12",
+      "document": "FY26_Q3_Slides.pdf",
+      "page": 12,
+      "image_path": "data\\extracted_figures\\FY26_Q3_Slides_slide_12.png",
+      "resolution": [
+        1920,
+        1080
+      ],
+      "size_bytes": 120844,
+      "is_financial_chart": true,
+      "skip_reason": null
+    },
+    {
+      "figure_id": "FIG_FY26_Q3_Slides_P13",
+      "document": "FY26_Q3_Slides.pdf",
+      "page": 13,
+      "image_path": "data\\extracted_figures\\FY26_Q3_Slides_slide_13.png",
+      "resolution": [
+        1920,
+        1080
+      ],
+      "size_bytes": 14346,
+      "is_financial_chart": true,
+      "skip_reason": null
+    },
+    {
+      "figure_id": "FIG_FY26_Q3_Slides_P14",
+      "document": "FY26_Q3_Slides.pdf",
+      "page": 14,
+      "image_path": "data\\extracted_figures\\FY26_Q3_Slides_slide_14.png",
+      "resolution": [
+        1920,
+        1080
+      ],
+      "size_bytes": 78636,
+      "is_financial_chart": true,
+      "skip_reason": null
+    },
+    {
+      "figure_id": "FIG_FY26_Q3_Slides_P15",
+      "document": "FY26_Q3_Slides.pdf",
+      "page": 15,
+      "image_path": "data\\extracted_figures\\FY26_Q3_Slides_slide_15.png",
+      "resolution": [
+        1920,
+        1080
+      ],
+      "size_bytes": 114263,
+      "is_financial_chart": true,
+      "skip_reason": null
+    },
+    {
+      "figure_id": "FIG_FY26_Q3_Slides_P16",
+      "document": "FY26_Q3_Slides.pdf",
+      "page": 16,
+      "image_path": "data\\extracted_figures\\FY26_Q3_Slides_slide_16.png",
+      "resolution": [
+        1920,
+        1080
+      ],
+      "size_bytes": 139092,
+      "is_financial_chart": true,
+      "skip_reason": null
+    },
+    {
+      "figure_id": "FIG_FY26_Q3_Slides_P17",
+      "document": "FY26_Q3_Slides.pdf",
+      "page": 17,
+      "image_path": "data\\extracted_figures\\FY26_Q3_Slides_slide_17.png",
+      "resolution": [
+        1920,
+        1080
+      ],
+      "size_bytes": 103678,
+      "is_financial_chart": true,
+      "skip_reason": null
+    },
+    {
+      "figure_id": "FIG_FY26_Q3_Slides_P18",
+      "document": "FY26_Q3_Slides.pdf",
+      "page": 18,
+      "image_path": "data\\extracted_figures\\FY26_Q3_Slides_slide_18.png",
+      "resolution": [
+        1920,
+        1080
+      ],
+      "size_bytes": 124583,
+      "is_financial_chart": true,
+      "skip_reason": null
+    },
+    {
+      "figure_id": "FIG_FY26_Q3_Slides_P19",
+      "document": "FY26_Q3_Slides.pdf",
+      "page": 19,
+      "image_path": "data\\extracted_figures\\FY26_Q3_Slides_slide_19.png",
+      "resolution": [
+        1920,
+        1080
+      ],
+      "size_bytes": 125573,
+      "is_financial_chart": true,
+      "skip_reason": null
+    },
+    {
+      "figure_id": "FIG_FY26_Q3_Slides_P20",
+      "document": "FY26_Q3_Slides.pdf",
+      "page": 20,
+      "image_path": "data\\extracted_figures\\FY26_Q3_Slides_slide_20.png",
+      "resolution": [
+        1920,
+        1080
+      ],
+      "size_bytes": 147658,
+      "is_financial_chart": true,
+      "skip_reason": null
+    },
+    {
+      "figure_id": "FIG_FY26_Q3_Slides_P21",
+      "document": "FY26_Q3_Slides.pdf",
+      "page": 21,
+      "image_path": "data\\extracted_figures\\FY26_Q3_Slides_slide_21.png",
+      "resolution": [
+        1920,
+        1080
+      ],
+      "size_bytes": 67056,
+      "is_financial_chart": true,
+      "skip_reason": null
+    },
+    {
+      "figure_id": "FIG_FY26_Q3_Slides_P22",
+      "document": "FY26_Q3_Slides.pdf",
+      "page": 22,
+      "image_path": "data\\extracted_figures\\FY26_Q3_Slides_slide_22.png",
+      "resolution": [
+        1920,
+        1080
+      ],
+      "size_bytes": 17932,
+      "is_financial_chart": false,
+      "skip_reason": "Appendix / closing slide"
+    },
+    {
+      "figure_id": "FIG_FY26_Q4_Slides_P01",
+      "document": "FY26_Q4_Slides.pdf",
+      "page": 1,
+      "image_path": "data\\extracted_figures\\FY26_Q4_Slides_slide_01.png",
+      "resolution": [
+        1600,
+        900
+      ],
+      "size_bytes": 45079,
+      "is_financial_chart": false,
+      "skip_reason": "Title slide cover image (no financial data)"
+    },
+    {
+      "figure_id": "FIG_FY26_Q4_Slides_P02",
+      "document": "FY26_Q4_Slides.pdf",
+      "page": 2,
+      "image_path": "data\\extracted_figures\\FY26_Q4_Slides_slide_02.png",
+      "resolution": [
+        1600,
+        900
+      ],
+      "size_bytes": 112285,
+      "is_financial_chart": false,
+      "skip_reason": "Forward-looking safe harbor legal disclaimer"
+    },
+    {
+      "figure_id": "FIG_FY26_Q4_Slides_P03",
+      "document": "FY26_Q4_Slides.pdf",
+      "page": 3,
+      "image_path": "data\\extracted_figures\\FY26_Q4_Slides_slide_03.png",
+      "resolution": [
+        1920,
+        1080
+      ],
+      "size_bytes": 51147,
+      "is_financial_chart": true,
+      "skip_reason": null
+    },
+    {
+      "figure_id": "FIG_FY26_Q4_Slides_P04",
+      "document": "FY26_Q4_Slides.pdf",
+      "page": 4,
+      "image_path": "data\\extracted_figures\\FY26_Q4_Slides_slide_04.png",
+      "resolution": [
+        1920,
+        1080
+      ],
+      "size_bytes": 183874,
+      "is_financial_chart": true,
+      "skip_reason": null
+    },
+    {
+      "figure_id": "FIG_FY26_Q4_Slides_P05",
+      "document": "FY26_Q4_Slides.pdf",
+      "page": 5,
+      "image_path": "data\\extracted_figures\\FY26_Q4_Slides_slide_05.png",
+      "resolution": [
+        1920,
+        1080
+      ],
+      "size_bytes": 155748,
+      "is_financial_chart": true,
+      "skip_reason": null
+    },
+    {
+      "figure_id": "FIG_FY26_Q4_Slides_P06",
+      "document": "FY26_Q4_Slides.pdf",
+      "page": 6,
+      "image_path": "data\\extracted_figures\\FY26_Q4_Slides_slide_06.png",
+      "resolution": [
+        2496,
+        1403
+      ],
+      "size_bytes": 200737,
+      "is_financial_chart": true,
+      "skip_reason": null
+    },
+    {
+      "figure_id": "FIG_FY26_Q4_Slides_P07",
+      "document": "FY26_Q4_Slides.pdf",
+      "page": 7,
+      "image_path": "data\\extracted_figures\\FY26_Q4_Slides_slide_07.png",
+      "resolution": [
+        1920,
+        1080
+      ],
+      "size_bytes": 163070,
+      "is_financial_chart": true,
+      "skip_reason": null
+    },
+    {
+      "figure_id": "FIG_FY26_Q4_Slides_P08",
+      "document": "FY26_Q4_Slides.pdf",
+      "page": 8,
+      "image_path": "data\\extracted_figures\\FY26_Q4_Slides_slide_08.png",
+      "resolution": [
+        1920,
+        1080
+      ],
+      "size_bytes": 114436,
+      "is_financial_chart": true,
+      "skip_reason": null
+    },
+    {
+      "figure_id": "FIG_FY26_Q4_Slides_P09",
+      "document": "FY26_Q4_Slides.pdf",
+      "page": 9,
+      "image_path": "data\\extracted_figures\\FY26_Q4_Slides_slide_09.png",
+      "resolution": [
+        1920,
+        1080
+      ],
+      "size_bytes": 160437,
+      "is_financial_chart": true,
+      "skip_reason": null
+    },
+    {
+      "figure_id": "FIG_FY26_Q4_Slides_P10",
+      "document": "FY26_Q4_Slides.pdf",
+      "page": 10,
+      "image_path": "data\\extracted_figures\\FY26_Q4_Slides_slide_10.png",
+      "resolution": [
+        1920,
+        1080
+      ],
+      "size_bytes": 117173,
+      "is_financial_chart": true,
+      "skip_reason": null
+    },
+    {
+      "figure_id": "FIG_FY26_Q4_Slides_P11",
+      "document": "FY26_Q4_Slides.pdf",
+      "page": 11,
+      "image_path": "data\\extracted_figures\\FY26_Q4_Slides_slide_11.png",
+      "resolution": [
+        1920,
+        1080
+      ],
+      "size_bytes": 105911,
+      "is_financial_chart": true,
+      "skip_reason": null
+    },
+    {
+      "figure_id": "FIG_FY26_Q4_Slides_P12",
+      "document": "FY26_Q4_Slides.pdf",
+      "page": 12,
+      "image_path": "data\\extracted_figures\\FY26_Q4_Slides_slide_12.png",
+      "resolution": [
+        1920,
+        1080
+      ],
+      "size_bytes": 115022,
+      "is_financial_chart": true,
+      "skip_reason": null
+    },
+    {
+      "figure_id": "FIG_FY26_Q4_Slides_P13",
+      "document": "FY26_Q4_Slides.pdf",
+      "page": 13,
+      "image_path": "data\\extracted_figures\\FY26_Q4_Slides_slide_13.png",
+      "resolution": [
+        1920,
+        1080
+      ],
+      "size_bytes": 112960,
+      "is_financial_chart": true,
+      "skip_reason": null
+    },
+    {
+      "figure_id": "FIG_FY26_Q4_Slides_P14",
+      "document": "FY26_Q4_Slides.pdf",
+      "page": 14,
+      "image_path": "data\\extracted_figures\\FY26_Q4_Slides_slide_14.png",
+      "resolution": [
+        1600,
+        900
+      ],
+      "size_bytes": 13636,
+      "is_financial_chart": true,
+      "skip_reason": null
+    },
+    {
+      "figure_id": "FIG_FY26_Q4_Slides_P15",
+      "document": "FY26_Q4_Slides.pdf",
+      "page": 15,
+      "image_path": "data\\extracted_figures\\FY26_Q4_Slides_slide_15.png",
+      "resolution": [
+        1600,
+        900
+      ],
+      "size_bytes": 102761,
+      "is_financial_chart": true,
+      "skip_reason": null
+    },
+    {
+      "figure_id": "FIG_FY26_Q4_Slides_P16",
+      "document": "FY26_Q4_Slides.pdf",
+      "page": 16,
+      "image_path": "data\\extracted_figures\\FY26_Q4_Slides_slide_16.png",
+      "resolution": [
+        1920,
+        1080
+      ],
+      "size_bytes": 112054,
+      "is_financial_chart": true,
+      "skip_reason": null
+    },
+    {
+      "figure_id": "FIG_FY26_Q4_Slides_P17",
+      "document": "FY26_Q4_Slides.pdf",
+      "page": 17,
+      "image_path": "data\\extracted_figures\\FY26_Q4_Slides_slide_17.png",
+      "resolution": [
+        1920,
+        1080
+      ],
+      "size_bytes": 132863,
+      "is_financial_chart": true,
+      "skip_reason": null
+    },
+    {
+      "figure_id": "FIG_FY26_Q4_Slides_P18",
+      "document": "FY26_Q4_Slides.pdf",
+      "page": 18,
+      "image_path": "data\\extracted_figures\\FY26_Q4_Slides_slide_18.png",
+      "resolution": [
+        1920,
+        1080
+      ],
+      "size_bytes": 100284,
+      "is_financial_chart": true,
+      "skip_reason": null
+    },
+    {
+      "figure_id": "FIG_FY26_Q4_Slides_P19",
+      "document": "FY26_Q4_Slides.pdf",
+      "page": 19,
+      "image_path": "data\\extracted_figures\\FY26_Q4_Slides_slide_19.png",
+      "resolution": [
+        1920,
+        1080
+      ],
+      "size_bytes": 120628,
+      "is_financial_chart": true,
+      "skip_reason": null
+    },
+    {
+      "figure_id": "FIG_FY26_Q4_Slides_P20",
+      "document": "FY26_Q4_Slides.pdf",
+      "page": 20,
+      "image_path": "data\\extracted_figures\\FY26_Q4_Slides_slide_20.png",
+      "resolution": [
+        1920,
+        1080
+      ],
+      "size_bytes": 120119,
+      "is_financial_chart": true,
+      "skip_reason": null
+    },
+    {
+      "figure_id": "FIG_FY26_Q4_Slides_P21",
+      "document": "FY26_Q4_Slides.pdf",
+      "page": 21,
+      "image_path": "data\\extracted_figures\\FY26_Q4_Slides_slide_21.png",
+      "resolution": [
+        1920,
+        1080
+      ],
+      "size_bytes": 142752,
+      "is_financial_chart": true,
+      "skip_reason": null
+    },
+    {
+      "figure_id": "FIG_FY26_Q4_Slides_P22",
+      "document": "FY26_Q4_Slides.pdf",
+      "page": 22,
+      "image_path": "data\\extracted_figures\\FY26_Q4_Slides_slide_22.png",
+      "resolution": [
+        1920,
+        1080
+      ],
+      "size_bytes": 64258,
+      "is_financial_chart": true,
+      "skip_reason": null
+    },
+    {
+      "figure_id": "FIG_FY26_Q4_Slides_P23",
+      "document": "FY26_Q4_Slides.pdf",
+      "page": 23,
+      "image_path": "data\\extracted_figures\\FY26_Q4_Slides_slide_23.png",
+      "resolution": [
+        1600,
+        900
+      ],
+      "size_bytes": 17263,
+      "is_financial_chart": false,
+      "skip_reason": "Appendix / closing slide"
+    }
+  ],
+  "summary": {
+    "total_images_processed": 89,
+    "substantive_financial_charts_kept": 77,
+    "decorative_or_disclaimer_slides_skipped": 12
+  }
+}

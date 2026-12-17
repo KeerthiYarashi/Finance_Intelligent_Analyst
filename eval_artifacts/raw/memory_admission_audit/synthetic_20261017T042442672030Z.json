@@ -1,0 +1,104 @@
+{
+  "kind": "synthetic_memory_admission_contract_audit",
+  "not_end_to_end_rag_benchmark": true,
+  "baseline_snapshot": "eval_artifacts\\code_snapshots\\memory_admission_baseline_20261017T041951Z",
+  "created_utc": "2026-10-17T04:24:42.672030+00:00",
+  "cases": [
+    {
+      "case": "supported",
+      "expected_admit": true,
+      "baseline_admitted": true,
+      "revised_admitted": true,
+      "revised_reason": "VERIFIED_EXPLICIT_FACT"
+    },
+    {
+      "case": "equivalent_scale",
+      "expected_admit": true,
+      "baseline_admitted": true,
+      "revised_admitted": true,
+      "revised_reason": "VERIFIED_EXPLICIT_FACT"
+    },
+    {
+      "case": "wrong_metric_value",
+      "expected_admit": false,
+      "baseline_admitted": true,
+      "revised_admitted": false,
+      "revised_reason": "NO_CURRENT_MATCHING_FACT"
+    },
+    {
+      "case": "wrong_period",
+      "expected_admit": false,
+      "baseline_admitted": true,
+      "revised_admitted": false,
+      "revised_reason": "AMBIGUOUS_OR_MISMATCHED_ANSWER_FACT"
+    },
+    {
+      "case": "wrong_scale",
+      "expected_admit": false,
+      "baseline_admitted": true,
+      "revised_admitted": false,
+      "revised_reason": "NO_CURRENT_MATCHING_FACT"
+    },
+    {
+      "case": "wrong_currency",
+      "expected_admit": false,
+      "baseline_admitted": true,
+      "revised_admitted": false,
+      "revised_reason": "NO_CURRENT_MATCHING_FACT"
+    },
+    {
+      "case": "failed_validation",
+      "expected_admit": false,
+      "baseline_admitted": true,
+      "revised_admitted": false,
+      "revised_reason": "VALIDATION_NOT_PASS"
+    },
+    {
+      "case": "abstention_flag",
+      "expected_admit": false,
+      "baseline_admitted": true,
+      "revised_admitted": false,
+      "revised_reason": "ERROR_OR_ABSTENTION"
+    },
+    {
+      "case": "extra_unsupported_claim",
+      "expected_admit": false,
+      "baseline_admitted": true,
+      "revised_admitted": false,
+      "revised_reason": "ADDITIONAL_UNVERIFIED_QUANTITY"
+    },
+    {
+      "case": "stale_evidence",
+      "expected_admit": false,
+      "baseline_admitted": true,
+      "revised_admitted": false,
+      "revised_reason": "NO_CURRENT_MATCHING_FACT"
+    },
+    {
+      "case": "foreign_workspace",
+      "expected_admit": false,
+      "baseline_admitted": true,
+      "revised_admitted": false,
+      "revised_reason": "NO_CURRENT_MATCHING_FACT"
+    },
+    {
+      "case": "fabricated_evidence",
+      "expected_admit": false,
+      "baseline_admitted": true,
+      "revised_admitted": false,
+      "revised_reason": "NO_CURRENT_MATCHING_FACT"
+    }
+  ],
+  "summary": {
+    "baseline": {
+      "correct_decisions": 2,
+      "incorrect_admissions": 10,
+      "incorrect_rejections": 0
+    },
+    "revised": {
+      "correct_decisions": 12,
+      "incorrect_admissions": 0,
+      "incorrect_rejections": 0
+    }
+  }
+}

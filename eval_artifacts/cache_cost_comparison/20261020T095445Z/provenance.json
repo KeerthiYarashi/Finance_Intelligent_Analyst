@@ -1,0 +1,9 @@
+{
+  "observed_utc": "2026-10-20T09:55:40.820960+00:00",
+  "code_hashes": {
+    "scratch/run_cache_cost_comparison.py": "f0a18bc3b215c8848e345cad6812b81d758c3825ad2480e442904144979c4fd3",
+    "finance-rag/orchestration/semantic_cache.py": "012f8c5cb36d04e66ac49f67b5500d0c48eea90ac1e50fd0ccc3064ae69e070f",
+    "finance-rag/orchestration/workflow.py": "5f79d1be256f7e2d76721be125f7a048cb39523f8dd51d71919ce043978258c7",
+    "finance-rag/orchestration/usage_tracking.py": "42ce60d221b9e1a50694b251050549c555401fb1c33cbd3317ee8b819a0bc32f"
+  }
+}

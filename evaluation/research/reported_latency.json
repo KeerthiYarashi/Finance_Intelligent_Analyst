@@ -1,0 +1,9 @@
+{
+  "configuration": "Latest V1",
+  "seconds": 21,
+  "source": "User-reported Antigravity run",
+  "reported_date": "2026-10-20",
+  "external_trace_imported": false,
+  "applies_to_saved_artifact": "eval_artifacts/raw/latest_source_bound/20261019T175515Z/latest_source_bound",
+  "scope": "Latency only; answer and retrieval scores remain from saved Groq traces."
+}

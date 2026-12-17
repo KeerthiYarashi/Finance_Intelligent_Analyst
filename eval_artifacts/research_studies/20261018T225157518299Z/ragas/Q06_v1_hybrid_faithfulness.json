@@ -1,0 +1,32 @@
+{
+  "id": "Q06",
+  "system": "v1_hybrid",
+  "metric": "faithfulness",
+  "trace_sha256": "54c98b74bab510ee57e6188a51b525df8363bb4e8c90581efb6fa93c04108b61",
+  "score": 1.0,
+  "status": "scored",
+  "judge_calls": [
+    {
+      "status": "success",
+      "input_tokens": 849,
+      "output_tokens": 334,
+      "seconds": 1.2970000000004802,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "28b224f42486f45f8cea07e751baa869cb0c11cf8dae69188f2e5710c5ece6cf",
+      "completion": "{\"statements\":[\"The provided context does not contain enough evidence to determine the operating margin for FY26 Q1.\",\"The provided context does not contain enough evidence to determine the operating margin for FY26 Q2.\",\"The provided context does not contain enough evidence to determine the operating margin for FY26 Q3.\",\"The provided context does not contain enough evidence to determine the operating margin for FY26 Q4 beyond the stated 45% operating margin.\",\"The operating margin for FY26 Q4 is stated as 45%.\",\"The sources do not provide operating income and revenue figures required to calculate operating margin for FY26 Q1, Q2, or Q3.\",\"Source 1 and Source 2 provide operating income of $38.3\u202fbillion and revenue of $81.3\u202fbillion for FY26 Q2, but do not state the operating margin percentage.\",\"Source 3 mentions that operating margins increased in FY26 Q3 but does not give specific operating income or revenue values.\",\"Source 4 provides operating income of $40.6\u202fbillion, revenue of $90.0\u202fbillion, and an operating income percentage of 45% for FY26 Q4.\",\"Source 6 provides capital expenditures data, not operating income or revenue data.\",\"Source 7 and Source 8 provide segment growth rates, not total company operating margins.\",\"Because verified data for FY26 Q1, Q2, and Q3 operating margins are missing, the trend across the fiscal year cannot be definitively established.\"]}",
+      "finish_reason": "stop"
+    },
+    {
+      "status": "success",
+      "input_tokens": 2886,
+      "output_tokens": 1025,
+      "seconds": 2.844000000000051,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "ad21c10a95daaa84bdc8d2477911ac5cc98489551eb2bfc09413606bae66e131",
+      "completion": "{\n  \"statements\": [\n    {\n      \"statement\": \"The provided context does not contain enough evidence to determine the operating margin for FY26 Q1.\",\n      \"reason\": \"The context includes operating income and revenue figures for Q4 and some segment data, but no operating margin percentage or sufficient data for FY26 Q1.\",\n      \"verdict\": 1\n    },\n    {\n      \"statement\": \"The provided context does not contain enough evidence to determine the operating margin for FY26 Q2.\",\n      \"reason\": \"No operating margin percentage or combined operating income and revenue for FY26 Q2 is given in the context.\",\n      \"verdict\": 1\n    },\n    {\n      \"statement\": \"The provided context does not contain enough evidence to determine the operating margin for FY26 Q3.\",\n      \"reason\": \"The context mentions operating income growth for FY26 Q3 but does not provide an operating margin percentage or the necessary revenue figure to compute it.\",\n      \"verdict\": 1\n    },\n    {\n      \"statement\": \"The provided context does not contain enough evidence to determine the operating margin for FY26 Q4 beyond the stated 45% operating margin.\",\n      \"reason\": \"The context explicitly states an operating income percentage of 45% for FY26 Q4, and no additional operating margin data is provided.\",\n      \"verdict\": 1\n    },\n    {\n      \"statement\": \"The operating margin for FY26 Q4 is stated as 45%.\",\n      \"reason\": \"The table for FY26 Q4 lists \\\"Operating income percentage\\\" as 45%, which is the operating margin.\",\n      \"verdict\": 1\n    },\n    {\n      \"statement\": \"The sources do not provide operating income and revenue figures required to calculate operating margin for FY26 Q1, Q2, or Q3.\",\n      \"reason\": \"The context lacks both operating income and revenue numbers for FY26 Q1\u2011Q3, preventing calculation of those margins.\",\n      \"verdict\": 1\n    },\n    {\n      \"statement\": \"Source 1 and Source 2 provide operating income of $38.3\u202fbillion and revenue of $81.3\u202fbillion for FY26 Q2, but do not state the operating margin percentage.\",\n      \"reason\": \"The context gives operating income $38.3\u202fB and total revenue $81.3\u202fB for the quarter, but no operating margin percentage is mentioned.\",\n      \"verdict\": 1\n    },\n    {\n      \"statement\": \"Source 3 mentions that operating margins increased in FY26 Q3 but does not give specific operating income or revenue values.\",\n      \"reason\": \"The FY26 Q3 segment overview notes operating margins increased, yet no concrete operating income or revenue numbers are provided.\",\n      \"verdict\": 1\n    },\n    {\n      \"statement\": \"Source 4 provides operating income of $40.6\u202fbillion, revenue of $90.0\u202fbillion, and an operating income percentage of 45% for FY26 Q4.\",\n      \"reason\": \"The FY26 Q4 table lists operating income $40.6\u202fB, revenue $90.0\u202fB, and operating income percentage 45%.\",\n      \"verdict\": 1\n    },\n    {\n      \"statement\": \"Source 6 provides capital expenditures data, not operating income or revenue data.\",\n      \"reason\": \"The section labeled \\\"Source 6\\\" contains only capital expenditures and related figures, with no operating income or revenue information.\",\n      \"verdict\": 1\n    },\n    {\n      \"statement\": \"Source 7 and Source 8 provide segment growth rates, not total company operating margins.\",\n      \"reason\": \"These sections list growth percentages for specific segments (e.g., Windows OEM, Xbox) and do not include overall operating margin figures.\",\n      \"verdict\": 1\n    },\n    {\n      \"statement\": \"Because verified data for FY26 Q1, Q2, and Q3 operating margins are missing, the trend across the fiscal year cannot be definitively established.\",\n      \"reason\": \"Without operating margin percentages for Q1\u2011Q3, the context does not allow a definitive assessment of the yearly trend.\",\n      \"verdict\": 1\n    }\n  ]\n}",
+      "finish_reason": "stop"
+    }
+  ],
+  "human_review": false,
+  "wall_seconds": 28.10900000000038
+}

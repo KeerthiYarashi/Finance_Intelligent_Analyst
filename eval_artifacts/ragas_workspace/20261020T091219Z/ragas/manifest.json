@@ -1,0 +1,28 @@
+{
+  "ragas_version": "0.3.3",
+  "judge_provider": "groq",
+  "judge_model": "openai/gpt-oss-120b",
+  "temperature": 0,
+  "max_output_tokens": 3072,
+  "benchmark_sha256": "9ada95f637bf8ee5ef63369e3bd743bfb211ff06f29a350634cfad12059e14dd",
+  "runner_sha256": "e359fdbff9c05693156dfecf403ab61b9f7900186f5fe61c9dde62f146339b4a",
+  "metrics": [
+    "faithfulness",
+    "factual_correctness",
+    "context_precision",
+    "context_recall"
+  ],
+  "reference_status": "user_attested_values_Q13_wording_pending_alternative_mappings_partial",
+  "gold_source": "original_frozen_proposal_no_silent_corrections",
+  "not_held_out": true,
+  "independent_human_review": false,
+  "same_judge_as_generator": false,
+  "exclude_unanswerable_from": [
+    "factual_correctness",
+    "context_precision",
+    "context_recall"
+  ],
+  "undefined_scores": "null_not_zero",
+  "source_contexts": "exact_saved_source_contents_no_additional_retrieval",
+  "evaluator_usage_separate_from_generation": true
+}

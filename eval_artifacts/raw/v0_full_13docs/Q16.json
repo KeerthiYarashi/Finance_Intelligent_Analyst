@@ -1,0 +1,258 @@
+{
+  "question_id": "Q16",
+  "question": "Was a per-share dividend amount and record date declared?",
+  "category": "abstention",
+  "answerable": false,
+  "expected_answer": "Not available \u2014 press releases mention total dividends but not per-share amounts or record dates",
+  "acceptable_keywords": [
+    "not available",
+    "not provided",
+    "not specified"
+  ],
+  "relevant_sources": [],
+  "relevant_pages": [],
+  "required_quarters": [],
+  "generated_answer": "The information is not available in the uploaded documents.",
+  "citations": [
+    {
+      "file": "FY25_Annual_Report.pdf",
+      "page": 7,
+      "year": 2025,
+      "quarter": "Annual"
+    },
+    {
+      "file": "FY25_Annual_Report.pdf",
+      "page": 42,
+      "year": 2025,
+      "quarter": "Annual"
+    },
+    {
+      "file": "FY25_Q1_PressRelease.pdf",
+      "page": 7,
+      "year": 2025,
+      "quarter": "Q1"
+    },
+    {
+      "file": "FY25_Annual_Report.pdf",
+      "page": 6,
+      "year": 2025,
+      "quarter": "Annual"
+    }
+  ],
+  "retrieved_top20": [
+    {
+      "rank": 1,
+      "source": "FY25_Annual_Report.pdf",
+      "page": 6,
+      "quarter": "Annual",
+      "year": 2025,
+      "score": 0.7313,
+      "snippet": "All other shares repurchased were under the share repurchase program approved on September 14, 2021. The above table exc"
+    },
+    {
+      "rank": 2,
+      "source": "FY25_Annual_Report.pdf",
+      "page": 6,
+      "quarter": "Annual",
+      "year": 2025,
+      "score": 0.7113,
+      "snippet": "Total 3.00 22,295 The dividend declared on June 10, 2025 was included in other current liabilities as of June 30, 2025. "
+    },
+    {
+      "rank": 3,
+      "source": "FY25_Annual_Report.pdf",
+      "page": 65,
+      "quarter": "Annual",
+      "year": 2025,
+      "score": 0.6895,
+      "snippet": "Year Ended June 30, 2025 2024 2023 First Quarter 7 2,800 11 3,560 17 4,600 Second Quarter 8 3,500 7 2,800 20 4,600 Third"
+    },
+    {
+      "rank": 4,
+      "source": "FY25_Q4_PressRelease.pdf",
+      "page": 7,
+      "quarter": "Q4",
+      "year": 2025,
+      "score": 0.6752,
+      "snippet": "Three Months Ended \u00a0June 30, \u00a0 Twelve Months Ended \u00a0June 30,\u00a0 \u00a0 \u00a0 2025 \u00a0 2024 \u00a0 2025 \u00a0 2024 More Personal Computing 3,19"
+    },
+    {
+      "rank": 5,
+      "source": "FY25_Annual_Report.pdf",
+      "page": 6,
+      "quarter": "Annual",
+      "year": 2025,
+      "score": 0.6421,
+      "snippet": "$ $ $ $ $ $ $ $ $ $ $ $ $ $ On September 16, 2024, our Board of Directors approved a share repurchase program authorizin"
+    },
+    {
+      "rank": 6,
+      "source": "FY25_Annual_Report.pdf",
+      "page": 30,
+      "quarter": "Annual",
+      "year": 2025,
+      "score": 0.6292,
+      "snippet": "and 25% in year eight. As of June 30, 2025, our eighth transition tax installment of $4.4 billion is short-term and paya"
+    },
+    {
+      "rank": 7,
+      "source": "FY25_Q2_PressRelease.pdf",
+      "page": 6,
+      "quarter": "Q2",
+      "year": 2025,
+      "score": 0.627,
+      "snippet": "IMPORTANT NOTICE TO USERS (summary only, click here \u00a0for full text of notice);\u00a0All information is unaudited unless other"
+    },
+    {
+      "rank": 8,
+      "source": "FY25_Annual_Report.pdf",
+      "page": 5,
+      "quarter": "Annual",
+      "year": 2025,
+      "score": 0.6247,
+      "snippet": "in quarters on this journey to empower us all. Satya Nadella Chairman and Chief Executive Officer October 15, 2025 Finan"
+    },
+    {
+      "rank": 9,
+      "source": "FY25_Annual_Report.pdf",
+      "page": 65,
+      "quarter": "Annual",
+      "year": 2025,
+      "score": 0.6237,
+      "snippet": "$ $ $ $ $ $ $ $ Shares of common stock outstanding were as follows: (In millions) Year Ended June 30, 2025 2024 2023 Bal"
+    },
+    {
+      "rank": 10,
+      "source": "FY25_Q1_PressRelease.pdf",
+      "page": 6,
+      "quarter": "Q1",
+      "year": 2025,
+      "score": 0.6221,
+      "snippet": "IMPORTANT NOTICE TO USERS (summary only, click here \u00a0for full text of notice);\u00a0All information is unaudited unless other"
+    },
+    {
+      "rank": 11,
+      "source": "FY25_Q3_PressRelease.pdf",
+      "page": 5,
+      "quarter": "Q3",
+      "year": 2025,
+      "score": 0.6205,
+      "snippet": "March 31, 2025 June 30, \u00a02024 Total stockholders' equity 321,891 268,477 Total liabilities and stockholders' equity \u00a0$56"
+    },
+    {
+      "rank": 12,
+      "source": "FY25_Annual_Report.pdf",
+      "page": 42,
+      "quarter": "Annual",
+      "year": 2025,
+      "score": 0.6197,
+      "snippet": "balance sheets. As of June 30, 2025 and 2024, other receivables related to activities to facilitate the purchase of serv"
+    },
+    {
+      "rank": 13,
+      "source": "FY25_Annual_Report.pdf",
+      "page": 55,
+      "quarter": "Annual",
+      "year": 2025,
+      "score": 0.6104,
+      "snippet": "(In millions, except per share amounts) Year Ended June 30, 2024 2023 Revenue 247,442 219,790 Net income 88,308 71,383 D"
+    },
+    {
+      "rank": 14,
+      "source": "FY25_Annual_Report.pdf",
+      "page": 39,
+      "quarter": "Annual",
+      "year": 2025,
+      "score": 0.6057,
+      "snippet": "$ $ $ $ $ $ Other, net (2) 181 (2) Balance, end of period 109,095 100,923 93,718 Retained earnings Balance, beginning of"
+    },
+    {
+      "rank": 15,
+      "source": "FY25_Q3_PressRelease.pdf",
+      "page": 6,
+      "quarter": "Q3",
+      "year": 2025,
+      "score": 0.605,
+      "snippet": "Total \u00a0$70,066 \u00a0 \u00a0$61,858 \u00a0 \u00a0$205,283 \u00a0 \u00a0$180,395 Operating Income \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 Productivity and Business Processes \u00a0$1"
+    },
+    {
+      "rank": 16,
+      "source": "FY25_Annual_Report.pdf",
+      "page": 41,
+      "quarter": "Annual",
+      "year": 2025,
+      "score": 0.6027,
+      "snippet": "becomes available. Changes to our estimated variable consideration were not material for the periods presented. Contract"
+    },
+    {
+      "rank": 17,
+      "source": "FY25_Q4_PressRelease.pdf",
+      "page": 6,
+      "quarter": "Q4",
+      "year": 2025,
+      "score": 0.6014,
+      "snippet": "Three Months Ended \u00a0June 30, Twelve Months Ended \u00a0June 30, 2025 \u00a0 2024 \u00a0 2025 \u00a0 2024  ther current liabilities 5,346 4,6"
+    },
+    {
+      "rank": 18,
+      "source": "FY25_Annual_Report.pdf",
+      "page": 53,
+      "quarter": "Annual",
+      "year": 2025,
+      "score": 0.6003,
+      "snippet": "Year Ended June 30, 2025 2024 2023 Designated as Fair Value Hedging Instruments Interest rate contracts Derivatives 5 (2"
+    },
+    {
+      "rank": 19,
+      "source": "FY25_Q2_PressRelease.pdf",
+      "page": 5,
+      "quarter": "Q2",
+      "year": 2025,
+      "score": 0.5999,
+      "snippet": "December 31, 2024 June 30, \u00a02024 Accumulated other comprehensive loss (5,616) (5,590) Total stockholders' equity 302,695"
+    },
+    {
+      "rank": 20,
+      "source": "FY25_Annual_Report.pdf",
+      "page": 72,
+      "quarter": "Annual",
+      "year": 2025,
+      "score": 0.5969,
+      "snippet": "To the Stockholders and the Board of Directors of Microsoft Corporation Opinion on the Financial Statements We have audi"
+    }
+  ],
+  "reranked_top4": [
+    {
+      "source": "FY25_Annual_Report.pdf",
+      "page": 6,
+      "quarter": "Annual",
+      "snippet": "Total 3.00 22,295 The dividend declared on June 10, 2025 was included in other current liabilities as of June 30, 2025. "
+    },
+    {
+      "source": "FY25_Annual_Report.pdf",
+      "page": 41,
+      "quarter": "Annual",
+      "snippet": "becomes available. Changes to our estimated variable consideration were not material for the periods presented. Contract"
+    },
+    {
+      "source": "FY25_Q1_PressRelease.pdf",
+      "page": 6,
+      "quarter": "Q1",
+      "snippet": "IMPORTANT NOTICE TO USERS (summary only, click here \u00a0for full text of notice);\u00a0All information is unaudited unless other"
+    },
+    {
+      "source": "FY25_Annual_Report.pdf",
+      "page": 5,
+      "quarter": "Annual",
+      "snippet": "in quarters on this journey to empower us all. Satya Nadella Chairman and Chief Executive Officer October 15, 2025 Finan"
+    }
+  ],
+  "latency": {
+    "retrieval": 0.10500192642211914,
+    "reranking": 4.795105934143066,
+    "generation": 90.25734066963196,
+    "total": 95.15744853019714
+  },
+  "git_commit_hash": "1891c9a7395451dc8c686f5b110f49be8fa81d6e",
+  "config": "v0_baseline_13docs"
+}

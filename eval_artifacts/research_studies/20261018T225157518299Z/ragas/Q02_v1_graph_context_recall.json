@@ -1,0 +1,22 @@
+{
+  "id": "Q02",
+  "system": "v1_graph",
+  "metric": "context_recall",
+  "trace_sha256": "bb0b53a048b22e965354d38163641a521826c6e63ad0788abc4f6bd3786e6d10",
+  "score": 1.0,
+  "status": "scored",
+  "judge_calls": [
+    {
+      "status": "success",
+      "input_tokens": 2622,
+      "output_tokens": 197,
+      "seconds": 1.0780000000004293,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "a1153b4ef6ed81a6d44a039dbdafd66477dfdd53f1248ee68bf09154b81ee8d3",
+      "completion": "{\n  \"classifications\": [\n    {\n      \"statement\": \"$38.458 billion ($38,458 million)\",\n      \"reason\": \"The context provides Net income for FY26 Q2 as $38.5\u202fbillion (GAAP), which aligns with the $38.458\u202fbillion figure, so the statement is supported by the context.\",\n      \"attributed\": 1\n    }\n  ]\n}",
+      "finish_reason": "stop"
+    }
+  ],
+  "human_review": false,
+  "wall_seconds": 13.046000000000276
+}

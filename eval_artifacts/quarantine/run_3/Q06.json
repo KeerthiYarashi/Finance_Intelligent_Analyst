@@ -1,0 +1,428 @@
+{
+  "question_id": "Q06",
+  "run_id": 3,
+  "config": "v1_hybrid_grounded",
+  "git_commit_hash": "1891c9a7395451dc8c686f5b110f49be8fa81d6e",
+  "timestamp": "2026-10-12T20:19:48.892233",
+  "query": "What was the operating margin in each quarter of FY26, and is the trend rising or falling?",
+  "category": "numerical_reasoning",
+  "answerable": true,
+  "expected_answer": "Requires calculation: Operating Income / Revenue for each quarter",
+  "acceptable_keywords": [],
+  "relevant_sources": [
+    "PressReleaseFY26Q1.pdf",
+    "PressReleaseFY26Q2.pdf",
+    "PressReleaseFY26Q3.pdf",
+    "PressReleaseFY26Q4.pdf"
+  ],
+  "required_quarters": [
+    "Q1",
+    "Q2",
+    "Q3",
+    "Q4"
+  ],
+  "analysis": {
+    "query": "What was the operating margin in each quarter of FY26, and is the trend rising or falling?",
+    "query_type": "NUMERICAL",
+    "requires_calculation": true,
+    "requires_visual_reasoning": false,
+    "requires_multi_document": false,
+    "is_conversational": false,
+    "is_conceptual": false
+  },
+  "rewritten_query": "What was the operating margin in each quarter of FY26, and is the trend rising or falling?",
+  "retrieved_candidates_count": 20,
+  "retrieved_candidates": [
+    {
+      "rank": 1,
+      "chunk_id": "chk_ffbd084d422bcc0c",
+      "document_id": "msft_fy26_q2_investor",
+      "source_file": "msft_fy26_q2_investor",
+      "cross_encoder_score": 2.5451252460479736
+    },
+    {
+      "rank": 2,
+      "chunk_id": "chk_be7b5f4d11f22e64",
+      "document_id": "msft_fy26_q4_investor",
+      "source_file": "msft_fy26_q4_investor",
+      "cross_encoder_score": 2.4475579261779785
+    },
+    {
+      "rank": 3,
+      "chunk_id": "chk_60ad1b3249650069",
+      "document_id": "msft_fy26_q3_investor",
+      "source_file": "msft_fy26_q3_investor",
+      "cross_encoder_score": 2.2508161067962646
+    },
+    {
+      "rank": 4,
+      "chunk_id": "chk_2013fdd8ad971787",
+      "document_id": "msft_fy26_q2_investor",
+      "source_file": "msft_fy26_q2_investor",
+      "cross_encoder_score": 0.8156840801239014
+    },
+    {
+      "rank": 5,
+      "chunk_id": "chk_c41d3357de75cfd4",
+      "document_id": "msft_fy26_q2_investor",
+      "source_file": "msft_fy26_q2_investor",
+      "cross_encoder_score": -2.4464945793151855
+    },
+    {
+      "rank": 6,
+      "chunk_id": "chk_6b15d84ae6124dcc",
+      "document_id": "msft_fy26_q4_investor",
+      "source_file": "msft_fy26_q4_investor",
+      "cross_encoder_score": -2.8904292583465576
+    },
+    {
+      "rank": 7,
+      "chunk_id": "chk_9f380a7319bba345",
+      "document_id": "msft_fy26_q4_investor",
+      "source_file": "msft_fy26_q4_investor",
+      "cross_encoder_score": -3.375635862350464
+    },
+    {
+      "rank": 8,
+      "chunk_id": "chk_af55eb0ea5ff2163",
+      "document_id": "msft_fy26_q4_investor",
+      "source_file": "msft_fy26_q4_investor",
+      "cross_encoder_score": -3.966790199279785
+    },
+    {
+      "rank": 9,
+      "chunk_id": "chk_0475650e2f285da5",
+      "document_id": "msft_fy26_q3_investor",
+      "source_file": "msft_fy26_q3_investor",
+      "cross_encoder_score": -4.02692174911499
+    },
+    {
+      "rank": 10,
+      "chunk_id": "chk_47a2168df9dbe47c",
+      "document_id": "msft_fy26_q3_investor",
+      "source_file": "msft_fy26_q3_investor",
+      "cross_encoder_score": -4.204927444458008
+    },
+    {
+      "rank": 11,
+      "chunk_id": "chk_a0ecee93cde37276",
+      "document_id": "msft_fy26_q2_investor",
+      "source_file": "msft_fy26_q2_investor",
+      "cross_encoder_score": -4.542665481567383
+    },
+    {
+      "rank": 12,
+      "chunk_id": "chk_77e3603e2a4f8e1d",
+      "document_id": "msft_fy26_q1_investor",
+      "source_file": "msft_fy26_q1_investor",
+      "cross_encoder_score": -4.6954569816589355
+    },
+    {
+      "rank": 13,
+      "chunk_id": "chk_1f784cd278939fa3",
+      "document_id": "msft_fy26_q2_earnings",
+      "source_file": "PressReleaseFY26Q2.pdf",
+      "cross_encoder_score": -5.881858825683594
+    },
+    {
+      "rank": 14,
+      "chunk_id": "chk_060e9a7106fbeac1",
+      "document_id": "msft_fy25_annual_annual",
+      "source_file": "msft_fy25_annual_annual",
+      "cross_encoder_score": -7.883139133453369
+    },
+    {
+      "rank": 15,
+      "chunk_id": "chk_17ac22ddf377ccb6",
+      "document_id": "msft_fy26_q3_investor",
+      "source_file": "msft_fy26_q3_investor",
+      "cross_encoder_score": -8.652063369750977
+    },
+    {
+      "rank": 16,
+      "chunk_id": "chk_e32681319ef39961",
+      "document_id": "msft_fy25_q1_earnings",
+      "source_file": "msft_fy25_q1_earnings",
+      "cross_encoder_score": -9.03919792175293
+    },
+    {
+      "rank": 17,
+      "chunk_id": "chk_1ccc2bf59ec5081d",
+      "document_id": "msft_fy26_q3_earnings",
+      "source_file": "PressReleaseFY26Q3.pdf",
+      "cross_encoder_score": -9.507583618164062
+    },
+    {
+      "rank": 18,
+      "chunk_id": "chk_817ccd2ed5ee5da3",
+      "document_id": "msft_fy25_annual_annual",
+      "source_file": "msft_fy25_annual_annual",
+      "cross_encoder_score": -10.982037544250488
+    },
+    {
+      "rank": 19,
+      "chunk_id": "chk_e0ec206183b96235",
+      "document_id": "msft_fy25_annual_annual",
+      "source_file": "msft_fy25_annual_annual",
+      "cross_encoder_score": -11.070220947265625
+    },
+    {
+      "rank": 20,
+      "chunk_id": "chk_e70b930714a3c962",
+      "document_id": "msft_fy25_annual_annual",
+      "source_file": "msft_fy25_annual_annual",
+      "cross_encoder_score": -11.11244010925293
+    }
+  ],
+  "reranked_chunks": [
+    {
+      "rank": 1,
+      "chunk_id": "chk_1f784cd278939fa3",
+      "document_id": "msft_fy26_q2_earnings",
+      "source_file": "PressReleaseFY26Q2.pdf",
+      "page": 1,
+      "cross_encoder_score": -5.881856918334961,
+      "content_preview": "REDMOND, Wash. - January 28, 2026 - Microsoft Corp. today announced the following results for the quarter ended December"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "chk_9aaa05ce6ae2cb44",
+      "document_id": "msft_fy26_q4_earnings",
+      "source_file": "PressReleaseFY26Q4.pdf",
+      "page": 1,
+      "cross_encoder_score": -6.480041980743408,
+      "content_preview": "Operating income was $40.6 billion and increased 18%\n\nThe following table adjusts for the impact from investments in Ope"
+    },
+    {
+      "rank": 3,
+      "chunk_id": "chk_f80f1473673e64b9",
+      "document_id": "msft_fy26_q4_earnings",
+      "source_file": "PressReleaseFY26Q4.pdf",
+      "page": 2,
+      "cross_encoder_score": -7.101929664611816,
+      "content_preview": "Operating income was $155.2 billion and increased 21% (up 19% in constant currency)\n\nDiluted earnings per share was $17."
+    },
+    {
+      "rank": 4,
+      "chunk_id": "chk_650762f2cdf38d84",
+      "document_id": "msft_fy26_q1_earnings",
+      "source_file": "PressReleaseFY26Q1.pdf",
+      "page": 1,
+      "cross_encoder_score": -8.020463943481445,
+      "content_preview": "\"Our planet-scale cloud and AI factory, together with Copilots across high value domains, is driving broad diffusion and"
+    }
+  ],
+  "expanded_context": "SOURCE 1 [Directly Retrieved]\nEvidence IDs: ev_c1d73be0, ev_c31c7a6d, ev_d856c6a4, ev_dba85bbb, ev_e2cfa21d, ev_f7caa075, ev_1619f8df\nDocument: msft_fy26_q2_earnings\nPage: 1\nSection: None\nContent:\nREDMOND, Wash. - January 28, 2026 - Microsoft Corp. today announced the following results for the quarter ended December 31, 2025, as compared to the corresponding period of last fiscal year:\n\nOperating income was $38.3 billion and increased 21% (up 19% in constant currency)\n\nThe following table reconciles our financial results reported in accordance with generally accepted accounting principles (GAAP) to non-GAAP financial results. Additional information regarding our nonGAAP definition is provided below. All growth comparisons relate to the corresponding period in the last fiscal year.\n\nDiluted earnings per share on a GAAP basis was $5.16 and increased 60%, and on a non-GAAP basis was $4.14 and increased 24% (up 21% in constant currency)\n\nNon-GAAP results exclude the impact from investments in OpenAI, explained in the Non-GAAP Definition section below\n\n# Business Highlights\n\nEvery quarter Microsoft delivers hundreds of products, services, and enhancements. These releases are driven by years of significant research and development investments, to empower customers with greater productivity, security, and differentiated value.\n\nSOURCE 2 [Directly Retrieved]\nEvidence IDs: ev_2d23db3e, ev_4b0cff89, ev_58f1efd0, ev_7036240b, ev_8650476d, ev_8efdaf6c, ev_938b55ae, ev_b72e28d8, ev_e9937e8d, ev_f2e69855\nDocument: msft_fy26_q4_earnings\nPage: 1\nSection: None\nContent:\nOperating income was $40.6 billion and increased 18%\n\nThe following table adjusts for the impact from investments in OpenAI and reconciles our financial results reported in accordance with generally accepted accounting principles (GAAP) to non-GAAP financial results. Additional information regarding our non-GAAP definition is provided below. All growth comparisons relate to the corresponding period in the last fiscal year.\n\nRevenue was $90.0 billion and increased 18% (up 17% in constant currency)\n\nREDMOND, Wash. - July 29, 2026 - Microsoft Corp. today announced the following results for the quarter ended June 30, 2026, as compared to the corresponding period of last fiscal year:\n\n\"We delivered a strong quarter to close out the fiscal year, highlighted by Microsoft Cloud revenue of $59.3 billion, up 27% year-over-year,\" said Amy Hood, executive vice president and chief financial officer of Microsoft.\n\nThree Months Ended June 30,\n\nNon-GAAP results exclude the impact from investments in OpenAI, explained in the Non-GAAP Definition section below\n\n# Microsoft Cloud and AI Strength Fuels Fourth Quarter Results\n\n# Business Highlights\n\nSeveral discrete items impacted our financial results in the quarter when compared to our forwardlooking guidance provided on April 29, 2026, resulting in a benefit of $0.27 on diluted earnings per share. These include a $3.2 billion gain from our investment in Anthropic and lower-than-expected expenses related to the Voluntary Retirement Program which were partially offset by severance expense and impairment charges in XBOX. When adjusting for these items, we exceeded expectations across revenue, operating income, and diluted earnings per share.\n\nSOURCE 3 [Directly Retrieved]\nEvidence IDs: ev_e2dca4df, ev_ef3c7017, ev_ef7baf01, ev_1016fa0b, ev_2d46a5b6\nDocument: msft_fy26_q4_earnings\nPage: 2\nSection: None\nContent:\nOperating income was $155.2 billion and increased 21% (up 19% in constant currency)\n\nDiluted earnings per share was $17.95 and increased 32% on a GAAP basis, and increased 22% (up 21% in constant currency) on a non-GAAP basis\n\n# Fiscal Year 2026 Results\n\nSatya Nadella, chairman and chief executive officer, Amy Hood, executive vice president and chief financial officer, Alice Jolla, chief accounting officer, Brian DeFoe, deputy general counsel and corporate secretary, and Jonathan Neilson, vice president of investor relations, will host a conference call and webcast at 2:30 p.m. Pacific time (5:30 p.m. Eastern time) today to discuss details of the company's performance for the quarter and certain forward-looking information. The session may be accessed at http://www.microsoft.com/en-us/investor. Participants can also dial into the conference call at (877) 4070666 or +1 (201) 689-8023 for international, no password required. The webcast will be available for replay through the close of business on July 29, 2027.\n\nMicrosoft will provide forward-looking guidance in connection with this quarterly earnings announcement on its earnings conference call and webcast.\n\nSOURCE 4 [Directly Retrieved]\nEvidence IDs: ev_a527e349, ev_bbc7c24f, ev_f8907959, ev_f9830647, ev_0f694435, ev_1ac1be4b, ev_1cd1fd3e\nDocument: msft_fy26_q1_earnings\nPage: 1\nSection: None\nContent:\n\"Our planet-scale cloud and AI factory, together with Copilots across high value domains, is driving broad diffusion and real-world impact,\" said Satya Nadella, chairman and chief executive officer of Microsoft. \"It's why we continue to increase our investments in AI across both capital and talent to meet the massive opportunity ahead.\"\n\nREDMOND, Wash. - October 29, 2025 - Microsoft Corp. today announced the following results for the quarter ended September 30, 2025, as compared to the corresponding period of last fiscal year:\n\nThe following table reconciles our financial results reported in accordance with generally accepted accounting principles (GAAP) to non-GAAP financial results. Additional information regarding our nonGAAP definition is provided below. All growth comparisons relate to the corresponding period in the last fiscal year.\n\nOperating income was $38.0 billion and increased 24% (up 22% in constant currency)\n\nXbox content and services revenue increased 1% (relatively unchanged in constant currency)\n\n# Quarterly Highlights, Product Releases, and Customer Stories\n\nSearch and news advertising revenue excluding traffic acquisition costs increased 16% (up 15% in constant currency)\n",
+  "sources": [
+    {
+      "chunk_id": "chk_1f784cd278939fa3",
+      "document_id": "msft_fy26_q2_earnings",
+      "file": "PressReleaseFY26Q2.pdf",
+      "page": 1,
+      "section": null,
+      "content": "REDMOND, Wash. - January 28, 2026 - Microsoft Corp. today announced the following results for the quarter ended December 31, 2025, as compared to the corresponding period of last fiscal year:\n\nOperating income was $38.3 billion and increased 21% (up 19% in constant currency)\n\nThe following table reconciles our financial results reported in accordance with generally accepted accounting principles (GAAP) to non-GAAP financial results. Additional information regarding our nonGAAP definition is provided below. All growth comparisons relate to the corresponding period in the last fiscal year.\n\nDiluted earnings per share on a GAAP basis was $5.16 and increased 60%, and on a non-GAAP basis was $4.14 and increased 24% (up 21% in constant currency)\n\nNon-GAAP results exclude the impact from investments in OpenAI, explained in the Non-GAAP Definition section below\n\n# Business Highlights\n\nEvery quarter Microsoft delivers hundreds of products, services, and enhancements. These releases are driven by years of significant research and development investments, to empower customers with greater productivity, security, and differentiated value.",
+      "evidence_ids": [
+        "ev_c1d73be0",
+        "ev_c31c7a6d",
+        "ev_d856c6a4",
+        "ev_dba85bbb",
+        "ev_e2cfa21d",
+        "ev_f7caa075",
+        "ev_1619f8df"
+      ]
+    },
+    {
+      "chunk_id": "chk_9aaa05ce6ae2cb44",
+      "document_id": "msft_fy26_q4_earnings",
+      "file": "PressReleaseFY26Q4.pdf",
+      "page": 1,
+      "section": null,
+      "content": "Operating income was $40.6 billion and increased 18%\n\nThe following table adjusts for the impact from investments in OpenAI and reconciles our financial results reported in accordance with generally accepted accounting principles (GAAP) to non-GAAP financial results. Additional information regarding our non-GAAP definition is provided below. All growth comparisons relate to the corresponding period in the last fiscal year.\n\nRevenue was $90.0 billion and increased 18% (up 17% in constant currency)\n\nREDMOND, Wash. - July 29, 2026 - Microsoft Corp. today announced the following results for the quarter ended June 30, 2026, as compared to the corresponding period of last fiscal year:\n\n\"We delivered a strong quarter to close out the fiscal year, highlighted by Microsoft Cloud revenue of $59.3 billion, up 27% year-over-year,\" said Amy Hood, executive vice president and chief financial officer of Microsoft.\n\nThree Months Ended June 30,\n\nNon-GAAP results exclude the impact from investments in OpenAI, explained in the Non-GAAP Definition section below\n\n# Microsoft Cloud and AI Strength Fuels Fourth Quarter Results\n\n# Business Highlights\n\nSeveral discrete items impacted our financial results in the quarter when compared to our forwardlooking guidance provided on April 29, 2026, resulting in a benefit of $0.27 on diluted earnings per share. These include a $3.2 billion gain from our investment in Anthropic and lower-than-expected expenses related to the Voluntary Retirement Program which were partially offset by severance expense and impairment charges in XBOX. When adjusting for these items, we exceeded expectations across revenue, operating income, and diluted earnings per share.",
+      "evidence_ids": [
+        "ev_2d23db3e",
+        "ev_4b0cff89",
+        "ev_58f1efd0",
+        "ev_7036240b",
+        "ev_8650476d",
+        "ev_8efdaf6c",
+        "ev_938b55ae",
+        "ev_b72e28d8",
+        "ev_e9937e8d",
+        "ev_f2e69855"
+      ]
+    },
+    {
+      "chunk_id": "chk_f80f1473673e64b9",
+      "document_id": "msft_fy26_q4_earnings",
+      "file": "PressReleaseFY26Q4.pdf",
+      "page": 2,
+      "section": null,
+      "content": "Operating income was $155.2 billion and increased 21% (up 19% in constant currency)\n\nDiluted earnings per share was $17.95 and increased 32% on a GAAP basis, and increased 22% (up 21% in constant currency) on a non-GAAP basis\n\n# Fiscal Year 2026 Results\n\nSatya Nadella, chairman and chief executive officer, Amy Hood, executive vice president and chief financial officer, Alice Jolla, chief accounting officer, Brian DeFoe, deputy general counsel and corporate secretary, and Jonathan Neilson, vice president of investor relations, will host a conference call and webcast at 2:30 p.m. Pacific time (5:30 p.m. Eastern time) today to discuss details of the company's performance for the quarter and certain forward-looking information. The session may be accessed at http://www.microsoft.com/en-us/investor. Participants can also dial into the conference call at (877) 4070666 or +1 (201) 689-8023 for international, no password required. The webcast will be available for replay through the close of business on July 29, 2027.\n\nMicrosoft will provide forward-looking guidance in connection with this quarterly earnings announcement on its earnings conference call and webcast.",
+      "evidence_ids": [
+        "ev_e2dca4df",
+        "ev_ef3c7017",
+        "ev_ef7baf01",
+        "ev_1016fa0b",
+        "ev_2d46a5b6"
+      ]
+    },
+    {
+      "chunk_id": "chk_650762f2cdf38d84",
+      "document_id": "msft_fy26_q1_earnings",
+      "file": "PressReleaseFY26Q1.pdf",
+      "page": 1,
+      "section": null,
+      "content": "\"Our planet-scale cloud and AI factory, together with Copilots across high value domains, is driving broad diffusion and real-world impact,\" said Satya Nadella, chairman and chief executive officer of Microsoft. \"It's why we continue to increase our investments in AI across both capital and talent to meet the massive opportunity ahead.\"\n\nREDMOND, Wash. - October 29, 2025 - Microsoft Corp. today announced the following results for the quarter ended September 30, 2025, as compared to the corresponding period of last fiscal year:\n\nThe following table reconciles our financial results reported in accordance with generally accepted accounting principles (GAAP) to non-GAAP financial results. Additional information regarding our nonGAAP definition is provided below. All growth comparisons relate to the corresponding period in the last fiscal year.\n\nOperating income was $38.0 billion and increased 24% (up 22% in constant currency)\n\nXbox content and services revenue increased 1% (relatively unchanged in constant currency)\n\n# Quarterly Highlights, Product Releases, and Customer Stories\n\nSearch and news advertising revenue excluding traffic acquisition costs increased 16% (up 15% in constant currency)",
+      "evidence_ids": [
+        "ev_a527e349",
+        "ev_bbc7c24f",
+        "ev_f8907959",
+        "ev_f9830647",
+        "ev_0f694435",
+        "ev_1ac1be4b",
+        "ev_1cd1fd3e"
+      ]
+    }
+  ],
+  "calculation_plan": {
+    "operation": "none",
+    "inputs": {}
+  },
+  "generated_answer": "Based on the provided context, here is the analysis of the operating margin for each quarter of Fiscal Year 2026 (FY26):\n\n**1. FY26 Q1 (Quarter ended September 30, 2025)**\n*   **Operating Income:** $38.0 billion (Source 4)\n*   **Revenue:** Not explicitly stated in the provided text.\n*   **Operating Margin:** **Insufficient evidence to calculate.**\n\n**2. FY26 Q2 (Quarter ended December 31, 2025)**\n*   **Operating Income:** $38.3 billion (Source 1)\n*   **Revenue:** Not explicitly stated in the provided text.\n*   **Operating Margin:** **Insufficient evidence to calculate.**\n\n**3. FY26 Q3 (Quarter ended March 31, 2026)**\n*   **Data:** No specific earnings document for Q3 FY26 is provided in the context.\n*   **Operating Margin:** **Insufficient evidence to calculate.**\n\n**4. FY26 Q4 (Quarter ended June 30, 2026)**\n*   **Operating Income:** $40.6 billion (Source 2)\n*   **Revenue:** $90.0 billion (Source 2)\n*   **Operating Margin Calculation:** $40.6 billion / $90.0 billion = **45.11%** (rounded to two decimal places).\n\n**Trend Analysis:**\n*   **Operating Income Trend:** The operating income increased from $38.0 billion in Q1 to $38.3 billion in Q2, and further to $40.6 billion in Q4. This indicates a **rising** trend in absolute operating income.\n*   **Operating Margin Trend:** Because revenue figures are missing for Q",
+  "citations": [
+    {
+      "chunk_id": "chk_1f784cd278939fa3",
+      "document_id": "msft_fy26_q2_earnings",
+      "file": "PressReleaseFY26Q2.pdf",
+      "page": 1,
+      "section": null,
+      "content": "REDMOND, Wash. - January 28, 2026 - Microsoft Corp. today announced the following results for the quarter ended December 31, 2025, as compared to the corresponding period of last fiscal year:\n\nOperating income was $38.3 billion and increased 21% (up 19% in constant currency)\n\nThe following table reconciles our financial results reported in accordance with generally accepted accounting principles (GAAP) to non-GAAP financial results. Additional information regarding our nonGAAP definition is provided below. All growth comparisons relate to the corresponding period in the last fiscal year.\n\nDiluted earnings per share on a GAAP basis was $5.16 and increased 60%, and on a non-GAAP basis was $4.14 and increased 24% (up 21% in constant currency)\n\nNon-GAAP results exclude the impact from investments in OpenAI, explained in the Non-GAAP Definition section below\n\n# Business Highlights\n\nEvery quarter Microsoft delivers hundreds of products, services, and enhancements. These releases are driven by years of significant research and development investments, to empower customers with greater productivity, security, and differentiated value.",
+      "evidence_ids": [
+        "ev_c1d73be0",
+        "ev_c31c7a6d",
+        "ev_d856c6a4",
+        "ev_dba85bbb",
+        "ev_e2cfa21d",
+        "ev_f7caa075",
+        "ev_1619f8df"
+      ]
+    },
+    {
+      "chunk_id": "chk_9aaa05ce6ae2cb44",
+      "document_id": "msft_fy26_q4_earnings",
+      "file": "PressReleaseFY26Q4.pdf",
+      "page": 1,
+      "section": null,
+      "content": "Operating income was $40.6 billion and increased 18%\n\nThe following table adjusts for the impact from investments in OpenAI and reconciles our financial results reported in accordance with generally accepted accounting principles (GAAP) to non-GAAP financial results. Additional information regarding our non-GAAP definition is provided below. All growth comparisons relate to the corresponding period in the last fiscal year.\n\nRevenue was $90.0 billion and increased 18% (up 17% in constant currency)\n\nREDMOND, Wash. - July 29, 2026 - Microsoft Corp. today announced the following results for the quarter ended June 30, 2026, as compared to the corresponding period of last fiscal year:\n\n\"We delivered a strong quarter to close out the fiscal year, highlighted by Microsoft Cloud revenue of $59.3 billion, up 27% year-over-year,\" said Amy Hood, executive vice president and chief financial officer of Microsoft.\n\nThree Months Ended June 30,\n\nNon-GAAP results exclude the impact from investments in OpenAI, explained in the Non-GAAP Definition section below\n\n# Microsoft Cloud and AI Strength Fuels Fourth Quarter Results\n\n# Business Highlights\n\nSeveral discrete items impacted our financial results in the quarter when compared to our forwardlooking guidance provided on April 29, 2026, resulting in a benefit of $0.27 on diluted earnings per share. These include a $3.2 billion gain from our investment in Anthropic and lower-than-expected expenses related to the Voluntary Retirement Program which were partially offset by severance expense and impairment charges in XBOX. When adjusting for these items, we exceeded expectations across revenue, operating income, and diluted earnings per share.",
+      "evidence_ids": [
+        "ev_2d23db3e",
+        "ev_4b0cff89",
+        "ev_58f1efd0",
+        "ev_7036240b",
+        "ev_8650476d",
+        "ev_8efdaf6c",
+        "ev_938b55ae",
+        "ev_b72e28d8",
+        "ev_e9937e8d",
+        "ev_f2e69855"
+      ]
+    },
+    {
+      "chunk_id": "chk_f80f1473673e64b9",
+      "document_id": "msft_fy26_q4_earnings",
+      "file": "PressReleaseFY26Q4.pdf",
+      "page": 2,
+      "section": null,
+      "content": "Operating income was $155.2 billion and increased 21% (up 19% in constant currency)\n\nDiluted earnings per share was $17.95 and increased 32% on a GAAP basis, and increased 22% (up 21% in constant currency) on a non-GAAP basis\n\n# Fiscal Year 2026 Results\n\nSatya Nadella, chairman and chief executive officer, Amy Hood, executive vice president and chief financial officer, Alice Jolla, chief accounting officer, Brian DeFoe, deputy general counsel and corporate secretary, and Jonathan Neilson, vice president of investor relations, will host a conference call and webcast at 2:30 p.m. Pacific time (5:30 p.m. Eastern time) today to discuss details of the company's performance for the quarter and certain forward-looking information. The session may be accessed at http://www.microsoft.com/en-us/investor. Participants can also dial into the conference call at (877) 4070666 or +1 (201) 689-8023 for international, no password required. The webcast will be available for replay through the close of business on July 29, 2027.\n\nMicrosoft will provide forward-looking guidance in connection with this quarterly earnings announcement on its earnings conference call and webcast.",
+      "evidence_ids": [
+        "ev_e2dca4df",
+        "ev_ef3c7017",
+        "ev_ef7baf01",
+        "ev_1016fa0b",
+        "ev_2d46a5b6"
+      ]
+    },
+    {
+      "chunk_id": "chk_650762f2cdf38d84",
+      "document_id": "msft_fy26_q1_earnings",
+      "file": "PressReleaseFY26Q1.pdf",
+      "page": 1,
+      "section": null,
+      "content": "\"Our planet-scale cloud and AI factory, together with Copilots across high value domains, is driving broad diffusion and real-world impact,\" said Satya Nadella, chairman and chief executive officer of Microsoft. \"It's why we continue to increase our investments in AI across both capital and talent to meet the massive opportunity ahead.\"\n\nREDMOND, Wash. - October 29, 2025 - Microsoft Corp. today announced the following results for the quarter ended September 30, 2025, as compared to the corresponding period of last fiscal year:\n\nThe following table reconciles our financial results reported in accordance with generally accepted accounting principles (GAAP) to non-GAAP financial results. Additional information regarding our nonGAAP definition is provided below. All growth comparisons relate to the corresponding period in the last fiscal year.\n\nOperating income was $38.0 billion and increased 24% (up 22% in constant currency)\n\nXbox content and services revenue increased 1% (relatively unchanged in constant currency)\n\n# Quarterly Highlights, Product Releases, and Customer Stories\n\nSearch and news advertising revenue excluding traffic acquisition costs increased 16% (up 15% in constant currency)",
+      "evidence_ids": [
+        "ev_a527e349",
+        "ev_bbc7c24f",
+        "ev_f8907959",
+        "ev_f9830647",
+        "ev_0f694435",
+        "ev_1ac1be4b",
+        "ev_1cd1fd3e"
+      ]
+    }
+  ],
+  "validation": {
+    "status": "PASS",
+    "question": "What was the operating margin in each quarter of FY26, and is the trend rising or falling?",
+    "citation_results": [],
+    "numerical_validation": {
+      "status": "FAIL",
+      "reason": "Numerical claim in answer is not supported by retrieved context.",
+      "issues": [
+        {
+          "detail": "Answer contains numerical claim '45.11' not found in retrieved context.",
+          "claimed_value": 45.11
+        }
+      ]
+    },
+    "evidence_grounding": "PASS",
+    "issues": [],
+    "validated_evidence_ids": [
+      "ev_c31c7a6d",
+      "ev_1cd1fd3e",
+      "ev_4b0cff89",
+      "ev_2d46a5b6",
+      "ev_8efdaf6c",
+      "ev_1619f8df",
+      "ev_a527e349",
+      "ev_d856c6a4",
+      "ev_f2e69855",
+      "ev_0f694435",
+      "ev_c1d73be0",
+      "ev_dba85bbb",
+      "ev_e2dca4df",
+      "ev_2d23db3e",
+      "ev_f8907959",
+      "ev_1ac1be4b",
+      "ev_e2cfa21d",
+      "ev_bbc7c24f",
+      "ev_ef3c7017",
+      "ev_938b55ae",
+      "ev_8650476d",
+      "ev_58f1efd0",
+      "ev_7036240b",
+      "ev_ef7baf01",
+      "ev_f7caa075",
+      "ev_e9937e8d",
+      "ev_1016fa0b",
+      "ev_b72e28d8",
+      "ev_f9830647"
+    ]
+  },
+  "retry_count": 1,
+  "abstention": {
+    "abstained": false,
+    "reason": "NONE",
+    "message": "",
+    "final_validation_status": "PASS",
+    "original_answer": "Based on the provided context, here is the analysis of the operating margin for each quarter of Fiscal Year 2026 (FY26):\n\n**1. FY26 Q1 (Quarter ended September 30, 2025)**\n*   **Operating Income:** $38.0 billion (Source 4)\n*   **Revenue:** Not explicitly stated in the provided text.\n*   **Operating Margin:** **Insufficient evidence to calculate.**\n\n**2. FY26 Q2 (Quarter ended December 31, 2025)**\n*   **Operating Income:** $38.3 billion (Source 1)\n*   **Revenue:** Not explicitly stated in the provided text.\n*   **Operating Margin:** **Insufficient evidence to calculate.**\n\n**3. FY26 Q3 (Quarter ended March 31, 2026)**\n*   **Data:** No specific earnings document for Q3 FY26 is provided in the context.\n*   **Operating Margin:** **Insufficient evidence to calculate.**\n\n**4. FY26 Q4 (Quarter ended June 30, 2026)**\n*   **Operating Income:** $40.6 billion (Source 2)\n*   **Revenue:** $90.0 billion (Source 2)\n*   **Operating Margin Calculation:** $40.6 billion / $90.0 billion = **45.11%** (rounded to two decimal places).\n\n**Trend Analysis:**\n*   **Operating Income Trend:** The operating income increased from $38.0 billion in Q1 to $38.3 billion in Q2, and further to $40.6 billion in Q4. This indicates a **rising** trend in absolute operating income.\n*   **Operating Margin Trend:** Because revenue figures are missing for Q"
+  },
+  "is_abstained": false,
+  "latency": {
+    "retrieval": 1.8313450813293457,
+    "reranking": 1.3721699714660645,
+    "expansion": 0.887711763381958,
+    "generation": 25.475548267364502,
+    "validation": 19.118839263916016,
+    "total": 48.685614347457886
+  }
+}

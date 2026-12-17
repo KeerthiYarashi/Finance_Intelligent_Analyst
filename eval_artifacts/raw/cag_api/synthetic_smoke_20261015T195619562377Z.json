@@ -1,0 +1,188 @@
+{
+  "synthetic_smoke": true,
+  "retrieval_used": false,
+  "traces": [
+    {
+      "answer": "- Synthetic Test Company\u2019s FY26 Q1 revenue: **$10\u202fbillion**\u30101\u3011.",
+      "context": "SOURCE 1\nDocument: synthetic_kv_test\nFile: synthetic_fixture.txt\nPage: 1\nEvidence IDs: ev_cag_fixture\nContent:\nSynthetic Test Company: FY26 Q1 revenue was $10 billion. FY26 Q2 revenue was $12 billion.\nSynthetic glossary entry 0: Financial statements describe reporting periods, revenue, costs, cash flows and accounting policies. This glossary does not add any financial values.\nSynthetic glossary entry 1: Financial statements describe reporting periods, revenue, costs, cash flows and accounting policies. This glossary does not add any financial values.\nSynthetic glossary entry 2: Financial statements describe reporting periods, revenue, costs, cash flows and accounting policies. This glossary does not add any financial values.\nSynthetic glossary entry 3: Financial statements describe reporting periods, revenue, costs, cash flows and accounting policies. This glossary does not add any financial values.\nSynthetic glossary entry 4: Financial statements describe reporting periods, revenue, costs, cash flows and accounting policies. This glossary does not add any financial values.\nSynthetic glossary entry 5: Financial statements describe reporting periods, revenue, costs, cash flows and accounting policies. This glossary does not add any financial values.\nSynthetic glossary entry 6: Financial statements describe reporting periods, revenue, costs, cash flows and accounting policies. This glossary does not add any financial values.\nSynthetic glossary entry 7: Financial statements describe reporting periods, revenue, costs, cash flows and accounting policies. This glossary does not add any financial values.\nSynthetic glossary entry 8: Financial statements describe reporting periods, revenue, costs, cash flows and accounting policies. This glossary does not add any financial values.\nSynthetic glossary entry 9: Financial statements describe reporting periods, revenue, costs, cash flows and accounting policies. This glossary does not add any financial values.\nSynthetic glossary entry 10: Financial statements describe reporting periods, revenue, costs, cash flows and accounting policies. This glossary does not add any financial values.\nSynthetic glossary entry 11: Financial statements describe reporting periods, revenue, costs, cash flows and accounting policies. This glossary does not add any financial values.\nSynthetic glossary entry 12: Financial statements describe reporting periods, revenue, costs, cash flows and accounting policies. This glossary does not add any financial values.\nSynthetic glossary entry 13: Financial statements describe reporting periods, revenue, costs, cash flows and accounting policies. This glossary does not add any financial values.\nSynthetic glossary entry 14: Financial statements describe reporting periods, revenue, costs, cash flows and accounting policies. This glossary does not add any financial values.\nSynthetic glossary entry 15: Financial statements describe reporting periods, revenue, costs, cash flows and accounting policies. This glossary does not add any financial values.\nSynthetic glossary entry 16: Financial statements describe reporting periods, revenue, costs, cash flows and accounting policies. This glossary does not add any financial values.\nSynthetic glossary entry 17: Financial statements describe reporting periods, revenue, costs, cash flows and accounting policies. This glossary does not add any financial values.\nSynthetic glossary entry 18: Financial statements describe reporting periods, revenue, costs, cash flows and accounting policies. This glossary does not add any financial values.\nSynthetic glossary entry 19: Financial statements describe reporting periods, revenue, costs, cash flows and accounting policies. This glossary does not add any financial values.\nSynthetic glossary entry 20: Financial statements describe reporting periods, revenue, costs, cash flows and accounting policies. This glossary does not add any financial values.\nSynthetic glossary entry 21: Financial statements describe reporting periods, revenue, costs, cash flows and accounting policies. This glossary does not add any financial values.\nSynthetic glossary entry 22: Financial statements describe reporting periods, revenue, costs, cash flows and accounting policies. This glossary does not add any financial values.\nSynthetic glossary entry 23: Financial statements describe reporting periods, revenue, costs, cash flows and accounting policies. This glossary does not add any financial values.\nSynthetic glossary entry 24: Financial statements describe reporting periods, revenue, costs, cash flows and accounting policies. This glossary does not add any financial values.\nSynthetic glossary entry 25: Financial statements describe reporting periods, revenue, costs, cash flows and accounting policies. This glossary does not add any financial values.\nSynthetic glossary entry 26: Financial statements describe reporting periods, revenue, costs, cash flows and accounting policies. This glossary does not add any financial values.\nSynthetic glossary entry 27: Financial statements describe reporting periods, revenue, costs, cash flows and accounting policies. This glossary does not add any financial values.\nSynthetic glossary entry 28: Financial statements describe reporting periods, revenue, costs, cash flows and accounting policies. This glossary does not add any financial values.\nSynthetic glossary entry 29: Financial statements describe reporting periods, revenue, costs, cash flows and accounting policies. This glossary does not add any financial values.\nSynthetic glossary entry 30: Financial statements describe reporting periods, revenue, costs, cash flows and accounting policies. This glossary does not add any financial values.\nSynthetic glossary entry 31: Financial statements describe reporting periods, revenue, costs, cash flows and accounting policies. This glossary does not add any financial values.\nSynthetic glossary entry 32: Financial statements describe reporting periods, revenue, costs, cash flows and accounting policies. This glossary does not add any financial values.\nSynthetic glossary entry 33: Financial statements describe reporting periods, revenue, costs, cash flows and accounting policies. This glossary does not add any financial values.\nSynthetic glossary entry 34: Financial statements describe reporting periods, revenue, costs, cash flows and accounting policies. This glossary does not add any financial values.\nSynthetic glossary entry 35: Financial statements describe reporting periods, revenue, costs, cash flows and accounting policies. This glossary does not add any financial values.\nSynthetic glossary entry 36: Financial statements describe reporting periods, revenue, costs, cash flows and accounting policies. This glossary does not add any financial values.\nSynthetic glossary entry 37: Financial statements describe reporting periods, revenue, costs, cash flows and accounting policies. This glossary does not add any financial values.\nSynthetic glossary entry 38: Financial statements describe reporting periods, revenue, costs, cash flows and accounting policies. This glossary does not add any financial values.\nSynthetic glossary entry 39: Financial statements describe reporting periods, revenue, costs, cash flows and accounting policies. This glossary does not add any financial values.",
+      "sources": [
+        {
+          "chunk_id": "cag_ev_cag_fixture",
+          "document_id": "synthetic_kv_test",
+          "content": "Synthetic Test Company: FY26 Q1 revenue was $10 billion. FY26 Q2 revenue was $12 billion.\nSynthetic glossary entry 0: Financial statements describe reporting periods, revenue, costs, cash flows and accounting policies. This glossary does not add any financial values.\nSynthetic glossary entry 1: Financial statements describe reporting periods, revenue, costs, cash flows and accounting policies. This glossary does not add any financial values.\nSynthetic glossary entry 2: Financial statements describe reporting periods, revenue, costs, cash flows and accounting policies. This glossary does not add any financial values.\nSynthetic glossary entry 3: Financial statements describe reporting periods, revenue, costs, cash flows and accounting policies. This glossary does not add any financial values.\nSynthetic glossary entry 4: Financial statements describe reporting periods, revenue, costs, cash flows and accounting policies. This glossary does not add any financial values.\nSynthetic glossary entry 5: Financial statements describe reporting periods, revenue, costs, cash flows and accounting policies. This glossary does not add any financial values.\nSynthetic glossary entry 6: Financial statements describe reporting periods, revenue, costs, cash flows and accounting policies. This glossary does not add any financial values.\nSynthetic glossary entry 7: Financial statements describe reporting periods, revenue, costs, cash flows and accounting policies. This glossary does not add any financial values.\nSynthetic glossary entry 8: Financial statements describe reporting periods, revenue, costs, cash flows and accounting policies. This glossary does not add any financial values.\nSynthetic glossary entry 9: Financial statements describe reporting periods, revenue, costs, cash flows and accounting policies. This glossary does not add any financial values.\nSynthetic glossary entry 10: Financial statements describe reporting periods, revenue, costs, cash flows and accounting policies. This glossary does not add any financial values.\nSynthetic glossary entry 11: Financial statements describe reporting periods, revenue, costs, cash flows and accounting policies. This glossary does not add any financial values.\nSynthetic glossary entry 12: Financial statements describe reporting periods, revenue, costs, cash flows and accounting policies. This glossary does not add any financial values.\nSynthetic glossary entry 13: Financial statements describe reporting periods, revenue, costs, cash flows and accounting policies. This glossary does not add any financial values.\nSynthetic glossary entry 14: Financial statements describe reporting periods, revenue, costs, cash flows and accounting policies. This glossary does not add any financial values.\nSynthetic glossary entry 15: Financial statements describe reporting periods, revenue, costs, cash flows and accounting policies. This glossary does not add any financial values.\nSynthetic glossary entry 16: Financial statements describe reporting periods, revenue, costs, cash flows and accounting policies. This glossary does not add any financial values.\nSynthetic glossary entry 17: Financial statements describe reporting periods, revenue, costs, cash flows and accounting policies. This glossary does not add any financial values.\nSynthetic glossary entry 18: Financial statements describe reporting periods, revenue, costs, cash flows and accounting policies. This glossary does not add any financial values.\nSynthetic glossary entry 19: Financial statements describe reporting periods, revenue, costs, cash flows and accounting policies. This glossary does not add any financial values.\nSynthetic glossary entry 20: Financial statements describe reporting periods, revenue, costs, cash flows and accounting policies. This glossary does not add any financial values.\nSynthetic glossary entry 21: Financial statements describe reporting periods, revenue, costs, cash flows and accounting policies. This glossary does not add any financial values.\nSynthetic glossary entry 22: Financial statements describe reporting periods, revenue, costs, cash flows and accounting policies. This glossary does not add any financial values.\nSynthetic glossary entry 23: Financial statements describe reporting periods, revenue, costs, cash flows and accounting policies. This glossary does not add any financial values.\nSynthetic glossary entry 24: Financial statements describe reporting periods, revenue, costs, cash flows and accounting policies. This glossary does not add any financial values.\nSynthetic glossary entry 25: Financial statements describe reporting periods, revenue, costs, cash flows and accounting policies. This glossary does not add any financial values.\nSynthetic glossary entry 26: Financial statements describe reporting periods, revenue, costs, cash flows and accounting policies. This glossary does not add any financial values.\nSynthetic glossary entry 27: Financial statements describe reporting periods, revenue, costs, cash flows and accounting policies. This glossary does not add any financial values.\nSynthetic glossary entry 28: Financial statements describe reporting periods, revenue, costs, cash flows and accounting policies. This glossary does not add any financial values.\nSynthetic glossary entry 29: Financial statements describe reporting periods, revenue, costs, cash flows and accounting policies. This glossary does not add any financial values.\nSynthetic glossary entry 30: Financial statements describe reporting periods, revenue, costs, cash flows and accounting policies. This glossary does not add any financial values.\nSynthetic glossary entry 31: Financial statements describe reporting periods, revenue, costs, cash flows and accounting policies. This glossary does not add any financial values.\nSynthetic glossary entry 32: Financial statements describe reporting periods, revenue, costs, cash flows and accounting policies. This glossary does not add any financial values.\nSynthetic glossary entry 33: Financial statements describe reporting periods, revenue, costs, cash flows and accounting policies. This glossary does not add any financial values.\nSynthetic glossary entry 34: Financial statements describe reporting periods, revenue, costs, cash flows and accounting policies. This glossary does not add any financial values.\nSynthetic glossary entry 35: Financial statements describe reporting periods, revenue, costs, cash flows and accounting policies. This glossary does not add any financial values.\nSynthetic glossary entry 36: Financial statements describe reporting periods, revenue, costs, cash flows and accounting policies. This glossary does not add any financial values.\nSynthetic glossary entry 37: Financial statements describe reporting periods, revenue, costs, cash flows and accounting policies. This glossary does not add any financial values.\nSynthetic glossary entry 38: Financial statements describe reporting periods, revenue, costs, cash flows and accounting policies. This glossary does not add any financial values.\nSynthetic glossary entry 39: Financial statements describe reporting periods, revenue, costs, cash flows and accounting policies. This glossary does not add any financial values.",
+          "page_start": 1,
+          "page": 1,
+          "evidence_ids": [
+            "ev_cag_fixture"
+          ],
+          "chunk_type": "text",
+          "section": null,
+          "metadata": {
+            "source_filename": "synthetic_fixture.txt",
+            "origin": "cag_corpus"
+          },
+          "rank": 1
+        }
+      ],
+      "cag": {
+        "mode": "cag",
+        "backend": "groq_prompt_cache",
+        "provider": "groq",
+        "model": "openai/gpt-oss-20b",
+        "cache_control": "provider_managed",
+        "kv_cache_hit": null,
+        "cached_tokens": null,
+        "cache_verification": "unreported",
+        "corpus_hash": "7b725db2e90e7c1e0edfe8eb811a3da423b6bb1d6863611e842a236f88d815d7",
+        "template_version": "financial-cag-groq-prefix-v1",
+        "scope_document_ids": [
+          "synthetic_kv_test"
+        ],
+        "evidence_records": 1,
+        "prefix_tokens_estimate": 7912,
+        "question_tokens_estimate": 51,
+        "token_counter": "utf8_byte_upper_bound",
+        "usage": {
+          "completion_tokens": 51,
+          "prompt_tokens": 1522,
+          "total_tokens": 1573,
+          "completion_time": 0.055456378,
+          "completion_tokens_details": {
+            "reasoning_tokens": 20
+          },
+          "prompt_time": 0.07876098,
+          "prompt_tokens_details": null,
+          "queue_time": 0.331565345,
+          "total_time": 0.134217358
+        },
+        "finish_reason": "stop",
+        "provider_prompt_seconds": 0.07876098,
+        "provider_completion_seconds": 0.055456378,
+        "api_wall_seconds": 0.8025080999996135,
+        "total_seconds": 1.9593715000000884,
+        "retrieval_used": false,
+        "answer_cache_used": false,
+        "corpus_truncated": false,
+        "calculator_used": false,
+        "local_llm_used": false,
+        "generation_config": {
+          "context_tokens": 131072,
+          "max_output_tokens": 1000,
+          "temperature": 0,
+          "seed": 42,
+          "reasoning_effort": "low"
+        }
+      },
+      "validation": {
+        "status": "PASS",
+        "question": "What was Synthetic Test Company revenue in FY26 Q1?",
+        "citation_results": [],
+        "numerical_validation": {
+          "status": "PASS",
+          "issues": []
+        },
+        "period_validation": {
+          "status": "PASS",
+          "issues": []
+        },
+        "evidence_grounding": "PASS",
+        "issues": [],
+        "validated_evidence_ids": [
+          "ev_cag_fixture"
+        ]
+      },
+      "question": "What was Synthetic Test Company revenue in FY26 Q1?"
+    },
+    {
+      "answer": "- Synthetic Test Company\u2019s FY26 Q2 revenue was **$12\u202fbillion**\u30101\u3011.",
+      "context": "SOURCE 1\nDocument: synthetic_kv_test\nFile: synthetic_fixture.txt\nPage: 1\nEvidence IDs: ev_cag_fixture\nContent:\nSynthetic Test Company: FY26 Q1 revenue was $10 billion. FY26 Q2 revenue was $12 billion.\nSynthetic glossary entry 0: Financial statements describe reporting periods, revenue, costs, cash flows and accounting policies. This glossary does not add any financial values.\nSynthetic glossary entry 1: Financial statements describe reporting periods, revenue, costs, cash flows and accounting policies. This glossary does not add any financial values.\nSynthetic glossary entry 2: Financial statements describe reporting periods, revenue, costs, cash flows and accounting policies. This glossary does not add any financial values.\nSynthetic glossary entry 3: Financial statements describe reporting periods, revenue, costs, cash flows and accounting policies. This glossary does not add any financial values.\nSynthetic glossary entry 4: Financial statements describe reporting periods, revenue, costs, cash flows and accounting policies. This glossary does not add any financial values.\nSynthetic glossary entry 5: Financial statements describe reporting periods, revenue, costs, cash flows and accounting policies. This glossary does not add any financial values.\nSynthetic glossary entry 6: Financial statements describe reporting periods, revenue, costs, cash flows and accounting policies. This glossary does not add any financial values.\nSynthetic glossary entry 7: Financial statements describe reporting periods, revenue, costs, cash flows and accounting policies. This glossary does not add any financial values.\nSynthetic glossary entry 8: Financial statements describe reporting periods, revenue, costs, cash flows and accounting policies. This glossary does not add any financial values.\nSynthetic glossary entry 9: Financial statements describe reporting periods, revenue, costs, cash flows and accounting policies. This glossary does not add any financial values.\nSynthetic glossary entry 10: Financial statements describe reporting periods, revenue, costs, cash flows and accounting policies. This glossary does not add any financial values.\nSynthetic glossary entry 11: Financial statements describe reporting periods, revenue, costs, cash flows and accounting policies. This glossary does not add any financial values.\nSynthetic glossary entry 12: Financial statements describe reporting periods, revenue, costs, cash flows and accounting policies. This glossary does not add any financial values.\nSynthetic glossary entry 13: Financial statements describe reporting periods, revenue, costs, cash flows and accounting policies. This glossary does not add any financial values.\nSynthetic glossary entry 14: Financial statements describe reporting periods, revenue, costs, cash flows and accounting policies. This glossary does not add any financial values.\nSynthetic glossary entry 15: Financial statements describe reporting periods, revenue, costs, cash flows and accounting policies. This glossary does not add any financial values.\nSynthetic glossary entry 16: Financial statements describe reporting periods, revenue, costs, cash flows and accounting policies. This glossary does not add any financial values.\nSynthetic glossary entry 17: Financial statements describe reporting periods, revenue, costs, cash flows and accounting policies. This glossary does not add any financial values.\nSynthetic glossary entry 18: Financial statements describe reporting periods, revenue, costs, cash flows and accounting policies. This glossary does not add any financial values.\nSynthetic glossary entry 19: Financial statements describe reporting periods, revenue, costs, cash flows and accounting policies. This glossary does not add any financial values.\nSynthetic glossary entry 20: Financial statements describe reporting periods, revenue, costs, cash flows and accounting policies. This glossary does not add any financial values.\nSynthetic glossary entry 21: Financial statements describe reporting periods, revenue, costs, cash flows and accounting policies. This glossary does not add any financial values.\nSynthetic glossary entry 22: Financial statements describe reporting periods, revenue, costs, cash flows and accounting policies. This glossary does not add any financial values.\nSynthetic glossary entry 23: Financial statements describe reporting periods, revenue, costs, cash flows and accounting policies. This glossary does not add any financial values.\nSynthetic glossary entry 24: Financial statements describe reporting periods, revenue, costs, cash flows and accounting policies. This glossary does not add any financial values.\nSynthetic glossary entry 25: Financial statements describe reporting periods, revenue, costs, cash flows and accounting policies. This glossary does not add any financial values.\nSynthetic glossary entry 26: Financial statements describe reporting periods, revenue, costs, cash flows and accounting policies. This glossary does not add any financial values.\nSynthetic glossary entry 27: Financial statements describe reporting periods, revenue, costs, cash flows and accounting policies. This glossary does not add any financial values.\nSynthetic glossary entry 28: Financial statements describe reporting periods, revenue, costs, cash flows and accounting policies. This glossary does not add any financial values.\nSynthetic glossary entry 29: Financial statements describe reporting periods, revenue, costs, cash flows and accounting policies. This glossary does not add any financial values.\nSynthetic glossary entry 30: Financial statements describe reporting periods, revenue, costs, cash flows and accounting policies. This glossary does not add any financial values.\nSynthetic glossary entry 31: Financial statements describe reporting periods, revenue, costs, cash flows and accounting policies. This glossary does not add any financial values.\nSynthetic glossary entry 32: Financial statements describe reporting periods, revenue, costs, cash flows and accounting policies. This glossary does not add any financial values.\nSynthetic glossary entry 33: Financial statements describe reporting periods, revenue, costs, cash flows and accounting policies. This glossary does not add any financial values.\nSynthetic glossary entry 34: Financial statements describe reporting periods, revenue, costs, cash flows and accounting policies. This glossary does not add any financial values.\nSynthetic glossary entry 35: Financial statements describe reporting periods, revenue, costs, cash flows and accounting policies. This glossary does not add any financial values.\nSynthetic glossary entry 36: Financial statements describe reporting periods, revenue, costs, cash flows and accounting policies. This glossary does not add any financial values.\nSynthetic glossary entry 37: Financial statements describe reporting periods, revenue, costs, cash flows and accounting policies. This glossary does not add any financial values.\nSynthetic glossary entry 38: Financial statements describe reporting periods, revenue, costs, cash flows and accounting policies. This glossary does not add any financial values.\nSynthetic glossary entry 39: Financial statements describe reporting periods, revenue, costs, cash flows and accounting policies. This glossary does not add any financial values.",
+      "sources": [
+        {
+          "chunk_id": "cag_ev_cag_fixture",
+          "document_id": "synthetic_kv_test",
+          "content": "Synthetic Test Company: FY26 Q1 revenue was $10 billion. FY26 Q2 revenue was $12 billion.\nSynthetic glossary entry 0: Financial statements describe reporting periods, revenue, costs, cash flows and accounting policies. This glossary does not add any financial values.\nSynthetic glossary entry 1: Financial statements describe reporting periods, revenue, costs, cash flows and accounting policies. This glossary does not add any financial values.\nSynthetic glossary entry 2: Financial statements describe reporting periods, revenue, costs, cash flows and accounting policies. This glossary does not add any financial values.\nSynthetic glossary entry 3: Financial statements describe reporting periods, revenue, costs, cash flows and accounting policies. This glossary does not add any financial values.\nSynthetic glossary entry 4: Financial statements describe reporting periods, revenue, costs, cash flows and accounting policies. This glossary does not add any financial values.\nSynthetic glossary entry 5: Financial statements describe reporting periods, revenue, costs, cash flows and accounting policies. This glossary does not add any financial values.\nSynthetic glossary entry 6: Financial statements describe reporting periods, revenue, costs, cash flows and accounting policies. This glossary does not add any financial values.\nSynthetic glossary entry 7: Financial statements describe reporting periods, revenue, costs, cash flows and accounting policies. This glossary does not add any financial values.\nSynthetic glossary entry 8: Financial statements describe reporting periods, revenue, costs, cash flows and accounting policies. This glossary does not add any financial values.\nSynthetic glossary entry 9: Financial statements describe reporting periods, revenue, costs, cash flows and accounting policies. This glossary does not add any financial values.\nSynthetic glossary entry 10: Financial statements describe reporting periods, revenue, costs, cash flows and accounting policies. This glossary does not add any financial values.\nSynthetic glossary entry 11: Financial statements describe reporting periods, revenue, costs, cash flows and accounting policies. This glossary does not add any financial values.\nSynthetic glossary entry 12: Financial statements describe reporting periods, revenue, costs, cash flows and accounting policies. This glossary does not add any financial values.\nSynthetic glossary entry 13: Financial statements describe reporting periods, revenue, costs, cash flows and accounting policies. This glossary does not add any financial values.\nSynthetic glossary entry 14: Financial statements describe reporting periods, revenue, costs, cash flows and accounting policies. This glossary does not add any financial values.\nSynthetic glossary entry 15: Financial statements describe reporting periods, revenue, costs, cash flows and accounting policies. This glossary does not add any financial values.\nSynthetic glossary entry 16: Financial statements describe reporting periods, revenue, costs, cash flows and accounting policies. This glossary does not add any financial values.\nSynthetic glossary entry 17: Financial statements describe reporting periods, revenue, costs, cash flows and accounting policies. This glossary does not add any financial values.\nSynthetic glossary entry 18: Financial statements describe reporting periods, revenue, costs, cash flows and accounting policies. This glossary does not add any financial values.\nSynthetic glossary entry 19: Financial statements describe reporting periods, revenue, costs, cash flows and accounting policies. This glossary does not add any financial values.\nSynthetic glossary entry 20: Financial statements describe reporting periods, revenue, costs, cash flows and accounting policies. This glossary does not add any financial values.\nSynthetic glossary entry 21: Financial statements describe reporting periods, revenue, costs, cash flows and accounting policies. This glossary does not add any financial values.\nSynthetic glossary entry 22: Financial statements describe reporting periods, revenue, costs, cash flows and accounting policies. This glossary does not add any financial values.\nSynthetic glossary entry 23: Financial statements describe reporting periods, revenue, costs, cash flows and accounting policies. This glossary does not add any financial values.\nSynthetic glossary entry 24: Financial statements describe reporting periods, revenue, costs, cash flows and accounting policies. This glossary does not add any financial values.\nSynthetic glossary entry 25: Financial statements describe reporting periods, revenue, costs, cash flows and accounting policies. This glossary does not add any financial values.\nSynthetic glossary entry 26: Financial statements describe reporting periods, revenue, costs, cash flows and accounting policies. This glossary does not add any financial values.\nSynthetic glossary entry 27: Financial statements describe reporting periods, revenue, costs, cash flows and accounting policies. This glossary does not add any financial values.\nSynthetic glossary entry 28: Financial statements describe reporting periods, revenue, costs, cash flows and accounting policies. This glossary does not add any financial values.\nSynthetic glossary entry 29: Financial statements describe reporting periods, revenue, costs, cash flows and accounting policies. This glossary does not add any financial values.\nSynthetic glossary entry 30: Financial statements describe reporting periods, revenue, costs, cash flows and accounting policies. This glossary does not add any financial values.\nSynthetic glossary entry 31: Financial statements describe reporting periods, revenue, costs, cash flows and accounting policies. This glossary does not add any financial values.\nSynthetic glossary entry 32: Financial statements describe reporting periods, revenue, costs, cash flows and accounting policies. This glossary does not add any financial values.\nSynthetic glossary entry 33: Financial statements describe reporting periods, revenue, costs, cash flows and accounting policies. This glossary does not add any financial values.\nSynthetic glossary entry 34: Financial statements describe reporting periods, revenue, costs, cash flows and accounting policies. This glossary does not add any financial values.\nSynthetic glossary entry 35: Financial statements describe reporting periods, revenue, costs, cash flows and accounting policies. This glossary does not add any financial values.\nSynthetic glossary entry 36: Financial statements describe reporting periods, revenue, costs, cash flows and accounting policies. This glossary does not add any financial values.\nSynthetic glossary entry 37: Financial statements describe reporting periods, revenue, costs, cash flows and accounting policies. This glossary does not add any financial values.\nSynthetic glossary entry 38: Financial statements describe reporting periods, revenue, costs, cash flows and accounting policies. This glossary does not add any financial values.\nSynthetic glossary entry 39: Financial statements describe reporting periods, revenue, costs, cash flows and accounting policies. This glossary does not add any financial values.",
+          "page_start": 1,
+          "page": 1,
+          "evidence_ids": [
+            "ev_cag_fixture"
+          ],
+          "chunk_type": "text",
+          "section": null,
+          "metadata": {
+            "source_filename": "synthetic_fixture.txt",
+            "origin": "cag_corpus"
+          },
+          "rank": 1
+        }
+      ],
+      "cag": {
+        "mode": "cag",
+        "backend": "groq_prompt_cache",
+        "provider": "groq",
+        "model": "openai/gpt-oss-20b",
+        "cache_control": "provider_managed",
+        "kv_cache_hit": null,
+        "cached_tokens": null,
+        "cache_verification": "unreported",
+        "corpus_hash": "7b725db2e90e7c1e0edfe8eb811a3da423b6bb1d6863611e842a236f88d815d7",
+        "template_version": "financial-cag-groq-prefix-v1",
+        "scope_document_ids": [
+          "synthetic_kv_test"
+        ],
+        "evidence_records": 1,
+        "prefix_tokens_estimate": 7912,
+        "question_tokens_estimate": 51,
+        "token_counter": "utf8_byte_upper_bound",
+        "usage": {
+          "completion_tokens": 53,
+          "prompt_tokens": 1522,
+          "total_tokens": 1575,
+          "completion_time": 0.076058248,
+          "completion_tokens_details": {
+            "reasoning_tokens": 22
+          },
+          "prompt_time": 0.090843547,
+          "prompt_tokens_details": null,
+          "queue_time": 0.315741077,
+          "total_time": 0.166901795
+        },
+        "finish_reason": "stop",
+        "provider_prompt_seconds": 0.090843547,
+        "provider_completion_seconds": 0.076058248,
+        "api_wall_seconds": 0.5241183999996792,
+        "total_seconds": 0.524819899999784,
+        "retrieval_used": false,
+        "answer_cache_used": false,
+        "corpus_truncated": false,
+        "calculator_used": false,
+        "local_llm_used": false,
+        "generation_config": {
+          "context_tokens": 131072,
+          "max_output_tokens": 1000,
+          "temperature": 0,
+          "seed": 42,
+          "reasoning_effort": "low"
+        }
+      },
+      "validation": {
+        "status": "PASS",
+        "question": "What was Synthetic Test Company revenue in FY26 Q2?",
+        "citation_results": [],
+        "numerical_validation": {
+          "status": "PASS",
+          "issues": []
+        },
+        "period_validation": {
+          "status": "PASS",
+          "issues": []
+        },
+        "evidence_grounding": "PASS",
+        "issues": [],
+        "validated_evidence_ids": [
+          "ev_cag_fixture"
+        ]
+      },
+      "question": "What was Synthetic Test Company revenue in FY26 Q2?"
+    }
+  ]
+}

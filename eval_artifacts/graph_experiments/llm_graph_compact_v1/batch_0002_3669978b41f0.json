@@ -1,0 +1,10 @@
+{
+  "accepted": [],
+  "rejected": [],
+  "raw_response": "{\"facts\": []}",
+  "usage": {
+    "input_tokens": 3545,
+    "output_tokens": 6,
+    "total_tokens": 3551
+  }
+}

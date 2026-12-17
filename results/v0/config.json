@@ -1,0 +1,14 @@
+{
+  "version": "V0",
+  "chunk_size": 1200,
+  "chunk_overlap": 200,
+  "retrieval_k": 20,
+  "rerank_k": 4,
+  "embedding_model": "BAAI/bge-small-en-v1.5",
+  "embedding_dim": 384,
+  "llm_model": "qwen/qwen3.8-27b",
+  "temperature": 0,
+  "corpus_fingerprint": "e8a25894a414b59b466ccd6d0ca43973a3ec0b1c3ea191fe9e72e75d732012ab",
+  "pdf_count": 4,
+  "chunk_count": 103
+}

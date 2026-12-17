@@ -1,0 +1,48 @@
+{
+  "id": "Q14",
+  "system": "v1_graph",
+  "metric": "factual_correctness",
+  "trace_sha256": "53f919e49136edd73443fa625c56e56417bd367704d003711f460eebc7d37292",
+  "score": null,
+  "status": "error",
+  "judge_calls": [
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    },
+    {
+      "status": "success",
+      "input_tokens": 787,
+      "output_tokens": 394,
+      "seconds": 1.9840000000003783,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "9191da17c44c84b65beb8516c0826b9816299da7e762cbd30d8d049ea81f0d4d",
+      "completion": "{\n  \"claims\": [\n    \"Microsoft identifies several key risks and challenges that could materially impact its business, financial condition, or results of operations.\",\n    \"These risks are consistently cited across multiple fiscal periods (FY25 Q2, FY25 Q3, FY26 Q2, and FY26 Q4).\",\n    \"Operational and Infrastructure Risks include service disruptions such as excessive outages, data losses, disruptions, or capacity constraints of online services if the company fails to maintain adequate operations infrastructure or secure necessary resources.\",\n    \"Operational and Infrastructure Risks include the inability to develop and expand adequate infrastructure to support business growth.\",\n    \"Operational and Infrastructure Risks include supply or quality problems related to products and services.\",\n    \"Legal, Regulatory, and Compliance Risks include legal disputes where claims against Microsoft may result in adverse outcomes.\",\n    \"Legal, Regulatory, and Compliance Risks include claims that Microsoft has infringed the intellectual property rights of others.\",\n    \"Legal, Regulatory, and Compliance Risks include disclosure and misuse of personal data, which could cause liability and harm to reputation.\",\n    \"Legal, Regulatory, and Compliance Risks include potential consequences of new, existing, and evolving legal and regulatory requirements that may impede service adoption or result in increased costs, legal claims, fines, or reputational damage.\",\n    \"Legal, Regulatory, and Compliance Risks include sustainability regulations and expectations that may expose the company to increased costs and legal and reputational risk.\",\n    \"Financial and Accounting Risks include impairment of goodwill or amortizable intangible assets, which could cause a significant charge to earnings.\",\n    \"Financial and Accounting Risks include additional tax liabilities arising from variations in the actual outcome of future tax consequences or assessments by taxing authorities.\",\n    \"Financial and Accounting Risks include exposure to economic risks from foreign exchange rates, interest rates, and credit risk.\"\n  ]\n}",
+      "finish_reason": "stop"
+    },
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    },
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    },
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    },
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    }
+  ],
+  "human_review": false,
+  "error_class": "RateLimitError",
+  "wall_seconds": 120.32800000000134
+}

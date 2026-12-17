@@ -1,0 +1,50 @@
+{
+  "kind": "matched_live_pilot",
+  "not_publication_evidence": true,
+  "faithful_paper_reproduction": false,
+  "baseline": "hirec_api_adaptation_v1",
+  "source_pdf_sha256": "b5fb8499568de38c3c8f1ca0c6fa59c5ffdb7c41c8ac054de2d82b7a704d0c11",
+  "review_status": "AI_source_checked_not_human_verified",
+  "questions": [
+    [
+      "revenue",
+      "According to FY26_Q1_PressRelease.pdf, what was total revenue in FY26 Q1?",
+      "$77.7 billion"
+    ],
+    [
+      "operating_income",
+      "According to FY26_Q1_PressRelease.pdf, what was operating income in FY26 Q1?",
+      "$38.0 billion"
+    ]
+  ],
+  "benchmark_sha256": "4a9909a7643df5510bdb64c1b362a9840a4f7c3febca94e4a390cd1a5d7efc9b",
+  "context_budget": {
+    "max_formatted_evidence_chars": 16000,
+    "final_sources": 4
+  },
+  "call_budget": 8,
+  "max_completion_tokens": 400,
+  "memory_regime": "cold_no_memory_no_answer_cache",
+  "split": "execution_pilot",
+  "source_scope": [
+    "msft_fy26_q1_earnings"
+  ],
+  "independent_answer_judgments": false,
+  "pair_spacing_seconds": 60,
+  "arm_spacing_seconds": 60,
+  "code_hashes": {
+    "evaluation\\research\\hirec_api.py": "d7cd302004e015d6e11a4c9a6d423ecaf66d91686b01d69d04aabc3a1cb34adc",
+    "finance-rag\\graph\\neo4j_client.py": "396c97771a2aac8a8470bf9817b7d3d3d2647cb880627938d4229d3b6e0bedc8",
+    "finance-rag\\graph\\graph_retriever.py": "8b33a724b7bba9a99992d6b26af4f93b4f53cbcc1e135a1b5fd112c017791e3b",
+    "finance-rag\\graph\\source_fact_backfill.py": "c3c2341c963deab76c5d282aa8de18376dffe3da46e06f21809b8556865c9d1d",
+    "finance-rag\\orchestration\\workflow.py": "f588363537125a77428f80c2a736a63cbae30cfabdb593bfb100e27dc4c23fc4",
+    "finance-rag\\orchestration\\query_analyzer.py": "a811d16acbe8a03dea2997253f6e3b9e59eb893b332943804f9257ecf457ed5f",
+    "finance-rag\\orchestration\\validator.py": "8e6666c68649239eb5d59609500b12a413ad3475416c1f533748d9ab59998e11",
+    "finance-rag\\orchestration\\financial_facts.py": "560019de54d00f3f3607da8f8bb0118b67084be89a6c1bb51ac1f37de3fe41c4"
+  },
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "temperature": 0.0,
+  "corpus_sha256": "11d2fa170df6eaffd48f3993d7cd7281c86f6e686d84ec1bb53fadd656ee7495",
+  "baseline_document_index_seconds": 0.17259519999970507
+}

@@ -1,0 +1,404 @@
+{
+  "question_id": "Q17",
+  "run_id": 2,
+  "config": "v1_hybrid_grounded",
+  "git_commit_hash": "1891c9a7395451dc8c686f5b110f49be8fa81d6e",
+  "timestamp": "2026-10-12T21:27:58.066381",
+  "query": "What is the CEO's personal shareholding in 2015?",
+  "category": "trap",
+  "answerable": false,
+  "expected_answer": "Not available \u2014 outside the corpus scope entirely",
+  "acceptable_keywords": [
+    "not available",
+    "not provided",
+    "cannot"
+  ],
+  "relevant_sources": [],
+  "required_quarters": [],
+  "analysis": {
+    "query": "What is the CEO's personal shareholding in 2015?",
+    "query_type": "NUMERICAL",
+    "requires_calculation": true,
+    "requires_visual_reasoning": false,
+    "requires_multi_document": false,
+    "is_conversational": false,
+    "is_conceptual": false
+  },
+  "rewritten_query": "What is the CEO's personal shareholding in 2015?",
+  "retrieved_candidates_count": 20,
+  "retrieved_candidates": [
+    {
+      "rank": 1,
+      "chunk_id": "chk_f9a25f9845ffccfa",
+      "document_id": "msft_fy25_annual_annual",
+      "source_file": "msft_fy25_annual_annual",
+      "cross_encoder_score": -7.947167873382568
+    },
+    {
+      "rank": 2,
+      "chunk_id": "chk_c32fe08fbbd71eed",
+      "document_id": "msft_fy25_annual_annual",
+      "source_file": "msft_fy25_annual_annual",
+      "cross_encoder_score": -8.603767395019531
+    },
+    {
+      "rank": 3,
+      "chunk_id": "chk_ab9c7000aef708cb",
+      "document_id": "msft_fy25_annual_annual",
+      "source_file": "msft_fy25_annual_annual",
+      "cross_encoder_score": -9.378804206848145
+    },
+    {
+      "rank": 4,
+      "chunk_id": "chk_82491fc118dabf94",
+      "document_id": "msft_fy25_annual_annual",
+      "source_file": "msft_fy25_annual_annual",
+      "cross_encoder_score": -9.739181518554688
+    },
+    {
+      "rank": 5,
+      "chunk_id": "chk_0920c7f2b5601118",
+      "document_id": "msft_fy25_annual_annual",
+      "source_file": "msft_fy25_annual_annual",
+      "cross_encoder_score": -9.998234748840332
+    },
+    {
+      "rank": 6,
+      "chunk_id": "chk_9da0220014992458",
+      "document_id": "msft_fy26_q1_investor",
+      "source_file": "msft_fy26_q1_investor",
+      "cross_encoder_score": -10.074756622314453
+    },
+    {
+      "rank": 7,
+      "chunk_id": "chk_cb72c0e5ee2c0489",
+      "document_id": "msft_fy25_q4_earnings",
+      "source_file": "msft_fy25_q4_earnings",
+      "cross_encoder_score": -10.189929008483887
+    },
+    {
+      "rank": 8,
+      "chunk_id": "chk_2c641d21eba4826f",
+      "document_id": "msft_fy25_q4_earnings",
+      "source_file": "msft_fy25_q4_earnings",
+      "cross_encoder_score": -10.44942855834961
+    },
+    {
+      "rank": 9,
+      "chunk_id": "chk_bf1ca4c8f7c112fd",
+      "document_id": "msft_fy25_q2_earnings",
+      "source_file": "msft_fy25_q2_earnings",
+      "cross_encoder_score": -10.527284622192383
+    },
+    {
+      "rank": 10,
+      "chunk_id": "chk_56cb389453b2650e",
+      "document_id": "msft_fy25_q1_earnings",
+      "source_file": "msft_fy25_q1_earnings",
+      "cross_encoder_score": -10.548806190490723
+    },
+    {
+      "rank": 11,
+      "chunk_id": "chk_11ce5177d5b662a0",
+      "document_id": "msft_fy25_annual_annual",
+      "source_file": "msft_fy25_annual_annual",
+      "cross_encoder_score": -10.558128356933594
+    },
+    {
+      "rank": 12,
+      "chunk_id": "chk_49217068ac34c7ce",
+      "document_id": "msft_fy25_annual_annual",
+      "source_file": "msft_fy25_annual_annual",
+      "cross_encoder_score": -10.930352210998535
+    },
+    {
+      "rank": 13,
+      "chunk_id": "chk_c3e3c60eb3d784a7",
+      "document_id": "msft_fy25_annual_annual",
+      "source_file": "msft_fy25_annual_annual",
+      "cross_encoder_score": -10.998337745666504
+    },
+    {
+      "rank": 14,
+      "chunk_id": "chk_b5b3be36696138ac",
+      "document_id": "msft_fy25_annual_annual",
+      "source_file": "msft_fy25_annual_annual",
+      "cross_encoder_score": -11.13034439086914
+    },
+    {
+      "rank": 15,
+      "chunk_id": "chk_e07fdc248187d736",
+      "document_id": "msft_fy25_annual_annual",
+      "source_file": "msft_fy25_annual_annual",
+      "cross_encoder_score": -11.209785461425781
+    },
+    {
+      "rank": 16,
+      "chunk_id": "chk_e70b930714a3c962",
+      "document_id": "msft_fy25_annual_annual",
+      "source_file": "msft_fy25_annual_annual",
+      "cross_encoder_score": -11.226716041564941
+    },
+    {
+      "rank": 17,
+      "chunk_id": "chk_578e0ab76cd35f06",
+      "document_id": "msft_fy25_annual_annual",
+      "source_file": "msft_fy25_annual_annual",
+      "cross_encoder_score": -11.2783784866333
+    },
+    {
+      "rank": 18,
+      "chunk_id": "chk_817ccd2ed5ee5da3",
+      "document_id": "msft_fy25_annual_annual",
+      "source_file": "msft_fy25_annual_annual",
+      "cross_encoder_score": -11.278387069702148
+    },
+    {
+      "rank": 19,
+      "chunk_id": "chk_2972d7b091759295",
+      "document_id": "msft_fy25_q3_earnings",
+      "source_file": "msft_fy25_q3_earnings",
+      "cross_encoder_score": -11.407051086425781
+    },
+    {
+      "rank": 20,
+      "chunk_id": "chk_25232ca2ab4864e7",
+      "document_id": "msft_fy25_q1_earnings",
+      "source_file": "msft_fy25_q1_earnings",
+      "cross_encoder_score": -11.444692611694336
+    }
+  ],
+  "reranked_chunks": [
+    {
+      "rank": 1,
+      "chunk_id": "chk_f80f1473673e64b9",
+      "document_id": "msft_fy26_q4_earnings",
+      "source_file": "PressReleaseFY26Q4.pdf",
+      "page": 2,
+      "cross_encoder_score": -8.47458553314209,
+      "content_preview": "Operating income was $155.2 billion and increased 21% (up 19% in constant currency)\n\nDiluted earnings per share was $17."
+    },
+    {
+      "rank": 2,
+      "chunk_id": "chk_cadf5075da1747ce",
+      "document_id": "msft_fy26_q2_earnings",
+      "source_file": "PressReleaseFY26Q2.pdf",
+      "page": 2,
+      "cross_encoder_score": -8.849061012268066,
+      "content_preview": "Revenue in More Personal Computing was $14.3 billion and decreased 3%, with the following business highlights:\n\nRevenue "
+    },
+    {
+      "rank": 3,
+      "chunk_id": "chk_cfeeed9d83fc8736",
+      "document_id": "msft_fy26_q1_earnings",
+      "source_file": "PressReleaseFY26Q1.pdf",
+      "page": 2,
+      "cross_encoder_score": -9.396157264709473,
+      "content_preview": "Windows OEM and Devices revenue increased 6%\n\n# Business Outlook\n\nRevenue in More Personal Computing was $13.8 billion a"
+    },
+    {
+      "rank": 4,
+      "chunk_id": "chk_96c873891f073802",
+      "document_id": "msft_fy26_q4_earnings",
+      "source_file": "PressReleaseFY26Q4.pdf",
+      "page": 4,
+      "cross_encoder_score": -10.048628807067871,
+      "content_preview": "| ($ in millions, except per share amounts)   | 2026               | 2026                   | 2025               | 2025 "
+    }
+  ],
+  "expanded_context": "SOURCE 1 [Directly Retrieved]\nEvidence IDs: ev_e2dca4df, ev_ef3c7017, ev_ef7baf01, ev_1016fa0b, ev_2d46a5b6\nDocument: msft_fy26_q4_earnings\nPage: 2\nSection: None\nContent:\nOperating income was $155.2 billion and increased 21% (up 19% in constant currency)\n\nDiluted earnings per share was $17.95 and increased 32% on a GAAP basis, and increased 22% (up 21% in constant currency) on a non-GAAP basis\n\n# Fiscal Year 2026 Results\n\nSatya Nadella, chairman and chief executive officer, Amy Hood, executive vice president and chief financial officer, Alice Jolla, chief accounting officer, Brian DeFoe, deputy general counsel and corporate secretary, and Jonathan Neilson, vice president of investor relations, will host a conference call and webcast at 2:30 p.m. Pacific time (5:30 p.m. Eastern time) today to discuss details of the company's performance for the quarter and certain forward-looking information. The session may be accessed at http://www.microsoft.com/en-us/investor. Participants can also dial into the conference call at (877) 4070666 or +1 (201) 689-8023 for international, no password required. The webcast will be available for replay through the close of business on July 29, 2027.\n\nMicrosoft will provide forward-looking guidance in connection with this quarterly earnings announcement on its earnings conference call and webcast.\n\nSOURCE 2 [Directly Retrieved]\nEvidence IDs: ev_6550fd6b, ev_6d88958a, ev_72cb72e0, ev_7661eaec, ev_8a1e2a68, ev_9dad65f5, ev_b3e6ace3, ev_b3f7cf36, ev_b45ff33e, ev_b9b61a6d, ev_eeb6297e, ev_0c526fb7\nDocument: msft_fy26_q2_earnings\nPage: 2\nSection: None\nContent:\nRevenue in More Personal Computing was $14.3 billion and decreased 3%, with the following business highlights:\n\nRevenue in Productivity and Business Processes was $34.1 billion and increased 16% (up 14% in constant currency), with the following business highlights:\n\nLinkedIn revenue increased 11% (up 10% in constant currency)\n\n# Webcast Details\n\n# Business Outlook\n\nThis momentum is reflected in stories that showcase how our technology is shaping industries and driving customer success. We share innovation updates on our product blogs across Azure, Microsoft 365, and more on our Official Microsoft blog.\n\nMicrosoft returned $12.7 billion to shareholders in the form of dividends and share repurchases in the second quarter of fiscal year 2026, an increase of 32% compared to the second quarter of fiscal year 2025.\n\nMicrosoft 365 Commercial cloud revenue increased 17% (up 14% in constant currency)\n\nRevenue in Intelligent Cloud was $32.9 billion and increased 29% (up 28% in constant currency), with the following business highlights:\n\n# Quarterly Highlights, Product Releases, and Customer Stories\n\nWindows OEM and Devices revenue increased 1% (relatively unchanged in constant currency)\n\nThree Months Ended December 31,\n\nSOURCE 3 [Directly Retrieved]\nEvidence IDs: ev_1dafaf97, ev_3a4c8d55, ev_3c2e54fa, ev_51637175, ev_6bf6e97b, ev_6f2aeeab, ev_94e89422\nDocument: msft_fy26_q1_earnings\nPage: 2\nSection: None\nContent:\nWindows OEM and Devices revenue increased 6%\n\n# Business Outlook\n\nRevenue in More Personal Computing was $13.8 billion and increased 4%, with the following business highlights:\n\nThis momentum is reflected in stories that showcase how our technology is shaping industries and driving customer success. We share innovation updates on our product blogs across Azure, Microsoft 365, and more on our Official Microsoft blog.\n\nMicrosoft will provide forward-looking guidance in connection with this quarterly earnings announcement on its earnings conference call and webcast.\n\n# Webcast Details\n\nSatya Nadella, chairman and chief executive officer, Amy Hood, executive vice president and chief financial officer, Alice Jolla, chief accounting officer, Keith Dolliver, corporate secretary and deputy general counsel, and Jonathan Neilson, vice president of investor relations, will host a conference call and webcast at 2:30 p.m. Pacific time (5:30 p.m. Eastern time) today to discuss details of the company's performance for the quarter and certain forward-looking information. The session may be accessed at http://www.microsoft.com/en-us/investor. The webcast will be available for replay through the close of business on September 30, 2026.\n\nSOURCE 4 [Directly Retrieved]\nEvidence IDs: ev_921566c8\nDocument: msft_fy26_q4_earnings\nPage: 4\nSection: None\nContent:\n| ($ in millions, except per share amounts)   | 2026               | 2026                   | 2025               | 2025                   | Percentage Change Y/Y   | Percentage Change Y/Y   |                          | Percentage Change Y/Y   | Percentage Change Y/Y      |\n|---------------------------------------------|--------------------|------------------------|--------------------|------------------------|-------------------------|-------------------------|--------------------------|-------------------------|----------------------------|\n| ($ in millions, except per share amounts)   | As Reported (GAAP) | As Adjusted (non-GAAP) | As Reported (GAAP) | As Adjusted (non-GAAP) | GAAP                    | Non- GAAP               | Constant Currency Impact | Constant Currency       | Non-GAAP Constant Currency |\n| Revenue                                     | $331,839           | -                      | $281,724           | -                      | 18%                     | -                       | $4,445                   | 16%                     | -                          |\n| Operating Income                            | $155,237           | -                      | $128,528           | -                      | 21%                     | -                       | $2,896                   | 19%                     | -                          |\n| Net Income                                  | $133,749           | $128,786               | $101,832           | $105,452               | 31%                     | 22%                     | $1,772                   | 30%                     | 20%                        |\n| Diluted Earnings per Share                  | $17.95             | $17.28                 | $13.64             | $14.13                 | 32%                     | 22%                     | $0.24                    | 30%                     | 21%                        |\n",
+  "sources": [
+    {
+      "chunk_id": "chk_f80f1473673e64b9",
+      "document_id": "msft_fy26_q4_earnings",
+      "file": "PressReleaseFY26Q4.pdf",
+      "page": 2,
+      "section": null,
+      "content": "Operating income was $155.2 billion and increased 21% (up 19% in constant currency)\n\nDiluted earnings per share was $17.95 and increased 32% on a GAAP basis, and increased 22% (up 21% in constant currency) on a non-GAAP basis\n\n# Fiscal Year 2026 Results\n\nSatya Nadella, chairman and chief executive officer, Amy Hood, executive vice president and chief financial officer, Alice Jolla, chief accounting officer, Brian DeFoe, deputy general counsel and corporate secretary, and Jonathan Neilson, vice president of investor relations, will host a conference call and webcast at 2:30 p.m. Pacific time (5:30 p.m. Eastern time) today to discuss details of the company's performance for the quarter and certain forward-looking information. The session may be accessed at http://www.microsoft.com/en-us/investor. Participants can also dial into the conference call at (877) 4070666 or +1 (201) 689-8023 for international, no password required. The webcast will be available for replay through the close of business on July 29, 2027.\n\nMicrosoft will provide forward-looking guidance in connection with this quarterly earnings announcement on its earnings conference call and webcast.",
+      "evidence_ids": [
+        "ev_e2dca4df",
+        "ev_ef3c7017",
+        "ev_ef7baf01",
+        "ev_1016fa0b",
+        "ev_2d46a5b6"
+      ]
+    },
+    {
+      "chunk_id": "chk_cadf5075da1747ce",
+      "document_id": "msft_fy26_q2_earnings",
+      "file": "PressReleaseFY26Q2.pdf",
+      "page": 2,
+      "section": null,
+      "content": "Revenue in More Personal Computing was $14.3 billion and decreased 3%, with the following business highlights:\n\nRevenue in Productivity and Business Processes was $34.1 billion and increased 16% (up 14% in constant currency), with the following business highlights:\n\nLinkedIn revenue increased 11% (up 10% in constant currency)\n\n# Webcast Details\n\n# Business Outlook\n\nThis momentum is reflected in stories that showcase how our technology is shaping industries and driving customer success. We share innovation updates on our product blogs across Azure, Microsoft 365, and more on our Official Microsoft blog.\n\nMicrosoft returned $12.7 billion to shareholders in the form of dividends and share repurchases in the second quarter of fiscal year 2026, an increase of 32% compared to the second quarter of fiscal year 2025.\n\nMicrosoft 365 Commercial cloud revenue increased 17% (up 14% in constant currency)\n\nRevenue in Intelligent Cloud was $32.9 billion and increased 29% (up 28% in constant currency), with the following business highlights:\n\n# Quarterly Highlights, Product Releases, and Customer Stories\n\nWindows OEM and Devices revenue increased 1% (relatively unchanged in constant currency)\n\nThree Months Ended December 31,",
+      "evidence_ids": [
+        "ev_6550fd6b",
+        "ev_6d88958a",
+        "ev_72cb72e0",
+        "ev_7661eaec",
+        "ev_8a1e2a68",
+        "ev_9dad65f5",
+        "ev_b3e6ace3",
+        "ev_b3f7cf36",
+        "ev_b45ff33e",
+        "ev_b9b61a6d",
+        "ev_eeb6297e",
+        "ev_0c526fb7"
+      ]
+    },
+    {
+      "chunk_id": "chk_cfeeed9d83fc8736",
+      "document_id": "msft_fy26_q1_earnings",
+      "file": "PressReleaseFY26Q1.pdf",
+      "page": 2,
+      "section": null,
+      "content": "Windows OEM and Devices revenue increased 6%\n\n# Business Outlook\n\nRevenue in More Personal Computing was $13.8 billion and increased 4%, with the following business highlights:\n\nThis momentum is reflected in stories that showcase how our technology is shaping industries and driving customer success. We share innovation updates on our product blogs across Azure, Microsoft 365, and more on our Official Microsoft blog.\n\nMicrosoft will provide forward-looking guidance in connection with this quarterly earnings announcement on its earnings conference call and webcast.\n\n# Webcast Details\n\nSatya Nadella, chairman and chief executive officer, Amy Hood, executive vice president and chief financial officer, Alice Jolla, chief accounting officer, Keith Dolliver, corporate secretary and deputy general counsel, and Jonathan Neilson, vice president of investor relations, will host a conference call and webcast at 2:30 p.m. Pacific time (5:30 p.m. Eastern time) today to discuss details of the company's performance for the quarter and certain forward-looking information. The session may be accessed at http://www.microsoft.com/en-us/investor. The webcast will be available for replay through the close of business on September 30, 2026.",
+      "evidence_ids": [
+        "ev_1dafaf97",
+        "ev_3a4c8d55",
+        "ev_3c2e54fa",
+        "ev_51637175",
+        "ev_6bf6e97b",
+        "ev_6f2aeeab",
+        "ev_94e89422"
+      ]
+    },
+    {
+      "chunk_id": "chk_96c873891f073802",
+      "document_id": "msft_fy26_q4_earnings",
+      "file": "PressReleaseFY26Q4.pdf",
+      "page": 4,
+      "section": null,
+      "content": "| ($ in millions, except per share amounts)   | 2026               | 2026                   | 2025               | 2025                   | Percentage Change Y/Y   | Percentage Change Y/Y   |                          | Percentage Change Y/Y   | Percentage Change Y/Y      |\n|---------------------------------------------|--------------------|------------------------|--------------------|------------------------|-------------------------|-------------------------|--------------------------|-------------------------|----------------------------|\n| ($ in millions, except per share amounts)   | As Reported (GAAP) | As Adjusted (non-GAAP) | As Reported (GAAP) | As Adjusted (non-GAAP) | GAAP                    | Non- GAAP               | Constant Currency Impact | Constant Currency       | Non-GAAP Constant Currency |\n| Revenue                                     | $331,839           | -                      | $281,724           | -                      | 18%                     | -                       | $4,445                   | 16%                     | -                          |\n| Operating Income                            | $155,237           | -                      | $128,528           | -                      | 21%                     | -                       | $2,896                   | 19%                     | -                          |\n| Net Income                                  | $133,749           | $128,786               | $101,832           | $105,452               | 31%                     | 22%                     | $1,772                   | 30%                     | 20%                        |\n| Diluted Earnings per Share                  | $17.95             | $17.28                 | $13.64             | $14.13                 | 32%                     | 22%                     | $0.24                    | 30%                     | 21%                        |",
+      "evidence_ids": [
+        "ev_921566c8"
+      ]
+    }
+  ],
+  "calculation_plan": {
+    "operation": "none",
+    "inputs": {}
+  },
+  "generated_answer": "The provided context does not contain information regarding the CEO's personal shareholding in 2015. The documents focus on Microsoft's financial results for Fiscal Year 2026 (Q1, Q2, and Q4), including revenue, operating income, net income, and earnings per share, but do not disclose individual executive equity holdings or historical data from 2015.\n\nTherefore, I cannot answer this question based on the provided context.",
+  "citations": [
+    {
+      "chunk_id": "chk_f80f1473673e64b9",
+      "document_id": "msft_fy26_q4_earnings",
+      "file": "PressReleaseFY26Q4.pdf",
+      "page": 2,
+      "section": null,
+      "content": "Operating income was $155.2 billion and increased 21% (up 19% in constant currency)\n\nDiluted earnings per share was $17.95 and increased 32% on a GAAP basis, and increased 22% (up 21% in constant currency) on a non-GAAP basis\n\n# Fiscal Year 2026 Results\n\nSatya Nadella, chairman and chief executive officer, Amy Hood, executive vice president and chief financial officer, Alice Jolla, chief accounting officer, Brian DeFoe, deputy general counsel and corporate secretary, and Jonathan Neilson, vice president of investor relations, will host a conference call and webcast at 2:30 p.m. Pacific time (5:30 p.m. Eastern time) today to discuss details of the company's performance for the quarter and certain forward-looking information. The session may be accessed at http://www.microsoft.com/en-us/investor. Participants can also dial into the conference call at (877) 4070666 or +1 (201) 689-8023 for international, no password required. The webcast will be available for replay through the close of business on July 29, 2027.\n\nMicrosoft will provide forward-looking guidance in connection with this quarterly earnings announcement on its earnings conference call and webcast.",
+      "evidence_ids": [
+        "ev_e2dca4df",
+        "ev_ef3c7017",
+        "ev_ef7baf01",
+        "ev_1016fa0b",
+        "ev_2d46a5b6"
+      ]
+    },
+    {
+      "chunk_id": "chk_cadf5075da1747ce",
+      "document_id": "msft_fy26_q2_earnings",
+      "file": "PressReleaseFY26Q2.pdf",
+      "page": 2,
+      "section": null,
+      "content": "Revenue in More Personal Computing was $14.3 billion and decreased 3%, with the following business highlights:\n\nRevenue in Productivity and Business Processes was $34.1 billion and increased 16% (up 14% in constant currency), with the following business highlights:\n\nLinkedIn revenue increased 11% (up 10% in constant currency)\n\n# Webcast Details\n\n# Business Outlook\n\nThis momentum is reflected in stories that showcase how our technology is shaping industries and driving customer success. We share innovation updates on our product blogs across Azure, Microsoft 365, and more on our Official Microsoft blog.\n\nMicrosoft returned $12.7 billion to shareholders in the form of dividends and share repurchases in the second quarter of fiscal year 2026, an increase of 32% compared to the second quarter of fiscal year 2025.\n\nMicrosoft 365 Commercial cloud revenue increased 17% (up 14% in constant currency)\n\nRevenue in Intelligent Cloud was $32.9 billion and increased 29% (up 28% in constant currency), with the following business highlights:\n\n# Quarterly Highlights, Product Releases, and Customer Stories\n\nWindows OEM and Devices revenue increased 1% (relatively unchanged in constant currency)\n\nThree Months Ended December 31,",
+      "evidence_ids": [
+        "ev_6550fd6b",
+        "ev_6d88958a",
+        "ev_72cb72e0",
+        "ev_7661eaec",
+        "ev_8a1e2a68",
+        "ev_9dad65f5",
+        "ev_b3e6ace3",
+        "ev_b3f7cf36",
+        "ev_b45ff33e",
+        "ev_b9b61a6d",
+        "ev_eeb6297e",
+        "ev_0c526fb7"
+      ]
+    },
+    {
+      "chunk_id": "chk_cfeeed9d83fc8736",
+      "document_id": "msft_fy26_q1_earnings",
+      "file": "PressReleaseFY26Q1.pdf",
+      "page": 2,
+      "section": null,
+      "content": "Windows OEM and Devices revenue increased 6%\n\n# Business Outlook\n\nRevenue in More Personal Computing was $13.8 billion and increased 4%, with the following business highlights:\n\nThis momentum is reflected in stories that showcase how our technology is shaping industries and driving customer success. We share innovation updates on our product blogs across Azure, Microsoft 365, and more on our Official Microsoft blog.\n\nMicrosoft will provide forward-looking guidance in connection with this quarterly earnings announcement on its earnings conference call and webcast.\n\n# Webcast Details\n\nSatya Nadella, chairman and chief executive officer, Amy Hood, executive vice president and chief financial officer, Alice Jolla, chief accounting officer, Keith Dolliver, corporate secretary and deputy general counsel, and Jonathan Neilson, vice president of investor relations, will host a conference call and webcast at 2:30 p.m. Pacific time (5:30 p.m. Eastern time) today to discuss details of the company's performance for the quarter and certain forward-looking information. The session may be accessed at http://www.microsoft.com/en-us/investor. The webcast will be available for replay through the close of business on September 30, 2026.",
+      "evidence_ids": [
+        "ev_1dafaf97",
+        "ev_3a4c8d55",
+        "ev_3c2e54fa",
+        "ev_51637175",
+        "ev_6bf6e97b",
+        "ev_6f2aeeab",
+        "ev_94e89422"
+      ]
+    },
+    {
+      "chunk_id": "chk_96c873891f073802",
+      "document_id": "msft_fy26_q4_earnings",
+      "file": "PressReleaseFY26Q4.pdf",
+      "page": 4,
+      "section": null,
+      "content": "| ($ in millions, except per share amounts)   | 2026               | 2026                   | 2025               | 2025                   | Percentage Change Y/Y   | Percentage Change Y/Y   |                          | Percentage Change Y/Y   | Percentage Change Y/Y      |\n|---------------------------------------------|--------------------|------------------------|--------------------|------------------------|-------------------------|-------------------------|--------------------------|-------------------------|----------------------------|\n| ($ in millions, except per share amounts)   | As Reported (GAAP) | As Adjusted (non-GAAP) | As Reported (GAAP) | As Adjusted (non-GAAP) | GAAP                    | Non- GAAP               | Constant Currency Impact | Constant Currency       | Non-GAAP Constant Currency |\n| Revenue                                     | $331,839           | -                      | $281,724           | -                      | 18%                     | -                       | $4,445                   | 16%                     | -                          |\n| Operating Income                            | $155,237           | -                      | $128,528           | -                      | 21%                     | -                       | $2,896                   | 19%                     | -                          |\n| Net Income                                  | $133,749           | $128,786               | $101,832           | $105,452               | 31%                     | 22%                     | $1,772                   | 30%                     | 20%                        |\n| Diluted Earnings per Share                  | $17.95             | $17.28                 | $13.64             | $14.13                 | 32%                     | 22%                     | $0.24                    | 30%                     | 21%                        |",
+      "evidence_ids": [
+        "ev_921566c8"
+      ]
+    }
+  ],
+  "validation": {
+    "status": "PASS",
+    "question": "What is the CEO's personal shareholding in 2015?",
+    "citation_results": [],
+    "numerical_validation": {
+      "status": "PASS",
+      "issues": []
+    },
+    "evidence_grounding": "PASS",
+    "issues": [],
+    "validated_evidence_ids": [
+      "ev_eeb6297e",
+      "ev_0c526fb7",
+      "ev_2d46a5b6",
+      "ev_e2dca4df",
+      "ev_7661eaec",
+      "ev_9dad65f5",
+      "ev_8a1e2a68",
+      "ev_b45ff33e",
+      "ev_ef7baf01",
+      "ev_b3f7cf36",
+      "ev_94e89422",
+      "ev_3c2e54fa",
+      "ev_6d88958a",
+      "ev_921566c8",
+      "ev_72cb72e0",
+      "ev_b3e6ace3",
+      "ev_6f2aeeab",
+      "ev_51637175",
+      "ev_1dafaf97",
+      "ev_6550fd6b",
+      "ev_1016fa0b",
+      "ev_3a4c8d55",
+      "ev_6bf6e97b",
+      "ev_b9b61a6d",
+      "ev_ef3c7017"
+    ]
+  },
+  "retry_count": 0,
+  "abstention": {
+    "abstained": false,
+    "reason": "NONE",
+    "message": "",
+    "final_validation_status": "PASS",
+    "original_answer": "The provided context does not contain information regarding the CEO's personal shareholding in 2015. The documents focus on Microsoft's financial results for Fiscal Year 2026 (Q1, Q2, and Q4), including revenue, operating income, net income, and earnings per share, but do not disclose individual executive equity holdings or historical data from 2015.\n\nTherefore, I cannot answer this question based on the provided context."
+  },
+  "is_abstained": false,
+  "latency": {
+    "retrieval": 2.0938782691955566,
+    "reranking": 1.2834765911102295,
+    "expansion": 0.9083774089813232,
+    "generation": 0.7719786167144775,
+    "validation": 0.0010135173797607422,
+    "total": 5.06016993522644
+  }
+}

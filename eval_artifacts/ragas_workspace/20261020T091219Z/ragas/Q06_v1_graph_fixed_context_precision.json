@@ -1,0 +1,48 @@
+{
+  "id": "Q06",
+  "system": "v1_graph_fixed",
+  "metric": "context_precision",
+  "trace_sha256": "2268ecbc06a4b5027c5b63ae2a26c155e497da9e452f590211bef798706fbfeb",
+  "score": null,
+  "status": "error",
+  "judge_calls": [
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    },
+    {
+      "status": "success",
+      "input_tokens": 426,
+      "output_tokens": 144,
+      "seconds": 121.0,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "0bd316be5496d8175fb576683add3141e7c445ac33fb5e9a102c94c24698a66f",
+      "completion": "{\n  \"claims\": [\n    \"Q1 was 48.87%.\",\n    \"Q2 was 47.09%.\",\n    \"Q3 was 46.33%.\",\n    \"Q4 was 45.11%.\",\n    \"The percentages decrease each quarter.\"\n  ]\n}",
+      "finish_reason": "stop"
+    },
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    },
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    },
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    },
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    }
+  ],
+  "human_review": false,
+  "error_class": "RateLimitError",
+  "wall_seconds": 120.35900000000038
+}

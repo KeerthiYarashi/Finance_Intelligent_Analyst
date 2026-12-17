@@ -1,0 +1,43 @@
+{
+  "id": "Q09",
+  "system": "v1_no_ce",
+  "metric": "faithfulness",
+  "trace_sha256": "a4ee5547b03bb9f8fdb5c33fda32ba9dcffebf4ae4b5e58a854e1175db70c413",
+  "score": null,
+  "status": "error",
+  "judge_calls": [
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    },
+    {
+      "status": "success",
+      "input_tokens": 718,
+      "output_tokens": 585,
+      "seconds": 61.82800000000134,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "dc670a2a6fe0743a5c47ca1374b6b045e7fa252c2808aea5eb6fa7aecbba9f4a",
+      "completion": "{\n  \"statements\": [\n    \"The most recent fiscal quarter reported is the second quarter of fiscal year 2026, which ended on December 31, 2025, according to Source 4.\",\n    \"Source 4 lists segment revenues: Productivity and Business Processes $34.1 billion, Intelligent Cloud $32.9 billion, and More Personal Computing $14.3 billion.\",\n    \"Source 4 does not explicitly state the total revenue figure for the second quarter of fiscal year 2026.\",\n    \"Source 1 states that revenue was $281.7 billion for FY25 Q4, which ended June 30, 2025.\",\n    \"Source 3 states that revenue was $70.1 billion for FY25 Q3, which ended March 31, 2025.\",\n    \"Source 2 states that revenue was $65.6 billion for FY25 Q1, which ended September 30, 2024.\",\n    \"The question requests total revenue for the latest quarter, FY26 Q2, but the specific total revenue figure for that quarter is not present in the provided excerpts.\",\n    \"There is insufficient evidence to answer the question for the most recent period.\",\n    \"Insufficient evidence prevents answering this question.\"\n  ]\n}",
+      "finish_reason": "stop"
+    },
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    },
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    },
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    }
+  ],
+  "human_review": false,
+  "error_class": "RateLimitError",
+  "wall_seconds": 194.21900000000096
+}

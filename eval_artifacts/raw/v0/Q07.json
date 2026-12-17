@@ -1,0 +1,241 @@
+{
+  "question_id": "Q07",
+  "question": "What was the YoY revenue growth rate for Q4 FY26?",
+  "category": "numerical_reasoning",
+  "answerable": true,
+  "expected_answer": "18% ($90,007M vs $76,441M)",
+  "generated_answer": "The YoY revenue growth rate for Q4 FY26 was 18%.\n\nSource: PressReleaseFY26Q4.pdf, Page: 0",
+  "citations": [
+    {
+      "file": "PressReleaseFY26Q4.pdf",
+      "page": 1,
+      "year": 2026,
+      "quarter": "Q4"
+    },
+    {
+      "file": "PressReleaseFY26Q2.pdf",
+      "page": 1,
+      "year": 2026,
+      "quarter": "Q2"
+    },
+    {
+      "file": "PressReleaseFY26Q4.pdf",
+      "page": 2,
+      "year": 2026,
+      "quarter": "Q4"
+    },
+    {
+      "file": "PressReleaseFY26Q3.pdf",
+      "page": 11,
+      "year": 2026,
+      "quarter": "Q3"
+    }
+  ],
+  "retrieved_top20": [
+    {
+      "rank": 1,
+      "source": "PressReleaseFY26Q1.pdf",
+      "page": 10,
+      "quarter": "Q1",
+      "score": 0.5709,
+      "snippet": "SEGMENT RESULTS \n(In millions) (Unaudited) \n      \n  Three Months Ended \nSeptember 30,   \n  2025 2024 \nProductivity and "
+    },
+    {
+      "rank": 2,
+      "source": "PressReleaseFY26Q4.pdf",
+      "page": 1,
+      "quarter": "Q4",
+      "score": 0.5676,
+      "snippet": "currency), with the following business highlights: \n\u2022 Windows OEM and Devices revenue decreased 7%  \n\u2022 XBOX content and "
+    },
+    {
+      "rank": 3,
+      "source": "PressReleaseFY26Q2.pdf",
+      "page": 10,
+      "quarter": "Q2",
+      "score": 0.5635,
+      "snippet": "SEGMENT RESULTS \n(In millions) (Unaudited) \n                \n  Three Months Ended \nDecember 31, \n  Six Months Ended \nDec"
+    },
+    {
+      "rank": 4,
+      "source": "PressReleaseFY26Q3.pdf",
+      "page": 10,
+      "quarter": "Q3",
+      "score": 0.5605,
+      "snippet": "Total               \nRevenue  $82,886     $70,066     $241,832     $205,283  \nCost of revenue  26,828    21,919    76,84"
+    },
+    {
+      "rank": 5,
+      "source": "PressReleaseFY26Q4.pdf",
+      "page": 0,
+      "quarter": "Q4",
+      "score": 0.5596,
+      "snippet": "Microsoft Cloud and AI Strength Fuels Fourth Quarter Results \nREDMOND, Wash. \u2014 July 29, 2026 \u2014 Microsoft Corp. today ann"
+    },
+    {
+      "rank": 6,
+      "source": "PressReleaseFY26Q3.pdf",
+      "page": 3,
+      "quarter": "Q3",
+      "score": 0.5586,
+      "snippet": "Productivity and Business Processes $35,013   $29,944   17% $1,325  13% \nIntelligent Cloud $34,681   $26,751   30% $506 "
+    },
+    {
+      "rank": 7,
+      "source": "PressReleaseFY26Q3.pdf",
+      "page": 1,
+      "quarter": "Q3",
+      "score": 0.5582,
+      "snippet": "\u2022 Microsoft 365 Consumer cloud revenue increased 33% (up 29% in constant currency)  \n\u2022 LinkedIn revenue increased 12% (u"
+    },
+    {
+      "rank": 8,
+      "source": "PressReleaseFY26Q3.pdf",
+      "page": 10,
+      "quarter": "Q3",
+      "score": 0.5556,
+      "snippet": "SEGMENT RESULTS \n(In millions) (Unaudited) \n                \n  Three Months Ended \nMarch 31, \n  Nine Months Ended \nMarch"
+    },
+    {
+      "rank": 9,
+      "source": "PressReleaseFY26Q4.pdf",
+      "page": 11,
+      "quarter": "Q4",
+      "score": 0.5551,
+      "snippet": "SEGMENT RESULTS \n(In millions) (Unaudited) \n                \n  Three Months Ended \nJune 30, \n  Twelve Months Ended  \nJun"
+    },
+    {
+      "rank": 10,
+      "source": "PressReleaseFY26Q4.pdf",
+      "page": 11,
+      "quarter": "Q4",
+      "score": 0.5469,
+      "snippet": "Total               \nRevenue  $90,007     $76,441     $331,839     $281,724  \nCost of revenue  29,525    24,014    106,3"
+    },
+    {
+      "rank": 11,
+      "source": "PressReleaseFY26Q2.pdf",
+      "page": 10,
+      "quarter": "Q2",
+      "score": 0.5449,
+      "snippet": "Total               \nRevenue $81,273    $69,632     $158,946     $135,217  \nCost of revenue  25,978    21,799    50,021 "
+    },
+    {
+      "rank": 12,
+      "source": "PressReleaseFY26Q4.pdf",
+      "page": 4,
+      "quarter": "Q4",
+      "score": 0.5355,
+      "snippet": "Segment Revenue Constant Currency Reconciliation \nThree Months Ended June 30, \n($ in millions) \n2026  2025  Percentage C"
+    },
+    {
+      "rank": 13,
+      "source": "PressReleaseFY26Q2.pdf",
+      "page": 1,
+      "quarter": "Q2",
+      "score": 0.5345,
+      "snippet": "Revenue in Productivity and Business Processes was $34.1 billion and increased 16% (up 14% in constant \ncurrency), with "
+    },
+    {
+      "rank": 14,
+      "source": "PressReleaseFY26Q1.pdf",
+      "page": 3,
+      "quarter": "Q1",
+      "score": 0.5317,
+      "snippet": "Percentage Change Y/Y Constant Currency 17% 22% 11% 11% \nPercentage Change Y/Y (non-GAAP) Constant Currency 17% 22% 21% "
+    },
+    {
+      "rank": 15,
+      "source": "PressReleaseFY26Q2.pdf",
+      "page": 0,
+      "quarter": "Q2",
+      "score": 0.5296,
+      "snippet": "Impact from investments in OpenAI (7,583) (1.02) \n2025 As Adjusted (non-GAAP) $30,875 $4.14 \nPercentage Change Y/Y (GAAP"
+    },
+    {
+      "rank": 16,
+      "source": "PressReleaseFY26Q4.pdf",
+      "page": 1,
+      "quarter": "Q4",
+      "score": 0.5278,
+      "snippet": "Microsoft Cloud revenue was $59.3 billion and increased 27%, and commercial remaining performance \nobligation increased "
+    },
+    {
+      "rank": 17,
+      "source": "PressReleaseFY26Q2.pdf",
+      "page": 0,
+      "quarter": "Q2",
+      "score": 0.5271,
+      "snippet": "Microsoft. \u201cWe are pushing the frontier across our entire AI stack to drive new value for our customers \nand partners.\u201d "
+    },
+    {
+      "rank": 18,
+      "source": "PressReleaseFY26Q1.pdf",
+      "page": 1,
+      "quarter": "Q1",
+      "score": 0.5259,
+      "snippet": "Microsoft Cloud revenue was $49.1 billion and increased 26% (up 25% in constant currency), and \ncommercial remaining per"
+    },
+    {
+      "rank": 19,
+      "source": "PressReleaseFY26Q2.pdf",
+      "page": 3,
+      "quarter": "Q2",
+      "score": 0.5224,
+      "snippet": "Percentage Change Y/Y (non-GAAP) Constant Currency 15% 19% 21% 21% \n \nSegment Revenue Constant Currency Reconciliation \n"
+    },
+    {
+      "rank": 20,
+      "source": "PressReleaseFY26Q3.pdf",
+      "page": 0,
+      "quarter": "Q3",
+      "score": 0.5194,
+      "snippet": "officer of Microsoft. \u201cOur AI business surpassed an annual revenue run rate of $37 billion, up 123% year-\nover-year.\u201d \n "
+    }
+  ],
+  "reranked_top4": [
+    {
+      "source": "PressReleaseFY26Q4.pdf",
+      "page": 0,
+      "quarter": "Q4",
+      "snippet": "Microsoft Cloud and AI Strength Fuels Fourth Quarter Results \nREDMOND, Wash. \u2014 July 29, 2026 \u2014 Microsoft Corp. today ann"
+    },
+    {
+      "source": "PressReleaseFY26Q2.pdf",
+      "page": 0,
+      "quarter": "Q2",
+      "snippet": "Microsoft. \u201cWe are pushing the frontier across our entire AI stack to drive new value for our customers \nand partners.\u201d "
+    },
+    {
+      "source": "PressReleaseFY26Q4.pdf",
+      "page": 1,
+      "quarter": "Q4",
+      "snippet": "Microsoft Cloud revenue was $59.3 billion and increased 27%, and commercial remaining performance \nobligation increased "
+    },
+    {
+      "source": "PressReleaseFY26Q3.pdf",
+      "page": 10,
+      "quarter": "Q3",
+      "snippet": "SEGMENT RESULTS \n(In millions) (Unaudited) \n                \n  Three Months Ended \nMarch 31, \n  Nine Months Ended \nMarch"
+    }
+  ],
+  "latency": {
+    "retrieval": 0.0410006046295166,
+    "reranking": 3.048309087753296,
+    "generation": 4.45238184928894,
+    "total": 7.541691541671753
+  },
+  "answer_status": "Partial",
+  "numerical_status": "Partial",
+  "temporal_status": "Correct",
+  "citation_status": "Correct",
+  "evidence_coverage": 1.0,
+  "retriever_found_gold": true,
+  "reranker_kept_gold": true,
+  "abstention_status": "N/A",
+  "error_types": [
+    "PARTIAL_ANSWER"
+  ],
+  "git_commit_hash": "1891c9a7395451dc8c686f5b110f49be8fa81d6e",
+  "config": "v0_baseline"
+}

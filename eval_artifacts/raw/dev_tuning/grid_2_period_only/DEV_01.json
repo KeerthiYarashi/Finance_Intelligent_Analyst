@@ -1,0 +1,105 @@
+{
+  "question_id": "DEV_01",
+  "question": "What was Microsoft's total revenue in Q1 FY26?",
+  "answerable": true,
+  "gold_answer": "$65,585 million ($65.6 billion)",
+  "generated_answer": "Based on the provided context, there is **insufficient evidence** to determine Microsoft's **total revenue** for Q1 FY26.\n\nThe provided sources contain data for **Microsoft Cloud revenue** in Q1 FY26, which was **$49.1 billion** (Source 1 and Source 2). However, \"Microsoft Cloud revenue\" is a subset of Microsoft's total revenue (which includes other segments such as Personal Computing and More Personal Computing). The context does not provide the total consolidated revenue figure for Q1 FY26.\n\nTherefore, I cannot accurately state Microsoft's total revenue for Q1 FY26 based solely on the provided verified facts.",
+  "verdict": "Incorrect",
+  "is_valid": true,
+  "is_abstained": false,
+  "retrieved_candidates": [
+    {
+      "chunk_id": "chk_1ff055032ee6916b",
+      "document_id": "msft_fy26_q4_investor",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "| Investor Metrics                                          | FY25 Q4   | FY26 Q1   | FY26 Q2    | FY26 Q3     | FY26 Q4   |\n|-----------------------------------------------------------|-----------|-----------|------------|-------------|-----------|\n| Commercial bookings growth (y/y)                          | 37%/30%   | 112%/111% | 230% /228% | (4)% / (6)% | 10%/11%   |\n| Commercial remaining performance obligation (in billions) | $368      | $392      | $625       | $627        | $678      |\n| Microsoft Cloud revenue (in billions)                     | $46.7     | $49.1     | $51.5      | $54.5       | $59.3     |\n| Microsoft Cloud revenue growth (y/y)                      | 27% / 25% | 26%/25%   | 26% / 24%  | 29% /25%    | 27%       |\n| Microsoft Cloud gross margin percentage                   | 68%       | 68%       | 67%        | 66%         | 65%       |",
+      "evidence_ids": [
+        "ev_f601d653"
+      ],
+      "section": null,
+      "page_start": 7,
+      "page_end": 7,
+      "chunk_type": "table",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.778768549451401,
+      "dense_rank": 19,
+      "dense_score": 0.778768549451401,
+      "bm25_rank": 5,
+      "rrf_score": 0.027411879259980523,
+      "rank": 1
+    },
+    {
+      "chunk_id": "chk_7a8dcc291e4bb1e1",
+      "document_id": "msft_fy26_q1_investor",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "| Investor Metrics                                          | FY25 Q1   | FY25 Q2   | FY25 Q3   | FY25 Q4   | FY26 Q1    |\n|-----------------------------------------------------------|-----------|-----------|-----------|-----------|------------|\n| Commercial bookings growth (y/y)                          | 30% /23%  | 67% / 75% | 18%/17%   | 37%/30%   | 112% /111% |\n| Commercial remaining performance obligation (in billions) | $259      | $298      | $315      | $368      | $392       |\n| Microsoft Cloud revenue (in billions)                     | $38.9     | $40.9     | $42.4     | $46.7     | $49.1      |\n| Microsoft Cloud revenue growth (y/y)                      | 22%       | 21%       | 20%/22%   | 27% / 25% | 26%/25%    |\n| Microsoft Cloud gross margin percentage                   | 71%       | 70%       | 69%       | 68%       | 68%        |",
+      "evidence_ids": [
+        "ev_37c85c56"
+      ],
+      "page_start": 6,
+      "page_end": 6,
+      "section": null,
+      "chunk_type": "table",
+      "previous_chunk_id": "chk_4b7963ae3214086f",
+      "next_chunk_id": "chk_f02c0219b5dc091f",
+      "bm25_score": 11.910532914932464,
+      "bm25_rank": 7,
+      "rrf_score": 0.01716417910447761,
+      "rank": 2,
+      "dense_rank": null
+    },
+    {
+      "chunk_id": "chunk_vev_vev_2fa0dbf3",
+      "document_id": "msft_fy26_q1_investor",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "VISUAL FIGURE / CHART (Type: bar_chart)\nTitle: Microsoft Cloud Revenue FY25 vs FY26\nAxes: X=Quarters, Y=Revenue (Billions)\nUnits: Billions USD\nObservations:\n  - Significant growth in FY26 Q1 compared to FY25 Q1.\nExtracted Values:\n  - FY25 Q1: 31.8\n  - FY26 Q1: 38.9",
+      "evidence_ids": [
+        "ev_dbb47ad5"
+      ],
+      "page_start": null,
+      "page_end": null,
+      "section": "VISUAL_FIGURE",
+      "chunk_type": "visual_evidence",
+      "previous_chunk_id": null,
+      "next_chunk_id": null,
+      "bm25_score": 15.27162786586785,
+      "bm25_rank": 1,
+      "rrf_score": 0.01557377049180328,
+      "rank": 3,
+      "dense_rank": null
+    },
+    {
+      "chunk_id": "chunk_vev_vev_2a62efec",
+      "document_id": "msft_fy26_q1_investor",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "VISUAL FIGURE / CHART (Type: bar_chart)\nTitle: Microsoft Cloud Revenue FY25 vs FY26\nAxes: X=Quarters, Y=Revenue (Billions)\nUnits: Billions USD\nObservations:\n  - Significant growth in FY26 Q1 compared to FY25 Q1.\nExtracted Values:\n  - FY25 Q1: 31.8\n  - FY26 Q1: 38.9",
+      "evidence_ids": [
+        "ev_dbb47ad5"
+      ],
+      "page_start": null,
+      "page_end": null,
+      "section": "VISUAL_FIGURE",
+      "chunk_type": "visual_evidence",
+      "previous_chunk_id": null,
+      "next_chunk_id": null,
+      "bm25_score": 15.27162786586785,
+      "bm25_rank": 2,
+      "rrf_score": 0.01532258064516129,
+      "rank": 4,
+      "dense_rank": null
+    }
+  ],
+  "latency": {
+    "total": 21.86723041534424,
+    "retrieval": 2.772505044937134,
+    "expansion": 2.4835398197174072,
+    "generation": 16.611185550689697,
+    "validation": 0.0
+  }
+}

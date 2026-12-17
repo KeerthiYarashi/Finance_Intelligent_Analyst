@@ -1,0 +1,38 @@
+{
+  "id": "Q09",
+  "system": "latest_source_bound",
+  "metric": "faithfulness",
+  "trace_sha256": "1b79f5dfaeb43672a5ae99cd2f3533597d5d4ac6c7bf1ed3614512a3328d9dac",
+  "score": null,
+  "status": "error",
+  "judge_calls": [
+    {
+      "status": "success",
+      "input_tokens": 570,
+      "output_tokens": 308,
+      "seconds": 0.9840000000003783,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "0d4e506a41fb782e4917743872c51de5af1154c96ee8151d8cb41fd513167b2b",
+      "completion": "{\n  \"statements\": [\n    \"The latest quarter reported is the fourth quarter of fiscal year 2026 (FY26 Q4) and the quarter ended on June 30, 2026.\",\n    \"Source 1 (Audited Report / Press Release, Document: msft_fy26_q4_earnings) states that total revenue for this period was $90.0 billion.\",\n    \"The text explicitly states that revenue was $90.0 billion and increased 18 percent, which corresponds to a 17 percent increase in constant currency.\"\n  ]\n}",
+      "finish_reason": "stop"
+    },
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    },
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    },
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    }
+  ],
+  "human_review": false,
+  "error_class": "RateLimitError",
+  "wall_seconds": 133.375
+}

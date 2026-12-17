@@ -1,0 +1,56 @@
+{
+  "kind": "development_latency_diagnostics",
+  "before": "eval_artifacts\\raw\\hirec_comparison\\20261018T192454341480Z",
+  "after": "eval_artifacts\\raw\\hirec_comparison\\20261018T195809026704Z",
+  "aggregates": [
+    {
+      "hirec_api_adaptation_v1": {
+        "requests": 2,
+        "errors": 0,
+        "abstentions": 0,
+        "mean_latency_seconds": 3.757268199999544,
+        "total_inference_estimate_usd": 0.0111448,
+        "input_tokens": 11251,
+        "output_tokens": 536,
+        "model_calls": 6
+      },
+      "v1": {
+        "requests": 2,
+        "errors": 0,
+        "abstentions": 0,
+        "mean_latency_seconds": 8.172096499999498,
+        "total_inference_estimate_usd": 0.0042712,
+        "input_tokens": 4124,
+        "output_tokens": 243,
+        "model_calls": 2
+      }
+    },
+    {
+      "hirec_api_adaptation_v1": {
+        "requests": 2,
+        "errors": 0,
+        "abstentions": 0,
+        "mean_latency_seconds": 3.677815450000253,
+        "total_inference_estimate_usd": 0.0110408,
+        "input_tokens": 11251,
+        "output_tokens": 510,
+        "model_calls": 6
+      },
+      "v1": {
+        "requests": 2,
+        "errors": 0,
+        "abstentions": 0,
+        "mean_latency_seconds": 6.997700899999927,
+        "total_inference_estimate_usd": 0.0042712,
+        "input_tokens": 4124,
+        "output_tokens": 243,
+        "model_calls": 2
+      }
+    }
+  ],
+  "v1_mean_latency_reduction_percent": 14.370799463756244,
+  "graph_connection_observed_available": false,
+  "graph_effectiveness_evaluated": false,
+  "independent_accuracy_evaluated": false,
+  "paper_superiority_established": false
+}

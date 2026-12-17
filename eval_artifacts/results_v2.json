@@ -1,0 +1,206 @@
+{
+  "v0_baseline": {
+    "retrieval": {
+      "evaluated_queries": 17,
+      "strict": {
+        "Recall@1": 0.47058823529411764,
+        "Recall@5": 1.0,
+        "Recall@10": 1.0,
+        "Recall@20": 1.0,
+        "MRR": 0.7156862745098039,
+        "hits_at_1": 8,
+        "hits_at_5": 17,
+        "hits_at_10": 17,
+        "hits_at_20": 17
+      },
+      "relaxed": {
+        "Recall@1": 0.47058823529411764,
+        "Recall@5": 1.0,
+        "Recall@10": 1.0,
+        "Recall@20": 1.0,
+        "MRR": 0.7156862745098039,
+        "hits_at_1": 8,
+        "hits_at_5": 17,
+        "hits_at_10": 17,
+        "hits_at_20": 17
+      }
+    },
+    "overall": {
+      "total_queries": 20,
+      "correct": 8,
+      "partial": 3,
+      "incorrect": 1,
+      "correct_abstention": 3,
+      "false_abstention": 5,
+      "numerical": {
+        "correct": 3,
+        "partial": 0,
+        "incorrect": 3,
+        "total": 6
+      },
+      "temporal": {
+        "correct": 10,
+        "incorrect": 4,
+        "total": 14
+      },
+      "citations": {
+        "full": 12,
+        "partial": 3,
+        "incorrect": 2,
+        "total": 17
+      }
+    },
+    "latency": {
+      "mean_total": 11.082990753650666,
+      "median_total": 10.991864562034607
+    }
+  },
+  "v1_system": {
+    "primary_run": "run_1",
+    "retrieval": {
+      "evaluated_queries": 17,
+      "strict": {
+        "Recall@1": 0.5294117647058824,
+        "Recall@5": 1.0,
+        "Recall@10": 1.0,
+        "Recall@20": 1.0,
+        "MRR": 0.6676470588235294,
+        "hits_at_1": 9,
+        "hits_at_5": 17,
+        "hits_at_10": 17,
+        "hits_at_20": 17
+      },
+      "relaxed": {
+        "Recall@1": 0.5294117647058824,
+        "Recall@5": 1.0,
+        "Recall@10": 1.0,
+        "Recall@20": 1.0,
+        "MRR": 0.6676470588235294,
+        "hits_at_1": 9,
+        "hits_at_5": 17,
+        "hits_at_10": 17,
+        "hits_at_20": 17
+      }
+    },
+    "overall": {
+      "total_queries": 20,
+      "correct": 9,
+      "partial": 2,
+      "incorrect": 0,
+      "correct_abstention": 3,
+      "false_abstention": 6,
+      "numerical": {
+        "correct": 3,
+        "partial": 0,
+        "incorrect": 3,
+        "total": 6
+      },
+      "temporal": {
+        "correct": 7,
+        "incorrect": 7,
+        "total": 14
+      },
+      "citations": {
+        "full": 13,
+        "partial": 4,
+        "incorrect": 0,
+        "total": 17
+      }
+    },
+    "latency": {
+      "mean_total": 26.099497520923613,
+      "median_total": 22.702167510986328,
+      "per_stage_mean": {
+        "total": 26.099497520923613,
+        "retrieval": 1.9969223260879516,
+        "reranking": 1.0927552938461305,
+        "expansion": 0.5796420931816101,
+        "generation": 21.473097932338714,
+        "validation": 0.9568313241004944
+      }
+    },
+    "repeat_runs": {
+      "run_1": {
+        "retrieval_strict": {
+          "Recall@1": 0.5294117647058824,
+          "Recall@5": 1.0,
+          "Recall@10": 1.0,
+          "Recall@20": 1.0,
+          "MRR": 0.6676470588235294,
+          "hits_at_1": 9,
+          "hits_at_5": 17,
+          "hits_at_10": 17,
+          "hits_at_20": 17
+        },
+        "retrieval_relaxed": {
+          "Recall@1": 0.5294117647058824,
+          "Recall@5": 1.0,
+          "Recall@10": 1.0,
+          "Recall@20": 1.0,
+          "MRR": 0.6676470588235294,
+          "hits_at_1": 9,
+          "hits_at_5": 17,
+          "hits_at_10": 17,
+          "hits_at_20": 17
+        },
+        "correct": 9,
+        "partial": 2,
+        "false_abstention": 6
+      },
+      "run_2": {
+        "retrieval_strict": {
+          "Recall@1": 0.5294117647058824,
+          "Recall@5": 1.0,
+          "Recall@10": 1.0,
+          "Recall@20": 1.0,
+          "MRR": 0.6676470588235294,
+          "hits_at_1": 9,
+          "hits_at_5": 17,
+          "hits_at_10": 17,
+          "hits_at_20": 17
+        },
+        "retrieval_relaxed": {
+          "Recall@1": 0.5294117647058824,
+          "Recall@5": 1.0,
+          "Recall@10": 1.0,
+          "Recall@20": 1.0,
+          "MRR": 0.6676470588235294,
+          "hits_at_1": 9,
+          "hits_at_5": 17,
+          "hits_at_10": 17,
+          "hits_at_20": 17
+        },
+        "correct": 9,
+        "partial": 2,
+        "false_abstention": 6
+      },
+      "run_3": {
+        "retrieval_strict": {
+          "Recall@1": 0.5294117647058824,
+          "Recall@5": 1.0,
+          "Recall@10": 1.0,
+          "Recall@20": 1.0,
+          "MRR": 0.6676470588235294,
+          "hits_at_1": 9,
+          "hits_at_5": 17,
+          "hits_at_10": 17,
+          "hits_at_20": 17
+        },
+        "retrieval_relaxed": {
+          "Recall@1": 0.5294117647058824,
+          "Recall@5": 1.0,
+          "Recall@10": 1.0,
+          "Recall@20": 1.0,
+          "MRR": 0.6676470588235294,
+          "hits_at_1": 9,
+          "hits_at_5": 17,
+          "hits_at_10": 17,
+          "hits_at_20": 17
+        },
+        "correct": 9,
+        "partial": 2,
+        "false_abstention": 6
+      }
+    }
+  }
+}

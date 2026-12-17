@@ -1,0 +1,123 @@
+{
+  "question_id": "DEV_06",
+  "question": "What was research and development expense in Q2 FY26 in millions of dollars?",
+  "answerable": true,
+  "gold_answer": "$7,489 million",
+  "generated_answer": "The provided context does not contain verified data for Research and Development (R&D) expense for Q2 FY26.\n\n**Evidence Analysis:**\n1.  **Source 1** provides R&D expenses for **Fiscal Year 2025** ($32,488 million) and **Fiscal Year 2024** ($29,510 million). It does not provide quarterly breakdowns for FY26.\n2.  **Source 3** discusses the increase in R&D expenses for **Fiscal Year 2025** compared to Fiscal Year 2024.\n3.  **Source 4** provides \"Trended Financial Highlights\" for **FY25 Q4, FY26 Q1, FY26 Q2, FY26 Q3, and FY26 Q4**, but the metrics listed are **Capital expenditures**, **Cash paid for property and equipment**, **Finance leases**, and **Short-lived asset mix**. It does **not** list Research and Development expenses.\n\nTherefore, based on the strict temporal grounding and source hierarchy guidelines, the evidence is insufficient to answer the question.\n\n**Answer:** The evidence is insufficient.",
+  "verdict": "Incorrect",
+  "is_valid": false,
+  "is_abstained": false,
+  "retrieved_candidates": [
+    {
+      "chunk_id": "chk_ac8305c24e9b922b",
+      "document_id": "msft_fy25_annual_annual",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "| (In millions, except percentages) Discussion & Analysis   | 2025     | 2024     | Percentage Change   |\n|-----------------------------------------------------------|----------|----------|---------------------|\n| Research and development                                  | $ 32,488 | $ 29,510 | 10%                 |\n| As a percent of revenue                                   | 12%      | 12%      | 0ppt                |",
+      "evidence_ids": [
+        "ev_44c3abf6"
+      ],
+      "section": null,
+      "page_start": 27,
+      "page_end": 27,
+      "chunk_type": "table",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.731940887330201,
+      "dense_rank": 4,
+      "dense_score": 0.731940887330201,
+      "bm25_rank": 4,
+      "rrf_score": 0.0359375,
+      "rank": 1
+    },
+    {
+      "chunk_id": "chk_5f70e2db4a651872",
+      "document_id": "msft_fy25_annual_annual",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "Research and development expenses include payroll, employee benefits, stock-based compensation expense, and other headcount-related expenses associated with product development. Research and development expenses also include third-party development and programming costs and the depreciation and amortization of assets used to conduct research and development. Such costs related to software development are included in research and development expense until the point that technological feasibility is reached, which for our software products is generally shortly before the products are released to production. Once technological feasibility is reached, such costs are capitalized and amortized to cost of revenue over the estimated lives of the products.\n\nCompensation expense for the employee stock purchase plan (\"ESPP\") is measured as the discount the employee is entitled to upon purchase and is recognized in the period of purchase.\n\n# Income Taxes\n\n# Investments\n\n# Stock-Based Compensation\n\nSales and marketing expenses include payroll, employee benefits, stock-based compensation expense, and other headcount-related expenses associated with sales and marketing personnel, and the costs of advertising, promotions, trade shows, seminars, and other programs. Advertising costs are expensed as incurred. Advertising expense was $2.1 billion, $1.7 billion, and $904 million in fiscal years 2025, 2024, and 2023, respectively.",
+      "evidence_ids": [
+        "ev_7aa31051",
+        "ev_968dc502",
+        "ev_a581a81f",
+        "ev_ae14390c",
+        "ev_b19bdfe3",
+        "ev_b4d40759"
+      ],
+      "section": null,
+      "page_start": 44,
+      "page_end": 44,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.734571965387831,
+      "dense_rank": 3,
+      "dense_score": 0.734571965387831,
+      "bm25_rank": 1,
+      "rrf_score": 0.032266458495966696,
+      "rank": 2
+    },
+    {
+      "chunk_id": "chk_f91c0cd90a469327",
+      "document_id": "msft_fy25_annual_annual",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "Research and development expenses increased $3.0 billion or 10% driven by investments in cloud and AI engineering and Gaming, including the impact of the Activision Blizzard acquisition.\n\n# General and Administrative\n\nFiscal Year 2025 Compared with Fiscal Year 2024\n\n# Annual Report 2025\n\nGeneral and administrative expenses include payroll, employee benefits, stock-based compensation expense, employee severance expense incurred as part of a corporate program, and other headcount-related expenses associated with finance, legal, facilities, certain human resources and other administrative personnel, certain taxes, and legal and other administrative fees.\n\n# Sales and Marketing\n\nFiscal Year 2025 Compared with Fiscal Year 2024\n\nResearch and Development",
+      "evidence_ids": [
+        "ev_560892fd",
+        "ev_5bdc4e55",
+        "ev_61d35561",
+        "ev_677c7f5d",
+        "ev_6b5d2984",
+        "ev_6d55e2f8",
+        "ev_9669f677",
+        "ev_9bd7ca67"
+      ],
+      "section": null,
+      "page_start": 27,
+      "page_end": 27,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.710815012454987,
+      "dense_rank": 10,
+      "dense_score": 0.710815012454987,
+      "bm25_rank": 5,
+      "rrf_score": 0.02967032967032967,
+      "rank": 3
+    },
+    {
+      "chunk_id": "chk_9f380a7319bba345",
+      "document_id": "msft_fy26_q4_investor",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "| Trended Financial Highlights                       | FY25 Q4   | FY26 Q1   | FY26 Q2   | FY26 Q3   | FY26 Q4   |\n|----------------------------------------------------|-----------|-----------|-----------|-----------|-----------|\n| Capital expenditures (in billions)                 | $24.2     | $34.9     | $37.5     | $31.9     | $41.0     |\n| Cash paid for property and equipment (in billions) | $17.1     | $19.4     | $29.9     | $30.9     | $35.8     |\n| Finance leases (in billions)                       | $6.5      | $11.1     | $6.7      | $4.7      | $5.6      |\n| Short-lived asset mix of capital expenditures      | <half     | ~half     | ~2/3's    | ~2/3's    | ~2/3's    |",
+      "evidence_ids": [
+        "ev_8eeefe96"
+      ],
+      "section": null,
+      "page_start": 6,
+      "page_end": 6,
+      "chunk_type": "table",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.707460126503114,
+      "dense_rank": 12,
+      "dense_score": 0.707460126503114,
+      "bm25_rank": 14,
+      "rrf_score": 0.026785848348348348,
+      "rank": 4
+    }
+  ],
+  "latency": {
+    "total": 23.309215784072876,
+    "retrieval": 2.174696445465088,
+    "expansion": 0.9470012187957764,
+    "generation": 20.18651819229126,
+    "validation": 0.0009999275207519531
+  }
+}

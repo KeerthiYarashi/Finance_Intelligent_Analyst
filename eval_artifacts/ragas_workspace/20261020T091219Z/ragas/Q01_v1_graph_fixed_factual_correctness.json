@@ -1,0 +1,52 @@
+{
+  "id": "Q01",
+  "system": "v1_graph_fixed",
+  "metric": "factual_correctness",
+  "trace_sha256": "0e7710be2013dbd8f48393534c3ce1f94ef55d486804f0ddb53065f06159811e",
+  "score": 0.55,
+  "status": "scored",
+  "judge_calls": [
+    {
+      "status": "success",
+      "input_tokens": 399,
+      "output_tokens": 77,
+      "seconds": 1.719000000000051,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "29e8cd2a082401b79b9a08dc5a37774370ea8ee32b5a6dbe277adbadf30f6d10",
+      "completion": "{\n  \"claims\": [\n    \"$90.0 billion is equivalent to $90,007 million.\"\n  ]\n}",
+      "finish_reason": "stop"
+    },
+    {
+      "status": "success",
+      "input_tokens": 554,
+      "output_tokens": 272,
+      "seconds": 2.2650000000003274,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "f2e987c7705f27cdad1e815db5e6baf6e5750bee150ec9ae60784d34a41fd4d6",
+      "completion": "{\n  \"claims\": [\n    \"The specific total revenue figure for Microsoft's fourth quarter of fiscal year 2026 (Q4 FY26) is not explicitly stated.\",\n    \"Microsoft Cloud revenue for Q4 FY26 is $59.3 billion.\",\n    \"Net income for Q4 FY26 is $133.7 billion.\",\n    \"Dividends and share repurchases for Q4 FY26 total $10.2 billion.\",\n    \"Commercial remaining performance obligation for Q4 FY26 is $678 billion.\",\n    \"The total consolidated revenue for the quarter is not included in the provided text or tables.\",\n    \"The evidence is insufficient to answer the question accurately.\"\n  ]\n}",
+      "finish_reason": "stop"
+    },
+    {
+      "status": "success",
+      "input_tokens": 1054,
+      "output_tokens": 156,
+      "seconds": 0.7029999999995198,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "2fd8ccb0925e7fee65d3a23bdc3c3c15a4b580cdfb9d3834448975de34c17e89",
+      "completion": "{\n  \"statements\": [\n    {\n      \"statement\": \"$90.0 billion is equivalent to $90,007 million.\",\n      \"reason\": \"The context does not provide any information about this conversion, and mathematically $90.0\u202fbillion equals $90,000\u202fmillion, not $90,007\u202fmillion, so the statement cannot be inferred.\",\n      \"verdict\": 0\n    }\n  ]\n}",
+      "finish_reason": "stop"
+    },
+    {
+      "status": "success",
+      "input_tokens": 1013,
+      "output_tokens": 700,
+      "seconds": 1.9849999999996726,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "7f7a86d8fa38ded789dcb68dfcee5ee9451ce1e3ae9e256b9af8ca2ec8b48caa",
+      "completion": "{\n  \"statements\": [\n    {\n      \"statement\": \"The specific total revenue figure for Microsoft's fourth quarter of fiscal year 2026 (Q4 FY26) is not explicitly stated.\",\n      \"reason\": \"The context only provides a monetary amount ($90.0\u202fbillion) without indicating that it represents the total revenue for Q4 FY26, so the specific total revenue figure is not explicitly stated.\",\n      \"verdict\": 1\n    },\n    {\n      \"statement\": \"Microsoft Cloud revenue for Q4 FY26 is $59.3 billion.\",\n      \"reason\": \"The context does not contain any information about Microsoft Cloud revenue or the amount $59.3\u202fbillion.\",\n      \"verdict\": 0\n    },\n    {\n      \"statement\": \"Net income for Q4 FY26 is $133.7 billion.\",\n      \"reason\": \"The context provides no data regarding net income or the figure $133.7\u202fbillion.\",\n      \"verdict\": 0\n    },\n    {\n      \"statement\": \"Dividends and share repurchases for Q4 FY26 total $10.2 billion.\",\n      \"reason\": \"No information about dividends, share repurchases, or the amount $10.2\u202fbillion is present in the context.\",\n      \"verdict\": 0\n    },\n    {\n      \"statement\": \"Commercial remaining performance obligation for Q4 FY26 is $678 billion.\",\n      \"reason\": \"The context does not mention commercial remaining performance obligations or the figure $678\u202fbillion.\",\n      \"verdict\": 0\n    },\n    {\n      \"statement\": \"The total consolidated revenue for the quarter is not included in the provided text or tables.\",\n      \"reason\": \"Since the context only shows a single figure without labeling it as total consolidated revenue, we can infer that the total consolidated revenue is not included.\",\n      \"verdict\": 1\n    },\n    {\n      \"statement\": \"The evidence is insufficient to answer the question accurately.\",\n      \"reason\": \"The context contains only an unlabeled monetary amount and lacks details needed to verify any of the specific financial statements, making the evidence insufficient.\",\n      \"verdict\": 1\n    }\n  ]\n}",
+      "finish_reason": "stop"
+    }
+  ],
+  "human_review": false,
+  "wall_seconds": 28.234999999999673
+}

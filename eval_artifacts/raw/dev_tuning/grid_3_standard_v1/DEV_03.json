@@ -1,0 +1,118 @@
+{
+  "question_id": "DEV_03",
+  "question": "What was the operating margin percentage for Q1 FY26 (Operating Income $30,552M / Revenue $65,585M)?",
+  "answerable": true,
+  "gold_answer": "46.6%",
+  "generated_answer": "I can't provide a reliable answer because the generated answer could not be sufficiently validated against the retrieved evidence.",
+  "verdict": "False Abstention",
+  "is_valid": false,
+  "is_abstained": true,
+  "retrieved_candidates": [
+    {
+      "chunk_id": "chk_a2c5883b6e15cff0",
+      "document_id": "msft_fy26_q1_investor",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "| ($ in millions, except per share amounts)          | Revenue   | Cost of Revenue   | Gross Margin   | Operating Expenses   | Operating Income   | Net Income   | Diluted Earnings per Share   |\n|----------------------------------------------------|-----------|-------------------|----------------|----------------------|--------------------|--------------|------------------------------|\n| 2024 As Reported (GAAP)                            | $65,585   | $20,099           | $45,486        | $14,934              | $30,552            | $24,667      | $3.30                        |\n| 2024 As Adjusted (non-GAAP)                        | $65,585   | $20,099           | $45,486        | $14,934              | $30,552            | $25,190      | $3.37                        |\n| 2025 As Reported (GAAP)                            | $77,673   | $24,043           | $53,630        | $15,669              | $37,961            | $27,747      | $3.72                        |\n| 2025 As Adjusted (non-GAAP)                        | $77,673   | $24,043           | $53,630        | $15,669              | $37,961            | $30,833      | $4.13                        |\n| Percentage Change Y/Y (GAAP)                       | 18%       | 20%               | 18%            | 5%                   | 24%                | 12%          | 13%                          |\n| Percentage Change Y/Y (non-GAAP)                   | 18%       | 20%               | 18%            | %S                   | 24%                | 22%          | 23%                          |\n| Constant Currency Impact                           | $1,015    | $177              | $838           | $108                 | $730               | $430         | $0.06                        |\n| Percentage Change Y/Y Constant Currency            | 17%       | 19%               | 16%            | 4%                   | 22%                | 11%          | 11%                          |\n| Percentage Change Y/Y (non-GAAP) Constant Currency | 17%       | 19%               | 16%            | 4%                   | 22%                | 21%          | 21%                          |",
+      "evidence_ids": [
+        "ev_6ce5ef2f"
+      ],
+      "section": null,
+      "page_start": 16,
+      "page_end": 16,
+      "chunk_type": "table",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.727870437160678,
+      "dense_rank": 11,
+      "dense_score": 0.727870437160678,
+      "bm25_rank": 2,
+      "rrf_score": 0.03474557019536574,
+      "rank": 1
+    },
+    {
+      "chunk_id": "chk_ebc7739a89e3aefb",
+      "document_id": "msft_fy26_q4_investor",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "| ($ in billions, except per share amounts)   | FY26 Q4   | Growth   | CC Growth*   |\n|---------------------------------------------|-----------|----------|--------------|\n| Productivity and Business Processes         | $37.8     | 14%      | 14%          |\n| Intelligent Cloud                           | $39.3     | 32%      | 31%          |\n| More Personal Computing                     | $12.9     | (4)%     | %(s)         |\n| Revenue                                     | $90.0     | 18%      | 17%          |\n| Cost of revenue                             | $29.5     | 23%      | 22%          |\n| Gross margin                                | $60.5     | 15%      | 15%          |\n| Gross margin percentage                     | %L9       | (1) pt   |              |\n| Operating expense                           | $19.9     | 10%      | 10%          |\n| Operating income                            | $40.6     | 18%      | 18%          |\n| Operating income percentage                 | 45%       | 0 pts    |              |\n| Other income and expense                    | $3.4      |          |              |\n| Net income                                  | $35.8     | 31%      | 31%          |\n| Diluted earnings per share                  | $4.81     | 32%      | 32%          |",
+      "evidence_ids": [
+        "ev_eeed4671"
+      ],
+      "section": null,
+      "page_start": 4,
+      "page_end": 4,
+      "chunk_type": "table",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.724886450185007,
+      "dense_rank": 16,
+      "dense_score": 0.724886450185007,
+      "bm25_rank": 8,
+      "rrf_score": 0.027236842105263157,
+      "rank": 2
+    },
+    {
+      "chunk_id": "chk_ffbd084d422bcc0c",
+      "document_id": "msft_fy26_q2_investor",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "# FY26 Q2 Segment Overview: More Personal Computing\n\n# Results\n\nGross margin dollars grew 2% (increased 1% CC) and gross margin percentage increased driven by sales mix shift to higher margin businesses\n\nOperating income declined 3% (down 4% CC) and operating margins were relatively unchanged as higher operating expenses were mostly offset by higher gross margins",
+      "evidence_ids": [
+        "ev_263d70b2",
+        "ev_5f8cf9a0",
+        "ev_7dc91d7d",
+        "ev_a6c1870f"
+      ],
+      "section": null,
+      "page_start": 11,
+      "page_end": 11,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.791529846696268,
+      "dense_rank": 1,
+      "dense_score": 0.791529846696268,
+      "bm25_rank": 7,
+      "rrf_score": 0.025289943724002936,
+      "rank": 3
+    },
+    {
+      "chunk_id": "chk_f149a206ec081ffe",
+      "document_id": "msft_fy26_q1_investor",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "Financial Summary and Highlights Commercial Highlights Segment Overview and Highlights Appendix\n\n# Agenda\n\nDiluted earnings per share was $3.72, up 13% (up 11% CC). On a non-G\u00c1AP basis, results were $4.13, up 23% (up 21% CC).\n\n# FY26 Q1 Financial Summary\n\nGross margin increased 18% (up 16% CC) with growth across all segments. Gross margin percentage decreased slightly driven by scaling our Al infrastructure and growing usage of Al product features, partially offset by efficiency gains across the Microsoft Cloud.",
+      "evidence_ids": [
+        "ev_57b6d290",
+        "ev_d314d59a",
+        "ev_03d273fa",
+        "ev_4cd61560",
+        "ev_51e085d7"
+      ],
+      "section": null,
+      "page_start": 3,
+      "page_end": 4,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.722104224907848,
+      "dense_rank": 20,
+      "dense_score": 0.722104224907848,
+      "bm25_rank": 16,
+      "rrf_score": 0.024374999999999997,
+      "rank": 4
+    }
+  ],
+  "latency": {
+    "total": 31.586760997772217,
+    "retrieval": 1.9807522296905518,
+    "expansion": 1.017106294631958,
+    "generation": 28.587900400161743,
+    "validation": 0.0010020732879638672
+  }
+}

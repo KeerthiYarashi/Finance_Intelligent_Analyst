@@ -1,0 +1,14 @@
+{
+  "corpus_sha256": "63c06d130b29cb81376ed04b3f1dcd6caff5ace076ff5d57572125dbc66bcd30",
+  "benchmark_sha256": "c5e521bea843bb8d17b6e60519bca861348a8e7e5bc4fda2f97e8493038e642b",
+  "questions_sha256": "61a60ad8d246738440d2493cada4b5b20e6f95d94c9bf64e619a903b8b5a9848",
+  "documents": 13,
+  "chunks": 782,
+  "evidence": 2987,
+  "vectors": 955,
+  "graph_sha256": "4d4dc0b4ad9618fae37b9ae53ee307bebd389e2f9bf2c3d6ab8cf2edd77c93b5",
+  "graph_links": 87,
+  "split": "historical_development_retest",
+  "review_status": "pending_human_review",
+  "full_public_paper_reproduction": false
+}

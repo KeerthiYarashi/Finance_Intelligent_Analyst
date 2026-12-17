@@ -1,0 +1,83 @@
+END-TO-END ARCHITECTURE — PRESENTATION SCRIPT
+
+This slide presents the end-to-end architecture of Finance Intelligent Analyst. Our system has two connected paths: document ingestion and query answering. The ingestion path prepares searchable evidence, and the query path uses that evidence to answer financial questions.
+
+Let me explain this using one example: “How much did Microsoft’s revenue grow from Q1 to Q2 FY26?”
+
+First, the user uploads a financial report or image. The file router identifies the file format and passes it to our document parser. The parser uses Docling to extract supported text and tables, together with page locations where available.
+
+We convert the extracted content into evidence objects. Each evidence object contains the content and source details, including the company, document ID, page number, and evidence ID. These details provide provenance, which means we can trace information back to its original source.
+
+Next, we organize the evidence into searchable chunks. A chunk is a smaller portion of a document. Small chunks help us find specific information, while links to surrounding evidence help us preserve the context needed to interpret it.
+
+Our knowledge base uses four complementary components.
+
+PostgreSQL stores document records, evidence text, metadata, and conversation records. It is the system of record for our application, while the original uploaded files remain available for source inspection.
+
+pgvector is an extension inside PostgreSQL that stores embeddings. An embedding is a numerical representation of meaning. Our embedding model is BAAI/bge-small-en-v1.5, which produces 384-dimensional vectors. We compare question and passage vectors using cosine distance to find semantically related evidence. This helps when a question and document use different wording.
+
+BM25 provides keyword retrieval. Our implementation uses the Python rank_bm25 library. It helps us match exact financial terms, company names, and fiscal-period identifiers. Semantic retrieval and keyword retrieval complement each other: one captures meaning, while the other captures exact terms.
+
+Neo4j stores relationships between companies, metrics, financial facts, fiscal periods, and supporting evidence. In our recorded deployment, Neo4j is hosted locally in Docker, and our Python application connects through the Bolt protocol.
+
+Our Python graph builder reads stored evidence and financial-fact records and creates graph nodes and relationships using Cypher, Neo4j’s query language. It uses MERGE to match existing graph elements or create them when needed. The schema stays consistent, but the graph contents depend on the extracted documents and available facts.
+
+For example, Microsoft can be connected to a revenue fact, that fact to Q2 FY26, and that fact to its supporting evidence. At query time, graph retrieval follows these relationships and returns evidence IDs. We use those IDs to fetch the actual source content from PostgreSQL. The graph therefore provides an additional route to relevant evidence; it does not replace the source documents.
+
+Now let us follow the query-answering path.
+
+First, we load conversation memory. Each request carries a conversation ID. The load_memory node restores the earlier discussion and context, such as the active company, metric, and fiscal period.
+
+Suppose the user first asks about Microsoft’s Q1 revenue and then asks, “What about the next quarter?” Our custom Python conversation resolver carries forward Microsoft and revenue and interprets the next quarter as Q2 FY26. This resolved question enters the workflow state. Conversation memory helps us understand the request; financial answers still require document evidence.
+
+Query analysis identifies the requested company, metric, periods, and question type. For our example, the system needs revenue values for Q1 and Q2 FY26 and must calculate percentage growth.
+
+The system also checks the semantic answer cache. This stores eligible, previously validated answers with their supporting sources. If a sufficiently similar question repeats, we check that its scope, fiscal period, and sources still match. A valid cache hit lets us return the saved answer without another answer-generation call. Otherwise, processing continues. This answer cache is separate from conversation memory and provider-side prompt caching.
+
+Next comes hybrid retrieval.
+
+Semantic retrieval searches pgvector by meaning. BM25 searches by keywords. Each produces a ranked list of candidate passages with their text, identifiers, metadata, and retrieval scores. We pass text and metadata toward the reasoning stage, rather than raw embedding vectors.
+
+We combine the dense and lexical ranked results using Reciprocal Rank Fusion, or RRF. RRF gives each candidate a contribution based on its position in each list. The basic contribution is one divided by sixty plus the rank. A candidate appearing near the top of multiple lists receives a stronger combined score. This lets us combine retrieval methods whose original scores have different scales.
+
+Neo4j supplies another route to supporting evidence through stored financial relationships. We merge relevant graph-linked evidence into the candidates and remove duplicates. In our implementation, the graph evidence supplements the dense and lexical retrieval results.
+
+Next, we select and refine the evidence.
+
+Our architecture supports a cross-encoder reranker. A cross-encoder reads the question and a candidate passage together and produces a relevance score. Unlike an embedding model, it examines the pair jointly. It can improve ordering, but adds computation. In our latest evaluated configuration, the cross-encoder is disabled, and we use finance-aware evidence selection that considers question terms, requested periods, and source characteristics. The latest improvements reflect the combined pipeline changes, rather than cross-encoder removal alone.
+
+The pipeline also supports Maximal Marginal Relevance, or MMR. MMR balances relevance with diversity. It considers how useful a candidate is for the question and how similar it is to passages already selected. This helps avoid filling the context with nearly identical passages while overlooking another useful piece of evidence. Its balance is configurable.
+
+Then we perform parent-child and superchunk context expansion when configured. A small retrieved passage might contain a number without its heading, unit, or explanation. When the necessary links are available, expansion brings in a parent or neighboring evidence so the number can be interpreted correctly. This is our custom context-expansion logic, rather than a built-in LangChain parent-document retriever.
+
+The context builder packages selected evidence with source labels, document details, and page information. It also respects the generation context budget so that we provide useful evidence without sending the entire document collection to the model.
+
+Next, the reasoning stage decides how to answer.
+
+For supported numerical questions, we use source-bound financial tools. These bind required values to supporting evidence, check the metric and fiscal period, and calculate using precise decimal arithmetic. Successful supported tool paths can return a calculated answer without a separate answer-generation call.
+
+For an illustrative example, suppose Q1 revenue is 100 million and Q2 revenue is 120 million. Revenue growth is calculated as 120 minus 100, divided by 100, multiplied by 100. The result is 20 percent. These numbers are only an example to explain the workflow.
+
+The important point is that the inputs must belong to the correct periods and use compatible units. Correct arithmetic cannot compensate for incorrect source values. Our tools therefore preserve the connection between the operands, their periods, units, and evidence.
+
+For qualitative questions, such as explaining management’s reported growth drivers, the language model generates an explanation using the prepared evidence and source references. LangChain provides model and prompt integration, while our custom Python components implement retrieval and financial checks.
+
+After generation, we validate the answer.
+
+Our validator uses rule-based Python checks. Depending on the answer type, it examines numerical support, metric and fiscal-period alignment, units, currencies, calculation receipts, and citation references. For example, it can flag a Q1 value used for a Q2 question, a mismatch between millions and billions, or a reference to evidence that was not supplied.
+
+Validation is a set of implemented checks, not a guarantee that every possible natural-language claim has been proven. Its purpose is to identify the supported failure patterns before returning an answer.
+
+If evidence is missing, the system can perform targeted recovery. For example, if Q2 revenue is available but Q1 revenue is missing, recovery searches specifically for the missing metric and quarter. It merges additional candidates, rebuilds the relevant context, and checks the resulting answer again.
+
+If sufficient evidence exists but the response needs correction, the workflow can attempt a bounded correction. LangGraph chooses between recovery, correction, retry, and finalization based on the validation issues and attempt counters. These are conditional paths rather than steps that always run in sequence.
+
+Retry counters prevent endless loops. If adequate support remains unavailable, the system abstains rather than inventing financial information.
+
+Finally, we return the answer with source references so the user can inspect the supporting evidence. The conversation is updated for the next turn. Eligible financial facts pass a separate admission check before entering persistent memory. Conversation history and validated financial-fact memory have different purposes and are managed separately.
+
+LangGraph coordinates the entire workflow. It carries the request’s working state, including the question, conversation context, retrieved evidence, calculation results, validation issues, and retry counters. Nodes perform individual tasks, and conditional edges decide which task runs next.
+
+For example, a valid cache hit can bypass retrieval and generation. A supported financial tool can provide an answer without narrative generation. A validation failure can trigger recovery. Although the workflow registers seventeen nodes, every request does not execute all seventeen nodes, and a node does not necessarily make a language-model call.
+
+The central idea is that our architecture separates finding evidence, reasoning over it, and checking the result, while keeping the answer connected to its supporting documents.

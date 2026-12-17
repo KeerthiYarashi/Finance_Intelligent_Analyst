@@ -1,0 +1,58 @@
+{
+  "id": "Q04",
+  "system": "v1",
+  "metric": "factual_correctness",
+  "trace_sha256": "fea7de95489847a1ffc14ac84bc28564d3a52f887e5c7da7bc5e5084079619f6",
+  "score": null,
+  "status": "error",
+  "judge_calls": [
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    },
+    {
+      "status": "success",
+      "input_tokens": 399,
+      "output_tokens": 77,
+      "seconds": 0.8130000000001019,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "450bca4b57fabde0ff552ac2cda4b6f4567c8c63112bce3fb89e759c1d2e27bc",
+      "completion": "{\n  \"claims\": [\n    \"$331.8 billion equals $331,839 million.\"\n  ]\n}",
+      "finish_reason": "stop"
+    },
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    },
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    },
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    },
+    {
+      "status": "success",
+      "input_tokens": 774,
+      "output_tokens": 249,
+      "seconds": 121.57799999999952,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "da563326f8d08b3a9816e9b7b5d8504b15e4d96d121b24b7b9848d43acf671f6",
+      "completion": "{\n  \"claims\": [\n    \"There is insufficient evidence to determine Microsoft's full-year FY26 revenue.\",\n    \"Guidelines require grounding facts in Primary Financial Tables or Audited Press Releases for the specific fiscal period requested.\",\n    \"Source 4 (Audited Report / Press Release) states the fiscal year ended June 30, 2026 but does not provide the total consolidated revenue figure.\",\n    \"Source 3 (Primary Financial Table) provides trended financial highlights but does not include a row for Total Revenue.\",\n    \"Source 1 and Source 2 (Investor Presentation Slides) provide percentage growth figures for specific segments but do not provide the absolute dollar amount for full-year FY26 revenue.\"\n  ]\n}",
+      "finish_reason": "stop"
+    },
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    }
+  ],
+  "human_review": false,
+  "error_class": "RateLimitError",
+  "wall_seconds": 133.125
+}

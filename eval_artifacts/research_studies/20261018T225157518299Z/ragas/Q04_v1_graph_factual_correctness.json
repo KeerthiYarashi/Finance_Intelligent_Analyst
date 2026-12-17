@@ -1,0 +1,52 @@
+{
+  "id": "Q04",
+  "system": "v1_graph",
+  "metric": "factual_correctness",
+  "trace_sha256": "d7eb84772fc748f94f0be3ab9fa461c0af9065b63292b7ee53c54c5a29184a59",
+  "score": 0.0,
+  "status": "scored",
+  "judge_calls": [
+    {
+      "status": "success",
+      "input_tokens": 399,
+      "output_tokens": 82,
+      "seconds": 0.6409999999996217,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "450bca4b57fabde0ff552ac2cda4b6f4567c8c63112bce3fb89e759c1d2e27bc",
+      "completion": "{\n  \"claims\": [\n    \"$331.8 billion equals $331,839 million.\"\n  ]\n}",
+      "finish_reason": "stop"
+    },
+    {
+      "status": "success",
+      "input_tokens": 772,
+      "output_tokens": 254,
+      "seconds": 1.7659999999996217,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "8b6f18a1482372ae50a39eb5456750a4ae5076f427be287569ff35c337e59fbe",
+      "completion": "{\n  \"claims\": [\n    \"There is insufficient evidence to determine Microsoft's full-year FY26 revenue.\",\n    \"Guidelines require grounding facts in Primary Financial Tables or Audited Press Releases for the specific fiscal period requested.\",\n    \"Source 1 states Microsoft announced results for the fiscal year ended June 30, 2026 but does not contain the total revenue figure for the full year.\",\n    \"Source 3 provides Q4 FY26 revenue growth and operating expenses but not the full-year total revenue.\",\n    \"Source 6 provides quarterly Microsoft Cloud revenue for FY26 Q1\u2013Q4 but not total company revenue.\",\n    \"Source 4 provides Q2 FY26 revenue growth but not the absolute dollar amount for the quarter or the full year.\",\n    \"Source 2 provides Q2 FY26 segment revenues but does not provide the total company revenue for Q2 or the full year.\"\n  ]\n}",
+      "finish_reason": "stop"
+    },
+    {
+      "status": "success",
+      "input_tokens": 1270,
+      "output_tokens": 160,
+      "seconds": 0.9210000000002765,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "fda06ca96e6a8fc1a652b75e8dfae794b97e98a18d3b1c0374d8c6726054eb58",
+      "completion": "{\n  \"statements\": [\n    {\n      \"statement\": \"$331.8 billion equals $331,839 million.\",\n      \"reason\": \"The context does not provide any information about this monetary conversion, and mathematically 331.8 billion equals 331,800 million, not 331,839 million, so the statement cannot be inferred.\",\n      \"verdict\": 0\n    }\n  ]\n}",
+      "finish_reason": "stop"
+    },
+    {
+      "status": "success",
+      "input_tokens": 1057,
+      "output_tokens": 477,
+      "seconds": 1.8119999999998981,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "d9276a3e5acec820be51b9b4018172b76e42ba8029957469fc7907881b384324",
+      "completion": "{\n    \"statements\": [\n        {\n            \"statement\": \"There is insufficient evidence to determine Microsoft's full-year FY26 revenue.\",\n            \"reason\": \"The context only provides a single monetary figure and does not discuss evidence or sufficiency for determining full-year FY26 revenue.\",\n            \"verdict\": 0\n        },\n        {\n            \"statement\": \"Guidelines require grounding facts in Primary Financial Tables or Audited Press Releases for the specific fiscal period requested.\",\n            \"reason\": \"The context does not mention any guidelines or requirements for grounding facts.\",\n            \"verdict\": 0\n        },\n        {\n            \"statement\": \"Source 1 states Microsoft announced results for the fiscal year ended June 30, 2026 but does not contain the total revenue figure for the full year.\",\n            \"reason\": \"The context provides no information about any sources or their contents.\",\n            \"verdict\": 0\n        },\n        {\n            \"statement\": \"Source 3 provides Q4 FY26 revenue growth and operating expenses but not the full-year total revenue.\",\n            \"reason\": \"The context does not reference any source 3 or its details.\",\n            \"verdict\": 0\n        },\n        {\n            \"statement\": \"Source 6 provides quarterly Microsoft Cloud revenue for FY26 Q1\u2013Q4 but not total company revenue.\",\n            \"reason\": \"The context contains no mention of source 6 or its data.\",\n            \"verdict\": 0\n        },\n        {\n            \"statement\": \"Source 4 provides Q2 FY26 revenue growth but not the absolute dollar amount for the quarter or the full year.\",\n            \"reason\": \"The context does not include any information about source 4.\",\n            \"verdict\": 0\n        },\n        {\n            \"statement\": \"Source 2 provides Q2 FY26 segment revenues but does not provide the total company revenue for Q2 or the full year.\",\n            \"reason\": \"The context does not contain any reference to source 2.\",\n            \"verdict\": 0\n        }\n    ]\n}",
+      "finish_reason": "stop"
+    }
+  ],
+  "human_review": false,
+  "wall_seconds": 27.563000000000102
+}

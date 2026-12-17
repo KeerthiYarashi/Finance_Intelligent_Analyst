@@ -1,0 +1,13 @@
+claim_id,value,evidence_source,verification_note
+v1_run_count,3,eval_artifacts/raw/v1_no_ce,20 traces per run; live completed
+v1_answer_coverage,0.35294117647058826,eval_artifacts/raw/v1_no_ce/run_1,identical across runs
+v1_precision,0.6666666666666666,eval_artifacts/raw/v1_no_ce/run_1,identical across runs
+v1_relaxed_recall_at_10,0.8823529411764706,eval_artifacts/raw/v1_no_ce/run_1,equivalent-source scorer
+v1_relaxed_mrr,0.638838612368024,eval_artifacts/raw/v1_no_ce/run_1,equivalent-source scorer
+v1_mean_latency_seconds_avg,21.97340343395869,eval_artifacts/raw/v1_no_ce/run_1..run_3,mean of three live runs
+v0_full_13docs_run_count,20,eval_artifacts/raw/v0_full_13docs,all Q01-Q20 traces present
+v0_full_13docs_answer_coverage,0.23529411764705882,eval_artifacts/raw/v0_full_13docs,computed via compute_metrics_v3
+v0_full_13docs_precision,0.5,eval_artifacts/raw/v0_full_13docs,computed via compute_metrics_v3
+v0_full_13docs_relaxed_recall_at_10,0.8235294117647058,eval_artifacts/raw/v0_full_13docs,computed via compute_metrics_v3
+v0_full_13docs_relaxed_mrr,0.25177045177045176,eval_artifacts/raw/v0_full_13docs,computed via compute_metrics_v3
+v0_full_13docs_mean_latency_seconds,50.512915790081024,eval_artifacts/raw/v0_full_13docs,computed via compute_metrics_v3

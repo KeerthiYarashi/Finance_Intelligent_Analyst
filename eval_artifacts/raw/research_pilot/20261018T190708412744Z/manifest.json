@@ -1,0 +1,17 @@
+{
+  "kind": "live_execution_usage_pilot",
+  "not_publication_evidence": true,
+  "review_status": "AI_source_checked_not_human_verified",
+  "document_sha256": "b5fb8499568de38c3c8f1ca0c6fa59c5ffdb7c41c8ac054de2d82b7a704d0c11",
+  "source_file": "data\\raw\\v1\\microsoft\\press\\FY26_Q1_PressRelease.pdf",
+  "source_page": 1,
+  "persistent_memory_writes": false,
+  "answer_cache": false,
+  "questions": [
+    [
+      "pilot_revenue",
+      "According to FY26_Q1_PressRelease.pdf, what was total revenue in FY26 Q1?",
+      "$77.7 billion"
+    ]
+  ]
+}

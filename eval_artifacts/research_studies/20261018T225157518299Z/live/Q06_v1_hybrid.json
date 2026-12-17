@@ -1,0 +1,1035 @@
+{
+  "id": "Q06",
+  "question": "What was the operating margin in each quarter of FY26, and is the trend rising or falling?",
+  "query": "What was the operating margin in each quarter of FY26, and is the trend rising or falling?",
+  "analysis": {
+    "query": "What was the operating margin in each quarter of FY26, and is the trend rising or falling?",
+    "query_type": "NUMERICAL",
+    "fiscal_periods": [
+      "FY26"
+    ],
+    "fiscal_periods_inferred": false,
+    "target_metrics": [],
+    "document_preference": "earnings",
+    "requires_calculation": true,
+    "direct_fact_lookup": false,
+    "requires_visual_reasoning": false,
+    "requires_multi_document": false,
+    "is_conversational": false,
+    "is_conceptual": false,
+    "is_summary": false
+  },
+  "sources": [
+    {
+      "chunk_id": "chk_7d51d94d0795d580",
+      "document_id": "msft_fy26_q2_earnings",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "Revenue was $81.3 billion and increased 17% (up 15% in constant currency)\n\n\"Microsoft Cloud revenue crossed $50 billion this quarter, reflecting the strong demand for our portfolio of services,\" said Amy Hood, executive vice president and chief financial officer of Microsoft. \"We exceeded expectations across revenue, operating income, and earnings per share.\"\n\nMicrosoft Cloud revenue was $51.5 billion and increased 26% (up 24% in constant currency), and commercial remaining performance obligation increased 110% to $625 billion.\n\n# Microsoft Cloud and AI Strength Drives Second Quarter Results\n\n\"We are only at the beginning phases of AI diffusion and already Microsoft has built an AI business that is larger than some of our biggest franchises,\" said Satya Nadella, chairman and chief executive officer of Microsoft. \"We are pushing the frontier across our entire AI stack to drive new value for our customers and partners.\"\n\nNet income on a GAAP basis was $38.5 billion and increased 60%, and on a non-GAAP basis was $30.9 billion and increased 23% (up 21% in constant currency)\n\nThree Months Ended December 31,",
+      "evidence_ids": [
+        "ev_4f65f9ca",
+        "ev_679c4217",
+        "ev_9347af95",
+        "ev_94eca393",
+        "ev_a6bce325",
+        "ev_b14cbee5",
+        "ev_bdaad839"
+      ],
+      "page_start": 1,
+      "page_end": 1,
+      "section": null,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "bm25_score": 14.95145065414968,
+      "bm25_rank": 10,
+      "rrf_score": 0.019642857142857142,
+      "rank": 1,
+      "dense_rank": null,
+      "evidence_selection_score": 2.6599999999999997,
+      "expansion_type": "retrieved",
+      "expansion_sources": [
+        "retrieved"
+      ],
+      "page": 1
+    },
+    {
+      "chunk_id": "chk_1f784cd278939fa3",
+      "document_id": "msft_fy26_q2_earnings",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "REDMOND, Wash. - January 28, 2026 - Microsoft Corp. today announced the following results for the quarter ended December 31, 2025, as compared to the corresponding period of last fiscal year:\n\nOperating income was $38.3 billion and increased 21% (up 19% in constant currency)\n\nThe following table reconciles our financial results reported in accordance with generally accepted accounting principles (GAAP) to non-GAAP financial results. Additional information regarding our nonGAAP definition is provided below. All growth comparisons relate to the corresponding period in the last fiscal year.\n\nDiluted earnings per share on a GAAP basis was $5.16 and increased 60%, and on a non-GAAP basis was $4.14 and increased 24% (up 21% in constant currency)\n\nNon-GAAP results exclude the impact from investments in OpenAI, explained in the Non-GAAP Definition section below\n\n# Business Highlights\n\nEvery quarter Microsoft delivers hundreds of products, services, and enhancements. These releases are driven by years of significant research and development investments, to empower customers with greater productivity, security, and differentiated value.",
+      "evidence_ids": [
+        "ev_c1d73be0",
+        "ev_c31c7a6d",
+        "ev_d856c6a4",
+        "ev_dba85bbb",
+        "ev_e2cfa21d",
+        "ev_f7caa075",
+        "ev_1619f8df"
+      ],
+      "page_start": 1,
+      "page_end": 2,
+      "section": null,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "bm25_score": 14.893075942294388,
+      "bm25_rank": 11,
+      "rrf_score": 0.019366197183098594,
+      "rank": 2,
+      "dense_rank": null,
+      "evidence_selection_score": 2.6576923076923076,
+      "expansion_type": "retrieved",
+      "expansion_sources": [
+        "retrieved"
+      ],
+      "page": 1
+    },
+    {
+      "chunk_id": "chk_60ad1b3249650069",
+      "document_id": "msft_fy26_q3_investor",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "Operating expenses grew 11% (up 9% CC) driven by continued investments in R&D compute capacity, Al talent, and data to support product development that benefits the entire portfolio, as well as higher Copilot advertising spend. This quarter, growth was impacted by a low prior year comparable.\n\n# FY26 Q3 Segment Overview: Productivity and Business Processes\n\nGross margin dollars grew 18% (up 13% CC) and gross margin percentage increased slightly driven by efficiency gains in Microsoft 365 Commercial cloud even with continued investments in Al infrastructure and growing Al product usage\n\nOperating income grew 21% (up 14% CC) and operating margins increased driven by operating leverage and higher gross margins\n\ncopr s t s   r  rut      (   un t r   wt .\n\n# Microsoft 365 Consumer",
+      "evidence_ids": [
+        "ev_754c15f2",
+        "ev_80208884",
+        "ev_8aeba426",
+        "ev_d23be774",
+        "ev_f4589c8b",
+        "ev_057124c6"
+      ],
+      "section": null,
+      "page_start": 7,
+      "page_end": 8,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.738119536210348,
+      "dense_rank": 4,
+      "dense_score": 0.738119536210348,
+      "bm25_rank": 2,
+      "rrf_score": 0.03770791330645161,
+      "rank": 3,
+      "evidence_selection_score": 2.6,
+      "expansion_type": "retrieved",
+      "expansion_sources": [
+        "retrieved"
+      ],
+      "page": 7
+    },
+    {
+      "chunk_id": "chk_ebc7739a89e3aefb",
+      "document_id": "msft_fy26_q4_investor",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "| ($ in billions, except per share amounts)   | FY26 Q4   | Growth   | CC Growth*   |\n|---------------------------------------------|-----------|----------|--------------|\n| Productivity and Business Processes         | $37.8     | 14%      | 14%          |\n| Intelligent Cloud                           | $39.3     | 32%      | 31%          |\n| More Personal Computing                     | $12.9     | (4)%     | %(s)         |\n| Revenue                                     | $90.0     | 18%      | 17%          |\n| Cost of revenue                             | $29.5     | 23%      | 22%          |\n| Gross margin                                | $60.5     | 15%      | 15%          |\n| Gross margin percentage                     | %L9       | (1) pt   |              |\n| Operating expense                           | $19.9     | 10%      | 10%          |\n| Operating income                            | $40.6     | 18%      | 18%          |\n| Operating income percentage                 | 45%       | 0 pts    |              |\n| Other income and expense                    | $3.4      |          |              |\n| Net income                                  | $35.8     | 31%      | 31%          |\n| Diluted earnings per share                  | $4.81     | 32%      | 32%          |",
+      "evidence_ids": [
+        "ev_eeed4671"
+      ],
+      "section": null,
+      "page_start": 4,
+      "page_end": 4,
+      "chunk_type": "table",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.708049753068398,
+      "dense_rank": 13,
+      "dense_score": 0.708049753068398,
+      "rrf_score": 0.019691780821917807,
+      "rank": 4,
+      "bm25_rank": null,
+      "evidence_selection_score": 2.511111111111111,
+      "expansion_type": "retrieved",
+      "expansion_sources": [
+        "retrieved"
+      ],
+      "page": 4
+    },
+    {
+      "chunk_id": "chk_ffbd084d422bcc0c",
+      "document_id": "msft_fy26_q2_investor",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "# FY26 Q2 Segment Overview: More Personal Computing\n\n# Results\n\nGross margin dollars grew 2% (increased 1% CC) and gross margin percentage increased driven by sales mix shift to higher margin businesses\n\nOperating income declined 3% (down 4% CC) and operating margins were relatively unchanged as higher operating expenses were mostly offset by higher gross margins",
+      "evidence_ids": [
+        "ev_263d70b2",
+        "ev_5f8cf9a0",
+        "ev_7dc91d7d",
+        "ev_a6c1870f"
+      ],
+      "section": null,
+      "page_start": 11,
+      "page_end": 11,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.792975926189898,
+      "dense_rank": 1,
+      "dense_score": 0.792975926189898,
+      "rrf_score": 0.0194672131147541,
+      "rank": 5,
+      "bm25_rank": null,
+      "evidence_selection_score": 2.5090909090909093,
+      "expansion_type": "retrieved",
+      "expansion_sources": [
+        "retrieved"
+      ],
+      "page": 11
+    },
+    {
+      "chunk_id": "chk_9f380a7319bba345",
+      "document_id": "msft_fy26_q4_investor",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "| Trended Financial Highlights                       | FY25 Q4   | FY26 Q1   | FY26 Q2   | FY26 Q3   | FY26 Q4   |\n|----------------------------------------------------|-----------|-----------|-----------|-----------|-----------|\n| Capital expenditures (in billions)                 | $24.2     | $34.9     | $37.5     | $31.9     | $41.0     |\n| Cash paid for property and equipment (in billions) | $17.1     | $19.4     | $29.9     | $30.9     | $35.8     |\n| Finance leases (in billions)                       | $6.5      | $11.1     | $6.7      | $4.7      | $5.6      |\n| Short-lived asset mix of capital expenditures      | <half     | ~half     | ~2/3's    | ~2/3's    | ~2/3's    |",
+      "evidence_ids": [
+        "ev_8eeefe96"
+      ],
+      "section": null,
+      "page_start": 6,
+      "page_end": 6,
+      "chunk_type": "table",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.739697321635325,
+      "dense_rank": 3,
+      "dense_score": 0.739697321635325,
+      "rrf_score": 0.022817460317460316,
+      "rank": 6,
+      "bm25_rank": null,
+      "evidence_selection_score": 2.05,
+      "expansion_type": "retrieved",
+      "expansion_sources": [
+        "retrieved"
+      ],
+      "page": 6
+    },
+    {
+      "chunk_id": "chk_a0ecee93cde37276",
+      "document_id": "msft_fy26_q2_investor",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "| Investor Metrics                                          | FY25 Q2   | FY25 Q3   | FY25 Q4   | FY26 Q1   | FY26 Q2     |\n|-----------------------------------------------------------|-----------|-----------|-----------|-----------|-------------|\n| Windows OEM and Devices revenue growth (y/y)              | 4%        | 3%        | 3%        | 6%        | 1%/0%       |\n| Xbox content and services revenue growth (y/y)            | 2%        | 8%/9%     | 13%/12%   | 1%/ 0%    | (5)% / (6)% |\n| Search and news advertising revenue (ex TAC) growth (y/y) | 21%/20%   | 21% / 23% | 21%/20%   | 16%/15%   | 10%/9%      |",
+      "evidence_ids": [
+        "ev_3526e18f"
+      ],
+      "section": null,
+      "page_start": 12,
+      "page_end": 12,
+      "chunk_type": "table",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.734935863908283,
+      "dense_rank": 5,
+      "dense_score": 0.734935863908283,
+      "rrf_score": 0.022115384615384617,
+      "rank": 7,
+      "bm25_rank": null,
+      "evidence_selection_score": 2.033333333333333,
+      "expansion_type": "retrieved",
+      "expansion_sources": [
+        "retrieved"
+      ],
+      "page": 12
+    },
+    {
+      "chunk_id": "chk_af55eb0ea5ff2163",
+      "document_id": "msft_fy26_q4_investor",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "| Investor Metrics                                 | FY25 Q4   | FY26 Q1   | FY26 Q2     | FY26 Q3     | FY26 Q4   |\n|--------------------------------------------------|-----------|-----------|-------------|-------------|-----------|\n| Windows OEM and Devices revenue growth (y/y)     | 3%        | 6%        | 1%/0%       | (2)% / (3)% | (7)%      |\n| XBOX content and services revenue growth (y/y)   | 13%/12%   | 1%/0%     | (5)% / (6)% | (5)% / (7)% | (10)%     |\n| Search advertising revenue (ex TAC) growth (y/y) | 21%/20%   | 16%/15%   | 10%/9%      | 12%/9%      | 10%/9%    |",
+      "evidence_ids": [
+        "ev_d51df7c7"
+      ],
+      "section": null,
+      "page_start": 13,
+      "page_end": 13,
+      "chunk_type": "table",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.734833576237158,
+      "dense_rank": 6,
+      "dense_score": 0.734833576237158,
+      "rrf_score": 0.021780303030303032,
+      "rank": 8,
+      "bm25_rank": null,
+      "evidence_selection_score": 2.025,
+      "expansion_type": "retrieved",
+      "expansion_sources": [
+        "retrieved"
+      ],
+      "page": 13
+    }
+  ],
+  "retrieved_chunks": 8,
+  "validation": {
+    "status": "PASS",
+    "question": "What was the operating margin in each quarter of FY26, and is the trend rising or falling?",
+    "citation_results": [],
+    "numerical_validation": {
+      "status": "PASS",
+      "issues": []
+    },
+    "period_validation": {
+      "status": "PASS",
+      "issues": []
+    },
+    "fact_validation": {
+      "status": "PASS",
+      "issues": [],
+      "checked_claims": 0
+    },
+    "evidence_grounding": "PASS",
+    "issues": [],
+    "validated_evidence_ids": [
+      "ev_5f8cf9a0",
+      "ev_dba85bbb",
+      "ev_f7caa075",
+      "ev_263d70b2",
+      "ev_a6c1870f",
+      "ev_b14cbee5",
+      "ev_8aeba426",
+      "ev_f4589c8b",
+      "ev_a6bce325",
+      "ev_d23be774",
+      "ev_057124c6",
+      "ev_679c4217",
+      "ev_3526e18f",
+      "ev_754c15f2",
+      "ev_8eeefe96",
+      "ev_e2cfa21d",
+      "ev_bdaad839",
+      "ev_94eca393",
+      "ev_9347af95",
+      "ev_4f65f9ca",
+      "ev_d856c6a4",
+      "ev_7dc91d7d",
+      "ev_d51df7c7",
+      "ev_c1d73be0",
+      "ev_c31c7a6d",
+      "ev_80208884",
+      "ev_eeed4671",
+      "ev_1619f8df"
+    ]
+  },
+  "answer": "Based on the provided context, there is **insufficient evidence** to determine the operating margin for each quarter of FY26 (Q1, Q2, Q3, and Q4) or to definitively establish the trend across the entire fiscal year.\n\n**Reasoning:**\n1.  **Missing Data for Most Quarters:** The provided sources do not contain the specific operating income and revenue figures required to calculate the operating margin for **FY26 Q1**, **FY26 Q2**, or **FY26 Q3**.\n    *   **Source 1 & 2 (FY26 Q2):** Provide Operating Income ($38.3 billion) and Revenue ($81.3 billion). While this allows calculation for Q2, the source does not explicitly state the operating margin percentage, and more importantly, data for other quarters is missing.\n    *   **Source 3 (FY26 Q3):** States that \"operating margins increased\" but does not provide the specific dollar amounts for Operating Income or Revenue needed to calculate the exact margin percentage.\n    *   **Source 4 (FY26 Q4):** Provides Operating Income ($40.6 billion) and Revenue ($90.0 billion), and explicitly states the Operating Income Percentage is **45%**.\n    *   **Source 6:** Provides Capital Expenditures, not Operating Income or Revenue.\n    *   **Source 7 & 8:** Provide growth rates for specific segments, not total company operating margins.\n\n2.  **Strict Temporal Grounding & Abstention:** According to the guidelines, if the context does not contain verified data for the requested fiscal periods (specifically Q1, Q2, and Q3 operating margins), I must state that the evidence is insufficient rather than substituting data or making assumptions.\n\n**Available Data Point:**\n*   **FY26 Q4:** The operating margin was **",
+  "abstained": false,
+  "abstention": {
+    "abstained": false,
+    "reason": "NONE",
+    "message": "",
+    "final_validation_status": "PASS",
+    "original_answer": "Based on the provided context, there is **insufficient evidence** to determine the operating margin for each quarter of FY26 (Q1, Q2, Q3, and Q4) or to definitively establish the trend across the entire fiscal year.\n\n**Reasoning:**\n1.  **Missing Data for Most Quarters:** The provided sources do not contain the specific operating income and revenue figures required to calculate the operating margin for **FY26 Q1**, **FY26 Q2**, or **FY26 Q3**.\n    *   **Source 1 & 2 (FY26 Q2):** Provide Operating Income ($38.3 billion) and Revenue ($81.3 billion). While this allows calculation for Q2, the source does not explicitly state the operating margin percentage, and more importantly, data for other quarters is missing.\n    *   **Source 3 (FY26 Q3):** States that \"operating margins increased\" but does not provide the specific dollar amounts for Operating Income or Revenue needed to calculate the exact margin percentage.\n    *   **Source 4 (FY26 Q4):** Provides Operating Income ($40.6 billion) and Revenue ($90.0 billion), and explicitly states the Operating Income Percentage is **45%**.\n    *   **Source 6:** Provides Capital Expenditures, not Operating Income or Revenue.\n    *   **Source 7 & 8:** Provide growth rates for specific segments, not total company operating margins.\n\n2.  **Strict Temporal Grounding & Abstention:** According to the guidelines, if the context does not contain verified data for the requested fiscal periods (specifically Q1, Q2, and Q3 operating margins), I must state that the evidence is insufficient rather than substituting data or making assumptions.\n\n**Available Data Point:**\n*   **FY26 Q4:** The operating margin was **"
+  },
+  "cache": {
+    "hit": false
+  },
+  "conversation_id": "conv_78c50cb1816f",
+  "usage": {
+    "calls": [
+      {
+        "stage": "calculate",
+        "provider": "groq",
+        "model": "qwen/qwen3.8-27b",
+        "status": "success",
+        "seconds": 61.09852990000218,
+        "input_tokens": 2853,
+        "output_tokens": 18,
+        "cached_input_tokens": null
+      },
+      {
+        "stage": "generate",
+        "provider": "groq",
+        "model": "qwen/qwen3.8-27b",
+        "status": "success",
+        "seconds": 63.201632000000245,
+        "input_tokens": 2561,
+        "output_tokens": 400,
+        "cached_input_tokens": null
+      }
+    ],
+    "api_attempts": 2,
+    "token_usage_complete": true,
+    "input_tokens": 5414,
+    "output_tokens": 418,
+    "wall_seconds": 125.62863859999925,
+    "cost_usd": null,
+    "cost_status": "requires_versioned_price_schedule"
+  },
+  "workflow": {
+    "engine": "langgraph",
+    "version": "v1-shared-1",
+    "request_id": "5360286ff09e4e498952a99ae18c66e4",
+    "route": "rag",
+    "nodes": [
+      "load_memory",
+      "analyze",
+      "cag",
+      "answer_cache",
+      "rewrite",
+      "hybrid_retrieve",
+      "knowledge_retrieve",
+      "select_context",
+      "prepare_context",
+      "calculate",
+      "generate",
+      "validate",
+      "finalize",
+      "persist_memory"
+    ],
+    "stage_seconds": {
+      "load_memory": 0.00012269999933778308,
+      "analyze": 0.00020420000146259554,
+      "cag": 2.040000254055485e-05,
+      "answer_cache": 1.5199999324977398e-05,
+      "rewrite": 9.999999747378752e-06,
+      "hybrid_retrieve": 1.308791300001758,
+      "knowledge_retrieve": 3.0400002287933603e-05,
+      "select_context": 0.001619300001038937,
+      "prepare_context": 0.0010745999970822595,
+      "calculate": 61.098894399998244,
+      "generate": 63.202181999997265,
+      "validate": 0.0036779000001843087,
+      "finalize": 2.8700000257231295e-05
+    },
+    "knowledge_diagnostics": {
+      "company_memory": {
+        "evidence_ids": [],
+        "rehydrated_chunks": 0,
+        "new_candidates": 0
+      },
+      "graph": {
+        "evidence_ids": [],
+        "rehydrated_chunks": 0,
+        "new_candidates": 0
+      },
+      "selected_sources_with_graph_evidence": 0
+    }
+  },
+  "retrieved_candidates": [
+    {
+      "chunk_id": "chk_60ad1b3249650069",
+      "document_id": "msft_fy26_q3_investor",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "Operating expenses grew 11% (up 9% CC) driven by continued investments in R&D compute capacity, Al talent, and data to support product development that benefits the entire portfolio, as well as higher Copilot advertising spend. This quarter, growth was impacted by a low prior year comparable.\n\n# FY26 Q3 Segment Overview: Productivity and Business Processes\n\nGross margin dollars grew 18% (up 13% CC) and gross margin percentage increased slightly driven by efficiency gains in Microsoft 365 Commercial cloud even with continued investments in Al infrastructure and growing Al product usage\n\nOperating income grew 21% (up 14% CC) and operating margins increased driven by operating leverage and higher gross margins\n\ncopr s t s   r  rut      (   un t r   wt .\n\n# Microsoft 365 Consumer",
+      "evidence_ids": [
+        "ev_754c15f2",
+        "ev_80208884",
+        "ev_8aeba426",
+        "ev_d23be774",
+        "ev_f4589c8b",
+        "ev_057124c6"
+      ],
+      "section": null,
+      "page_start": 7,
+      "page_end": 8,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.738119536210348,
+      "dense_rank": 4,
+      "dense_score": 0.738119536210348,
+      "bm25_rank": 2,
+      "rrf_score": 0.03770791330645161,
+      "rank": 1
+    },
+    {
+      "chunk_id": "chk_9f380a7319bba345",
+      "document_id": "msft_fy26_q4_investor",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "| Trended Financial Highlights                       | FY25 Q4   | FY26 Q1   | FY26 Q2   | FY26 Q3   | FY26 Q4   |\n|----------------------------------------------------|-----------|-----------|-----------|-----------|-----------|\n| Capital expenditures (in billions)                 | $24.2     | $34.9     | $37.5     | $31.9     | $41.0     |\n| Cash paid for property and equipment (in billions) | $17.1     | $19.4     | $29.9     | $30.9     | $35.8     |\n| Finance leases (in billions)                       | $6.5      | $11.1     | $6.7      | $4.7      | $5.6      |\n| Short-lived asset mix of capital expenditures      | <half     | ~half     | ~2/3's    | ~2/3's    | ~2/3's    |",
+      "evidence_ids": [
+        "ev_8eeefe96"
+      ],
+      "section": null,
+      "page_start": 6,
+      "page_end": 6,
+      "chunk_type": "table",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.739697321635325,
+      "dense_rank": 3,
+      "dense_score": 0.739697321635325,
+      "rrf_score": 0.022817460317460316,
+      "rank": 2,
+      "bm25_rank": null
+    },
+    {
+      "chunk_id": "chk_a0ecee93cde37276",
+      "document_id": "msft_fy26_q2_investor",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "| Investor Metrics                                          | FY25 Q2   | FY25 Q3   | FY25 Q4   | FY26 Q1   | FY26 Q2     |\n|-----------------------------------------------------------|-----------|-----------|-----------|-----------|-------------|\n| Windows OEM and Devices revenue growth (y/y)              | 4%        | 3%        | 3%        | 6%        | 1%/0%       |\n| Xbox content and services revenue growth (y/y)            | 2%        | 8%/9%     | 13%/12%   | 1%/ 0%    | (5)% / (6)% |\n| Search and news advertising revenue (ex TAC) growth (y/y) | 21%/20%   | 21% / 23% | 21%/20%   | 16%/15%   | 10%/9%      |",
+      "evidence_ids": [
+        "ev_3526e18f"
+      ],
+      "section": null,
+      "page_start": 12,
+      "page_end": 12,
+      "chunk_type": "table",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.734935863908283,
+      "dense_rank": 5,
+      "dense_score": 0.734935863908283,
+      "rrf_score": 0.022115384615384617,
+      "rank": 3,
+      "bm25_rank": null
+    },
+    {
+      "chunk_id": "chk_af55eb0ea5ff2163",
+      "document_id": "msft_fy26_q4_investor",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "| Investor Metrics                                 | FY25 Q4   | FY26 Q1   | FY26 Q2     | FY26 Q3     | FY26 Q4   |\n|--------------------------------------------------|-----------|-----------|-------------|-------------|-----------|\n| Windows OEM and Devices revenue growth (y/y)     | 3%        | 6%        | 1%/0%       | (2)% / (3)% | (7)%      |\n| XBOX content and services revenue growth (y/y)   | 13%/12%   | 1%/0%     | (5)% / (6)% | (5)% / (7)% | (10)%     |\n| Search advertising revenue (ex TAC) growth (y/y) | 21%/20%   | 16%/15%   | 10%/9%      | 12%/9%      | 10%/9%    |",
+      "evidence_ids": [
+        "ev_d51df7c7"
+      ],
+      "section": null,
+      "page_start": 13,
+      "page_end": 13,
+      "chunk_type": "table",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.734833576237158,
+      "dense_rank": 6,
+      "dense_score": 0.734833576237158,
+      "rrf_score": 0.021780303030303032,
+      "rank": 4,
+      "bm25_rank": null
+    },
+    {
+      "chunk_id": "chk_77e3603e2a4f8e1d",
+      "document_id": "msft_fy26_q1_investor",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "| Investor Metrics                                          | FY25 Q1   | FY25 Q2   | FY25 Q3   | FY25 Q4   | FY26 Q1   |\n|-----------------------------------------------------------|-----------|-----------|-----------|-----------|-----------|\n| Windows OEM and Devices revenue growth (y/y)              | 2%        | 4%        | 3%        | 3%        | 6%        |\n| Xbox content and services revenue growth (y/y)            | 61%       | 2%        | 8%/9%     | 13% /12%  | 1%/0%     |\n| Search and news advertising revenue (ex TAC) growth (y/y) | 18% /19%  | 21% /20%  | 21%/23%   | 21%/20%   | 16%/15%   |",
+      "evidence_ids": [
+        "ev_63e1ec71"
+      ],
+      "section": null,
+      "page_start": 12,
+      "page_end": 12,
+      "chunk_type": "table",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.732152565249954,
+      "dense_rank": 8,
+      "dense_score": 0.732152565249954,
+      "rrf_score": 0.021139705882352942,
+      "rank": 5,
+      "bm25_rank": null
+    },
+    {
+      "chunk_id": "chk_47a2168df9dbe47c",
+      "document_id": "msft_fy26_q3_investor",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "| Investor Metrics                                 | FY25 Q3   | FY25 Q4   | FY26 Q1   | FY26 Q2     | FY26 Q3     |\n|--------------------------------------------------|-----------|-----------|-----------|-------------|-------------|\n| Windows OEM and Devices revenue growth (y/y)     | 3%        | 3%        | 6%        | 1%/0%       | (2)% / (3)% |\n| Xbox content and services revenue growth (y/y)   | 8%/9%     | 13%/12%   | 1%/0%     | (5)% / (6)% | (5)% /(7)%  |\n| Search advertising revenue (ex TAC) growth (y/y) | 21%/23%   | 21%/20%   | 16%/15%   | 10%/9%      | 12%/9%      |",
+      "evidence_ids": [
+        "ev_6e8f8c5d"
+      ],
+      "section": null,
+      "page_start": 12,
+      "page_end": 12,
+      "chunk_type": "table",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.725667693446052,
+      "dense_rank": 10,
+      "dense_score": 0.725667693446052,
+      "rrf_score": 0.020535714285714286,
+      "rank": 6,
+      "bm25_rank": null
+    },
+    {
+      "chunk_id": "chk_dc24a837076d61c1",
+      "document_id": "msft_fy26_q4_investor",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "| Investor Metrics                                     | FY25 Q4     | FY26 Q1   | FY26 Q2   | FY26 Q3   | FY26 Q4   |\n|------------------------------------------------------|-------------|-----------|-----------|-----------|-----------|\n| Azure and other cloud services revenue growth (y/y)  | 39%         | 40%/39%   | 39% / 38% | 40%/39%   | 43%       |\n| Trended Revenue Growth                               |             |           |           |           |           |\n| Server products revenue growth (y/y)                 | (2)% / (3)% | 1%/0%     | 2%/1%     | 1% / (3)% | 0% /(1)%  |\n| Enterprise and partner services revenue growth (y/y) | 7%/6%       | 5%/3%     | 8% / 7%   | 7% / 4%   | 6%/5%     |",
+      "evidence_ids": [
+        "ev_08b88cb3"
+      ],
+      "section": null,
+      "page_start": 11,
+      "page_end": 11,
+      "chunk_type": "table",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.714956602899927,
+      "dense_rank": 11,
+      "dense_score": 0.714956602899927,
+      "rrf_score": 0.020246478873239437,
+      "rank": 7,
+      "bm25_rank": null
+    },
+    {
+      "chunk_id": "chk_101eb15ade7a4f5d",
+      "document_id": "msft_fy26_q2_investor",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "| Investor Metrics                                     | FY25 Q2   | FY25 Q3     | FY25 Q4     | FY26 Q1   | FY26 Q2   |\n|------------------------------------------------------|-----------|-------------|-------------|-----------|-----------|\n| Azure and other cloud services revenue growth (y/y)  | 31%       | 33% /35%    | 39%         | 40%/39%   | 39%/38%   |\n| Trended Revenue Growth                               |           |             |             |           |           |\n| Server products revenue growth (y/y)                 | (3)%      | (6)% / (4)% | (2)% / (3)% | 1%/0%     | 2%/1%     |\n| Enterprise and partner services revenue growth (y/y) | (1)%      | 5%/6%       | 7%/6%       | 5%/3%     | 8% / 7%   |",
+      "evidence_ids": [
+        "ev_78c01124"
+      ],
+      "section": null,
+      "page_start": 10,
+      "page_end": 10,
+      "chunk_type": "table",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.710047521887796,
+      "dense_rank": 12,
+      "dense_score": 0.710047521887796,
+      "rrf_score": 0.019965277777777776,
+      "rank": 8,
+      "bm25_rank": null
+    },
+    {
+      "chunk_id": "chk_ebc7739a89e3aefb",
+      "document_id": "msft_fy26_q4_investor",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "| ($ in billions, except per share amounts)   | FY26 Q4   | Growth   | CC Growth*   |\n|---------------------------------------------|-----------|----------|--------------|\n| Productivity and Business Processes         | $37.8     | 14%      | 14%          |\n| Intelligent Cloud                           | $39.3     | 32%      | 31%          |\n| More Personal Computing                     | $12.9     | (4)%     | %(s)         |\n| Revenue                                     | $90.0     | 18%      | 17%          |\n| Cost of revenue                             | $29.5     | 23%      | 22%          |\n| Gross margin                                | $60.5     | 15%      | 15%          |\n| Gross margin percentage                     | %L9       | (1) pt   |              |\n| Operating expense                           | $19.9     | 10%      | 10%          |\n| Operating income                            | $40.6     | 18%      | 18%          |\n| Operating income percentage                 | 45%       | 0 pts    |              |\n| Other income and expense                    | $3.4      |          |              |\n| Net income                                  | $35.8     | 31%      | 31%          |\n| Diluted earnings per share                  | $4.81     | 32%      | 32%          |",
+      "evidence_ids": [
+        "ev_eeed4671"
+      ],
+      "section": null,
+      "page_start": 4,
+      "page_end": 4,
+      "chunk_type": "table",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.708049753068398,
+      "dense_rank": 13,
+      "dense_score": 0.708049753068398,
+      "rrf_score": 0.019691780821917807,
+      "rank": 9,
+      "bm25_rank": null
+    },
+    {
+      "chunk_id": "chk_7d51d94d0795d580",
+      "document_id": "msft_fy26_q2_earnings",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "Revenue was $81.3 billion and increased 17% (up 15% in constant currency)\n\n\"Microsoft Cloud revenue crossed $50 billion this quarter, reflecting the strong demand for our portfolio of services,\" said Amy Hood, executive vice president and chief financial officer of Microsoft. \"We exceeded expectations across revenue, operating income, and earnings per share.\"\n\nMicrosoft Cloud revenue was $51.5 billion and increased 26% (up 24% in constant currency), and commercial remaining performance obligation increased 110% to $625 billion.\n\n# Microsoft Cloud and AI Strength Drives Second Quarter Results\n\n\"We are only at the beginning phases of AI diffusion and already Microsoft has built an AI business that is larger than some of our biggest franchises,\" said Satya Nadella, chairman and chief executive officer of Microsoft. \"We are pushing the frontier across our entire AI stack to drive new value for our customers and partners.\"\n\nNet income on a GAAP basis was $38.5 billion and increased 60%, and on a non-GAAP basis was $30.9 billion and increased 23% (up 21% in constant currency)\n\nThree Months Ended December 31,",
+      "evidence_ids": [
+        "ev_4f65f9ca",
+        "ev_679c4217",
+        "ev_9347af95",
+        "ev_94eca393",
+        "ev_a6bce325",
+        "ev_b14cbee5",
+        "ev_bdaad839"
+      ],
+      "page_start": 1,
+      "page_end": 1,
+      "section": null,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "bm25_score": 14.95145065414968,
+      "bm25_rank": 10,
+      "rrf_score": 0.019642857142857142,
+      "rank": 10,
+      "dense_rank": null
+    },
+    {
+      "chunk_id": "chk_ffbd084d422bcc0c",
+      "document_id": "msft_fy26_q2_investor",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "# FY26 Q2 Segment Overview: More Personal Computing\n\n# Results\n\nGross margin dollars grew 2% (increased 1% CC) and gross margin percentage increased driven by sales mix shift to higher margin businesses\n\nOperating income declined 3% (down 4% CC) and operating margins were relatively unchanged as higher operating expenses were mostly offset by higher gross margins",
+      "evidence_ids": [
+        "ev_263d70b2",
+        "ev_5f8cf9a0",
+        "ev_7dc91d7d",
+        "ev_a6c1870f"
+      ],
+      "section": null,
+      "page_start": 11,
+      "page_end": 11,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.792975926189898,
+      "dense_rank": 1,
+      "dense_score": 0.792975926189898,
+      "rrf_score": 0.0194672131147541,
+      "rank": 11,
+      "bm25_rank": null
+    },
+    {
+      "chunk_id": "chk_8f55ed5481c4e38b",
+      "document_id": "msft_fy26_q3_investor",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "| Investor Metrics                                     | FY25 Q3     | FY25 Q4     | FY26 Q1   | FY26 Q2   | FY26 Q3   |\n|------------------------------------------------------|-------------|-------------|-----------|-----------|-----------|\n| Azure and other cloud services revenue growth (y/y)  | 33%/35%     | 39%         | 40%/39%   | 39%/38%   | 40%/39%   |\n| Trended Revenue Growth                               |             |             |           |           |           |\n| Server products revenue growth (y/y)                 | (6)% / (4)% | (2)% / (3)% | 1%/0%     | 2%/1%     | 1% /(3)%  |\n| Enterprise and partner services revenue growth (y/y) | 5%/6%       | 7%/6%       | 5%/3%     | 8% / 7%   | 7%/4%     |",
+      "evidence_ids": [
+        "ev_052003bf"
+      ],
+      "section": null,
+      "page_start": 10,
+      "page_end": 10,
+      "chunk_type": "table",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.70725276193776,
+      "dense_rank": 14,
+      "dense_score": 0.70725276193776,
+      "rrf_score": 0.01942567567567568,
+      "rank": 12,
+      "bm25_rank": null
+    },
+    {
+      "chunk_id": "chk_1f784cd278939fa3",
+      "document_id": "msft_fy26_q2_earnings",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "REDMOND, Wash. - January 28, 2026 - Microsoft Corp. today announced the following results for the quarter ended December 31, 2025, as compared to the corresponding period of last fiscal year:\n\nOperating income was $38.3 billion and increased 21% (up 19% in constant currency)\n\nThe following table reconciles our financial results reported in accordance with generally accepted accounting principles (GAAP) to non-GAAP financial results. Additional information regarding our nonGAAP definition is provided below. All growth comparisons relate to the corresponding period in the last fiscal year.\n\nDiluted earnings per share on a GAAP basis was $5.16 and increased 60%, and on a non-GAAP basis was $4.14 and increased 24% (up 21% in constant currency)\n\nNon-GAAP results exclude the impact from investments in OpenAI, explained in the Non-GAAP Definition section below\n\n# Business Highlights\n\nEvery quarter Microsoft delivers hundreds of products, services, and enhancements. These releases are driven by years of significant research and development investments, to empower customers with greater productivity, security, and differentiated value.",
+      "evidence_ids": [
+        "ev_c1d73be0",
+        "ev_c31c7a6d",
+        "ev_d856c6a4",
+        "ev_dba85bbb",
+        "ev_e2cfa21d",
+        "ev_f7caa075",
+        "ev_1619f8df"
+      ],
+      "page_start": 1,
+      "page_end": 2,
+      "section": null,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "bm25_score": 14.893075942294388,
+      "bm25_rank": 11,
+      "rrf_score": 0.019366197183098594,
+      "rank": 13,
+      "dense_rank": null
+    },
+    {
+      "chunk_id": "chk_a3d231209ee75576",
+      "document_id": "msft_fy26_q1_investor",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "| Investor Metrics                                     | FY25 Q1   | FY25 Q2   | FY25 Q3     | FY25 Q4     | FY26 Q1   |\n|------------------------------------------------------|-----------|-----------|-------------|-------------|-----------|\n| Azure and other cloud services revenue growth (y/y)  | 33%/34%   | 31%       | 33%/ 35%    | 39%         | 40%/39%   |\n| Trended Revenue Growth                               |           |           |             |             |           |\n| Server products revenue growth (y/y)                 | (1)%      | (3)%      | (6)% / (4)% | (2)% / (3)% | 1%/0%     |\n| Enterprise and partner services revenue growth (y/y) | (1)% / 0% | (1)%      | 5%/6%       | 7%/6%       | 5%/3%     |",
+      "evidence_ids": [
+        "ev_f84d481a"
+      ],
+      "section": null,
+      "page_start": 10,
+      "page_end": 10,
+      "chunk_type": "table",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.70688285550126,
+      "dense_rank": 15,
+      "dense_score": 0.70688285550126,
+      "rrf_score": 0.01916666666666667,
+      "rank": 14,
+      "bm25_rank": null
+    },
+    {
+      "chunk_id": "chk_6b15d84ae6124dcc",
+      "document_id": "msft_fy26_q4_investor",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "# FY26 Q4 Financial Summary",
+      "evidence_ids": [
+        "ev_1f696bae"
+      ],
+      "section": null,
+      "page_start": 4,
+      "page_end": 4,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.776898347642969,
+      "dense_rank": 2,
+      "dense_score": 0.776898347642969,
+      "rrf_score": 0.019153225806451613,
+      "rank": 15,
+      "bm25_rank": null
+    }
+  ],
+  "context_candidates": [
+    {
+      "chunk_id": "chk_7d51d94d0795d580",
+      "document_id": "msft_fy26_q2_earnings",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "Revenue was $81.3 billion and increased 17% (up 15% in constant currency)\n\n\"Microsoft Cloud revenue crossed $50 billion this quarter, reflecting the strong demand for our portfolio of services,\" said Amy Hood, executive vice president and chief financial officer of Microsoft. \"We exceeded expectations across revenue, operating income, and earnings per share.\"\n\nMicrosoft Cloud revenue was $51.5 billion and increased 26% (up 24% in constant currency), and commercial remaining performance obligation increased 110% to $625 billion.\n\n# Microsoft Cloud and AI Strength Drives Second Quarter Results\n\n\"We are only at the beginning phases of AI diffusion and already Microsoft has built an AI business that is larger than some of our biggest franchises,\" said Satya Nadella, chairman and chief executive officer of Microsoft. \"We are pushing the frontier across our entire AI stack to drive new value for our customers and partners.\"\n\nNet income on a GAAP basis was $38.5 billion and increased 60%, and on a non-GAAP basis was $30.9 billion and increased 23% (up 21% in constant currency)\n\nThree Months Ended December 31,",
+      "evidence_ids": [
+        "ev_4f65f9ca",
+        "ev_679c4217",
+        "ev_9347af95",
+        "ev_94eca393",
+        "ev_a6bce325",
+        "ev_b14cbee5",
+        "ev_bdaad839"
+      ],
+      "page_start": 1,
+      "page_end": 1,
+      "section": null,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "bm25_score": 14.95145065414968,
+      "bm25_rank": 10,
+      "rrf_score": 0.019642857142857142,
+      "rank": 10,
+      "dense_rank": null,
+      "evidence_selection_score": 2.6599999999999997,
+      "expansion_type": "retrieved",
+      "expansion_sources": [
+        "retrieved"
+      ]
+    },
+    {
+      "chunk_id": "chk_1f784cd278939fa3",
+      "document_id": "msft_fy26_q2_earnings",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "REDMOND, Wash. - January 28, 2026 - Microsoft Corp. today announced the following results for the quarter ended December 31, 2025, as compared to the corresponding period of last fiscal year:\n\nOperating income was $38.3 billion and increased 21% (up 19% in constant currency)\n\nThe following table reconciles our financial results reported in accordance with generally accepted accounting principles (GAAP) to non-GAAP financial results. Additional information regarding our nonGAAP definition is provided below. All growth comparisons relate to the corresponding period in the last fiscal year.\n\nDiluted earnings per share on a GAAP basis was $5.16 and increased 60%, and on a non-GAAP basis was $4.14 and increased 24% (up 21% in constant currency)\n\nNon-GAAP results exclude the impact from investments in OpenAI, explained in the Non-GAAP Definition section below\n\n# Business Highlights\n\nEvery quarter Microsoft delivers hundreds of products, services, and enhancements. These releases are driven by years of significant research and development investments, to empower customers with greater productivity, security, and differentiated value.",
+      "evidence_ids": [
+        "ev_c1d73be0",
+        "ev_c31c7a6d",
+        "ev_d856c6a4",
+        "ev_dba85bbb",
+        "ev_e2cfa21d",
+        "ev_f7caa075",
+        "ev_1619f8df"
+      ],
+      "page_start": 1,
+      "page_end": 2,
+      "section": null,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "bm25_score": 14.893075942294388,
+      "bm25_rank": 11,
+      "rrf_score": 0.019366197183098594,
+      "rank": 13,
+      "dense_rank": null,
+      "evidence_selection_score": 2.6576923076923076,
+      "expansion_type": "retrieved",
+      "expansion_sources": [
+        "retrieved"
+      ]
+    },
+    {
+      "chunk_id": "chk_60ad1b3249650069",
+      "document_id": "msft_fy26_q3_investor",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "Operating expenses grew 11% (up 9% CC) driven by continued investments in R&D compute capacity, Al talent, and data to support product development that benefits the entire portfolio, as well as higher Copilot advertising spend. This quarter, growth was impacted by a low prior year comparable.\n\n# FY26 Q3 Segment Overview: Productivity and Business Processes\n\nGross margin dollars grew 18% (up 13% CC) and gross margin percentage increased slightly driven by efficiency gains in Microsoft 365 Commercial cloud even with continued investments in Al infrastructure and growing Al product usage\n\nOperating income grew 21% (up 14% CC) and operating margins increased driven by operating leverage and higher gross margins\n\ncopr s t s   r  rut      (   un t r   wt .\n\n# Microsoft 365 Consumer",
+      "evidence_ids": [
+        "ev_754c15f2",
+        "ev_80208884",
+        "ev_8aeba426",
+        "ev_d23be774",
+        "ev_f4589c8b",
+        "ev_057124c6"
+      ],
+      "section": null,
+      "page_start": 7,
+      "page_end": 8,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.738119536210348,
+      "dense_rank": 4,
+      "dense_score": 0.738119536210348,
+      "bm25_rank": 2,
+      "rrf_score": 0.03770791330645161,
+      "rank": 1,
+      "evidence_selection_score": 2.6,
+      "expansion_type": "retrieved",
+      "expansion_sources": [
+        "retrieved"
+      ]
+    },
+    {
+      "chunk_id": "chk_ebc7739a89e3aefb",
+      "document_id": "msft_fy26_q4_investor",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "| ($ in billions, except per share amounts)   | FY26 Q4   | Growth   | CC Growth*   |\n|---------------------------------------------|-----------|----------|--------------|\n| Productivity and Business Processes         | $37.8     | 14%      | 14%          |\n| Intelligent Cloud                           | $39.3     | 32%      | 31%          |\n| More Personal Computing                     | $12.9     | (4)%     | %(s)         |\n| Revenue                                     | $90.0     | 18%      | 17%          |\n| Cost of revenue                             | $29.5     | 23%      | 22%          |\n| Gross margin                                | $60.5     | 15%      | 15%          |\n| Gross margin percentage                     | %L9       | (1) pt   |              |\n| Operating expense                           | $19.9     | 10%      | 10%          |\n| Operating income                            | $40.6     | 18%      | 18%          |\n| Operating income percentage                 | 45%       | 0 pts    |              |\n| Other income and expense                    | $3.4      |          |              |\n| Net income                                  | $35.8     | 31%      | 31%          |\n| Diluted earnings per share                  | $4.81     | 32%      | 32%          |",
+      "evidence_ids": [
+        "ev_eeed4671"
+      ],
+      "section": null,
+      "page_start": 4,
+      "page_end": 4,
+      "chunk_type": "table",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.708049753068398,
+      "dense_rank": 13,
+      "dense_score": 0.708049753068398,
+      "rrf_score": 0.019691780821917807,
+      "rank": 9,
+      "bm25_rank": null,
+      "evidence_selection_score": 2.511111111111111,
+      "expansion_type": "retrieved",
+      "expansion_sources": [
+        "retrieved"
+      ]
+    },
+    {
+      "chunk_id": "chk_ffbd084d422bcc0c",
+      "document_id": "msft_fy26_q2_investor",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "# FY26 Q2 Segment Overview: More Personal Computing\n\n# Results\n\nGross margin dollars grew 2% (increased 1% CC) and gross margin percentage increased driven by sales mix shift to higher margin businesses\n\nOperating income declined 3% (down 4% CC) and operating margins were relatively unchanged as higher operating expenses were mostly offset by higher gross margins",
+      "evidence_ids": [
+        "ev_263d70b2",
+        "ev_5f8cf9a0",
+        "ev_7dc91d7d",
+        "ev_a6c1870f"
+      ],
+      "section": null,
+      "page_start": 11,
+      "page_end": 11,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.792975926189898,
+      "dense_rank": 1,
+      "dense_score": 0.792975926189898,
+      "rrf_score": 0.0194672131147541,
+      "rank": 11,
+      "bm25_rank": null,
+      "evidence_selection_score": 2.5090909090909093,
+      "expansion_type": "retrieved",
+      "expansion_sources": [
+        "retrieved"
+      ]
+    },
+    {
+      "chunk_id": "chk_9f380a7319bba345",
+      "document_id": "msft_fy26_q4_investor",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "| Trended Financial Highlights                       | FY25 Q4   | FY26 Q1   | FY26 Q2   | FY26 Q3   | FY26 Q4   |\n|----------------------------------------------------|-----------|-----------|-----------|-----------|-----------|\n| Capital expenditures (in billions)                 | $24.2     | $34.9     | $37.5     | $31.9     | $41.0     |\n| Cash paid for property and equipment (in billions) | $17.1     | $19.4     | $29.9     | $30.9     | $35.8     |\n| Finance leases (in billions)                       | $6.5      | $11.1     | $6.7      | $4.7      | $5.6      |\n| Short-lived asset mix of capital expenditures      | <half     | ~half     | ~2/3's    | ~2/3's    | ~2/3's    |",
+      "evidence_ids": [
+        "ev_8eeefe96"
+      ],
+      "section": null,
+      "page_start": 6,
+      "page_end": 6,
+      "chunk_type": "table",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.739697321635325,
+      "dense_rank": 3,
+      "dense_score": 0.739697321635325,
+      "rrf_score": 0.022817460317460316,
+      "rank": 2,
+      "bm25_rank": null,
+      "evidence_selection_score": 2.05,
+      "expansion_type": "retrieved",
+      "expansion_sources": [
+        "retrieved"
+      ]
+    },
+    {
+      "chunk_id": "chk_a0ecee93cde37276",
+      "document_id": "msft_fy26_q2_investor",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "| Investor Metrics                                          | FY25 Q2   | FY25 Q3   | FY25 Q4   | FY26 Q1   | FY26 Q2     |\n|-----------------------------------------------------------|-----------|-----------|-----------|-----------|-------------|\n| Windows OEM and Devices revenue growth (y/y)              | 4%        | 3%        | 3%        | 6%        | 1%/0%       |\n| Xbox content and services revenue growth (y/y)            | 2%        | 8%/9%     | 13%/12%   | 1%/ 0%    | (5)% / (6)% |\n| Search and news advertising revenue (ex TAC) growth (y/y) | 21%/20%   | 21% / 23% | 21%/20%   | 16%/15%   | 10%/9%      |",
+      "evidence_ids": [
+        "ev_3526e18f"
+      ],
+      "section": null,
+      "page_start": 12,
+      "page_end": 12,
+      "chunk_type": "table",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.734935863908283,
+      "dense_rank": 5,
+      "dense_score": 0.734935863908283,
+      "rrf_score": 0.022115384615384617,
+      "rank": 3,
+      "bm25_rank": null,
+      "evidence_selection_score": 2.033333333333333,
+      "expansion_type": "retrieved",
+      "expansion_sources": [
+        "retrieved"
+      ]
+    },
+    {
+      "chunk_id": "chk_af55eb0ea5ff2163",
+      "document_id": "msft_fy26_q4_investor",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "| Investor Metrics                                 | FY25 Q4   | FY26 Q1   | FY26 Q2     | FY26 Q3     | FY26 Q4   |\n|--------------------------------------------------|-----------|-----------|-------------|-------------|-----------|\n| Windows OEM and Devices revenue growth (y/y)     | 3%        | 6%        | 1%/0%       | (2)% / (3)% | (7)%      |\n| XBOX content and services revenue growth (y/y)   | 13%/12%   | 1%/0%     | (5)% / (6)% | (5)% / (7)% | (10)%     |\n| Search advertising revenue (ex TAC) growth (y/y) | 21%/20%   | 16%/15%   | 10%/9%      | 12%/9%      | 10%/9%    |",
+      "evidence_ids": [
+        "ev_d51df7c7"
+      ],
+      "section": null,
+      "page_start": 13,
+      "page_end": 13,
+      "chunk_type": "table",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.734833576237158,
+      "dense_rank": 6,
+      "dense_score": 0.734833576237158,
+      "rrf_score": 0.021780303030303032,
+      "rank": 4,
+      "bm25_rank": null,
+      "evidence_selection_score": 2.025,
+      "expansion_type": "retrieved",
+      "expansion_sources": [
+        "retrieved"
+      ]
+    }
+  ],
+  "system": "v1_hybrid",
+  "latency_seconds": 125.62870069999917,
+  "quota_wait_seconds": 122.6720000000023,
+  "service_latency_excluding_quota_wait_seconds": 2.9567006999968726,
+  "model_call_budget_used": 2,
+  "review_status": "pending_human_review",
+  "standard_list_price_estimate_usd": 0.0060032
+}

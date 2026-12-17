@@ -1,0 +1,9 @@
+{
+  "accepted_reference_reviews": 0,
+  "required_reference_reviews": 20,
+  "answer_reviews": 0,
+  "required_answer_reviews": 60,
+  "reviewer_roles": [],
+  "external_expert_review_claimed": false,
+  "all_references_accepted": false
+}

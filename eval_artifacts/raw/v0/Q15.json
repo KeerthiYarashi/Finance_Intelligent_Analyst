@@ -1,0 +1,243 @@
+{
+  "question_id": "Q15",
+  "question": "Summarize the key financial highlights of Q4 FY26 in three sentences.",
+  "category": "summary",
+  "answerable": true,
+  "expected_answer": "Should mention Q4 revenue ($90B), growth (18%), and key segment performance",
+  "generated_answer": "Based on the provided context from PressReleaseFY26Q3.pdf, Page 2, the key financial highlights for the three months ended March 31, 2026 (Q4 FY26) are:\n\n1. Revenue increased 18% year-over-year to $82,886 million, with a constant currency impact of $2,067 million.\n2. Operating income rose 20% year-over-year to $38,398 million, reflecting a constant currency impact of $1,300 million.\n3. Net income grew 23% year-over-year to $31,778 million, while diluted earnings per share increased 23% to $4.27.",
+  "citations": [
+    {
+      "file": "PressReleaseFY26Q3.pdf",
+      "page": 3,
+      "year": 2026,
+      "quarter": "Q3"
+    },
+    {
+      "file": "PressReleaseFY26Q3.pdf",
+      "page": 10,
+      "year": 2026,
+      "quarter": "Q3"
+    },
+    {
+      "file": "PressReleaseFY26Q2.pdf",
+      "page": 11,
+      "year": 2026,
+      "quarter": "Q2"
+    },
+    {
+      "file": "PressReleaseFY26Q1.pdf",
+      "page": 9,
+      "year": 2026,
+      "quarter": "Q1"
+    }
+  ],
+  "retrieved_top20": [
+    {
+      "rank": 1,
+      "source": "PressReleaseFY26Q1.pdf",
+      "page": 9,
+      "quarter": "Q1",
+      "score": 0.5819,
+      "snippet": "CASH FLOWS STATEMENTS \n(In millions) (Unaudited) \n   \n Three Months Ended \nSeptember 30,  \n  2025 2024 \nOperations   \nNe"
+    },
+    {
+      "rank": 2,
+      "source": "PressReleaseFY26Q4.pdf",
+      "page": 10,
+      "quarter": "Q4",
+      "score": 0.5548,
+      "snippet": "CASH FLOWS STATEMENTS \n(In millions) (Unaudited)          \nThree Months Ended \nJune 30, \n \nTwelve Months Ended \nJune 30,"
+    },
+    {
+      "rank": 3,
+      "source": "PressReleaseFY26Q3.pdf",
+      "page": 9,
+      "quarter": "Q3",
+      "score": 0.5501,
+      "snippet": "CASH FLOWS STATEMENTS \n(In millions) (Unaudited)          \nThree Months Ended \nMarch 31, \n \nNine Months Ended \nMarch 31,"
+    },
+    {
+      "rank": 4,
+      "source": "PressReleaseFY26Q2.pdf",
+      "page": 9,
+      "quarter": "Q2",
+      "score": 0.5482,
+      "snippet": "CASH FLOWS STATEMENTS \n(In millions) (Unaudited) \n         Three Months Ended \nDecember 31, \n Six Months Ended \nDecember"
+    },
+    {
+      "rank": 5,
+      "source": "PressReleaseFY26Q2.pdf",
+      "page": 9,
+      "quarter": "Q2",
+      "score": 0.5451,
+      "snippet": "Maturities of investments 12,417   2,604   18,448   4,740  \nSales of investments 5,691   2,559   8,953   4,527  \nOther, "
+    },
+    {
+      "rank": 6,
+      "source": "PressReleaseFY26Q4.pdf",
+      "page": 10,
+      "quarter": "Q4",
+      "score": 0.5411,
+      "snippet": "Maturities of investments 4,181   4,618   34,605   16,079  \nSales of investments 6,487   2,621   21,798   9,309  \nOther,"
+    },
+    {
+      "rank": 7,
+      "source": "PressReleaseFY26Q1.pdf",
+      "page": 7,
+      "quarter": "Q1",
+      "score": 0.5385,
+      "snippet": "COMPREHENSIVE INCOME STATEMENTS \n(In millions) (Unaudited) \n   \n Three Months Ended \nSeptember 30,  \n  2025 2024 \nNet in"
+    },
+    {
+      "rank": 8,
+      "source": "PressReleaseFY26Q1.pdf",
+      "page": 9,
+      "quarter": "Q1",
+      "score": 0.5364,
+      "snippet": "Common stock repurchased (5,650) (4,107) \nCommon stock cash dividends paid (6,169) (5,574) \nOther, net (669) (889) \n    "
+    },
+    {
+      "rank": 9,
+      "source": "PressReleaseFY26Q1.pdf",
+      "page": 10,
+      "quarter": "Q1",
+      "score": 0.5362,
+      "snippet": "SEGMENT RESULTS \n(In millions) (Unaudited) \n      \n  Three Months Ended \nSeptember 30,   \n  2025 2024 \nProductivity and "
+    },
+    {
+      "rank": 10,
+      "source": "PressReleaseFY26Q3.pdf",
+      "page": 9,
+      "quarter": "Q3",
+      "score": 0.536,
+      "snippet": "Maturities of investments 11,976   6,721   30,424   11,461  \nSales of investments 6,358   2,161   15,311   6,688  \nOther"
+    },
+    {
+      "rank": 11,
+      "source": "PressReleaseFY26Q2.pdf",
+      "page": 10,
+      "quarter": "Q2",
+      "score": 0.5339,
+      "snippet": "SEGMENT RESULTS \n(In millions) (Unaudited) \n                \n  Three Months Ended \nDecember 31, \n  Six Months Ended \nDec"
+    },
+    {
+      "rank": 12,
+      "source": "PressReleaseFY26Q3.pdf",
+      "page": 10,
+      "quarter": "Q3",
+      "score": 0.5315,
+      "snippet": "SEGMENT RESULTS \n(In millions) (Unaudited) \n                \n  Three Months Ended \nMarch 31, \n  Nine Months Ended \nMarch"
+    },
+    {
+      "rank": 13,
+      "source": "PressReleaseFY26Q4.pdf",
+      "page": 11,
+      "quarter": "Q4",
+      "score": 0.53,
+      "snippet": "SEGMENT RESULTS \n(In millions) (Unaudited) \n                \n  Three Months Ended \nJune 30, \n  Twelve Months Ended  \nJun"
+    },
+    {
+      "rank": 14,
+      "source": "PressReleaseFY26Q3.pdf",
+      "page": 7,
+      "quarter": "Q3",
+      "score": 0.523,
+      "snippet": "COMPREHENSIVE INCOME STATEMENTS \n(In millions) (Unaudited) \n        \n Three Months Ended \nMarch 31, \n Nine Months Ended "
+    },
+    {
+      "rank": 15,
+      "source": "PressReleaseFY26Q2.pdf",
+      "page": 9,
+      "quarter": "Q2",
+      "score": 0.5203,
+      "snippet": "Income taxes (920)  (3,395)  (3,864)  (2,379) \n      Other current liabilities 2,802   3,217   (2,705)  (2,262) \n      O"
+    },
+    {
+      "rank": 16,
+      "source": "PressReleaseFY26Q4.pdf",
+      "page": 8,
+      "quarter": "Q4",
+      "score": 0.5192,
+      "snippet": "COMPREHENSIVE INCOME STATEMENTS \n(In millions) (Unaudited) \n        \n Three Months Ended \nJune 30, \n Twelve Months Ended"
+    },
+    {
+      "rank": 17,
+      "source": "PressReleaseFY26Q1.pdf",
+      "page": 1,
+      "quarter": "Q1",
+      "score": 0.5175,
+      "snippet": "highlights: \n\u2022 Windows OEM and Devices revenue increased 6% \n\u2022 Xbox content and services revenue increased 1% (relativel"
+    },
+    {
+      "rank": 18,
+      "source": "PressReleaseFY26Q2.pdf",
+      "page": 7,
+      "quarter": "Q2",
+      "score": 0.5147,
+      "snippet": "COMPREHENSIVE INCOME STATEMENTS \n(In millions) (Unaudited) \n        \n Three Months Ended \nDecember 31, \n Six Months Ende"
+    },
+    {
+      "rank": 19,
+      "source": "PressReleaseFY26Q3.pdf",
+      "page": 2,
+      "quarter": "Q3",
+      "score": 0.5128,
+      "snippet": "the measures of financial performance prepared in accordance with GAAP. \nFinancial Performance Constant Currency Reconci"
+    },
+    {
+      "rank": 20,
+      "source": "PressReleaseFY26Q1.pdf",
+      "page": 8,
+      "quarter": "Q1",
+      "score": 0.5124,
+      "snippet": "BALANCE SHEETS \n(In millions) (Unaudited)    \n  \nSeptember 30, \n2025 \nJune 30, \n2025 \nAssets   \nCurrent assets:   \n   Ca"
+    }
+  ],
+  "reranked_top4": [
+    {
+      "source": "PressReleaseFY26Q3.pdf",
+      "page": 2,
+      "quarter": "Q3",
+      "snippet": "the measures of financial performance prepared in accordance with GAAP. \nFinancial Performance Constant Currency Reconci"
+    },
+    {
+      "source": "PressReleaseFY26Q3.pdf",
+      "page": 9,
+      "quarter": "Q3",
+      "snippet": "CASH FLOWS STATEMENTS \n(In millions) (Unaudited)          \nThree Months Ended \nMarch 31, \n \nNine Months Ended \nMarch 31,"
+    },
+    {
+      "source": "PressReleaseFY26Q2.pdf",
+      "page": 10,
+      "quarter": "Q2",
+      "snippet": "SEGMENT RESULTS \n(In millions) (Unaudited) \n                \n  Three Months Ended \nDecember 31, \n  Six Months Ended \nDec"
+    },
+    {
+      "source": "PressReleaseFY26Q1.pdf",
+      "page": 8,
+      "quarter": "Q1",
+      "snippet": "BALANCE SHEETS \n(In millions) (Unaudited)    \n  \nSeptember 30, \n2025 \nJune 30, \n2025 \nAssets   \nCurrent assets:   \n   Ca"
+    }
+  ],
+  "latency": {
+    "retrieval": 0.050992727279663086,
+    "reranking": 4.077438116073608,
+    "generation": 14.701590299606323,
+    "total": 18.830021142959595
+  },
+  "answer_status": "Partial",
+  "numerical_status": "N/A",
+  "temporal_status": "Correct",
+  "citation_status": "Incorrect",
+  "evidence_coverage": 1.0,
+  "retriever_found_gold": true,
+  "reranker_kept_gold": false,
+  "abstention_status": "N/A",
+  "error_types": [
+    "RERANKING_MISS",
+    "PARTIAL_ANSWER",
+    "CITATION_ERROR"
+  ],
+  "git_commit_hash": "1891c9a7395451dc8c686f5b110f49be8fa81d6e",
+  "config": "v0_baseline"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "Q07",
+  "system": "v1_hybrid",
+  "metric": "faithfulness",
+  "trace_sha256": "568aa4628357bc07afb5c285c4331273b337a96eb4c632dc5100cd1805dc36cf",
+  "score": 0.5,
+  "status": "scored",
+  "judge_calls": [
+    {
+      "status": "success",
+      "input_tokens": 606,
+      "output_tokens": 269,
+      "seconds": 2.313000000000102,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "2321e4e97e466eb6a20313002ea6f62861f322ad8e4bb75e08a65a0888223b91",
+      "completion": "{\"statements\":[\"The year-over-year revenue growth rate for Q4 FY26 was 18%.\",\"Source 5, a primary financial table on page 4, lists total revenue for FY26 Q4 as $90.0 billion and a growth of 18%.\",\"Source 8, an investor presentation slide on page 4, presents the FY26 Q4 financial summary.\",\"The table in Source 5 also lists a constant currency growth of 17%, which is different from the standard YoY GAAP growth rate of 18%.\"]}",
+      "finish_reason": "stop"
+    },
+    {
+      "status": "success",
+      "input_tokens": 2486,
+      "output_tokens": 666,
+      "seconds": 2.875,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "6b885c7c0acfcc80cd7318b8535d6b16f2a19f453897b847829df40ea3b6d697",
+      "completion": "{\n  \"statements\": [\n    {\n      \"statement\": \"The year-over-year revenue growth rate for Q4 FY26 was 18%.\",\n      \"reason\": \"The financial summary table lists Revenue $90.0\u202fbillion with a Growth of 18% for FY26 Q4, which is the YoY GAAP growth rate.\",\n      \"verdict\": 1\n    },\n    {\n      \"statement\": \"Source 5, a primary financial table on page 4, lists total revenue for FY26 Q4 as $90.0 billion and a growth of 18%.\",\n      \"reason\": \"The context provides the revenue figure and growth but does not identify any source numbers or page references, so this specific citation cannot be confirmed.\",\n      \"verdict\": 0\n    },\n    {\n      \"statement\": \"Source 8, an investor presentation slide on page 4, presents the FY26 Q4 financial summary.\",\n      \"reason\": \"The context mentions a FY26 Q4 financial summary but does not reference a source labeled \\\"Source 8\\\" or a page number, so the statement cannot be directly inferred.\",\n      \"verdict\": 0\n    },\n    {\n      \"statement\": \"The table in Source 5 also lists a constant currency growth of 17%, which is different from the standard YoY GAAP growth rate of 18%.\",\n      \"reason\": \"The revenue row shows a YoY growth of 18% and a constant\u2011currency (CC) growth of 17%, matching the described difference, even though the source label is not given.\",\n      \"verdict\": 1\n    }\n  ]\n}",
+      "finish_reason": "stop"
+    }
+  ],
+  "human_review": false,
+  "wall_seconds": 29.17200000000048
+}

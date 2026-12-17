@@ -1,0 +1,38 @@
+{
+  "id": "Q06",
+  "system": "v1_no_ce",
+  "metric": "faithfulness",
+  "trace_sha256": "3feb735be839308f70dab1a3f375030866dc5275d7f777fe1111a8334deba05a",
+  "score": null,
+  "status": "error",
+  "judge_calls": [
+    {
+      "status": "success",
+      "input_tokens": 693,
+      "output_tokens": 219,
+      "seconds": 1.5,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "fa0ace25af4411f3815be6c1f4506902555ad6c187cf05cea23e50c5e65e8a7a",
+      "completion": "{\n  \"statements\": [\n    \"The provided context does not explicitly state the operating margin percentages for any quarter of FY26.\",\n    \"The provided context includes growth rates for operating income and qualitative descriptions of margin trends but lacks absolute margin figures.\",\n    \"FY26 Q2 operating margins increased according to Source 2.\",\n    \"FY26 Q3 operating margins increased according to Source 1.\",\n    \"The provided context does not contain operating margin percentages for FY26 Q1.\",\n    \"The provided context does not contain operating margin percentages for FY26 Q4.\",\n    \"The provided context does not provide data for FY26 Q4 regarding margin direction.\",\n    \"The evidence is insufficient to state the exact operating margin for each quarter of FY26.\",\n    \"The evidence is insufficient to definitively characterize the overall trend across the entire fiscal year FY26.\"\n  ]\n}",
+      "finish_reason": "stop"
+    },
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    },
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    },
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    }
+  ],
+  "human_review": false,
+  "error_class": "RateLimitError",
+  "wall_seconds": 133.76599999999962
+}

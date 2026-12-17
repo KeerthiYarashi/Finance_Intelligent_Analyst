@@ -1,0 +1,48 @@
+{
+  "id": "Q08",
+  "system": "hirec_adaptation",
+  "metric": "faithfulness",
+  "trace_sha256": "693c256f3455aee12ac65ea41086b2b923436e1a5a42c0b1271cb2b61da777f0",
+  "score": null,
+  "status": "error",
+  "judge_calls": [
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    },
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    },
+    {
+      "status": "success",
+      "input_tokens": 798,
+      "output_tokens": 232,
+      "seconds": 121.20300000000134,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "f5da4373e64796ebf89069aa968b60886cd9bf6b3d431939d2aae021c46d0530",
+      "completion": "{\n  \"statements\": [\n    \"Net income in Q1 FY26 was $27,747M.\",\n    \"Net income in Q2 FY26 was $38,458M.\",\n    \"Net income in Q3 FY26 was $31,778M.\",\n    \"Net income in Q4 FY26 was $27,233M.\",\n    \"Q2 FY26 had the highest net income of $38,458M.\"\n  ]\n}",
+      "finish_reason": "stop"
+    },
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    },
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    },
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    }
+  ],
+  "human_review": false,
+  "error_class": "RateLimitError",
+  "wall_seconds": 253.59300000000076
+}

@@ -1,0 +1,556 @@
+{
+  "question_id": "q012",
+  "phase": "phase10",
+  "retrieval_mode": "hybrid_ce",
+  "expected_evidence_ids": [
+    "ev_4bbbc07b"
+  ],
+  "rrf_candidates": [
+    {
+      "rank": 1,
+      "chunk_id": "chk_af55eb0ea5ff2163",
+      "document_id": "msft_fy26_q4_investor",
+      "evidence_ids": [
+        "ev_d51df7c7"
+      ],
+      "similarity": 0.781889775653523,
+      "dense_rank": 8,
+      "bm25_rank": 1,
+      "rrf_score": 0.031099324975891997,
+      "cross_encoder_score": 2.447178602218628,
+      "content_preview": "| Investor Metrics                                 | FY25 Q4   | FY26 Q1   | FY26 Q2     | FY26 Q3     | FY26 Q4   |\n|--------------------------------------------------|-----------|-----------|-------"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "chk_173f4880b54933e6",
+      "document_id": "msft_fy26_q4_investor",
+      "evidence_ids": [
+        "ev_56124f3d",
+        "ev_732497e9",
+        "ev_8a1ff2e2"
+      ],
+      "similarity": 0.823440891876008,
+      "dense_rank": 2,
+      "bm25_rank": 9,
+      "rrf_score": 0.030621785881252923,
+      "cross_encoder_score": 2.088939666748047,
+      "content_preview": "XBOX content and services revenue declined 10% on a prior year comparable that benefited from strong first-party content performance\n\nGrowth rates include non-GAAP CC growth (GAAP % / CC %).\n\n# XBOX"
+    },
+    {
+      "rank": 3,
+      "chunk_id": "chk_77e3603e2a4f8e1d",
+      "document_id": "msft_fy26_q1_investor",
+      "evidence_ids": [
+        "ev_63e1ec71"
+      ],
+      "similarity": 0.780737211042305,
+      "dense_rank": 10,
+      "bm25_rank": 2,
+      "rrf_score": 0.0304147465437788,
+      "cross_encoder_score": 3.4115729331970215,
+      "content_preview": "| Investor Metrics                                          | FY25 Q1   | FY25 Q2   | FY25 Q3   | FY25 Q4   | FY26 Q1   |\n|-----------------------------------------------------------|-----------|-----"
+    },
+    {
+      "rank": 4,
+      "chunk_id": "chk_e5c882d9e8611c66",
+      "document_id": "msft_fy26_q1_investor",
+      "evidence_ids": [
+        "ev_ae7a3153",
+        "ev_b2a36078",
+        "ev_d12cb0aa",
+        "ev_dd710d98",
+        "ev_dffc84c9",
+        "ev_f858c573",
+        "ev_4bbbc07b"
+      ],
+      "similarity": 0.832375427201345,
+      "dense_rank": 1,
+      "bm25_rank": 13,
+      "rrf_score": 0.03009207275993712,
+      "cross_encoder_score": -0.6496967077255249,
+      "content_preview": "Cost of revenue declined 3% driven by lower hardware sales, partially offset by growth in Search and news advertising\n\nOperating income grew 18% (up 16% CC)\n\nRevenue grew 4% driven by Windows OEM and "
+    },
+    {
+      "rank": 5,
+      "chunk_id": "chk_8e2569bc3bf7e0c1",
+      "document_id": "msft_fy26_q3_investor",
+      "evidence_ids": [
+        "ev_7832136e",
+        "ev_7d175042",
+        "ev_89027376",
+        "ev_96d7b7b9",
+        "ev_ad454490"
+      ],
+      "similarity": 0.785651709359686,
+      "dense_rank": 7,
+      "bm25_rank": 7,
+      "rrf_score": 0.029850746268656716,
+      "cross_encoder_score": 5.153370380401611,
+      "content_preview": "Search advertising revenue excluding traffic acquisition costs grew 12% (up 9% CC) driven by higher search volume and revenue per search, as well as continued benefit from third-party partnerships\n\nGr"
+    },
+    {
+      "rank": 6,
+      "chunk_id": "chk_47a2168df9dbe47c",
+      "document_id": "msft_fy26_q3_investor",
+      "evidence_ids": [
+        "ev_6e8f8c5d"
+      ],
+      "similarity": 0.774860243524271,
+      "dense_rank": 13,
+      "bm25_rank": 3,
+      "rrf_score": 0.029571646010002173,
+      "cross_encoder_score": 2.602224349975586,
+      "content_preview": "| Investor Metrics                                 | FY25 Q3   | FY25 Q4   | FY26 Q1   | FY26 Q2     | FY26 Q3     |\n|--------------------------------------------------|-----------|-----------|-------"
+    },
+    {
+      "rank": 7,
+      "chunk_id": "chk_a0ecee93cde37276",
+      "document_id": "msft_fy26_q2_investor",
+      "evidence_ids": [
+        "ev_3526e18f"
+      ],
+      "similarity": 0.775367429074585,
+      "dense_rank": 12,
+      "bm25_rank": 4,
+      "rrf_score": 0.029513888888888888,
+      "cross_encoder_score": 2.539508581161499,
+      "content_preview": "| Investor Metrics                                          | FY25 Q2   | FY25 Q3   | FY25 Q4   | FY26 Q1   | FY26 Q2     |\n|-----------------------------------------------------------|-----------|---"
+    },
+    {
+      "rank": 8,
+      "chunk_id": "chk_ca3f54748ee22e6b",
+      "document_id": "msft_fy26_q3_earnings",
+      "evidence_ids": [
+        "ev_bb1939e3",
+        "ev_c419add8",
+        "ev_cb7e78f1",
+        "ev_cc9e5bcc",
+        "ev_debf58c8",
+        "ev_ed8f37b5",
+        "ev_1f071b74"
+      ],
+      "similarity": 0.809473012183964,
+      "dense_rank": 3,
+      "bm25_rank": 15,
+      "rrf_score": 0.029206349206349208,
+      "cross_encoder_score": 0.2089795470237732,
+      "content_preview": "Dynamics 365 revenue increased 22% (up 17% in constant currency)\n\nXbox content and services revenue decreased 5% (down 7% in constant currency)\n\n# Business Outlook\n\n# Webcast Details\n\nRevenue in More "
+    },
+    {
+      "rank": 9,
+      "chunk_id": "chk_c91910e5da935c1e",
+      "document_id": "msft_fy25_annual_annual",
+      "evidence_ids": [
+        "ev_c49fe40a",
+        "ev_d76fc0ba",
+        "ev_e1cbf4ea",
+        "ev_ef427e22",
+        "ev_fce59849",
+        "ev_069a3b14",
+        "ev_0bfdca38",
+        "ev_1e3f7acd"
+      ],
+      "similarity": 0.762187151648151,
+      "dense_rank": 15,
+      "bm25_rank": 6,
+      "rrf_score": 0.028484848484848488,
+      "cross_encoder_score": 0.9641605019569397,
+      "content_preview": "Fiscal Year 2025 Compared with Fiscal Year 2024\n\nXbox content and services revenue growth\n\nDiscussion & Analysis\n\n# Windows OEM and Devices revenue growth Annual Report 2025\n\nSearch and news advertisi"
+    },
+    {
+      "rank": 10,
+      "chunk_id": "chk_2eed269032b79abf",
+      "document_id": "msft_fy25_q4_earnings",
+      "evidence_ids": [
+        "ev_d692c2aa",
+        "ev_e19a8fef",
+        "ev_e3a6db64",
+        "ev_f7af381e",
+        "ev_fad657db",
+        "ev_ffdcf76c",
+        "ev_09ed38af",
+        "ev_1484ccec",
+        "ev_3f363d0f"
+      ],
+      "similarity": 0.804607772277865,
+      "dense_rank": 4,
+      "bm25_rank": 18,
+      "rrf_score": 0.02844551282051282,
+      "cross_encoder_score": 0.4405767023563385,
+      "content_preview": "# Press Release & Webcast\n\nMicrosoft 365 Consumer products and cloud services revenue increased 21% driven by Microsoft 365 Consumer cloud revenue growth of 20%\n\nXbox content and services revenue incr"
+    },
+    {
+      "rank": 11,
+      "chunk_id": "chk_fd872f3486f98899",
+      "document_id": "msft_fy25_annual_annual",
+      "evidence_ids": [
+        "ev_05ff9bb1",
+        "ev_15b300f0",
+        "ev_293fb68e",
+        "ev_35779430",
+        "ev_43b3f8ee",
+        "ev_4b5c8220",
+        "ev_5a0db63d",
+        "ev_5ad20fbb",
+        "ev_75153b55",
+        "ev_7643fe3e"
+      ],
+      "similarity": 0.779698040521384,
+      "dense_rank": 11,
+      "bm25_rank": 10,
+      "rrf_score": 0.028370221327967807,
+      "cross_encoder_score": 1.8735482692718506,
+      "content_preview": "Operating expenses increased $1.5 billion or 7% driven by investments in cloud and AI engineering.\n\nCost of revenue increased $2.8 billion or 14% driven by growth in Microsoft 365 Commercial cloud.\n\nG"
+    },
+    {
+      "rank": 12,
+      "chunk_id": "chk_1983e4e91d82ebe5",
+      "document_id": "msft_fy26_q2_investor",
+      "evidence_ids": [
+        "ev_c6b1aabf",
+        "ev_f378e760",
+        "ev_fe8e03a5",
+        "ev_1ef21ef2"
+      ],
+      "similarity": 0.780847886649153,
+      "dense_rank": 9,
+      "bm25_rank": 19,
+      "rrf_score": 0.02715098147128967,
+      "cross_encoder_score": 0.12806285917758942,
+      "content_preview": "Operating expenses grew 6% (up 5% CC) driven by impairment charges in our Gaming business as well as R&D investments in compute capacity and Al talent\n\nCost of revenue declined 8% driven by lower hard"
+    },
+    {
+      "rank": 13,
+      "chunk_id": "chk_e32681319ef39961",
+      "document_id": "msft_fy25_q1_earnings",
+      "evidence_ids": [
+        "ev_a61a5406",
+        "ev_aa0ca6d5",
+        "ev_aa8120ce",
+        "ev_b3feab00",
+        "ev_b974aa92",
+        "ev_be1fda6d",
+        "ev_c3f7a642",
+        "ev_d4f52c83",
+        "ev_da0625d1",
+        "ev_dbcbefe3",
+        "ev_e4fbd70e",
+        "ev_e549992b"
+      ],
+      "similarity": 0.797269392257694,
+      "dense_rank": 5,
+      "bm25_rank": null,
+      "rrf_score": 0.015384615384615385,
+      "cross_encoder_score": 0.7743338346481323,
+      "content_preview": "GO\n\nDiluted earnings per share was $3.30 and increased 10%\n\nEvery quarter Microsoft delivers hundreds of products, either as new releases, services, or enhancements to current products and services. T"
+    },
+    {
+      "rank": 14,
+      "chunk_id": "chk_4a9154e9beb5b715",
+      "document_id": "msft_fy25_annual_annual",
+      "evidence_ids": [
+        "ev_e844fed5",
+        "ev_fbfe69b0",
+        "ev_ffc94029",
+        "ev_02f99977",
+        "ev_28733e47"
+      ],
+      "similarity": null,
+      "dense_rank": null,
+      "bm25_rank": 5,
+      "rrf_score": 0.015384615384615385,
+      "cross_encoder_score": -1.5169709920883179,
+      "content_preview": "Gaming, including Xbox hardware and Xbox content and services, comprising first- and third-party content (including games and in-game content), Xbox Game Pass and other subscriptions, Xbox Cloud Gamin"
+    },
+    {
+      "rank": 15,
+      "chunk_id": "chk_59cb9169fe10dfee",
+      "document_id": "msft_fy25_q3_earnings",
+      "evidence_ids": [
+        "ev_083fd2bb",
+        "ev_0bfb33ea",
+        "ev_0dc96141",
+        "ev_0e23cac1",
+        "ev_122f0400",
+        "ev_18c9dbc5",
+        "ev_1a719a44",
+        "ev_204e6bcb",
+        "ev_2beed3d0",
+        "ev_3b4b93bd",
+        "ev_3d4b0681"
+      ],
+      "similarity": 0.795629406496363,
+      "dense_rank": 6,
+      "bm25_rank": null,
+      "rrf_score": 0.015151515151515152,
+      "cross_encoder_score": -0.5038889646530151,
+      "content_preview": "Investor Relations \ue70d\n\nEvery quarter Microsoft delivers hundreds of products, either as new releases, services, or enhancements to current products and services. These releases are a result of signific"
+    },
+    {
+      "rank": 16,
+      "chunk_id": "chk_ff7ab1007a2c22df",
+      "document_id": "msft_fy26_q1_investor",
+      "evidence_ids": [
+        "ev_9805df1b",
+        "ev_ad7cdc12",
+        "ev_c5dcfc37",
+        "ev_d223acb4"
+      ],
+      "similarity": null,
+      "dense_rank": null,
+      "bm25_rank": 8,
+      "rrf_score": 0.014705882352941176,
+      "cross_encoder_score": 0.1304304152727127,
+      "content_preview": "# Enterprise and Partner Services\n\nGrowth rates include non-GAAP CC growth (GAAP % / CC %).\n\nEnterprise and partner services revenue grew 5% (up 3% CC) with growth in Enterprise Support Services, part"
+    },
+    {
+      "rank": 17,
+      "chunk_id": "chk_85052d3034f7cac6",
+      "document_id": "msft_fy25_annual_annual",
+      "evidence_ids": [
+        "ev_a83e474a",
+        "ev_aab0439f",
+        "ev_ba3c4c3f",
+        "ev_c889bf48",
+        "ev_d5ffc722",
+        "ev_f840be8d"
+      ],
+      "similarity": null,
+      "dense_rank": null,
+      "bm25_rank": 11,
+      "rrf_score": 0.014084507042253521,
+      "cross_encoder_score": -6.733041763305664,
+      "content_preview": "Pricing changes and promotions, pricing variation that occurs when the mix of devices manufactured shifts from local and regional system builders to large multinational OEMs, and different pricing of "
+    },
+    {
+      "rank": 18,
+      "chunk_id": "chk_c9b5e459b7eec380",
+      "document_id": "msft_fy25_annual_annual",
+      "evidence_ids": [
+        "ev_101434fd"
+      ],
+      "similarity": null,
+      "dense_rank": null,
+      "bm25_rank": 12,
+      "rrf_score": 0.013888888888888888,
+      "cross_encoder_score": -0.22718513011932373,
+      "content_preview": "Xbox enables people to connect and share online gaming experiences that are accessible on Xbox consoles, Windows-enabled devices, and other devices. Xbox is designed to benefit users by providing acce"
+    },
+    {
+      "rank": 19,
+      "chunk_id": "chk_2013fdd8ad971787",
+      "document_id": "msft_fy26_q2_investor",
+      "evidence_ids": [
+        "ev_48a997ab",
+        "ev_5d7d927d",
+        "ev_7155a370",
+        "ev_7fd41b34",
+        "ev_953453ee",
+        "ev_b87630fd"
+      ],
+      "similarity": 0.763197345161914,
+      "dense_rank": 14,
+      "bm25_rank": null,
+      "rrf_score": 0.013513513513513514,
+      "cross_encoder_score": -0.8317774534225464,
+      "content_preview": "# Results\n\nOperating income grew 22% (up 19% CC) and operating margins increased driven by operating leverage and higher gross margins\n\n# FY26 Q2 Segment Overview: Productivity and Business Processes\n"
+    },
+    {
+      "rank": 20,
+      "chunk_id": "chk_dc24a837076d61c1",
+      "document_id": "msft_fy26_q4_investor",
+      "evidence_ids": [
+        "ev_08b88cb3"
+      ],
+      "similarity": null,
+      "dense_rank": null,
+      "bm25_rank": 14,
+      "rrf_score": 0.013513513513513514,
+      "cross_encoder_score": 0.5469595193862915,
+      "content_preview": "| Investor Metrics                                     | FY25 Q4     | FY26 Q1   | FY26 Q2   | FY26 Q3   | FY26 Q4   |\n|------------------------------------------------------|-------------|-----------"
+    }
+  ],
+  "ranked_chunks": [
+    {
+      "rank": 1,
+      "chunk_id": "chk_8e2569bc3bf7e0c1",
+      "document_id": "msft_fy26_q3_investor",
+      "evidence_ids": [
+        "ev_7832136e",
+        "ev_7d175042",
+        "ev_89027376",
+        "ev_96d7b7b9",
+        "ev_ad454490"
+      ],
+      "similarity": 0.785651709359686,
+      "dense_rank": 7,
+      "bm25_rank": 7,
+      "rrf_score": 0.029850746268656716,
+      "cross_encoder_score": 5.153370380401611,
+      "content_preview": "Search advertising revenue excluding traffic acquisition costs grew 12% (up 9% CC) driven by higher search volume and revenue per search, as well as continued benefit from third-party partnerships\n\nGr"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "chk_77e3603e2a4f8e1d",
+      "document_id": "msft_fy26_q1_investor",
+      "evidence_ids": [
+        "ev_63e1ec71"
+      ],
+      "similarity": 0.780737211042305,
+      "dense_rank": 10,
+      "bm25_rank": 2,
+      "rrf_score": 0.0304147465437788,
+      "cross_encoder_score": 3.4115729331970215,
+      "content_preview": "| Investor Metrics                                          | FY25 Q1   | FY25 Q2   | FY25 Q3   | FY25 Q4   | FY26 Q1   |\n|-----------------------------------------------------------|-----------|-----"
+    },
+    {
+      "rank": 3,
+      "chunk_id": "chk_47a2168df9dbe47c",
+      "document_id": "msft_fy26_q3_investor",
+      "evidence_ids": [
+        "ev_6e8f8c5d"
+      ],
+      "similarity": 0.774860243524271,
+      "dense_rank": 13,
+      "bm25_rank": 3,
+      "rrf_score": 0.029571646010002173,
+      "cross_encoder_score": 2.602224349975586,
+      "content_preview": "| Investor Metrics                                 | FY25 Q3   | FY25 Q4   | FY26 Q1   | FY26 Q2     | FY26 Q3     |\n|--------------------------------------------------|-----------|-----------|-------"
+    },
+    {
+      "rank": 4,
+      "chunk_id": "chk_a0ecee93cde37276",
+      "document_id": "msft_fy26_q2_investor",
+      "evidence_ids": [
+        "ev_3526e18f"
+      ],
+      "similarity": 0.775367429074585,
+      "dense_rank": 12,
+      "bm25_rank": 4,
+      "rrf_score": 0.029513888888888888,
+      "cross_encoder_score": 2.539508581161499,
+      "content_preview": "| Investor Metrics                                          | FY25 Q2   | FY25 Q3   | FY25 Q4   | FY26 Q1   | FY26 Q2     |\n|-----------------------------------------------------------|-----------|---"
+    },
+    {
+      "rank": 5,
+      "chunk_id": "chk_af55eb0ea5ff2163",
+      "document_id": "msft_fy26_q4_investor",
+      "evidence_ids": [
+        "ev_d51df7c7"
+      ],
+      "similarity": 0.781889775653523,
+      "dense_rank": 8,
+      "bm25_rank": 1,
+      "rrf_score": 0.031099324975891997,
+      "cross_encoder_score": 2.447178602218628,
+      "content_preview": "| Investor Metrics                                 | FY25 Q4   | FY26 Q1   | FY26 Q2     | FY26 Q3     | FY26 Q4   |\n|--------------------------------------------------|-----------|-----------|-------"
+    },
+    {
+      "rank": 6,
+      "chunk_id": "chk_173f4880b54933e6",
+      "document_id": "msft_fy26_q4_investor",
+      "evidence_ids": [
+        "ev_56124f3d",
+        "ev_732497e9",
+        "ev_8a1ff2e2"
+      ],
+      "similarity": 0.823440891876008,
+      "dense_rank": 2,
+      "bm25_rank": 9,
+      "rrf_score": 0.030621785881252923,
+      "cross_encoder_score": 2.088939666748047,
+      "content_preview": "XBOX content and services revenue declined 10% on a prior year comparable that benefited from strong first-party content performance\n\nGrowth rates include non-GAAP CC growth (GAAP % / CC %).\n\n# XBOX"
+    },
+    {
+      "rank": 7,
+      "chunk_id": "chk_fd872f3486f98899",
+      "document_id": "msft_fy25_annual_annual",
+      "evidence_ids": [
+        "ev_05ff9bb1",
+        "ev_15b300f0",
+        "ev_293fb68e",
+        "ev_35779430",
+        "ev_43b3f8ee",
+        "ev_4b5c8220",
+        "ev_5a0db63d",
+        "ev_5ad20fbb",
+        "ev_75153b55",
+        "ev_7643fe3e"
+      ],
+      "similarity": 0.779698040521384,
+      "dense_rank": 11,
+      "bm25_rank": 10,
+      "rrf_score": 0.028370221327967807,
+      "cross_encoder_score": 1.8735482692718506,
+      "content_preview": "Operating expenses increased $1.5 billion or 7% driven by investments in cloud and AI engineering.\n\nCost of revenue increased $2.8 billion or 14% driven by growth in Microsoft 365 Commercial cloud.\n\nG"
+    },
+    {
+      "rank": 8,
+      "chunk_id": "chk_c91910e5da935c1e",
+      "document_id": "msft_fy25_annual_annual",
+      "evidence_ids": [
+        "ev_c49fe40a",
+        "ev_d76fc0ba",
+        "ev_e1cbf4ea",
+        "ev_ef427e22",
+        "ev_fce59849",
+        "ev_069a3b14",
+        "ev_0bfdca38",
+        "ev_1e3f7acd"
+      ],
+      "similarity": 0.762187151648151,
+      "dense_rank": 15,
+      "bm25_rank": 6,
+      "rrf_score": 0.028484848484848488,
+      "cross_encoder_score": 0.9641605019569397,
+      "content_preview": "Fiscal Year 2025 Compared with Fiscal Year 2024\n\nXbox content and services revenue growth\n\nDiscussion & Analysis\n\n# Windows OEM and Devices revenue growth Annual Report 2025\n\nSearch and news advertisi"
+    },
+    {
+      "rank": 9,
+      "chunk_id": "chk_e32681319ef39961",
+      "document_id": "msft_fy25_q1_earnings",
+      "evidence_ids": [
+        "ev_a61a5406",
+        "ev_aa0ca6d5",
+        "ev_aa8120ce",
+        "ev_b3feab00",
+        "ev_b974aa92",
+        "ev_be1fda6d",
+        "ev_c3f7a642",
+        "ev_d4f52c83",
+        "ev_da0625d1",
+        "ev_dbcbefe3",
+        "ev_e4fbd70e",
+        "ev_e549992b"
+      ],
+      "similarity": 0.797269392257694,
+      "dense_rank": 5,
+      "bm25_rank": null,
+      "rrf_score": 0.015384615384615385,
+      "cross_encoder_score": 0.7743338346481323,
+      "content_preview": "GO\n\nDiluted earnings per share was $3.30 and increased 10%\n\nEvery quarter Microsoft delivers hundreds of products, either as new releases, services, or enhancements to current products and services. T"
+    },
+    {
+      "rank": 10,
+      "chunk_id": "chk_dc24a837076d61c1",
+      "document_id": "msft_fy26_q4_investor",
+      "evidence_ids": [
+        "ev_08b88cb3"
+      ],
+      "similarity": null,
+      "dense_rank": null,
+      "bm25_rank": 14,
+      "rrf_score": 0.013513513513513514,
+      "cross_encoder_score": 0.5469595193862915,
+      "content_preview": "| Investor Metrics                                     | FY25 Q4     | FY26 Q1   | FY26 Q2   | FY26 Q3   | FY26 Q4   |\n|------------------------------------------------------|-------------|-----------"
+    }
+  ],
+  "ground_truth_in_rrf_pool": true,
+  "ce_effect": "CE_WORSENED",
+  "latency": 0.8631954193115234,
+  "recall_at_1": 0,
+  "recall_at_5": 0,
+  "recall_at_10": 0,
+  "mrr": 0.0,
+  "first_relevant_chunk_rank": null
+}

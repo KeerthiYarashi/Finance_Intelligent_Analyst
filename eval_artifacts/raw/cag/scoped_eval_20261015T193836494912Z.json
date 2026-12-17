@@ -1,0 +1,18 @@
+{
+  "synthetic_smoke": false,
+  "retrieval_used": false,
+  "traces": [
+    {
+      "question": "What was Microsoft revenue in FY26 Q1?",
+      "error": "Complete scope needs 12060 tokens including output; context limit is 8192. No documents were truncated.",
+      "mode": "cag",
+      "fallback_used": false
+    },
+    {
+      "question": "What was Microsoft revenue in FY26 Q1?",
+      "error": "Complete scope needs 12060 tokens including output; context limit is 8192. No documents were truncated.",
+      "mode": "cag",
+      "fallback_used": false
+    }
+  ]
+}

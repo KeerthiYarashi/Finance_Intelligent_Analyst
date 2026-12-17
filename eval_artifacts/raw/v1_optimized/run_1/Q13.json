@@ -1,0 +1,480 @@
+{
+  "question_id": "Q13",
+  "run_id": 1,
+  "config": "v1_hybrid_no_ce",
+  "git_commit_hash": "1891c9a7395451dc8c686f5b110f49be8fa81d6e",
+  "timestamp": "2026-10-14T15:39:34.121134",
+  "query": "What did management say about AI strategy or investment?",
+  "category": "management_commentary",
+  "answerable": true,
+  "expected_answer": "CEO quotes about pushing AI frontier, AI business revenue run rate, investment in AI",
+  "acceptable_keywords": [
+    "AI",
+    "frontier",
+    "invest"
+  ],
+  "relevant_sources": [
+    "PressReleaseFY26Q1.pdf",
+    "PressReleaseFY26Q2.pdf",
+    "PressReleaseFY26Q3.pdf",
+    "PressReleaseFY26Q4.pdf"
+  ],
+  "required_quarters": [],
+  "analysis": {
+    "query": "What did management say about AI strategy or investment?",
+    "query_type": "FACTUAL",
+    "fiscal_periods": [],
+    "fiscal_periods_inferred": false,
+    "target_metrics": [],
+    "document_preference": "any",
+    "requires_calculation": false,
+    "requires_visual_reasoning": false,
+    "requires_multi_document": false,
+    "is_conversational": false,
+    "is_conceptual": false
+  },
+  "rewritten_query": "What did management say about AI strategy or investment?",
+  "retrieved_candidates_count": 20,
+  "retrieved_candidates": [
+    {
+      "rank": 1,
+      "chunk_id": "chk_349fb57c25eb614a",
+      "document_id": "msft_fy26_q4_earnings",
+      "source_file": "PressReleaseFY26Q4.pdf",
+      "page": 5,
+      "dense_rank": 10,
+      "bm25_rank": 2,
+      "rrf_score": 0.03345622119815668,
+      "content_preview": "Microsoft (Nasdaq \"MSFT\" @microsoft) creates platforms and tools powered by AI to deliver innovative solutions that meet"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "chk_817ccd2ed5ee5da3",
+      "document_id": "msft_fy25_annual_annual",
+      "source_file": "msft_fy25_annual_annual",
+      "page": 2,
+      "dense_rank": 1,
+      "bm25_rank": 19,
+      "rrf_score": 0.029051670471052088,
+      "content_preview": "Striking this balance is hard work, and few companies over the years have been able to do it. To succeed, we must contin"
+    },
+    {
+      "rank": 3,
+      "chunk_id": "chk_cfb8f133e3c57010",
+      "document_id": "msft_fy26_q2_earnings",
+      "source_file": "PressReleaseFY26Q2.pdf",
+      "page": 4,
+      "dense_rank": 20,
+      "bm25_rank": 16,
+      "rrf_score": 0.028223684210526317,
+      "content_preview": "# Selected Product and Service Revenue Constant Currency Reconciliation\n\nMicrosoft (Nasdaq \"MSFT\" @microsoft) creates pl"
+    },
+    {
+      "rank": 4,
+      "chunk_id": "chk_b5b3be36696138ac",
+      "document_id": "msft_fy25_annual_annual",
+      "source_file": "msft_fy25_annual_annual",
+      "page": 9,
+      "dense_rank": 19,
+      "bm25_rank": 6,
+      "rrf_score": 0.027809742999616416,
+      "content_preview": "What We Offer\n\nWe believe AI should be as empowering as it is powerful, and we're committed to designing and deploying A"
+    },
+    {
+      "rank": 5,
+      "chunk_id": "chk_25232ca2ab4864e7",
+      "document_id": "msft_fy25_q1_earnings",
+      "source_file": "msft_fy25_q1_earnings",
+      "page": 8,
+      "dense_rank": null,
+      "bm25_rank": 1,
+      "rrf_score": 0.018032786885245903,
+      "content_preview": "Flexible Payments\n\n\u56de\n\nin\n\nMicrosoft Store Promise\n\n$512.70\n\nAI for education\n\n$517.31\n\n# What's new\n\nQuotes delayed by u"
+    },
+    {
+      "rank": 6,
+      "chunk_id": "chk_b7514c8ae7f27c7b",
+      "document_id": "msft_fy26_q3_earnings",
+      "source_file": "PressReleaseFY26Q3.pdf",
+      "page": 1,
+      "dense_rank": 5,
+      "bm25_rank": null,
+      "rrf_score": 0.016923076923076926,
+      "content_preview": "\"We are focused on delivering cloud and AI infrastructure and solutions that empower every business to eval-max their ou"
+    },
+    {
+      "rank": 7,
+      "chunk_id": "chk_f494b30b570c1c08",
+      "document_id": "msft_fy25_q4_earnings",
+      "source_file": "msft_fy25_q4_earnings",
+      "page": 3,
+      "dense_rank": null,
+      "bm25_rank": 5,
+      "rrf_score": 0.016923076923076926,
+      "content_preview": "abuse of our advertising, professional, marketplace, or gaming platforms that may harm our reputation or user engagement"
+    },
+    {
+      "rank": 8,
+      "chunk_id": "chk_7fa20b808a2462a7",
+      "document_id": "msft_fy26_q3_earnings",
+      "source_file": "PressReleaseFY26Q3.pdf",
+      "page": 4,
+      "dense_rank": 6,
+      "bm25_rank": null,
+      "rrf_score": 0.01666666666666667,
+      "content_preview": "Microsoft (Nasdaq \"MSFT\" @microsoft) creates platforms and tools powered by AI to deliver innovative solutions that meet"
+    },
+    {
+      "rank": 9,
+      "chunk_id": "chk_023f3eb47596f2bd",
+      "document_id": "msft_fy25_q1_earnings",
+      "source_file": "msft_fy25_q1_earnings",
+      "page": 2,
+      "dense_rank": 7,
+      "bm25_rank": null,
+      "rrf_score": 0.016417910447761194,
+      "content_preview": "significant investments in products and services that may not achieve expected returns;\n\nabuse of our advertising, profe"
+    },
+    {
+      "rank": 10,
+      "chunk_id": "chk_580c28de531445de",
+      "document_id": "msft_fy26_q3_earnings",
+      "source_file": "PressReleaseFY26Q3.pdf",
+      "page": 5,
+      "dense_rank": null,
+      "bm25_rank": 7,
+      "rrf_score": 0.016417910447761194,
+      "content_preview": "damage to our reputation or our brands that may harm our business and results of operations;\n\nissues about the use of AI"
+    },
+    {
+      "rank": 11,
+      "chunk_id": "chk_cb72c0e5ee2c0489",
+      "document_id": "msft_fy25_q4_earnings",
+      "source_file": "msft_fy25_q4_earnings",
+      "page": 9,
+      "dense_rank": null,
+      "bm25_rank": 8,
+      "rrf_score": 0.016176470588235296,
+      "content_preview": "# What's new"
+    },
+    {
+      "rank": 12,
+      "chunk_id": "chk_810ea47997385d14",
+      "document_id": "msft_fy25_annual_annual",
+      "source_file": "msft_fy25_annual_annual",
+      "page": 6,
+      "dense_rank": 2,
+      "bm25_rank": null,
+      "rrf_score": 0.016129032258064516,
+      "content_preview": "# MARKET AND STOCKHOLDERS\n\n\"We helped billions become skilled in AI\"\n\nSatya Nadella Chairman and Chief Executive Officer"
+    },
+    {
+      "rank": 13,
+      "chunk_id": "chk_ea706a6cbf82cbad",
+      "document_id": "msft_fy25_annual_annual",
+      "source_file": "msft_fy25_annual_annual",
+      "page": 5,
+      "dense_rank": 3,
+      "bm25_rank": null,
+      "rrf_score": 0.015873015873015872,
+      "content_preview": "Our growth mindset is essential to our ability to continue leading this AI era. It enables us to innovate both within Mi"
+    },
+    {
+      "rank": 14,
+      "chunk_id": "chk_ab9c7000aef708cb",
+      "document_id": "msft_fy25_annual_annual",
+      "source_file": "msft_fy25_annual_annual",
+      "page": 6,
+      "dense_rank": null,
+      "bm25_rank": 3,
+      "rrf_score": 0.015873015873015872,
+      "content_preview": "I asked our team: What are you working on today that, 15 years from now, you will look back on and say, \"we got it right"
+    },
+    {
+      "rank": 15,
+      "chunk_id": "chk_9e5246b619153a7c",
+      "document_id": "msft_fy25_annual_annual",
+      "source_file": "msft_fy25_annual_annual",
+      "page": 5,
+      "dense_rank": 4,
+      "bm25_rank": null,
+      "rrf_score": 0.015625,
+      "content_preview": "In July, after we reported our earnings results-including surpassing $75 billion in annual Azure revenue for the first t"
+    },
+    {
+      "rank": 16,
+      "chunk_id": "chk_67cfdcc685885613",
+      "document_id": "msft_fy25_annual_annual",
+      "source_file": "msft_fy25_annual_annual",
+      "page": 32,
+      "dense_rank": null,
+      "bm25_rank": 4,
+      "rrf_score": 0.015625,
+      "content_preview": "Our consolidated financial statements and accompanying notes are prepared in accordance with GAAP. Preparing consolidate"
+    },
+    {
+      "rank": 17,
+      "chunk_id": "chk_7e65a2ec21e37d06",
+      "document_id": "msft_fy25_q1_earnings",
+      "source_file": "msft_fy25_q1_earnings",
+      "page": 1,
+      "dense_rank": 11,
+      "bm25_rank": null,
+      "rrf_score": 0.015492957746478875,
+      "content_preview": "\"AI-driven transformation is changing work, work artifacts, and workflow across every role, function, and business proce"
+    },
+    {
+      "rank": 18,
+      "chunk_id": "chk_2972d7b091759295",
+      "document_id": "msft_fy25_q3_earnings",
+      "source_file": "msft_fy25_q3_earnings",
+      "page": 9,
+      "dense_rank": null,
+      "bm25_rank": 11,
+      "rrf_score": 0.015492957746478875,
+      "content_preview": "# What's new\n\nExplore Microsoft products\n\nSurface Pro\n\nInvestors\n\nf\n\nConsumer Health Privacy\n\nDynamics 365"
+    },
+    {
+      "rank": 19,
+      "chunk_id": "chk_80c3e9145e4fe9ff",
+      "document_id": "msft_fy25_q4_earnings",
+      "source_file": "msft_fy25_q4_earnings",
+      "page": 3,
+      "dense_rank": 12,
+      "bm25_rank": null,
+      "rrf_score": 0.015277777777777779,
+      "content_preview": "significant investments in products and services that may not achieve expected returns;\n\ncyberattacks and security vulne"
+    },
+    {
+      "rank": 20,
+      "chunk_id": "chk_c2d09e18df1398ac",
+      "document_id": "msft_fy25_q3_earnings",
+      "source_file": "msft_fy25_q3_earnings",
+      "page": 2,
+      "dense_rank": null,
+      "bm25_rank": 12,
+      "rrf_score": 0.015277777777777779,
+      "content_preview": "# Three Months Ended March 31, 2025\n\n# Financial Performance Constant Currency Reconciliation\n\n# Segment Revenue Constan"
+    }
+  ],
+  "reranked_chunks": [
+    {
+      "rank": 1,
+      "chunk_id": "chk_349fb57c25eb614a",
+      "document_id": "msft_fy26_q4_earnings",
+      "source_file": "PressReleaseFY26Q4.pdf",
+      "page": 5,
+      "cross_encoder_score": null,
+      "content_preview": "Microsoft (Nasdaq \"MSFT\" @microsoft) creates platforms and tools powered by AI to deliver innovative solutions that meet"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "chk_817ccd2ed5ee5da3",
+      "document_id": "msft_fy25_annual_annual",
+      "source_file": "msft_fy25_annual_annual",
+      "page": 2,
+      "cross_encoder_score": null,
+      "content_preview": "Striking this balance is hard work, and few companies over the years have been able to do it. To succeed, we must contin"
+    },
+    {
+      "rank": 3,
+      "chunk_id": "chk_cfb8f133e3c57010",
+      "document_id": "msft_fy26_q2_earnings",
+      "source_file": "PressReleaseFY26Q2.pdf",
+      "page": 4,
+      "cross_encoder_score": null,
+      "content_preview": "# Selected Product and Service Revenue Constant Currency Reconciliation\n\nMicrosoft (Nasdaq \"MSFT\" @microsoft) creates pl"
+    },
+    {
+      "rank": 4,
+      "chunk_id": "chk_b5b3be36696138ac",
+      "document_id": "msft_fy25_annual_annual",
+      "source_file": "msft_fy25_annual_annual",
+      "page": 9,
+      "cross_encoder_score": null,
+      "content_preview": "What We Offer\n\nWe believe AI should be as empowering as it is powerful, and we're committed to designing and deploying A"
+    }
+  ],
+  "expanded_context": "SOURCE 1 [Directly Retrieved | Type: Audited Report / Press Release]\nEvidence IDs: ev_50f39a19, ev_5a889d56, ev_736d06ba, ev_95f9d605, ev_ac8ed071, ev_c51fae3c, ev_c9559c10, ev_cdf88c0f, ev_d3e410cb\nDocument: msft_fy26_q4_earnings\nPage: 5\nSection: None\nContent:\nMicrosoft (Nasdaq \"MSFT\" @microsoft) creates platforms and tools powered by AI to deliver innovative solutions that meet the evolving needs of our customers. The technology company is committed to making AI available broadly and doing so responsibly, with a mission to empower every person and every organization on the planet to achieve more.\n\n# Selected Product and Service Information Constant Currency Reconciliation\n\ndevelopment, delivery, and maintenance of competitive cloud-based and AI products and services that achieve broad customer adoption and sustainable revenue growth;\n\n# About Microsoft\n\nsignificant investments in products and services that may not achieve expected returns;\n\nsubstantial investments in cloud and AI strategy that depend on customer demand, technological developments, competitive dynamics, and regulatory condition;\n\n# Forward-Looking Statements\n\nThree Months Ended June 30,\n\nintense competition in all of our markets that could adversely affect our results of operations;\n\nSOURCE 2 [Directly Retrieved | Type: Financial Document]\nEvidence IDs: ev_d4fb6ce1, ev_e1ce7150\nDocument: msft_fy25_annual_annual\nPage: 2\nSection: None\nContent:\nStriking this balance is hard work, and few companies over the years have been able to do it. To succeed, we must continue to think in decades but execute in quarters, approaching each day with the humility and curiosity required to continuously improve, while being guided by our bold vision for the future.\n\nBut it is not some far off vision-we are already seeing what's possible when AI reaches the frontlines of human potential, helping small businesses become more productive, multinationals more competitive, nonprofits more effective, governments more efficient, and improving healthcare and education outcomes.\n\nSOURCE 3 [Directly Retrieved | Type: Audited Report / Press Release]\nEvidence IDs: ev_3fe7a81b, ev_3ff97c4e, ev_5852100f\nDocument: msft_fy26_q2_earnings\nPage: 4\nSection: None\nContent:\n# Selected Product and Service Revenue Constant Currency Reconciliation\n\nMicrosoft (Nasdaq \"MSFT\" @microsoft) creates platforms and tools powered by AI to deliver innovative solutions that meet the evolving needs of our customers. The technology company is committed to making AI available broadly and doing so responsibly, with a mission to empower every person and every organization on the planet to achieve more.\n\n# About Microsoft\n\nSOURCE 4 [Directly Retrieved | Type: Financial Document]\nEvidence IDs: ev_45490101, ev_7ba6051c, ev_84164462, ev_9642457d, ev_a2c6a822, ev_bcd2dabd, ev_c46376bc\nDocument: msft_fy25_annual_annual\nPage: 9\nSection: None\nContent:\nWhat We Offer\n\nWe believe AI should be as empowering as it is powerful, and we're committed to designing and deploying AI responsibly with safety and security from the outset.\n\n\" and \"Quantitative and Qualitative Disclosures About Market Risk\" in\n\nThe Ambitions That Drive Us\n\nDigital transformation and adoption of AI continues to revolutionize more business workstreams for organizations in every sector across the globe. For enterprises, digital technology empowers employees, optimizes operations, engages customers, and in some cases, changes the very core of products and services.\n\nWe develop and support a broad portfolio of technology solutions for individuals and businesses, focusing on secure, trusted, and innovative platforms and tools that meet evolving customer needs across cloud computing, productivity and collaboration, and personal computing. We strive to create opportunity, growth, and impact in every country around the world.\n\nReinvent productivity and business processes to help organizations and individuals work and collaborate more securely and efficiently.\n",
+  "sources": [
+    {
+      "chunk_id": "chk_349fb57c25eb614a",
+      "document_id": "msft_fy26_q4_earnings",
+      "file": "PressReleaseFY26Q4.pdf",
+      "page": 5,
+      "section": null,
+      "content": "Microsoft (Nasdaq \"MSFT\" @microsoft) creates platforms and tools powered by AI to deliver innovative solutions that meet the evolving needs of our customers. The technology company is committed to making AI available broadly and doing so responsibly, with a mission to empower every person and every organization on the planet to achieve more.\n\n# Selected Product and Service Information Constant Currency Reconciliation\n\ndevelopment, delivery, and maintenance of competitive cloud-based and AI products and services that achieve broad customer adoption and sustainable revenue growth;\n\n# About Microsoft\n\nsignificant investments in products and services that may not achieve expected returns;\n\nsubstantial investments in cloud and AI strategy that depend on customer demand, technological developments, competitive dynamics, and regulatory condition;\n\n# Forward-Looking Statements\n\nThree Months Ended June 30,\n\nintense competition in all of our markets that could adversely affect our results of operations;",
+      "evidence_ids": [
+        "ev_50f39a19",
+        "ev_5a889d56",
+        "ev_736d06ba",
+        "ev_95f9d605",
+        "ev_ac8ed071",
+        "ev_c51fae3c",
+        "ev_c9559c10",
+        "ev_cdf88c0f",
+        "ev_d3e410cb"
+      ]
+    },
+    {
+      "chunk_id": "chk_817ccd2ed5ee5da3",
+      "document_id": "msft_fy25_annual_annual",
+      "file": "msft_fy25_annual_annual.pdf",
+      "page": 2,
+      "section": null,
+      "content": "Striking this balance is hard work, and few companies over the years have been able to do it. To succeed, we must continue to think in decades but execute in quarters, approaching each day with the humility and curiosity required to continuously improve, while being guided by our bold vision for the future.\n\nBut it is not some far off vision-we are already seeing what's possible when AI reaches the frontlines of human potential, helping small businesses become more productive, multinationals more competitive, nonprofits more effective, governments more efficient, and improving healthcare and education outcomes.",
+      "evidence_ids": [
+        "ev_d4fb6ce1",
+        "ev_e1ce7150"
+      ]
+    },
+    {
+      "chunk_id": "chk_cfb8f133e3c57010",
+      "document_id": "msft_fy26_q2_earnings",
+      "file": "PressReleaseFY26Q2.pdf",
+      "page": 4,
+      "section": null,
+      "content": "# Selected Product and Service Revenue Constant Currency Reconciliation\n\nMicrosoft (Nasdaq \"MSFT\" @microsoft) creates platforms and tools powered by AI to deliver innovative solutions that meet the evolving needs of our customers. The technology company is committed to making AI available broadly and doing so responsibly, with a mission to empower every person and every organization on the planet to achieve more.\n\n# About Microsoft",
+      "evidence_ids": [
+        "ev_3fe7a81b",
+        "ev_3ff97c4e",
+        "ev_5852100f"
+      ]
+    },
+    {
+      "chunk_id": "chk_b5b3be36696138ac",
+      "document_id": "msft_fy25_annual_annual",
+      "file": "msft_fy25_annual_annual.pdf",
+      "page": 9,
+      "section": null,
+      "content": "What We Offer\n\nWe believe AI should be as empowering as it is powerful, and we're committed to designing and deploying AI responsibly with safety and security from the outset.\n\n\" and \"Quantitative and Qualitative Disclosures About Market Risk\" in\n\nThe Ambitions That Drive Us\n\nDigital transformation and adoption of AI continues to revolutionize more business workstreams for organizations in every sector across the globe. For enterprises, digital technology empowers employees, optimizes operations, engages customers, and in some cases, changes the very core of products and services.\n\nWe develop and support a broad portfolio of technology solutions for individuals and businesses, focusing on secure, trusted, and innovative platforms and tools that meet evolving customer needs across cloud computing, productivity and collaboration, and personal computing. We strive to create opportunity, growth, and impact in every country around the world.\n\nReinvent productivity and business processes to help organizations and individuals work and collaborate more securely and efficiently.",
+      "evidence_ids": [
+        "ev_45490101",
+        "ev_7ba6051c",
+        "ev_84164462",
+        "ev_9642457d",
+        "ev_a2c6a822",
+        "ev_bcd2dabd",
+        "ev_c46376bc"
+      ]
+    }
+  ],
+  "generated_answer": "Based on the provided context, management highlighted the following regarding AI strategy and investment:\n\n1.  **Commitment to Broad and Responsible Availability:** Microsoft is committed to making AI available broadly and doing so responsibly. The company\u2019s mission is to empower every person and every organization on the planet to achieve more (Source 1, Source 3).\n2.  **Strategic Focus on AI-Powered Platforms:** Microsoft creates platforms and tools powered by AI to deliver innovative solutions that meet the evolving needs of customers (Source 1, Source 3).\n3.  **Investment Risks and Dependencies:** Management noted that the company is making substantial investments in its cloud and AI strategy. These investments depend on customer demand, technological developments, competitive dynamics, and regulatory conditions (Source 1).\n4.  **Real-World Impact:** Management stated that they are already seeing the potential of AI reaching the frontlines of human potential, helping small businesses become more productive, multinationals more competitive, nonprofits more effective, and governments more efficient, while also improving healthcare and education outcomes (Source 2).\n5.  **Responsible Design:** The company is committed to designing and deploying AI responsibly with safety and security from the outset, believing AI should be as empowering as it is powerful (Source 4).",
+  "citations": [
+    {
+      "chunk_id": "chk_349fb57c25eb614a",
+      "document_id": "msft_fy26_q4_earnings",
+      "file": "PressReleaseFY26Q4.pdf",
+      "page": 5,
+      "section": null,
+      "content": "Microsoft (Nasdaq \"MSFT\" @microsoft) creates platforms and tools powered by AI to deliver innovative solutions that meet the evolving needs of our customers. The technology company is committed to making AI available broadly and doing so responsibly, with a mission to empower every person and every organization on the planet to achieve more.\n\n# Selected Product and Service Information Constant Currency Reconciliation\n\ndevelopment, delivery, and maintenance of competitive cloud-based and AI products and services that achieve broad customer adoption and sustainable revenue growth;\n\n# About Microsoft\n\nsignificant investments in products and services that may not achieve expected returns;\n\nsubstantial investments in cloud and AI strategy that depend on customer demand, technological developments, competitive dynamics, and regulatory condition;\n\n# Forward-Looking Statements\n\nThree Months Ended June 30,\n\nintense competition in all of our markets that could adversely affect our results of operations;",
+      "evidence_ids": [
+        "ev_50f39a19",
+        "ev_5a889d56",
+        "ev_736d06ba",
+        "ev_95f9d605",
+        "ev_ac8ed071",
+        "ev_c51fae3c",
+        "ev_c9559c10",
+        "ev_cdf88c0f",
+        "ev_d3e410cb"
+      ]
+    },
+    {
+      "chunk_id": "chk_817ccd2ed5ee5da3",
+      "document_id": "msft_fy25_annual_annual",
+      "file": "msft_fy25_annual_annual.pdf",
+      "page": 2,
+      "section": null,
+      "content": "Striking this balance is hard work, and few companies over the years have been able to do it. To succeed, we must continue to think in decades but execute in quarters, approaching each day with the humility and curiosity required to continuously improve, while being guided by our bold vision for the future.\n\nBut it is not some far off vision-we are already seeing what's possible when AI reaches the frontlines of human potential, helping small businesses become more productive, multinationals more competitive, nonprofits more effective, governments more efficient, and improving healthcare and education outcomes.",
+      "evidence_ids": [
+        "ev_d4fb6ce1",
+        "ev_e1ce7150"
+      ]
+    },
+    {
+      "chunk_id": "chk_cfb8f133e3c57010",
+      "document_id": "msft_fy26_q2_earnings",
+      "file": "PressReleaseFY26Q2.pdf",
+      "page": 4,
+      "section": null,
+      "content": "# Selected Product and Service Revenue Constant Currency Reconciliation\n\nMicrosoft (Nasdaq \"MSFT\" @microsoft) creates platforms and tools powered by AI to deliver innovative solutions that meet the evolving needs of our customers. The technology company is committed to making AI available broadly and doing so responsibly, with a mission to empower every person and every organization on the planet to achieve more.\n\n# About Microsoft",
+      "evidence_ids": [
+        "ev_3fe7a81b",
+        "ev_3ff97c4e",
+        "ev_5852100f"
+      ]
+    },
+    {
+      "chunk_id": "chk_b5b3be36696138ac",
+      "document_id": "msft_fy25_annual_annual",
+      "file": "msft_fy25_annual_annual.pdf",
+      "page": 9,
+      "section": null,
+      "content": "What We Offer\n\nWe believe AI should be as empowering as it is powerful, and we're committed to designing and deploying AI responsibly with safety and security from the outset.\n\n\" and \"Quantitative and Qualitative Disclosures About Market Risk\" in\n\nThe Ambitions That Drive Us\n\nDigital transformation and adoption of AI continues to revolutionize more business workstreams for organizations in every sector across the globe. For enterprises, digital technology empowers employees, optimizes operations, engages customers, and in some cases, changes the very core of products and services.\n\nWe develop and support a broad portfolio of technology solutions for individuals and businesses, focusing on secure, trusted, and innovative platforms and tools that meet evolving customer needs across cloud computing, productivity and collaboration, and personal computing. We strive to create opportunity, growth, and impact in every country around the world.\n\nReinvent productivity and business processes to help organizations and individuals work and collaborate more securely and efficiently.",
+      "evidence_ids": [
+        "ev_45490101",
+        "ev_7ba6051c",
+        "ev_84164462",
+        "ev_9642457d",
+        "ev_a2c6a822",
+        "ev_bcd2dabd",
+        "ev_c46376bc"
+      ]
+    }
+  ],
+  "validation": {
+    "status": "PASS",
+    "question": "What did management say about AI strategy or investment?",
+    "citation_results": [],
+    "numerical_validation": {
+      "status": "NOT_APPLICABLE"
+    },
+    "period_validation": {
+      "status": "PASS",
+      "issues": []
+    },
+    "evidence_grounding": "PASS",
+    "issues": [],
+    "validated_evidence_ids": [
+      "ev_a2c6a822",
+      "ev_ac8ed071",
+      "ev_50f39a19",
+      "ev_c9559c10",
+      "ev_d3e410cb",
+      "ev_84164462",
+      "ev_d4fb6ce1",
+      "ev_736d06ba",
+      "ev_9642457d",
+      "ev_c46376bc",
+      "ev_3fe7a81b",
+      "ev_c51fae3c",
+      "ev_7ba6051c",
+      "ev_5a889d56",
+      "ev_45490101",
+      "ev_3ff97c4e",
+      "ev_95f9d605",
+      "ev_5852100f",
+      "ev_e1ce7150",
+      "ev_bcd2dabd",
+      "ev_cdf88c0f"
+    ]
+  },
+  "retry_count": 0,
+  "abstention": {
+    "abstained": false,
+    "reason": "NONE",
+    "message": "",
+    "final_validation_status": "PASS",
+    "original_answer": "Based on the provided context, management highlighted the following regarding AI strategy and investment:\n\n1.  **Commitment to Broad and Responsible Availability:** Microsoft is committed to making AI available broadly and doing so responsibly. The company\u2019s mission is to empower every person and every organization on the planet to achieve more (Source 1, Source 3).\n2.  **Strategic Focus on AI-Powered Platforms:** Microsoft creates platforms and tools powered by AI to deliver innovative solutions that meet the evolving needs of customers (Source 1, Source 3).\n3.  **Investment Risks and Dependencies:** Management noted that the company is making substantial investments in its cloud and AI strategy. These investments depend on customer demand, technological developments, competitive dynamics, and regulatory conditions (Source 1).\n4.  **Real-World Impact:** Management stated that they are already seeing the potential of AI reaching the frontlines of human potential, helping small businesses become more productive, multinationals more competitive, nonprofits more effective, and governments more efficient, while also improving healthcare and education outcomes (Source 2).\n5.  **Responsible Design:** The company is committed to designing and deploying AI responsibly with safety and security from the outset, believing AI should be as empowering as it is powerful (Source 4)."
+  },
+  "is_abstained": false,
+  "latency": {
+    "retrieval": 2.893420696258545,
+    "reranking": 0.0,
+    "expansion": 1.094867467880249,
+    "generation": 2.8400962352752686,
+    "validation": 0.0,
+    "total": 6.8283843994140625
+  }
+}

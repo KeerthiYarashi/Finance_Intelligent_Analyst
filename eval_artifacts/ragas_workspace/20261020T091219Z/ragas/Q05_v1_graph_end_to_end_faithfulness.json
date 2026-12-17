@@ -1,0 +1,38 @@
+{
+  "id": "Q05",
+  "system": "v1_graph_end_to_end",
+  "metric": "faithfulness",
+  "trace_sha256": "515dcf016dfb484c93aa518b1dfc4e47649b2ed93c53e3d91fd3e0ff3c66dde5",
+  "score": null,
+  "status": "error",
+  "judge_calls": [
+    {
+      "status": "success",
+      "input_tokens": 624,
+      "output_tokens": 482,
+      "seconds": 1.5,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "634e032dee26a1a7c663fc3a393d2b3029933a855519c4e1aea07f9582bcf3ce",
+      "completion": "{\"statements\":[\"The provided context does not contain sufficient evidence to determine the annual revenue run rate of Microsoft\u2019s AI business.\",\"The provided sources contain financial data for commercial bookings growth.\",\"The provided sources contain financial data for commercial remaining performance obligation (RPO).\",\"The provided sources contain financial data for Microsoft Cloud revenue and growth.\",\"The provided sources contain financial data for Microsoft Cloud gross margin.\",\"The provided sources contain financial data for specific product line growth (Microsoft 365, LinkedIn, Dynamics 365).\",\"The provided sources contain financial data for general revenue highlights for FY25 Q1 (Productivity and Business Processes, Server products and cloud services).\",\"None of the tables or text excerpts explicitly state the revenue or run rate for Microsoft\u2019s AI business as a distinct line item.\",\"Microsoft Cloud revenue is provided, but it is not equivalent to the specific AI business revenue run rate.\",\"A verified figure for this specific metric cannot be provided based strictly on the provided context.\"]}",
+      "finish_reason": "stop"
+    },
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    },
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    },
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    }
+  ],
+  "human_review": false,
+  "error_class": "RateLimitError",
+  "wall_seconds": 133.98400000000038
+}

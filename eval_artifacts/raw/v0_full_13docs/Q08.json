@@ -1,0 +1,274 @@
+{
+  "question_id": "Q08",
+  "question": "Compare net income across all four quarters of FY26. Which quarter had the highest?",
+  "category": "cross_quarter_comparison",
+  "answerable": true,
+  "expected_answer": "Q2 had the highest net income at $38,458M. Q1: ~$27,747M, Q3: $31,778M, Q4: $35,766M",
+  "acceptable_keywords": [
+    "Q2",
+    "38,458",
+    "38.458",
+    "highest"
+  ],
+  "relevant_sources": [
+    "PressReleaseFY26Q1.pdf",
+    "PressReleaseFY26Q2.pdf",
+    "PressReleaseFY26Q3.pdf",
+    "PressReleaseFY26Q4.pdf"
+  ],
+  "relevant_pages": [
+    2,
+    3,
+    9,
+    10
+  ],
+  "required_quarters": [
+    "Q1",
+    "Q2",
+    "Q3",
+    "Q4"
+  ],
+  "generated_answer": "The provided context does not contain the net income figures for all four quarters of FY26.\n\nSpecifically:\n*   **FY26 Q4** (Three Months Ended June 30, 2026) and **FY26 Full Year** (Twelve Months Ended June 30, 2026) net income are available in [FY26_Q4_PressRelease.pdf, Page: 7]:\n    *   FY26 Q4 Net Income: $35,766 million\n    *   FY26 Full Year Net Income: $133,749 million\n*   **FY26 Q2** (Three Months Ended December 31, 2025) net income is **not** explicitly stated in the provided segment results table in [FY26_Q2_PressRelease.pdf, Page: 10]. The table only provides Revenue, Cost of revenue, Operating expenses, and Operating income for the segments.\n*   **FY26 Q1** and **FY26 Q3** net income figures are **not** present in any of the provided documents.\n\nTherefore, it is not possible to compare net income across all four quarters of FY26 or determine which quarter had the highest based solely on the provided context.\n\n**Information is not available in the uploaded documents.**",
+  "citations": [
+    {
+      "file": "FY25_Q4_PressRelease.pdf",
+      "page": 5,
+      "year": 2025,
+      "quarter": "Q4"
+    },
+    {
+      "file": "FY25_Q2_PressRelease.pdf",
+      "page": 5,
+      "year": 2025,
+      "quarter": "Q2"
+    },
+    {
+      "file": "FY26_Q4_PressRelease.pdf",
+      "page": 8,
+      "year": 2026,
+      "quarter": "Q4"
+    },
+    {
+      "file": "FY26_Q2_PressRelease.pdf",
+      "page": 11,
+      "year": 2026,
+      "quarter": "Q2"
+    }
+  ],
+  "retrieved_top20": [
+    {
+      "rank": 1,
+      "source": "FY25_Q1_PressRelease.pdf",
+      "page": 3,
+      "quarter": "Q1",
+      "year": 2025,
+      "score": 0.5695,
+      "snippet": "Three Months Ended \u00a0September 30, \u00a0 2024 2023 Other income (expense), net (283) 389 Income before income taxes 30,269 27"
+    },
+    {
+      "rank": 2,
+      "source": "FY26_Q1_PressRelease.pdf",
+      "page": 7,
+      "quarter": "Q1",
+      "year": 2026,
+      "score": 0.5684,
+      "snippet": "COMPREHENSIVE INCOME STATEMENTS  (In millions) (Unaudited)       Three Months Ended  September 30,     2025 2024  Net in"
+    },
+    {
+      "rank": 3,
+      "source": "FY25_Annual_Report.pdf",
+      "page": 49,
+      "quarter": "Annual",
+      "year": 2025,
+      "score": 0.5665,
+      "snippet": "\uedd9 \uedda \uedd9 \uedda $ $ $ $ $ $ $ $ $ $ $ $ $ $ $ $ $ $ $ $ $ $ $ $ $ $ $ Derivatives, net 282 0 Total 109,970 30,242 Scroll to view"
+    },
+    {
+      "rank": 4,
+      "source": "FY26_Q3_PressRelease.pdf",
+      "page": 6,
+      "quarter": "Q3",
+      "year": 2026,
+      "score": 0.5633,
+      "snippet": "Provision for income taxes 7,562    5,553    23,904    16,412   Net income  $31,778     $25,824     $97,983     $74,599 "
+    },
+    {
+      "rank": 5,
+      "source": "FY26_Q4_PressRelease.pdf",
+      "page": 7,
+      "quarter": "Q4",
+      "year": 2026,
+      "score": 0.5612,
+      "snippet": "Provision for income taxes 8,281    5,383    32,185    21,795   Net income $35,766    $27,233    $133,749    $101,832   "
+    },
+    {
+      "rank": 6,
+      "source": "FY26_Q3_PressRelease.pdf",
+      "page": 7,
+      "quarter": "Q3",
+      "year": 2026,
+      "score": 0.5583,
+      "snippet": "COMPREHENSIVE INCOME STATEMENTS  (In millions) (Unaudited)            Three Months Ended  March 31,   Nine Months Ended "
+    },
+    {
+      "rank": 7,
+      "source": "FY26_Q2_PressRelease.pdf",
+      "page": 7,
+      "quarter": "Q2",
+      "year": 2026,
+      "score": 0.5573,
+      "snippet": "COMPREHENSIVE INCOME STATEMENTS  (In millions) (Unaudited)            Three Months Ended  December 31,   Six Months Ende"
+    },
+    {
+      "rank": 8,
+      "source": "FY26_Q4_PressRelease.pdf",
+      "page": 8,
+      "quarter": "Q4",
+      "year": 2026,
+      "score": 0.5552,
+      "snippet": "COMPREHENSIVE INCOME STATEMENTS  (In millions) (Unaudited)            Three Months Ended  June 30,   Twelve Months Ended"
+    },
+    {
+      "rank": 9,
+      "source": "FY25_Q2_PressRelease.pdf",
+      "page": 3,
+      "quarter": "Q2",
+      "year": 2025,
+      "score": 0.5546,
+      "snippet": "Basic 7,435 7,432 7,434 7,431 Diluted 7,468 \u00a0 7,468 \u00a0 7,469 \u00a0 7,465 \u00a0 \u00a0 COMPREHENSIVE INCOME STATEMENTS (In millions) (U"
+    },
+    {
+      "rank": 10,
+      "source": "FY25_Annual_Report.pdf",
+      "page": 47,
+      "quarter": "Annual",
+      "year": 2025,
+      "score": 0.5538,
+      "snippet": "$ $ $ $ $ $ $ $ $ $ $ $ $ $ $ $ $ $ $ $ $ (In millions, except per share amounts) Year Ended June 30, 2025 2024 2023 Net"
+    },
+    {
+      "rank": 11,
+      "source": "FY26_Q2_PressRelease.pdf",
+      "page": 6,
+      "quarter": "Q2",
+      "year": 2026,
+      "score": 0.553,
+      "snippet": "Provision for income taxes 9,788    5,257    16,342    10,859   Net income $38,458    $24,108    $66,205    $48,775   Ea"
+    },
+    {
+      "rank": 12,
+      "source": "FY25_Q3_PressRelease.pdf",
+      "page": 6,
+      "quarter": "Q3",
+      "year": 2025,
+      "score": 0.5511,
+      "snippet": "Three Months Ended \u00a0March 31, Nine Months Ended \u00a0March 31, \u00a0 2025 \u00a0 2024 \u00a0 2025 \u00a0 2024 Purchases of investments (4,474) "
+    },
+    {
+      "rank": 13,
+      "source": "FY25_Q3_PressRelease.pdf",
+      "page": 3,
+      "quarter": "Q3",
+      "year": 2025,
+      "score": 0.5497,
+      "snippet": "Basic 7,434 7,431 7,434 7,431 Diluted 7,461 \u00a0 7,472 \u00a0 7,466 \u00a0 7,467 \u00a0 \u00a0 COMPREHENSIVE INCOME STATEMENTS (In millions) (U"
+    },
+    {
+      "rank": 14,
+      "source": "FY25_Q4_PressRelease.pdf",
+      "page": 3,
+      "quarter": "Q4",
+      "year": 2025,
+      "score": 0.5465,
+      "snippet": "Basic \u00a0$3.66 \u00a0$2.96 \u00a0$13.70 \u00a0$11.86 Diluted \u00a0$3.65 \u00a0$2.95 \u00a0$13.64 \u00a0$11.80 Weighted average shares outstanding: Basic 7,4"
+    },
+    {
+      "rank": 15,
+      "source": "FY25_Annual_Report.pdf",
+      "page": 35,
+      "quarter": "Annual",
+      "year": 2025,
+      "score": 0.5451,
+      "snippet": "$ $ $ $ $ $ $ $ $ $ $ $ $ $ $ Total revenue 281,724 245,122 211,915 Cost of revenue: Product 13,501 15,272 17,804 Servic"
+    },
+    {
+      "rank": 16,
+      "source": "FY25_Q4_PressRelease.pdf",
+      "page": 4,
+      "quarter": "Q4",
+      "year": 2025,
+      "score": 0.5449,
+      "snippet": "COMPREHENSIVE INCOME STATEMENTS (In millions) (Unaudited) Three Months Ended \u00a0June 30, Twelve Months Ended \u00a0June 30, \u00a0 2"
+    },
+    {
+      "rank": 17,
+      "source": "FY25_Annual_Report.pdf",
+      "page": 66,
+      "quarter": "Annual",
+      "year": 2025,
+      "score": 0.5336,
+      "snippet": "$ $ $ $ $ $ $ $ $ $ $ $ $ $ $ $ $ $ $ $ $ June 10, 2025 August 21, 2025 September 11, 2025 0.83 6,170 Total 3.32 24,678 "
+    },
+    {
+      "rank": 18,
+      "source": "FY25_Annual_Report.pdf",
+      "page": 48,
+      "quarter": "Annual",
+      "year": 2025,
+      "score": 0.5319,
+      "snippet": "$ $ $ $ $ $ $ $ $ $ $ $ $ $ $ $ $ $ $ $ $ $ $ $ $ $ $ (In millions) Year Ended June 30, 2025 2024 2023 Net realized gain"
+    },
+    {
+      "rank": 19,
+      "source": "FY26_Q2_PressRelease.pdf",
+      "page": 10,
+      "quarter": "Q2",
+      "year": 2026,
+      "score": 0.531,
+      "snippet": "SEGMENT RESULTS  (In millions) (Unaudited)                     Three Months Ended  December 31,    Six Months Ended  Dec"
+    },
+    {
+      "rank": 20,
+      "source": "FY25_Q2_PressRelease.pdf",
+      "page": 4,
+      "quarter": "Q2",
+      "year": 2025,
+      "score": 0.5299,
+      "snippet": "BALANCE SHEETS (In millions) (Unaudited) \u00a0 December 31, 2024 June 30, \u00a02024 Assets Current assets: Cash and cash equival"
+    }
+  ],
+  "reranked_top4": [
+    {
+      "source": "FY25_Q4_PressRelease.pdf",
+      "page": 4,
+      "quarter": "Q4",
+      "snippet": "COMPREHENSIVE INCOME STATEMENTS (In millions) (Unaudited) Three Months Ended \u00a0June 30, Twelve Months Ended \u00a0June 30, \u00a0 2"
+    },
+    {
+      "source": "FY25_Q2_PressRelease.pdf",
+      "page": 4,
+      "quarter": "Q2",
+      "snippet": "BALANCE SHEETS (In millions) (Unaudited) \u00a0 December 31, 2024 June 30, \u00a02024 Assets Current assets: Cash and cash equival"
+    },
+    {
+      "source": "FY26_Q4_PressRelease.pdf",
+      "page": 7,
+      "quarter": "Q4",
+      "snippet": "Provision for income taxes 8,281    5,383    32,185    21,795   Net income $35,766    $27,233    $133,749    $101,832   "
+    },
+    {
+      "source": "FY26_Q2_PressRelease.pdf",
+      "page": 10,
+      "quarter": "Q2",
+      "snippet": "SEGMENT RESULTS  (In millions) (Unaudited)                     Three Months Ended  December 31,    Six Months Ended  Dec"
+    }
+  ],
+  "latency": {
+    "retrieval": 0.057997703552246094,
+    "reranking": 3.8023767471313477,
+    "generation": 0.8927960395812988,
+    "total": 4.753170490264893
+  },
+  "git_commit_hash": "1891c9a7395451dc8c686f5b110f49be8fa81d6e",
+  "config": "v0_baseline_13docs"
+}

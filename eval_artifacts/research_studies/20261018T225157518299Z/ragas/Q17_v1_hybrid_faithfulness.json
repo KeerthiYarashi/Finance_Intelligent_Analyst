@@ -1,0 +1,12 @@
+{
+  "id": "Q17",
+  "system": "v1_hybrid",
+  "metric": "faithfulness",
+  "trace_sha256": "da055042c891bf8358bc8516e456e6110d0e2b3b59af15847db91b7ac2170ef9",
+  "score": null,
+  "status": "execution_error",
+  "judge_calls": [],
+  "human_review": false,
+  "reason": "Generator execution failed",
+  "wall_seconds": 0.0
+}

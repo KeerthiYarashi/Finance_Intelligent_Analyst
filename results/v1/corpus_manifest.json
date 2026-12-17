@@ -1,0 +1,26 @@
+[
+    {
+        "filename": "PressReleaseFY26Q1.pdf",
+        "relative_path": "finance-rag\\data\\PressReleaseFY26Q1.pdf",
+        "size_bytes": 300808,
+        "sha256": "b5fb8499568de38c3c8f1ca0c6fa59c5ffdb7c41c8ac054de2d82b7a704d0c11"
+    },
+    {
+        "filename": "PressReleaseFY26Q2.pdf",
+        "relative_path": "finance-rag\\data\\PressReleaseFY26Q2.pdf",
+        "size_bytes": 278070,
+        "sha256": "d9cc4e2ba522c8fb7850e0f1888ea76017cd4717324c6372d125a3ef1c006f19"
+    },
+    {
+        "filename": "PressReleaseFY26Q3.pdf",
+        "relative_path": "finance-rag\\data\\PressReleaseFY26Q3.pdf",
+        "size_bytes": 291767,
+        "sha256": "e64a57188d7344ba1f77e55f5a65958d117190bd85e2e6a65a8c5c93a7c255fa"
+    },
+    {
+        "filename": "PressReleaseFY26Q4.pdf",
+        "relative_path": "finance-rag\\data\\PressReleaseFY26Q4.pdf",
+        "size_bytes": 418962,
+        "sha256": "872cb2541545b2a4afa9c2e41e0bbc27d60ab2df07a51b2cf84eed576b679124"
+    }
+]

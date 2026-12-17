@@ -1,0 +1,52 @@
+{
+  "id": "Q01",
+  "system": "v1_graph",
+  "metric": "factual_correctness",
+  "trace_sha256": "9c1bc36aab4d52c20b75463d0fe05ab1720fb0400b2d227c90badbf8ea8995fb",
+  "score": 0.0,
+  "status": "scored",
+  "judge_calls": [
+    {
+      "status": "success",
+      "input_tokens": 399,
+      "output_tokens": 90,
+      "seconds": 0.75,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "29e8cd2a082401b79b9a08dc5a37774370ea8ee32b5a6dbe277adbadf30f6d10",
+      "completion": "{\"claims\":[\"$90.0\u202fbillion equals $90,007\u202fmillion.\"]}",
+      "finish_reason": "stop"
+    },
+    {
+      "status": "success",
+      "input_tokens": 482,
+      "output_tokens": 126,
+      "seconds": 0.8279999999995198,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "3bfe538afd2bdad23ac89023e8ac0599573d3718f81034ca16b998704fad16f2",
+      "completion": "{\n  \"claims\": [\n    \"Microsoft's total revenue in Q4 FY26 was $90.0 billion.\",\n    \"Microsoft's revenue increased 18% year over year in Q4 FY26 (17% in constant currency).\"\n  ]\n}",
+      "finish_reason": "stop"
+    },
+    {
+      "status": "success",
+      "input_tokens": 983,
+      "output_tokens": 150,
+      "seconds": 0.8589999999994689,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "36e0eebaea2c48edcc18af99add3d1dc6eee430e14a7bf6f5172b653892950bb",
+      "completion": "{\n  \"statements\": [\n    {\n      \"statement\": \"$90.0\u202fbillion equals $90,007\u202fmillion.\",\n      \"reason\": \"The context states the revenue is $90.0\u202fbillion, which equals $90,000\u202fmillion, not $90,007\u202fmillion; the statement cannot be inferred.\",\n      \"verdict\": 0\n    }\n  ]\n}",
+      "finish_reason": "stop"
+    },
+    {
+      "status": "success",
+      "input_tokens": 927,
+      "output_tokens": 202,
+      "seconds": 1.094000000000051,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "31194dc8208f0c983c7ce26ce968158548bbe7a2db12cd62576ba07073e20ab0",
+      "completion": "{\n  \"statements\": [\n    {\n      \"statement\": \"Microsoft's total revenue in Q4 FY26 was $90.0 billion.\",\n      \"reason\": \"The context only provides the figure $90.0 billion ($90,007 million) without specifying that it refers to Microsoft's total revenue in Q4 FY26, so this cannot be directly inferred.\",\n      \"verdict\": 0\n    },\n    {\n      \"statement\": \"Microsoft's revenue increased 18% year over year in Q4 FY26 (17% in constant currency).\",\n      \"reason\": \"The context does not contain any information about year\u2011over\u2011year growth percentages, so this statement cannot be inferred.\",\n      \"verdict\": 0\n    }\n  ]\n}",
+      "finish_reason": "stop"
+    }
+  ],
+  "human_review": false,
+  "wall_seconds": 25.89099999999962
+}

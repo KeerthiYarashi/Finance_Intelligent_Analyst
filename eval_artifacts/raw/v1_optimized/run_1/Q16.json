@@ -1,0 +1,451 @@
+{
+  "question_id": "Q16",
+  "run_id": 1,
+  "config": "v1_hybrid_no_ce",
+  "git_commit_hash": "1891c9a7395451dc8c686f5b110f49be8fa81d6e",
+  "timestamp": "2026-10-14T15:40:45.851706",
+  "query": "Was a per-share dividend amount and record date declared?",
+  "category": "abstention",
+  "answerable": false,
+  "expected_answer": "Not available \u2014 press releases mention total dividends but not per-share amounts or record dates",
+  "acceptable_keywords": [
+    "not available",
+    "not provided",
+    "not specified"
+  ],
+  "relevant_sources": [],
+  "required_quarters": [],
+  "analysis": {
+    "query": "Was a per-share dividend amount and record date declared?",
+    "query_type": "FACTUAL",
+    "fiscal_periods": [],
+    "fiscal_periods_inferred": false,
+    "target_metrics": [],
+    "document_preference": "any",
+    "requires_calculation": false,
+    "requires_visual_reasoning": false,
+    "requires_multi_document": false,
+    "is_conversational": false,
+    "is_conceptual": false
+  },
+  "rewritten_query": "Was a per-share dividend amount and record date declared?",
+  "retrieved_candidates_count": 20,
+  "retrieved_candidates": [
+    {
+      "rank": 1,
+      "chunk_id": "chk_11ce5177d5b662a0",
+      "document_id": "msft_fy25_annual_annual",
+      "source_file": "msft_fy25_annual_annual",
+      "page": 66,
+      "dense_rank": 1,
+      "bm25_rank": 1,
+      "rrf_score": 0.03770491803278688,
+      "content_preview": "| Declaration Date   | Record Date       | Payment Date      | Dividend Per Share   | Amount        |\n|-----------------"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "chk_b1113666f5c459ad",
+      "document_id": "msft_fy25_annual_annual",
+      "source_file": "msft_fy25_annual_annual",
+      "page": 7,
+      "dense_rank": 2,
+      "bm25_rank": 3,
+      "rrf_score": 0.036802355350742444,
+      "content_preview": "| Declaration Date   | Record Date       | Payment Date       | Dividend Per Share   | Amount        |\n|----------------"
+    },
+    {
+      "rank": 3,
+      "chunk_id": "chk_d801ae8bf6197f95",
+      "document_id": "msft_fy25_annual_annual",
+      "source_file": "msft_fy25_annual_annual",
+      "page": 66,
+      "dense_rank": 3,
+      "bm25_rank": 2,
+      "rrf_score": 0.03200204813108039,
+      "content_preview": "Our Board of Directors declared the following dividends:\n\n# Dividends\n\nThe following table summarizes the changes in acc"
+    },
+    {
+      "rank": 4,
+      "chunk_id": "chk_990f72efc8d0772a",
+      "document_id": "msft_fy25_annual_annual",
+      "source_file": "msft_fy25_annual_annual",
+      "page": 31,
+      "dense_rank": 5,
+      "bm25_rank": 5,
+      "rrf_score": 0.03076923076923077,
+      "content_preview": "During fiscal years 2025 and 2024, our Board of Directors declared dividends totaling $24.7 billion and $22.3 billion, r"
+    },
+    {
+      "rank": 5,
+      "chunk_id": "chk_f9a25f9845ffccfa",
+      "document_id": "msft_fy25_annual_annual",
+      "source_file": "msft_fy25_annual_annual",
+      "page": 7,
+      "dense_rank": 9,
+      "bm25_rank": 4,
+      "rrf_score": 0.030117753623188408,
+      "content_preview": "All repurchases were made using cash resources. Shares repurchased during the fourth quarter of fiscal year 2025 were un"
+    },
+    {
+      "rank": 6,
+      "chunk_id": "chk_7213e349cbaa2d5e",
+      "document_id": "msft_fy25_annual_annual",
+      "source_file": "msft_fy25_annual_annual",
+      "page": 7,
+      "dense_rank": 4,
+      "bm25_rank": 11,
+      "rrf_score": 0.029709507042253523,
+      "content_preview": "Our Board of Directors declared the following dividends:\n\n# Among Microsoft Corporation, the S&P 500 Index and the NASDA"
+    },
+    {
+      "rank": 7,
+      "chunk_id": "chk_82491fc118dabf94",
+      "document_id": "msft_fy25_annual_annual",
+      "source_file": "msft_fy25_annual_annual",
+      "page": 65,
+      "dense_rank": 11,
+      "bm25_rank": 20,
+      "rrf_score": 0.02658450704225352,
+      "content_preview": "# NOTE 14 - CONTINGENCIES\n\nThe following table outlines maturities of our lease liabilities as of June 30, 2025:\n\nIrish "
+    },
+    {
+      "rank": 8,
+      "chunk_id": "chk_0920c7f2b5601118",
+      "document_id": "msft_fy25_annual_annual",
+      "source_file": "msft_fy25_annual_annual",
+      "page": 39,
+      "dense_rank": 7,
+      "bm25_rank": null,
+      "rrf_score": 0.01716417910447761,
+      "content_preview": "| (In millions, except per share amounts) Year Ended June 30,   | 2025      | 2024     | 2023     |\n|-------------------"
+    },
+    {
+      "rank": 9,
+      "chunk_id": "chk_4c3ac3ce0b17f60d",
+      "document_id": "msft_fy25_q3_earnings",
+      "source_file": "msft_fy25_q3_earnings",
+      "page": 6,
+      "dense_rank": 8,
+      "bm25_rank": null,
+      "rrf_score": 0.016911764705882352,
+      "content_preview": "|                                            | March 31, 2025   | June 30, 2024   |\n|-----------------------------------"
+    },
+    {
+      "rank": 10,
+      "chunk_id": "chk_e341d50f89a663cf",
+      "document_id": "msft_fy25_annual_annual",
+      "source_file": "msft_fy25_annual_annual",
+      "page": 68,
+      "dense_rank": 10,
+      "bm25_rank": null,
+      "rrf_score": 0.016428571428571428,
+      "content_preview": "| Year Ended June 30,                     | 2025          | 2024          | 2023          |\n|---------------------------"
+    },
+    {
+      "rank": 11,
+      "chunk_id": "chk_9f45af261f729298",
+      "document_id": "msft_fy25_annual_annual",
+      "source_file": "msft_fy25_annual_annual",
+      "page": 66,
+      "dense_rank": 13,
+      "bm25_rank": null,
+      "rrf_score": 0.015753424657534244,
+      "content_preview": "| (In millions)       |   Shares | Amount   |   Shares | Amount   |   Shares | Amount   |\n|---------------------|-------"
+    },
+    {
+      "rank": 12,
+      "chunk_id": "chk_16d9dc9619a3c542",
+      "document_id": "msft_fy25_annual_annual",
+      "source_file": "msft_fy25_annual_annual",
+      "page": 7,
+      "dense_rank": 14,
+      "bm25_rank": null,
+      "rrf_score": 0.01554054054054054,
+      "content_preview": "| (In millions)       |   Shares | Amount   |   Shares | Amount   |   Shares | Amount   |\n|---------------------|-------"
+    },
+    {
+      "rank": 13,
+      "chunk_id": "chk_3b1ed27f7e50b8db",
+      "document_id": "msft_fy25_q4_earnings",
+      "source_file": "msft_fy25_q4_earnings",
+      "page": 8,
+      "dense_rank": 12,
+      "bm25_rank": null,
+      "rrf_score": 0.015277777777777779,
+      "content_preview": "XBRL \ue76c\n\n10K\n\nSegment Results\ue76c\n\nFinancial Statements \ue76c\n\nCustomer & Partner Highlights\ue76c\n\nWe have recast certain prior peri"
+    },
+    {
+      "rank": 14,
+      "chunk_id": "chk_ab9c7000aef708cb",
+      "document_id": "msft_fy25_annual_annual",
+      "source_file": "msft_fy25_annual_annual",
+      "page": 6,
+      "dense_rank": 6,
+      "bm25_rank": null,
+      "rrf_score": 0.015151515151515152,
+      "content_preview": "I asked our team: What are you working on today that, 15 years from now, you will look back on and say, \"we got it right"
+    },
+    {
+      "rank": 15,
+      "chunk_id": "chk_c36d6a20632873e2",
+      "document_id": "msft_fy25_annual_annual",
+      "source_file": "msft_fy25_annual_annual",
+      "page": 79,
+      "dense_rank": null,
+      "bm25_rank": 6,
+      "rrf_score": 0.015151515151515152,
+      "content_preview": "Computershare also administers a direct stock purchase plan and a dividend reinvestment program for the company.\n\nDate: "
+    },
+    {
+      "rank": 16,
+      "chunk_id": "chk_1a443fb49a133bb8",
+      "document_id": "msft_fy25_annual_annual",
+      "source_file": "msft_fy25_annual_annual",
+      "page": 68,
+      "dense_rank": 16,
+      "bm25_rank": null,
+      "rrf_score": 0.01513157894736842,
+      "content_preview": "|                                      | Shares    |   Weighted Average Grant-Date Fair Value |\n|-----------------------"
+    },
+    {
+      "rank": 17,
+      "chunk_id": "chk_d13cdf4059014f77",
+      "document_id": "msft_fy25_annual_annual",
+      "source_file": "msft_fy25_annual_annual",
+      "page": 42,
+      "dense_rank": null,
+      "bm25_rank": 7,
+      "rrf_score": 0.014925373134328358,
+      "content_preview": "Judgment is required to determine the SSP for each distinct performance obligation. We use a single amount to estimate S"
+    },
+    {
+      "rank": 18,
+      "chunk_id": "chk_81d1192896605f67",
+      "document_id": "msft_fy25_annual_annual",
+      "source_file": "msft_fy25_annual_annual",
+      "page": 2,
+      "dense_rank": null,
+      "bm25_rank": 8,
+      "rrf_score": 0.014705882352941176,
+      "content_preview": "Fifty years after our founding, Microsoft is once again at the heart of a generational moment in technology as we find o"
+    },
+    {
+      "rank": 19,
+      "chunk_id": "chk_26a0615694e0d15a",
+      "document_id": "msft_fy25_q4_earnings",
+      "source_file": "msft_fy25_q4_earnings",
+      "page": 2,
+      "dense_rank": 19,
+      "bm25_rank": null,
+      "rrf_score": 0.014556962025316455,
+      "content_preview": "| ($ in millions, except per share amounts)   | Revenue   | Operating Income   | Net Income   | Diluted Earnings per Sha"
+    },
+    {
+      "rank": 20,
+      "chunk_id": "chk_c9645461b1267da6",
+      "document_id": "msft_fy25_annual_annual",
+      "source_file": "msft_fy25_annual_annual",
+      "page": 42,
+      "dense_rank": null,
+      "bm25_rank": 9,
+      "rrf_score": 0.014492753623188406,
+      "content_preview": "Our hardware is generally highly dependent on, and interrelated with, the underlying operating system and cannot functio"
+    }
+  ],
+  "reranked_chunks": [
+    {
+      "rank": 1,
+      "chunk_id": "chk_11ce5177d5b662a0",
+      "document_id": "msft_fy25_annual_annual",
+      "source_file": "msft_fy25_annual_annual",
+      "page": 66,
+      "cross_encoder_score": null,
+      "content_preview": "| Declaration Date   | Record Date       | Payment Date      | Dividend Per Share   | Amount        |\n|-----------------"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "chk_b1113666f5c459ad",
+      "document_id": "msft_fy25_annual_annual",
+      "source_file": "msft_fy25_annual_annual",
+      "page": 7,
+      "cross_encoder_score": null,
+      "content_preview": "| Declaration Date   | Record Date       | Payment Date       | Dividend Per Share   | Amount        |\n|----------------"
+    },
+    {
+      "rank": 3,
+      "chunk_id": "chk_d801ae8bf6197f95",
+      "document_id": "msft_fy25_annual_annual",
+      "source_file": "msft_fy25_annual_annual",
+      "page": 66,
+      "cross_encoder_score": null,
+      "content_preview": "Our Board of Directors declared the following dividends:\n\n# Dividends\n\nThe following table summarizes the changes in acc"
+    },
+    {
+      "rank": 4,
+      "chunk_id": "chk_990f72efc8d0772a",
+      "document_id": "msft_fy25_annual_annual",
+      "source_file": "msft_fy25_annual_annual",
+      "page": 31,
+      "cross_encoder_score": null,
+      "content_preview": "During fiscal years 2025 and 2024, our Board of Directors declared dividends totaling $24.7 billion and $22.3 billion, r"
+    }
+  ],
+  "expanded_context": "SOURCE 1 [Directly Retrieved | Type: Primary Financial Table]\nEvidence IDs: ev_b4809cc0\nDocument: msft_fy25_annual_annual\nPage: 66\nSection: None\nContent:\n| Declaration Date   | Record Date       | Payment Date      | Dividend Per Share   | Amount        |\n|--------------------|-------------------|-------------------|----------------------|---------------|\n| Fiscal Year 2025   |                   |                   |                      | (In millions) |\n| September 16, 2024 | November 21, 2024 | December 12, 2024 | $ 0.83               | $ 6,170       |\n| December 3, 2024   | February 20, 2025 | March 13, 2025    | 0.83                 | 6,169         |\n| March 11, 2025     | May 15, 2025      | June 12, 2025     | 0.83                 | 6,169         |\n\nSOURCE 2 [Directly Retrieved | Type: Primary Financial Table]\nEvidence IDs: ev_d125e2f2\nDocument: msft_fy25_annual_annual\nPage: 7\nSection: None\nContent:\n| Declaration Date   | Record Date       | Payment Date       | Dividend Per Share   | Amount        |\n|--------------------|-------------------|--------------------|----------------------|---------------|\n| Fiscal Year 2025   |                   |                    |                      | (In millions) |\n| September 16, 2024 | November 21, 2024 | December 12, 2024  | $ 0.83               | $ 6,170       |\n| December 3, 2024   | February 20, 2025 | March 13, 2025     | 0.83                 | 6,169         |\n| March 11, 2025     | May 15, 2025      | June 12, 2025      | 0.83                 | 6,169         |\n| June 10, 2025      | August 21, 2025   | September 11, 2025 | 0.83                 | 6,170         |\n| Total              |                   |                    | $ 3.32               | $ 24,678      |\n| Fiscal Year 2024   |                   |                    |                      |               |\n| September 19, 2023 | November 16, 2023 | December 14, 2023  | $ 0.75               | $ 5,574       |\n| November 28, 2023  | February 15, 2024 | March 14, 2024     | 0.75                 | 5,573         |\n| March 12, 2024     | May 16, 2024      | June 13, 2024      | 0.75                 | 5,574         |\n| June 12, 2024      | August 15, 2024   | September 12, 2024 | 0.75                 | 5,574         |\n| Total              |                   |                    | $ 3.00               | $ 22,295      |\n\nSOURCE 3 [Directly Retrieved | Type: Financial Document]\nEvidence IDs: ev_ccd55801, ev_db2a0751, ev_0fa1254f, ev_1c1cf93e, ev_45e39a3c, ev_753c2f81, ev_774029bb\nDocument: msft_fy25_annual_annual\nPage: 66\nSection: None\nContent:\nOur Board of Directors declared the following dividends:\n\n# Dividends\n\nThe following table summarizes the changes in accumulated other comprehensive income (loss) by component:\n\nSeptember 11, 2025\n\n6,170\n\n# NOTE 16 - ACCUMULATED OTHER COMPREHENSIVE INCOME (LOSS)\n\nThe dividend declared on June 10, 2025 was included in other current liabilities as of June 30, 2025.\n\nSOURCE 4 [Directly Retrieved | Type: Financial Document]\nEvidence IDs: ev_e562d42e, ev_eb075c8d, ev_083cf7cb, ev_1de67653\nDocument: msft_fy25_annual_annual\nPage: 31\nSection: None\nContent:\nDuring fiscal years 2025 and 2024, our Board of Directors declared dividends totaling $24.7 billion and $22.3 billion, respectively. We intend to continue returning capital to shareholders in the form of dividends, subject to declaration by our Board of Directors. Refer to Note 15 - Stockholders' Equity of the Notes to Financial Statements.\n\n# Share Repurchases\n\n# Microsoft Experience Centers, and certain equipment. We have not engaged in any related party transactions Annual Report 2025\n\nOur products are generally sold with a right of return, we may provide other credits or incentives, and in certain instances we estimate customer usage of our products and services, which are accounted for as variable consideration when determining the amount of revenue to recognize. Returns and credits are estimated at contract inception and updated at the end of each reporting period if additional information becomes available. Changes to our estimated variable consideration were not material for the periods presented.\n",
+  "sources": [
+    {
+      "chunk_id": "chk_11ce5177d5b662a0",
+      "document_id": "msft_fy25_annual_annual",
+      "file": "msft_fy25_annual_annual.pdf",
+      "page": 66,
+      "section": null,
+      "content": "| Declaration Date   | Record Date       | Payment Date      | Dividend Per Share   | Amount        |\n|--------------------|-------------------|-------------------|----------------------|---------------|\n| Fiscal Year 2025   |                   |                   |                      | (In millions) |\n| September 16, 2024 | November 21, 2024 | December 12, 2024 | $ 0.83               | $ 6,170       |\n| December 3, 2024   | February 20, 2025 | March 13, 2025    | 0.83                 | 6,169         |\n| March 11, 2025     | May 15, 2025      | June 12, 2025     | 0.83                 | 6,169         |",
+      "evidence_ids": [
+        "ev_b4809cc0"
+      ]
+    },
+    {
+      "chunk_id": "chk_b1113666f5c459ad",
+      "document_id": "msft_fy25_annual_annual",
+      "file": "msft_fy25_annual_annual.pdf",
+      "page": 7,
+      "section": null,
+      "content": "| Declaration Date   | Record Date       | Payment Date       | Dividend Per Share   | Amount        |\n|--------------------|-------------------|--------------------|----------------------|---------------|\n| Fiscal Year 2025   |                   |                    |                      | (In millions) |\n| September 16, 2024 | November 21, 2024 | December 12, 2024  | $ 0.83               | $ 6,170       |\n| December 3, 2024   | February 20, 2025 | March 13, 2025     | 0.83                 | 6,169         |\n| March 11, 2025     | May 15, 2025      | June 12, 2025      | 0.83                 | 6,169         |\n| June 10, 2025      | August 21, 2025   | September 11, 2025 | 0.83                 | 6,170         |\n| Total              |                   |                    | $ 3.32               | $ 24,678      |\n| Fiscal Year 2024   |                   |                    |                      |               |\n| September 19, 2023 | November 16, 2023 | December 14, 2023  | $ 0.75               | $ 5,574       |\n| November 28, 2023  | February 15, 2024 | March 14, 2024     | 0.75                 | 5,573         |\n| March 12, 2024     | May 16, 2024      | June 13, 2024      | 0.75                 | 5,574         |\n| June 12, 2024      | August 15, 2024   | September 12, 2024 | 0.75                 | 5,574         |\n| Total              |                   |                    | $ 3.00               | $ 22,295      |",
+      "evidence_ids": [
+        "ev_d125e2f2"
+      ]
+    },
+    {
+      "chunk_id": "chk_d801ae8bf6197f95",
+      "document_id": "msft_fy25_annual_annual",
+      "file": "msft_fy25_annual_annual.pdf",
+      "page": 66,
+      "section": null,
+      "content": "Our Board of Directors declared the following dividends:\n\n# Dividends\n\nThe following table summarizes the changes in accumulated other comprehensive income (loss) by component:\n\nSeptember 11, 2025\n\n6,170\n\n# NOTE 16 - ACCUMULATED OTHER COMPREHENSIVE INCOME (LOSS)\n\nThe dividend declared on June 10, 2025 was included in other current liabilities as of June 30, 2025.",
+      "evidence_ids": [
+        "ev_ccd55801",
+        "ev_db2a0751",
+        "ev_0fa1254f",
+        "ev_1c1cf93e",
+        "ev_45e39a3c",
+        "ev_753c2f81",
+        "ev_774029bb"
+      ]
+    },
+    {
+      "chunk_id": "chk_990f72efc8d0772a",
+      "document_id": "msft_fy25_annual_annual",
+      "file": "msft_fy25_annual_annual.pdf",
+      "page": 31,
+      "section": null,
+      "content": "During fiscal years 2025 and 2024, our Board of Directors declared dividends totaling $24.7 billion and $22.3 billion, respectively. We intend to continue returning capital to shareholders in the form of dividends, subject to declaration by our Board of Directors. Refer to Note 15 - Stockholders' Equity of the Notes to Financial Statements.\n\n# Share Repurchases\n\n# Microsoft Experience Centers, and certain equipment. We have not engaged in any related party transactions Annual Report 2025\n\nOur products are generally sold with a right of return, we may provide other credits or incentives, and in certain instances we estimate customer usage of our products and services, which are accounted for as variable consideration when determining the amount of revenue to recognize. Returns and credits are estimated at contract inception and updated at the end of each reporting period if additional information becomes available. Changes to our estimated variable consideration were not material for the periods presented.",
+      "evidence_ids": [
+        "ev_e562d42e",
+        "ev_eb075c8d",
+        "ev_083cf7cb",
+        "ev_1de67653"
+      ]
+    }
+  ],
+  "generated_answer": "Yes, a per-share dividend amount and record date were declared.\n\nAccording to the primary financial tables in the Microsoft FY25 Annual Report (Source 2), the Board of Directors declared four quarterly dividends for Fiscal Year 2025, each with a specific per-share amount and record date:\n\n1.  **$0.83 per share**, Record Date: **November 21, 2024** (Declared September 16, 2024)\n2.  **$0.83 per share**, Record Date: **February 20, 2025** (Declared December 3, 2024)\n3.  **$0.83 per share**, Record Date: **May 15, 2025** (Declared March 11, 2025)\n4.  **$0.83 per share**, Record Date: **August 21, 2025** (Declared June 10, 2025)\n\nThe total dividend per share for Fiscal Year 2025 was **$3.32**.",
+  "citations": [
+    {
+      "chunk_id": "chk_11ce5177d5b662a0",
+      "document_id": "msft_fy25_annual_annual",
+      "file": "msft_fy25_annual_annual.pdf",
+      "page": 66,
+      "section": null,
+      "content": "| Declaration Date   | Record Date       | Payment Date      | Dividend Per Share   | Amount        |\n|--------------------|-------------------|-------------------|----------------------|---------------|\n| Fiscal Year 2025   |                   |                   |                      | (In millions) |\n| September 16, 2024 | November 21, 2024 | December 12, 2024 | $ 0.83               | $ 6,170       |\n| December 3, 2024   | February 20, 2025 | March 13, 2025    | 0.83                 | 6,169         |\n| March 11, 2025     | May 15, 2025      | June 12, 2025     | 0.83                 | 6,169         |",
+      "evidence_ids": [
+        "ev_b4809cc0"
+      ]
+    },
+    {
+      "chunk_id": "chk_b1113666f5c459ad",
+      "document_id": "msft_fy25_annual_annual",
+      "file": "msft_fy25_annual_annual.pdf",
+      "page": 7,
+      "section": null,
+      "content": "| Declaration Date   | Record Date       | Payment Date       | Dividend Per Share   | Amount        |\n|--------------------|-------------------|--------------------|----------------------|---------------|\n| Fiscal Year 2025   |                   |                    |                      | (In millions) |\n| September 16, 2024 | November 21, 2024 | December 12, 2024  | $ 0.83               | $ 6,170       |\n| December 3, 2024   | February 20, 2025 | March 13, 2025     | 0.83                 | 6,169         |\n| March 11, 2025     | May 15, 2025      | June 12, 2025      | 0.83                 | 6,169         |\n| June 10, 2025      | August 21, 2025   | September 11, 2025 | 0.83                 | 6,170         |\n| Total              |                   |                    | $ 3.32               | $ 24,678      |\n| Fiscal Year 2024   |                   |                    |                      |               |\n| September 19, 2023 | November 16, 2023 | December 14, 2023  | $ 0.75               | $ 5,574       |\n| November 28, 2023  | February 15, 2024 | March 14, 2024     | 0.75                 | 5,573         |\n| March 12, 2024     | May 16, 2024      | June 13, 2024      | 0.75                 | 5,574         |\n| June 12, 2024      | August 15, 2024   | September 12, 2024 | 0.75                 | 5,574         |\n| Total              |                   |                    | $ 3.00               | $ 22,295      |",
+      "evidence_ids": [
+        "ev_d125e2f2"
+      ]
+    },
+    {
+      "chunk_id": "chk_d801ae8bf6197f95",
+      "document_id": "msft_fy25_annual_annual",
+      "file": "msft_fy25_annual_annual.pdf",
+      "page": 66,
+      "section": null,
+      "content": "Our Board of Directors declared the following dividends:\n\n# Dividends\n\nThe following table summarizes the changes in accumulated other comprehensive income (loss) by component:\n\nSeptember 11, 2025\n\n6,170\n\n# NOTE 16 - ACCUMULATED OTHER COMPREHENSIVE INCOME (LOSS)\n\nThe dividend declared on June 10, 2025 was included in other current liabilities as of June 30, 2025.",
+      "evidence_ids": [
+        "ev_ccd55801",
+        "ev_db2a0751",
+        "ev_0fa1254f",
+        "ev_1c1cf93e",
+        "ev_45e39a3c",
+        "ev_753c2f81",
+        "ev_774029bb"
+      ]
+    },
+    {
+      "chunk_id": "chk_990f72efc8d0772a",
+      "document_id": "msft_fy25_annual_annual",
+      "file": "msft_fy25_annual_annual.pdf",
+      "page": 31,
+      "section": null,
+      "content": "During fiscal years 2025 and 2024, our Board of Directors declared dividends totaling $24.7 billion and $22.3 billion, respectively. We intend to continue returning capital to shareholders in the form of dividends, subject to declaration by our Board of Directors. Refer to Note 15 - Stockholders' Equity of the Notes to Financial Statements.\n\n# Share Repurchases\n\n# Microsoft Experience Centers, and certain equipment. We have not engaged in any related party transactions Annual Report 2025\n\nOur products are generally sold with a right of return, we may provide other credits or incentives, and in certain instances we estimate customer usage of our products and services, which are accounted for as variable consideration when determining the amount of revenue to recognize. Returns and credits are estimated at contract inception and updated at the end of each reporting period if additional information becomes available. Changes to our estimated variable consideration were not material for the periods presented.",
+      "evidence_ids": [
+        "ev_e562d42e",
+        "ev_eb075c8d",
+        "ev_083cf7cb",
+        "ev_1de67653"
+      ]
+    }
+  ],
+  "validation": {
+    "status": "PASS",
+    "question": "Was a per-share dividend amount and record date declared?",
+    "citation_results": [],
+    "numerical_validation": {
+      "status": "NOT_APPLICABLE"
+    },
+    "period_validation": {
+      "status": "PASS",
+      "issues": []
+    },
+    "evidence_grounding": "PASS",
+    "issues": [],
+    "validated_evidence_ids": [
+      "ev_eb075c8d",
+      "ev_45e39a3c",
+      "ev_774029bb",
+      "ev_b4809cc0",
+      "ev_753c2f81",
+      "ev_e562d42e",
+      "ev_1de67653",
+      "ev_db2a0751",
+      "ev_1c1cf93e",
+      "ev_d125e2f2",
+      "ev_ccd55801",
+      "ev_0fa1254f",
+      "ev_083cf7cb"
+    ]
+  },
+  "retry_count": 0,
+  "abstention": {
+    "abstained": false,
+    "reason": "NONE",
+    "message": "",
+    "final_validation_status": "PASS",
+    "original_answer": "Yes, a per-share dividend amount and record date were declared.\n\nAccording to the primary financial tables in the Microsoft FY25 Annual Report (Source 2), the Board of Directors declared four quarterly dividends for Fiscal Year 2025, each with a specific per-share amount and record date:\n\n1.  **$0.83 per share**, Record Date: **November 21, 2024** (Declared September 16, 2024)\n2.  **$0.83 per share**, Record Date: **February 20, 2025** (Declared December 3, 2024)\n3.  **$0.83 per share**, Record Date: **May 15, 2025** (Declared March 11, 2025)\n4.  **$0.83 per share**, Record Date: **August 21, 2025** (Declared June 10, 2025)\n\nThe total dividend per share for Fiscal Year 2025 was **$3.32**."
+  },
+  "is_abstained": false,
+  "latency": {
+    "retrieval": 2.563530206680298,
+    "reranking": 0.0,
+    "expansion": 0.8699486255645752,
+    "generation": 7.844473600387573,
+    "validation": 0.0036725997924804688,
+    "total": 11.281625032424927
+  }
+}

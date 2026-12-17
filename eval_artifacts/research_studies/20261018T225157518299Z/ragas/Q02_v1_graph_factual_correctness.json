@@ -1,0 +1,52 @@
+{
+  "id": "Q02",
+  "system": "v1_graph",
+  "metric": "factual_correctness",
+  "trace_sha256": "bb0b53a048b22e965354d38163641a521826c6e63ad0788abc4f6bd3786e6d10",
+  "score": 0.0,
+  "status": "scored",
+  "judge_calls": [
+    {
+      "status": "success",
+      "input_tokens": 399,
+      "output_tokens": 82,
+      "seconds": 0.5309999999999491,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "41df41be9481c26fde7bc7a6639175a2c23cce74e0c609634cf8060d7307a0c1",
+      "completion": "{\"claims\":[\"$38.458\u202fbillion equals $38,458\u202fmillion.\"]}",
+      "finish_reason": "stop"
+    },
+    {
+      "status": "success",
+      "input_tokens": 409,
+      "output_tokens": 115,
+      "seconds": 0.75,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "2b8599eccce3d58370c9c64aaac699817a1f92c0fa99a9f2e064cea2952f47eb",
+      "completion": "{\n  \"claims\": [\n    \"I cannot provide a reliable answer.\",\n    \"The generated answer could not be sufficiently validated against the retrieved evidence.\"\n  ]\n}",
+      "finish_reason": "stop"
+    },
+    {
+      "status": "success",
+      "input_tokens": 910,
+      "output_tokens": 106,
+      "seconds": 0.75,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "d27d329b09f0cf99d6c4bd7b09c61fa6db67a56fb888f94b7496f25cd14a4e2d",
+      "completion": "{\n  \"statements\": [\n    {\n      \"statement\": \"$38.458\u202fbillion equals $38,458\u202fmillion.\",\n      \"reason\": \"The context discusses inability to provide a reliable answer and does not contain any numerical information about billions or millions, so the statement cannot be inferred.\",\n      \"verdict\": 0\n    }\n  ]\n}",
+      "finish_reason": "stop"
+    },
+    {
+      "status": "success",
+      "input_tokens": 908,
+      "output_tokens": 146,
+      "seconds": 0.9059999999999491,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "28f9c5b19a6c8a6be8c3716a81b486204c0ed86d47e3beb48872693c6e3c4821",
+      "completion": "{\n  \"statements\": [\n    {\n      \"statement\": \"I cannot provide a reliable answer.\",\n      \"reason\": \"The context only contains a monetary figure and provides no information about the ability to answer, so the statement cannot be inferred.\",\n      \"verdict\": 0\n    },\n    {\n      \"statement\": \"The generated answer could not be sufficiently validated against the retrieved evidence.\",\n      \"reason\": \"The context does not discuss validation or evidence, thus this statement cannot be inferred.\",\n      \"verdict\": 0\n    }\n  ]\n}",
+      "finish_reason": "stop"
+    }
+  ],
+  "human_review": false,
+  "wall_seconds": 25.625
+}

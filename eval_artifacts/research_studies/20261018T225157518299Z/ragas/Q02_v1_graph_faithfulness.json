@@ -1,0 +1,32 @@
+{
+  "id": "Q02",
+  "system": "v1_graph",
+  "metric": "faithfulness",
+  "trace_sha256": "bb0b53a048b22e965354d38163641a521826c6e63ad0788abc4f6bd3786e6d10",
+  "score": 0.0,
+  "status": "scored",
+  "judge_calls": [
+    {
+      "status": "success",
+      "input_tokens": 462,
+      "output_tokens": 152,
+      "seconds": 0.8130000000001019,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "46f7a0943ad268e3e37c2840ae3c3f47b52100ff0d2c4107048506130e874f52",
+      "completion": "{\"statements\":[\"The responder cannot provide a reliable answer because the generated answer could not be sufficiently validated against the retrieved evidence.\"]}",
+      "finish_reason": "stop"
+    },
+    {
+      "status": "success",
+      "input_tokens": 2584,
+      "output_tokens": 126,
+      "seconds": 0.9059999999999491,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "b6712a468c92f04d550e03dce77f1812ee2f1e24aa315de980f5e6418c5248ec",
+      "completion": "{\n  \"statements\": [\n    {\n      \"statement\": \"The responder cannot provide a reliable answer because the generated answer could not be sufficiently validated against the retrieved evidence.\",\n      \"reason\": \"The context provides financial data and summaries; it does not discuss the ability to provide reliable answers or validation of generated answers, so this statement cannot be inferred.\",\n      \"verdict\": 0\n    }\n  ]\n}",
+      "finish_reason": "stop"
+    }
+  ],
+  "human_review": false,
+  "wall_seconds": 25.71900000000005
+}

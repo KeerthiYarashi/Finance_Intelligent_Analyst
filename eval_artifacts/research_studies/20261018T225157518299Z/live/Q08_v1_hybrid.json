@@ -1,0 +1,993 @@
+{
+  "id": "Q08",
+  "question": "Compare net income across all four quarters of FY26. Which quarter had the highest?",
+  "query": "Compare net income across all four quarters of FY26. Which quarter had the highest?",
+  "analysis": {
+    "query": "Compare net income across all four quarters of FY26. Which quarter had the highest?",
+    "query_type": "COMPARISON",
+    "fiscal_periods": [
+      "FY26"
+    ],
+    "fiscal_periods_inferred": false,
+    "target_metrics": [
+      "net income"
+    ],
+    "document_preference": "earnings",
+    "requires_calculation": true,
+    "direct_fact_lookup": false,
+    "requires_visual_reasoning": false,
+    "requires_multi_document": true,
+    "is_conversational": false,
+    "is_conceptual": false,
+    "is_summary": false
+  },
+  "sources": [
+    {
+      "chunk_id": "chk_60e05d8b8053c306",
+      "document_id": "msft_fy26_q3_earnings",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "Microsoft has provided non-GAAP financial measures related to the impact from investments in OpenAI to aid investors in better understanding our performance. Microsoft believes these non-GAAP measures assist investors by providing additional insight into its operational performance and help clarify trends affecting its business. For comparability of reporting, management considers non-GAAP measures in conjunction with GAAP financial results in evaluating business performance. The non-GAAP financial measures presented in this release should not be considered as a substitute for, or superior to, the measures of financial performance prepared in accordance with GAAP.\n\nImpact from investments in OpenAI. In the third quarter of fiscal year 2026, net losses from investments in OpenAI resulted in a decrease in net income of $14 million and had minimal impact on earnings per share. In the third quarter of fiscal year 2025, net income and diluted earnings per share were impacted by net losses from investments in OpenAI, which resulted in a decrease in net income and diluted earnings per share of $583 million and $0.08, respectively.\n\n# Financial Performance Constant Currency Reconciliation\n\n# Segment Revenue Constant Currency Reconciliation\n\nMicrosoft presents constant currency information to provide a framework for assessing how our underlying businesses performed excluding the effect of foreign currency rate fluctuations. To present this information, current and comparative prior period results for entities reporting in currencies other than United States dollars are converted into United States dollars using the average exchange rates from the comparative period rather than the actual exchange rates in effect during the respective periods. All growth comparisons relate to the corresponding period in the last fiscal year. Microsoft has provided this non-GAAP financial information to aid investors in better understanding our performance. The non-GAAP financial measures presented in this release should not be considered as a substitute for, or superior to, the measures of financial performance prepared in accordance with GAAP.",
+      "evidence_ids": [
+        "ev_5f1edc43",
+        "ev_680cbd61",
+        "ev_917a4ccb",
+        "ev_9a151555",
+        "ev_c61b2703"
+      ],
+      "page_start": 3,
+      "page_end": 3,
+      "section": null,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "bm25_score": 11.714825666476658,
+      "bm25_rank": 6,
+      "rrf_score": 0.020833333333333336,
+      "rank": 1,
+      "dense_rank": null,
+      "evidence_selection_score": 3.159090909090909,
+      "expansion_type": "retrieved",
+      "expansion_sources": [
+        "retrieved"
+      ],
+      "page": 3
+    },
+    {
+      "chunk_id": "chk_74989eb1b1918b9d",
+      "document_id": "msft_fy26_q1_earnings",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "Microsoft presents constant currency information to provide a framework for assessing how our underlying businesses performed excluding the effect of foreign currency rate fluctuations. To present this information, current and comparative prior period results for entities reporting in currencies other than United States dollars are converted into United States dollars using the average exchange rates from the comparative period rather than the actual exchange rates in effect during the respective periods. All growth comparisons relate to the corresponding period in the last fiscal year. Microsoft has provided this non-GAAP financial information to aid investors in better understanding our performance. The non-GAAP financial measures presented in this release should not be considered as a substitute for, or superior to, the measures of financial performance prepared in accordance with GAAP.\n\n# Non-GAAP Definition\n\nImpact from investments in OpenAI. In the first quarter of fiscal year 2026, net income and diluted earnings per share were impacted by losses from investments in OpenAI, which resulted in a decrease in net income and diluted earnings per share of $3.1 billion and $0.41, respectively. In the first quarter of fiscal year 2025, net income and diluted earnings per share were impacted by losses from investments in OpenAI, which resulted in a decrease in net income and diluted earnings per share of $523 million and $0.07, respectively.",
+      "evidence_ids": [
+        "ev_a4191a25",
+        "ev_f9d9393b",
+        "ev_fd309eba"
+      ],
+      "page_start": 3,
+      "page_end": 3,
+      "section": null,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "bm25_score": 11.775069683019732,
+      "bm25_rank": 5,
+      "rrf_score": 0.021153846153846155,
+      "rank": 2,
+      "dense_rank": null,
+      "evidence_selection_score": 2.9599999999999995,
+      "expansion_type": "retrieved",
+      "expansion_sources": [
+        "retrieved"
+      ],
+      "page": 3
+    },
+    {
+      "chunk_id": "chunk_vev_vev_2fa0dbf3",
+      "document_id": "msft_fy26_q1_investor",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "VISUAL FIGURE / CHART (Type: bar_chart)\nTitle: Microsoft Cloud Revenue FY25 vs FY26\nAxes: X=Quarters, Y=Revenue (Billions)\nUnits: Billions USD\nObservations:\n  - Significant growth in FY26 Q1 compared to FY25 Q1.\nExtracted Values:\n  - FY25 Q1: 31.8\n  - FY26 Q1: 38.9",
+      "evidence_ids": [
+        "ev_dbb47ad5"
+      ],
+      "section": "VISUAL_FIGURE",
+      "page_start": null,
+      "page_end": null,
+      "chunk_type": "visual_evidence",
+      "metadata": {},
+      "similarity": 0.704296767711639,
+      "dense_rank": 5,
+      "dense_score": 0.704296767711639,
+      "bm25_rank": 9,
+      "rrf_score": 0.035479375696767006,
+      "rank": 3,
+      "evidence_selection_score": 2.3000000000000003,
+      "expansion_type": "retrieved",
+      "expansion_sources": [
+        "retrieved"
+      ],
+      "page": null
+    },
+    {
+      "chunk_id": "chk_635e7054e432c559",
+      "document_id": "msft_fy26_q2_earnings",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "Impact from investments in OpenAI. In the second quarter of fiscal year 2026, net income and diluted earnings per share were impacted by net gains from investments in OpenAI, which resulted in an increase in net income and diluted earnings per share of $7.6 billion and $1.02, respectively. In the second quarter of fiscal year 2025, net income and diluted earnings per share were impacted by net losses from investments in OpenAI, which resulted in a decrease in net income and diluted earnings per share of $939 million and $0.12, respectively.",
+      "evidence_ids": [
+        "ev_f75106ca"
+      ],
+      "page_start": 3,
+      "page_end": 3,
+      "section": null,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "bm25_score": 13.975530700839943,
+      "bm25_rank": 1,
+      "rrf_score": 0.022540983606557378,
+      "rank": 4,
+      "dense_rank": null,
+      "evidence_selection_score": 2.7666666666666666,
+      "expansion_type": "retrieved",
+      "expansion_sources": [
+        "retrieved"
+      ],
+      "page": 3
+    },
+    {
+      "chunk_id": "chk_c4a47fc17b9fdaed",
+      "document_id": "msft_fy26_q4_earnings",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "Impact from investments in OpenAI. In fiscal year 2026, net income and diluted earnings per share were impacted by net gains from investments in OpenAI, which resulted in an increase in net income and diluted earnings per share of $480 million and $0.07, respectively, in the fourth quarter, and $4,963 million and $0.67, respectively, for the full fiscal year. In fiscal year 2025, net income and diluted earnings per share were impacted by net losses from investments in OpenAI, which resulted in a decrease in net income and diluted earnings per share of $1,575 million and $0.21, respectively, in the fourth quarter, and $3,620 million and $0.49, respectively, for the full fiscal year.",
+      "evidence_ids": [
+        "ev_86027a8b"
+      ],
+      "page_start": 3,
+      "page_end": 3,
+      "section": null,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "bm25_score": 12.607181970812755,
+      "bm25_rank": 3,
+      "rrf_score": 0.021825396825396824,
+      "rank": 5,
+      "dense_rank": null,
+      "evidence_selection_score": 2.7625,
+      "expansion_type": "retrieved",
+      "expansion_sources": [
+        "retrieved"
+      ],
+      "page": 3
+    },
+    {
+      "chunk_id": "chk_41cfb8aa8330f99a",
+      "document_id": "msft_fy26_q4_investor",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "| OperatingIncome          | \u2022 Severance expense and impairment charges in XBOX, partially offset by lower-than-expected expenses related to the Voluntary Retirement Program, negatively impacted operating income by $(0.5) billion and diluted earnings per share by $(0.06)   |\n|--------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|\n| Other Income and Expense | \u2022 A gain of $3.2 billion from our investment in Anthropic positively impacted diluted earnings per share by $0.33                                                                                                                                    |\n| NetIncome                | \u2022 The discrete items noted above had a positive impact of $2.0 billion on net income inclusive of tax impact                                                                                                                                         |\n| Diluted EPS              | \u2022 The discrete items noted above had a positive impact of $0.27 on diluted earnings per share                                                                                                                                                        |",
+      "evidence_ids": [
+        "ev_53d3f19f"
+      ],
+      "page_start": 5,
+      "page_end": 5,
+      "section": null,
+      "chunk_type": "table",
+      "metadata": {
+        "version": "v1"
+      },
+      "bm25_score": 11.55000272897834,
+      "bm25_rank": 7,
+      "rrf_score": 0.021455223880597014,
+      "rank": 6,
+      "dense_rank": null,
+      "evidence_selection_score": 2.611111111111111,
+      "expansion_type": "retrieved",
+      "expansion_sources": [
+        "retrieved"
+      ],
+      "page": 5
+    },
+    {
+      "chunk_id": "chk_5e1ea560b98d87d5",
+      "document_id": "msft_fy26_q1_investor",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "# FY26 Q1 Financial Highlights\n\nCash flow from operations was $45.1 billion, up 32% driven by strong cloud billings and collections, partially offset by higher supplier payments\n\nFree cash flow was $25.7 billion, up 33% reflecting the timing of cash paid for property and equipment. The sequential increase in capital expenditures includes a higher mix of finance leases which had a lower impact on free cash flow.\n\n# Capital Expenditures\n\nCash paid for property and equipment was $19.4 billion, up 30%, lower than capital expenditures primarily due to finance leases",
+      "evidence_ids": [
+        "ev_43f165f0",
+        "ev_6d0f598f",
+        "ev_79ab6e83",
+        "ev_981352dc",
+        "ev_9e6c8f04"
+      ],
+      "section": null,
+      "page_start": 5,
+      "page_end": 5,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.687908887863159,
+      "dense_rank": 15,
+      "dense_score": 0.687908887863159,
+      "bm25_rank": 12,
+      "rrf_score": 0.03232638888888889,
+      "rank": 7,
+      "evidence_selection_score": 2.425,
+      "expansion_type": "retrieved",
+      "expansion_sources": [
+        "retrieved"
+      ],
+      "page": 5
+    },
+    {
+      "chunk_id": "chk_ebc7739a89e3aefb",
+      "document_id": "msft_fy26_q4_investor",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "| ($ in billions, except per share amounts)   | FY26 Q4   | Growth   | CC Growth*   |\n|---------------------------------------------|-----------|----------|--------------|\n| Productivity and Business Processes         | $37.8     | 14%      | 14%          |\n| Intelligent Cloud                           | $39.3     | 32%      | 31%          |\n| More Personal Computing                     | $12.9     | (4)%     | %(s)         |\n| Revenue                                     | $90.0     | 18%      | 17%          |\n| Cost of revenue                             | $29.5     | 23%      | 22%          |\n| Gross margin                                | $60.5     | 15%      | 15%          |\n| Gross margin percentage                     | %L9       | (1) pt   |              |\n| Operating expense                           | $19.9     | 10%      | 10%          |\n| Operating income                            | $40.6     | 18%      | 18%          |\n| Operating income percentage                 | 45%       | 0 pts    |              |\n| Other income and expense                    | $3.4      |          |              |\n| Net income                                  | $35.8     | 31%      | 31%          |\n| Diluted earnings per share                  | $4.81     | 32%      | 32%          |",
+      "evidence_ids": [
+        "ev_eeed4671"
+      ],
+      "section": null,
+      "page_start": 4,
+      "page_end": 4,
+      "chunk_type": "table",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.717239635155224,
+      "dense_rank": 4,
+      "dense_score": 0.717239635155224,
+      "rrf_score": 0.0224609375,
+      "rank": 8,
+      "bm25_rank": null,
+      "evidence_selection_score": 2.414285714285714,
+      "expansion_type": "retrieved",
+      "expansion_sources": [
+        "retrieved"
+      ],
+      "page": 4
+    }
+  ],
+  "retrieved_chunks": 8,
+  "validation": {
+    "status": "PASS",
+    "question": "Compare net income across all four quarters of FY26. Which quarter had the highest?",
+    "citation_results": [],
+    "numerical_validation": {
+      "status": "NOT_APPLICABLE"
+    },
+    "period_validation": {
+      "status": "PASS",
+      "issues": []
+    },
+    "fact_validation": {
+      "status": "PASS",
+      "issues": [],
+      "checked_claims": 0
+    },
+    "evidence_grounding": "PASS",
+    "issues": [],
+    "validated_evidence_ids": [
+      "ev_dbb47ad5",
+      "ev_f9d9393b",
+      "ev_43f165f0",
+      "ev_917a4ccb",
+      "ev_5f1edc43",
+      "ev_6d0f598f",
+      "ev_c61b2703",
+      "ev_a4191a25",
+      "ev_53d3f19f",
+      "ev_9a151555",
+      "ev_86027a8b",
+      "ev_680cbd61",
+      "ev_79ab6e83",
+      "ev_fd309eba",
+      "ev_981352dc",
+      "ev_eeed4671",
+      "ev_9e6c8f04",
+      "ev_f75106ca"
+    ]
+  },
+  "answer": "Based on the provided context, here is the comparison of net income for the four quarters of FY26:\n\n*   **FY26 Q1:** The context (Source 2) only provides the *impact* of OpenAI investments (a decrease of $3.1 billion) but does not state the total net income for the quarter.\n*   **FY26 Q2:** The context (Source 4) only provides the *impact* of OpenAI investments (an increase of $7.6 billion) but does not state the total net income for the quarter.\n*   **FY26 Q3:** The context (Source 1) only provides the *impact* of OpenAI investments (a decrease of $14 million) but does not state the total net income for the quarter.\n*   **FY26 Q4:** The context (Source 8) explicitly reports the total net income as **$35.8 billion**.\n\nBecause the total net income figures for Q1, Q2, and Q3 are not provided in the evidence, a complete comparison cannot be made to determine which quarter had the highest net income.\n\n**Insufficient evidence to answer this question.**",
+  "abstained": false,
+  "abstention": {
+    "abstained": false,
+    "reason": "NONE",
+    "message": "",
+    "final_validation_status": "PASS",
+    "original_answer": "Based on the provided context, here is the comparison of net income for the four quarters of FY26:\n\n*   **FY26 Q1:** The context (Source 2) only provides the *impact* of OpenAI investments (a decrease of $3.1 billion) but does not state the total net income for the quarter.\n*   **FY26 Q2:** The context (Source 4) only provides the *impact* of OpenAI investments (an increase of $7.6 billion) but does not state the total net income for the quarter.\n*   **FY26 Q3:** The context (Source 1) only provides the *impact* of OpenAI investments (a decrease of $14 million) but does not state the total net income for the quarter.\n*   **FY26 Q4:** The context (Source 8) explicitly reports the total net income as **$35.8 billion**.\n\nBecause the total net income figures for Q1, Q2, and Q3 are not provided in the evidence, a complete comparison cannot be made to determine which quarter had the highest net income.\n\n**Insufficient evidence to answer this question.**"
+  },
+  "cache": {
+    "hit": false
+  },
+  "self_correction": {
+    "corrected": true,
+    "corrected_answer": "Based on the provided context, here is the comparison of net income for the four quarters of FY26:\n\n*   **FY26 Q1:** The context (Source 2) only provides the *impact* of OpenAI investments (a decrease of $3.1 billion) but does not state the total net income for the quarter.\n*   **FY26 Q2:** The context (Source 4) only provides the *impact* of OpenAI investments (an increase of $7.6 billion) but does not state the total net income for the quarter.\n*   **FY26 Q3:** The context (Source 1) only provides the *impact* of OpenAI investments (a decrease of $14 million) but does not state the total net income for the quarter.\n*   **FY26 Q4:** The context (Source 8) explicitly reports the total net income as **$35.8 billion**.\n\nBecause the total net income figures for Q1, Q2, and Q3 are not provided in the evidence, a complete comparison cannot be made to determine which quarter had the highest net income.\n\n**Insufficient evidence to answer this question.**",
+    "correction_prompt_used": "You are a financial analyst. Your previous answer was flagged by an evidence validator.\n\nORIGINAL QUESTION:\nCompare net income across all four quarters of FY26. Which quarter had the highest?\n\nYOUR PREVIOUS ANSWER:\n| Metric | FY26 Q1 | FY26 Q2 | FY26 Q3 | FY26 Q4 |\n| :--- | :--- | :--- | :--- | :--- |\n| Net Income | Not provided | Not provided | Not provided | $35.8 billion |\n\nThe provided context does not contain verified net income figures for FY26 Q1, Q2, or Q3. Source 8 explicitly reports FY...",
+    "attempts": 1,
+    "original_answer": "| Metric | FY26 Q1 | FY26 Q2 | FY26 Q3 | FY26 Q4 |\n| :--- | :--- | :--- | :--- | :--- |\n| Net Income | Not provided | Not provided | Not provided | $35.8 billion |\n\nThe provided context does not contain verified net income figures for FY26 Q1, Q2, or Q3. Source 8 explicitly reports FY26 Q4 net income as $35.8 billion. Sources 2, 4, and 1 only detail the *impact* of OpenAI investments on net income for Q1, Q2, and Q3, respectively, but do not state the total net income for those quarters. Therefore, a complete comparison across all four quarters is not possible with the available evidence.\n\nBased on the available data, FY26 Q4 is the only quarter with a reported net income figure.\n\n**Takeaway:** Evidence is insufficient to determine which quarter had the highest net income across all four quarters of FY26."
+  },
+  "conversation_id": "conv_38abe408e1e7",
+  "usage": {
+    "calls": [
+      {
+        "stage": "generate",
+        "provider": "groq",
+        "model": "qwen/qwen3.8-27b",
+        "status": "success",
+        "seconds": 0.937297199999648,
+        "input_tokens": 2536,
+        "output_tokens": 225,
+        "cached_input_tokens": null
+      },
+      {
+        "stage": "self_correct",
+        "provider": "groq",
+        "model": "qwen/qwen3.8-27b",
+        "status": "success",
+        "seconds": 62.83700739999995,
+        "input_tokens": 2681,
+        "output_tokens": 251,
+        "cached_input_tokens": null
+      }
+    ],
+    "api_attempts": 2,
+    "token_usage_complete": true,
+    "input_tokens": 5217,
+    "output_tokens": 476,
+    "wall_seconds": 65.6869443999999,
+    "cost_usd": null,
+    "cost_status": "requires_versioned_price_schedule"
+  },
+  "workflow": {
+    "engine": "langgraph",
+    "version": "v1-shared-1",
+    "request_id": "6959a00ad3424a8cb5ba43b8d0146c8f",
+    "route": "rag",
+    "nodes": [
+      "load_memory",
+      "analyze",
+      "cag",
+      "answer_cache",
+      "rewrite",
+      "hybrid_retrieve",
+      "knowledge_retrieve",
+      "select_context",
+      "prepare_context",
+      "calculate",
+      "generate",
+      "validate",
+      "self_correct",
+      "validate",
+      "finalize",
+      "persist_memory"
+    ],
+    "stage_seconds": {
+      "load_memory": 0.0004946999997628154,
+      "analyze": 0.006418099999791593,
+      "cag": 1.8400000044493936e-05,
+      "answer_cache": 1.539999993838137e-05,
+      "rewrite": 1.249999968422344e-05,
+      "hybrid_retrieve": 1.2694624999999178,
+      "knowledge_retrieve": 3.749999996216502e-05,
+      "select_context": 0.0022358999999596563,
+      "prepare_context": 0.0013690000000678992,
+      "calculate": 1.0399999609944643e-05,
+      "generate": 0.9380303999996613,
+      "validate": 0.017753600000105507,
+      "self_correct": 62.83707230000027,
+      "finalize": 4.540000009001233e-05
+    },
+    "knowledge_diagnostics": {
+      "company_memory": {
+        "evidence_ids": [],
+        "rehydrated_chunks": 0,
+        "new_candidates": 0
+      },
+      "graph": {
+        "evidence_ids": [],
+        "rehydrated_chunks": 0,
+        "new_candidates": 0
+      },
+      "selected_sources_with_graph_evidence": 0
+    }
+  },
+  "retrieved_candidates": [
+    {
+      "chunk_id": "chunk_vev_vev_2fa0dbf3",
+      "document_id": "msft_fy26_q1_investor",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "VISUAL FIGURE / CHART (Type: bar_chart)\nTitle: Microsoft Cloud Revenue FY25 vs FY26\nAxes: X=Quarters, Y=Revenue (Billions)\nUnits: Billions USD\nObservations:\n  - Significant growth in FY26 Q1 compared to FY25 Q1.\nExtracted Values:\n  - FY25 Q1: 31.8\n  - FY26 Q1: 38.9",
+      "evidence_ids": [
+        "ev_dbb47ad5"
+      ],
+      "section": "VISUAL_FIGURE",
+      "page_start": null,
+      "page_end": null,
+      "chunk_type": "visual_evidence",
+      "metadata": {},
+      "similarity": 0.704296767711639,
+      "dense_rank": 5,
+      "dense_score": 0.704296767711639,
+      "bm25_rank": 9,
+      "rrf_score": 0.035479375696767006,
+      "rank": 1
+    },
+    {
+      "chunk_id": "chunk_vev_vev_2a62efec",
+      "document_id": "msft_fy26_q1_investor",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "VISUAL FIGURE / CHART (Type: bar_chart)\nTitle: Microsoft Cloud Revenue FY25 vs FY26\nAxes: X=Quarters, Y=Revenue (Billions)\nUnits: Billions USD\nObservations:\n  - Significant growth in FY26 Q1 compared to FY25 Q1.\nExtracted Values:\n  - FY25 Q1: 31.8\n  - FY26 Q1: 38.9",
+      "evidence_ids": [
+        "ev_dbb47ad5"
+      ],
+      "section": "VISUAL_FIGURE",
+      "page_start": null,
+      "page_end": null,
+      "chunk_type": "visual_evidence",
+      "metadata": {},
+      "similarity": 0.704296767711639,
+      "dense_rank": 7,
+      "dense_score": 0.704296767711639,
+      "bm25_rank": 8,
+      "rrf_score": 0.03518711589113257,
+      "rank": 2
+    },
+    {
+      "chunk_id": "chunk_vev_vev_dab16109",
+      "document_id": "msft_fy26_q1_investor",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "VISUAL FIGURE / CHART (Type: bar_chart)\nTitle: Microsoft Cloud Revenue FY25 vs FY26\nAxes: X=Quarters, Y=Revenue (Billions)\nUnits: Billions USD\nObservations:\n  - Significant growth in FY26 Q1 compared to FY25 Q1.\nExtracted Values:\n  - FY25 Q1: 31.8\n  - FY26 Q1: 38.9",
+      "evidence_ids": [
+        "ev_dbb47ad5"
+      ],
+      "section": "VISUAL_FIGURE",
+      "page_start": null,
+      "page_end": null,
+      "chunk_type": "visual_evidence",
+      "metadata": {},
+      "similarity": 0.704296767711639,
+      "dense_rank": 6,
+      "dense_score": 0.704296767711639,
+      "bm25_rank": 10,
+      "rrf_score": 0.03495670995670996,
+      "rank": 3
+    },
+    {
+      "chunk_id": "chk_5e1ea560b98d87d5",
+      "document_id": "msft_fy26_q1_investor",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "# FY26 Q1 Financial Highlights\n\nCash flow from operations was $45.1 billion, up 32% driven by strong cloud billings and collections, partially offset by higher supplier payments\n\nFree cash flow was $25.7 billion, up 33% reflecting the timing of cash paid for property and equipment. The sequential increase in capital expenditures includes a higher mix of finance leases which had a lower impact on free cash flow.\n\n# Capital Expenditures\n\nCash paid for property and equipment was $19.4 billion, up 30%, lower than capital expenditures primarily due to finance leases",
+      "evidence_ids": [
+        "ev_43f165f0",
+        "ev_6d0f598f",
+        "ev_79ab6e83",
+        "ev_981352dc",
+        "ev_9e6c8f04"
+      ],
+      "section": null,
+      "page_start": 5,
+      "page_end": 5,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.687908887863159,
+      "dense_rank": 15,
+      "dense_score": 0.687908887863159,
+      "bm25_rank": 12,
+      "rrf_score": 0.03232638888888889,
+      "rank": 4
+    },
+    {
+      "chunk_id": "chk_9f380a7319bba345",
+      "document_id": "msft_fy26_q4_investor",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "| Trended Financial Highlights                       | FY25 Q4   | FY26 Q1   | FY26 Q2   | FY26 Q3   | FY26 Q4   |\n|----------------------------------------------------|-----------|-----------|-----------|-----------|-----------|\n| Capital expenditures (in billions)                 | $24.2     | $34.9     | $37.5     | $31.9     | $41.0     |\n| Cash paid for property and equipment (in billions) | $17.1     | $19.4     | $29.9     | $30.9     | $35.8     |\n| Finance leases (in billions)                       | $6.5      | $11.1     | $6.7      | $4.7      | $5.6      |\n| Short-lived asset mix of capital expenditures      | <half     | ~half     | ~2/3's    | ~2/3's    | ~2/3's    |",
+      "evidence_ids": [
+        "ev_8eeefe96"
+      ],
+      "section": null,
+      "page_start": 6,
+      "page_end": 6,
+      "chunk_type": "table",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.741478048011007,
+      "dense_rank": 2,
+      "dense_score": 0.741478048011007,
+      "rrf_score": 0.023185483870967742,
+      "rank": 5,
+      "bm25_rank": null
+    },
+    {
+      "chunk_id": "chk_635e7054e432c559",
+      "document_id": "msft_fy26_q2_earnings",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "Impact from investments in OpenAI. In the second quarter of fiscal year 2026, net income and diluted earnings per share were impacted by net gains from investments in OpenAI, which resulted in an increase in net income and diluted earnings per share of $7.6 billion and $1.02, respectively. In the second quarter of fiscal year 2025, net income and diluted earnings per share were impacted by net losses from investments in OpenAI, which resulted in a decrease in net income and diluted earnings per share of $939 million and $0.12, respectively.",
+      "evidence_ids": [
+        "ev_f75106ca"
+      ],
+      "page_start": 3,
+      "page_end": 3,
+      "section": null,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "bm25_score": 13.975530700839943,
+      "bm25_rank": 1,
+      "rrf_score": 0.022540983606557378,
+      "rank": 6,
+      "dense_rank": null
+    },
+    {
+      "chunk_id": "chk_ebc7739a89e3aefb",
+      "document_id": "msft_fy26_q4_investor",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "| ($ in billions, except per share amounts)   | FY26 Q4   | Growth   | CC Growth*   |\n|---------------------------------------------|-----------|----------|--------------|\n| Productivity and Business Processes         | $37.8     | 14%      | 14%          |\n| Intelligent Cloud                           | $39.3     | 32%      | 31%          |\n| More Personal Computing                     | $12.9     | (4)%     | %(s)         |\n| Revenue                                     | $90.0     | 18%      | 17%          |\n| Cost of revenue                             | $29.5     | 23%      | 22%          |\n| Gross margin                                | $60.5     | 15%      | 15%          |\n| Gross margin percentage                     | %L9       | (1) pt   |              |\n| Operating expense                           | $19.9     | 10%      | 10%          |\n| Operating income                            | $40.6     | 18%      | 18%          |\n| Operating income percentage                 | 45%       | 0 pts    |              |\n| Other income and expense                    | $3.4      |          |              |\n| Net income                                  | $35.8     | 31%      | 31%          |\n| Diluted earnings per share                  | $4.81     | 32%      | 32%          |",
+      "evidence_ids": [
+        "ev_eeed4671"
+      ],
+      "section": null,
+      "page_start": 4,
+      "page_end": 4,
+      "chunk_type": "table",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.717239635155224,
+      "dense_rank": 4,
+      "dense_score": 0.717239635155224,
+      "rrf_score": 0.0224609375,
+      "rank": 7,
+      "bm25_rank": null
+    },
+    {
+      "chunk_id": "chk_c4a47fc17b9fdaed",
+      "document_id": "msft_fy26_q4_earnings",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "Impact from investments in OpenAI. In fiscal year 2026, net income and diluted earnings per share were impacted by net gains from investments in OpenAI, which resulted in an increase in net income and diluted earnings per share of $480 million and $0.07, respectively, in the fourth quarter, and $4,963 million and $0.67, respectively, for the full fiscal year. In fiscal year 2025, net income and diluted earnings per share were impacted by net losses from investments in OpenAI, which resulted in a decrease in net income and diluted earnings per share of $1,575 million and $0.21, respectively, in the fourth quarter, and $3,620 million and $0.49, respectively, for the full fiscal year.",
+      "evidence_ids": [
+        "ev_86027a8b"
+      ],
+      "page_start": 3,
+      "page_end": 3,
+      "section": null,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "bm25_score": 12.607181970812755,
+      "bm25_rank": 3,
+      "rrf_score": 0.021825396825396824,
+      "rank": 8,
+      "dense_rank": null
+    },
+    {
+      "chunk_id": "chk_41cfb8aa8330f99a",
+      "document_id": "msft_fy26_q4_investor",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "| OperatingIncome          | \u2022 Severance expense and impairment charges in XBOX, partially offset by lower-than-expected expenses related to the Voluntary Retirement Program, negatively impacted operating income by $(0.5) billion and diluted earnings per share by $(0.06)   |\n|--------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|\n| Other Income and Expense | \u2022 A gain of $3.2 billion from our investment in Anthropic positively impacted diluted earnings per share by $0.33                                                                                                                                    |\n| NetIncome                | \u2022 The discrete items noted above had a positive impact of $2.0 billion on net income inclusive of tax impact                                                                                                                                         |\n| Diluted EPS              | \u2022 The discrete items noted above had a positive impact of $0.27 on diluted earnings per share                                                                                                                                                        |",
+      "evidence_ids": [
+        "ev_53d3f19f"
+      ],
+      "page_start": 5,
+      "page_end": 5,
+      "section": null,
+      "chunk_type": "table",
+      "metadata": {
+        "version": "v1"
+      },
+      "bm25_score": 11.55000272897834,
+      "bm25_rank": 7,
+      "rrf_score": 0.021455223880597014,
+      "rank": 9,
+      "dense_rank": null
+    },
+    {
+      "chunk_id": "chk_74989eb1b1918b9d",
+      "document_id": "msft_fy26_q1_earnings",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "Microsoft presents constant currency information to provide a framework for assessing how our underlying businesses performed excluding the effect of foreign currency rate fluctuations. To present this information, current and comparative prior period results for entities reporting in currencies other than United States dollars are converted into United States dollars using the average exchange rates from the comparative period rather than the actual exchange rates in effect during the respective periods. All growth comparisons relate to the corresponding period in the last fiscal year. Microsoft has provided this non-GAAP financial information to aid investors in better understanding our performance. The non-GAAP financial measures presented in this release should not be considered as a substitute for, or superior to, the measures of financial performance prepared in accordance with GAAP.\n\n# Non-GAAP Definition\n\nImpact from investments in OpenAI. In the first quarter of fiscal year 2026, net income and diluted earnings per share were impacted by losses from investments in OpenAI, which resulted in a decrease in net income and diluted earnings per share of $3.1 billion and $0.41, respectively. In the first quarter of fiscal year 2025, net income and diluted earnings per share were impacted by losses from investments in OpenAI, which resulted in a decrease in net income and diluted earnings per share of $523 million and $0.07, respectively.",
+      "evidence_ids": [
+        "ev_a4191a25",
+        "ev_f9d9393b",
+        "ev_fd309eba"
+      ],
+      "page_start": 3,
+      "page_end": 3,
+      "section": null,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "bm25_score": 11.775069683019732,
+      "bm25_rank": 5,
+      "rrf_score": 0.021153846153846155,
+      "rank": 10,
+      "dense_rank": null
+    },
+    {
+      "chunk_id": "chk_60e05d8b8053c306",
+      "document_id": "msft_fy26_q3_earnings",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "Microsoft has provided non-GAAP financial measures related to the impact from investments in OpenAI to aid investors in better understanding our performance. Microsoft believes these non-GAAP measures assist investors by providing additional insight into its operational performance and help clarify trends affecting its business. For comparability of reporting, management considers non-GAAP measures in conjunction with GAAP financial results in evaluating business performance. The non-GAAP financial measures presented in this release should not be considered as a substitute for, or superior to, the measures of financial performance prepared in accordance with GAAP.\n\nImpact from investments in OpenAI. In the third quarter of fiscal year 2026, net losses from investments in OpenAI resulted in a decrease in net income of $14 million and had minimal impact on earnings per share. In the third quarter of fiscal year 2025, net income and diluted earnings per share were impacted by net losses from investments in OpenAI, which resulted in a decrease in net income and diluted earnings per share of $583 million and $0.08, respectively.\n\n# Financial Performance Constant Currency Reconciliation\n\n# Segment Revenue Constant Currency Reconciliation\n\nMicrosoft presents constant currency information to provide a framework for assessing how our underlying businesses performed excluding the effect of foreign currency rate fluctuations. To present this information, current and comparative prior period results for entities reporting in currencies other than United States dollars are converted into United States dollars using the average exchange rates from the comparative period rather than the actual exchange rates in effect during the respective periods. All growth comparisons relate to the corresponding period in the last fiscal year. Microsoft has provided this non-GAAP financial information to aid investors in better understanding our performance. The non-GAAP financial measures presented in this release should not be considered as a substitute for, or superior to, the measures of financial performance prepared in accordance with GAAP.",
+      "evidence_ids": [
+        "ev_5f1edc43",
+        "ev_680cbd61",
+        "ev_917a4ccb",
+        "ev_9a151555",
+        "ev_c61b2703"
+      ],
+      "page_start": 3,
+      "page_end": 3,
+      "section": null,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "bm25_score": 11.714825666476658,
+      "bm25_rank": 6,
+      "rrf_score": 0.020833333333333336,
+      "rank": 11,
+      "dense_rank": null
+    },
+    {
+      "chunk_id": "chk_6b15d84ae6124dcc",
+      "document_id": "msft_fy26_q4_investor",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "# FY26 Q4 Financial Summary",
+      "evidence_ids": [
+        "ev_1f696bae"
+      ],
+      "section": null,
+      "page_start": 4,
+      "page_end": 4,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.792370676994324,
+      "dense_rank": 1,
+      "dense_score": 0.792370676994324,
+      "rrf_score": 0.0194672131147541,
+      "rank": 12,
+      "bm25_rank": null
+    },
+    {
+      "chunk_id": "chk_af55eb0ea5ff2163",
+      "document_id": "msft_fy26_q4_investor",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "| Investor Metrics                                 | FY25 Q4   | FY26 Q1   | FY26 Q2     | FY26 Q3     | FY26 Q4   |\n|--------------------------------------------------|-----------|-----------|-------------|-------------|-----------|\n| Windows OEM and Devices revenue growth (y/y)     | 3%        | 6%        | 1%/0%       | (2)% / (3)% | (7)%      |\n| XBOX content and services revenue growth (y/y)   | 13%/12%   | 1%/0%     | (5)% / (6)% | (5)% / (7)% | (10)%     |\n| Search advertising revenue (ex TAC) growth (y/y) | 21%/20%   | 16%/15%   | 10%/9%      | 12%/9%      | 10%/9%    |",
+      "evidence_ids": [
+        "ev_d51df7c7"
+      ],
+      "section": null,
+      "page_start": 13,
+      "page_end": 13,
+      "chunk_type": "table",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.688309807282103,
+      "dense_rank": 14,
+      "dense_score": 0.688309807282103,
+      "rrf_score": 0.01942567567567568,
+      "rank": 13,
+      "bm25_rank": null
+    },
+    {
+      "chunk_id": "chk_ffbd084d422bcc0c",
+      "document_id": "msft_fy26_q2_investor",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "# FY26 Q2 Segment Overview: More Personal Computing\n\n# Results\n\nGross margin dollars grew 2% (increased 1% CC) and gross margin percentage increased driven by sales mix shift to higher margin businesses\n\nOperating income declined 3% (down 4% CC) and operating margins were relatively unchanged as higher operating expenses were mostly offset by higher gross margins",
+      "evidence_ids": [
+        "ev_263d70b2",
+        "ev_5f8cf9a0",
+        "ev_7dc91d7d",
+        "ev_a6c1870f"
+      ],
+      "section": null,
+      "page_start": 11,
+      "page_end": 11,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.722616314888,
+      "dense_rank": 3,
+      "dense_score": 0.722616314888,
+      "rrf_score": 0.018849206349206348,
+      "rank": 14,
+      "bm25_rank": null
+    },
+    {
+      "chunk_id": "chk_4ac3b7f7a9fe8fd3",
+      "document_id": "msft_fy26_q3_investor",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "Finance leases, primarily for large datacenter sites, were $4.7 billion and are recognized at the time of lease commencement. This quarter, capital expenditures were roughly in line with cash paid for property and equipment as finance lease additions were partially offset by differences between receipt of goods and payment.\n\n# Commercial Business\n\nTotal Al revenue surpassed $37 billion in annual run rate (ARR), up 123%. This reflects customers building and running Al solutions on the Azure platform, including all revenue from frontier model companies, as well as revenue from first-party Al applications and services. ARR is calculated using current quarter revenue multiplied by four.\n\nCommercial remaining performance obligation (RPO) grew 26%, in line with historical seasonality, when excluding OpenAl. RPO of $627 billion increased 99%, with a weighted 'ave   n n 'i    e       y  u  r  y  on ion recognized beyond the next 12 months, increased 138%.\n\nMicrosoft Cloud gross margin percentage decreased year-over-year to 66% driven by continued investments in Al infrastructure and growing Al product usage, partially offset by efficiency gains in Azure and Microsoft 365 Commercial cloud",
+      "evidence_ids": [
+        "ev_fd4ff9d5",
+        "ev_2087ffe1",
+        "ev_2bf95683",
+        "ev_662eb577",
+        "ev_6f6cd0ee"
+      ],
+      "page_start": 5,
+      "page_end": 6,
+      "section": null,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "bm25_score": 10.205248192548465,
+      "bm25_rank": 13,
+      "rrf_score": 0.016267123287671232,
+      "rank": 15,
+      "dense_rank": null
+    }
+  ],
+  "context_candidates": [
+    {
+      "chunk_id": "chk_60e05d8b8053c306",
+      "document_id": "msft_fy26_q3_earnings",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "Microsoft has provided non-GAAP financial measures related to the impact from investments in OpenAI to aid investors in better understanding our performance. Microsoft believes these non-GAAP measures assist investors by providing additional insight into its operational performance and help clarify trends affecting its business. For comparability of reporting, management considers non-GAAP measures in conjunction with GAAP financial results in evaluating business performance. The non-GAAP financial measures presented in this release should not be considered as a substitute for, or superior to, the measures of financial performance prepared in accordance with GAAP.\n\nImpact from investments in OpenAI. In the third quarter of fiscal year 2026, net losses from investments in OpenAI resulted in a decrease in net income of $14 million and had minimal impact on earnings per share. In the third quarter of fiscal year 2025, net income and diluted earnings per share were impacted by net losses from investments in OpenAI, which resulted in a decrease in net income and diluted earnings per share of $583 million and $0.08, respectively.\n\n# Financial Performance Constant Currency Reconciliation\n\n# Segment Revenue Constant Currency Reconciliation\n\nMicrosoft presents constant currency information to provide a framework for assessing how our underlying businesses performed excluding the effect of foreign currency rate fluctuations. To present this information, current and comparative prior period results for entities reporting in currencies other than United States dollars are converted into United States dollars using the average exchange rates from the comparative period rather than the actual exchange rates in effect during the respective periods. All growth comparisons relate to the corresponding period in the last fiscal year. Microsoft has provided this non-GAAP financial information to aid investors in better understanding our performance. The non-GAAP financial measures presented in this release should not be considered as a substitute for, or superior to, the measures of financial performance prepared in accordance with GAAP.",
+      "evidence_ids": [
+        "ev_5f1edc43",
+        "ev_680cbd61",
+        "ev_917a4ccb",
+        "ev_9a151555",
+        "ev_c61b2703"
+      ],
+      "page_start": 3,
+      "page_end": 3,
+      "section": null,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "bm25_score": 11.714825666476658,
+      "bm25_rank": 6,
+      "rrf_score": 0.020833333333333336,
+      "rank": 11,
+      "dense_rank": null,
+      "evidence_selection_score": 3.159090909090909,
+      "expansion_type": "retrieved",
+      "expansion_sources": [
+        "retrieved"
+      ]
+    },
+    {
+      "chunk_id": "chk_74989eb1b1918b9d",
+      "document_id": "msft_fy26_q1_earnings",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "Microsoft presents constant currency information to provide a framework for assessing how our underlying businesses performed excluding the effect of foreign currency rate fluctuations. To present this information, current and comparative prior period results for entities reporting in currencies other than United States dollars are converted into United States dollars using the average exchange rates from the comparative period rather than the actual exchange rates in effect during the respective periods. All growth comparisons relate to the corresponding period in the last fiscal year. Microsoft has provided this non-GAAP financial information to aid investors in better understanding our performance. The non-GAAP financial measures presented in this release should not be considered as a substitute for, or superior to, the measures of financial performance prepared in accordance with GAAP.\n\n# Non-GAAP Definition\n\nImpact from investments in OpenAI. In the first quarter of fiscal year 2026, net income and diluted earnings per share were impacted by losses from investments in OpenAI, which resulted in a decrease in net income and diluted earnings per share of $3.1 billion and $0.41, respectively. In the first quarter of fiscal year 2025, net income and diluted earnings per share were impacted by losses from investments in OpenAI, which resulted in a decrease in net income and diluted earnings per share of $523 million and $0.07, respectively.",
+      "evidence_ids": [
+        "ev_a4191a25",
+        "ev_f9d9393b",
+        "ev_fd309eba"
+      ],
+      "page_start": 3,
+      "page_end": 3,
+      "section": null,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "bm25_score": 11.775069683019732,
+      "bm25_rank": 5,
+      "rrf_score": 0.021153846153846155,
+      "rank": 10,
+      "dense_rank": null,
+      "evidence_selection_score": 2.9599999999999995,
+      "expansion_type": "retrieved",
+      "expansion_sources": [
+        "retrieved"
+      ]
+    },
+    {
+      "chunk_id": "chunk_vev_vev_2fa0dbf3",
+      "document_id": "msft_fy26_q1_investor",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "VISUAL FIGURE / CHART (Type: bar_chart)\nTitle: Microsoft Cloud Revenue FY25 vs FY26\nAxes: X=Quarters, Y=Revenue (Billions)\nUnits: Billions USD\nObservations:\n  - Significant growth in FY26 Q1 compared to FY25 Q1.\nExtracted Values:\n  - FY25 Q1: 31.8\n  - FY26 Q1: 38.9",
+      "evidence_ids": [
+        "ev_dbb47ad5"
+      ],
+      "section": "VISUAL_FIGURE",
+      "page_start": null,
+      "page_end": null,
+      "chunk_type": "visual_evidence",
+      "metadata": {},
+      "similarity": 0.704296767711639,
+      "dense_rank": 5,
+      "dense_score": 0.704296767711639,
+      "bm25_rank": 9,
+      "rrf_score": 0.035479375696767006,
+      "rank": 1,
+      "evidence_selection_score": 2.3000000000000003,
+      "expansion_type": "retrieved",
+      "expansion_sources": [
+        "retrieved"
+      ]
+    },
+    {
+      "chunk_id": "chk_635e7054e432c559",
+      "document_id": "msft_fy26_q2_earnings",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "Impact from investments in OpenAI. In the second quarter of fiscal year 2026, net income and diluted earnings per share were impacted by net gains from investments in OpenAI, which resulted in an increase in net income and diluted earnings per share of $7.6 billion and $1.02, respectively. In the second quarter of fiscal year 2025, net income and diluted earnings per share were impacted by net losses from investments in OpenAI, which resulted in a decrease in net income and diluted earnings per share of $939 million and $0.12, respectively.",
+      "evidence_ids": [
+        "ev_f75106ca"
+      ],
+      "page_start": 3,
+      "page_end": 3,
+      "section": null,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "bm25_score": 13.975530700839943,
+      "bm25_rank": 1,
+      "rrf_score": 0.022540983606557378,
+      "rank": 6,
+      "dense_rank": null,
+      "evidence_selection_score": 2.7666666666666666,
+      "expansion_type": "retrieved",
+      "expansion_sources": [
+        "retrieved"
+      ]
+    },
+    {
+      "chunk_id": "chk_c4a47fc17b9fdaed",
+      "document_id": "msft_fy26_q4_earnings",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "Impact from investments in OpenAI. In fiscal year 2026, net income and diluted earnings per share were impacted by net gains from investments in OpenAI, which resulted in an increase in net income and diluted earnings per share of $480 million and $0.07, respectively, in the fourth quarter, and $4,963 million and $0.67, respectively, for the full fiscal year. In fiscal year 2025, net income and diluted earnings per share were impacted by net losses from investments in OpenAI, which resulted in a decrease in net income and diluted earnings per share of $1,575 million and $0.21, respectively, in the fourth quarter, and $3,620 million and $0.49, respectively, for the full fiscal year.",
+      "evidence_ids": [
+        "ev_86027a8b"
+      ],
+      "page_start": 3,
+      "page_end": 3,
+      "section": null,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "bm25_score": 12.607181970812755,
+      "bm25_rank": 3,
+      "rrf_score": 0.021825396825396824,
+      "rank": 8,
+      "dense_rank": null,
+      "evidence_selection_score": 2.7625,
+      "expansion_type": "retrieved",
+      "expansion_sources": [
+        "retrieved"
+      ]
+    },
+    {
+      "chunk_id": "chk_41cfb8aa8330f99a",
+      "document_id": "msft_fy26_q4_investor",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "| OperatingIncome          | \u2022 Severance expense and impairment charges in XBOX, partially offset by lower-than-expected expenses related to the Voluntary Retirement Program, negatively impacted operating income by $(0.5) billion and diluted earnings per share by $(0.06)   |\n|--------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|\n| Other Income and Expense | \u2022 A gain of $3.2 billion from our investment in Anthropic positively impacted diluted earnings per share by $0.33                                                                                                                                    |\n| NetIncome                | \u2022 The discrete items noted above had a positive impact of $2.0 billion on net income inclusive of tax impact                                                                                                                                         |\n| Diluted EPS              | \u2022 The discrete items noted above had a positive impact of $0.27 on diluted earnings per share                                                                                                                                                        |",
+      "evidence_ids": [
+        "ev_53d3f19f"
+      ],
+      "page_start": 5,
+      "page_end": 5,
+      "section": null,
+      "chunk_type": "table",
+      "metadata": {
+        "version": "v1"
+      },
+      "bm25_score": 11.55000272897834,
+      "bm25_rank": 7,
+      "rrf_score": 0.021455223880597014,
+      "rank": 9,
+      "dense_rank": null,
+      "evidence_selection_score": 2.611111111111111,
+      "expansion_type": "retrieved",
+      "expansion_sources": [
+        "retrieved"
+      ]
+    },
+    {
+      "chunk_id": "chk_5e1ea560b98d87d5",
+      "document_id": "msft_fy26_q1_investor",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "# FY26 Q1 Financial Highlights\n\nCash flow from operations was $45.1 billion, up 32% driven by strong cloud billings and collections, partially offset by higher supplier payments\n\nFree cash flow was $25.7 billion, up 33% reflecting the timing of cash paid for property and equipment. The sequential increase in capital expenditures includes a higher mix of finance leases which had a lower impact on free cash flow.\n\n# Capital Expenditures\n\nCash paid for property and equipment was $19.4 billion, up 30%, lower than capital expenditures primarily due to finance leases",
+      "evidence_ids": [
+        "ev_43f165f0",
+        "ev_6d0f598f",
+        "ev_79ab6e83",
+        "ev_981352dc",
+        "ev_9e6c8f04"
+      ],
+      "section": null,
+      "page_start": 5,
+      "page_end": 5,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.687908887863159,
+      "dense_rank": 15,
+      "dense_score": 0.687908887863159,
+      "bm25_rank": 12,
+      "rrf_score": 0.03232638888888889,
+      "rank": 4,
+      "evidence_selection_score": 2.425,
+      "expansion_type": "retrieved",
+      "expansion_sources": [
+        "retrieved"
+      ]
+    },
+    {
+      "chunk_id": "chk_ebc7739a89e3aefb",
+      "document_id": "msft_fy26_q4_investor",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "| ($ in billions, except per share amounts)   | FY26 Q4   | Growth   | CC Growth*   |\n|---------------------------------------------|-----------|----------|--------------|\n| Productivity and Business Processes         | $37.8     | 14%      | 14%          |\n| Intelligent Cloud                           | $39.3     | 32%      | 31%          |\n| More Personal Computing                     | $12.9     | (4)%     | %(s)         |\n| Revenue                                     | $90.0     | 18%      | 17%          |\n| Cost of revenue                             | $29.5     | 23%      | 22%          |\n| Gross margin                                | $60.5     | 15%      | 15%          |\n| Gross margin percentage                     | %L9       | (1) pt   |              |\n| Operating expense                           | $19.9     | 10%      | 10%          |\n| Operating income                            | $40.6     | 18%      | 18%          |\n| Operating income percentage                 | 45%       | 0 pts    |              |\n| Other income and expense                    | $3.4      |          |              |\n| Net income                                  | $35.8     | 31%      | 31%          |\n| Diluted earnings per share                  | $4.81     | 32%      | 32%          |",
+      "evidence_ids": [
+        "ev_eeed4671"
+      ],
+      "section": null,
+      "page_start": 4,
+      "page_end": 4,
+      "chunk_type": "table",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.717239635155224,
+      "dense_rank": 4,
+      "dense_score": 0.717239635155224,
+      "rrf_score": 0.0224609375,
+      "rank": 7,
+      "bm25_rank": null,
+      "evidence_selection_score": 2.414285714285714,
+      "expansion_type": "retrieved",
+      "expansion_sources": [
+        "retrieved"
+      ]
+    }
+  ],
+  "system": "v1_hybrid",
+  "latency_seconds": 65.68704320000006,
+  "quota_wait_seconds": 61.98500000000013,
+  "service_latency_excluding_quota_wait_seconds": 3.7020431999999346,
+  "model_call_budget_used": 2,
+  "review_status": "pending_human_review",
+  "standard_list_price_estimate_usd": 0.0060776
+}

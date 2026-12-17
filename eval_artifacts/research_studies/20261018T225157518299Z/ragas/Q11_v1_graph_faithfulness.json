@@ -1,0 +1,38 @@
+{
+  "id": "Q11",
+  "system": "v1_graph",
+  "metric": "faithfulness",
+  "trace_sha256": "38c43b19a71fb8bb5c481bf0a60078884fa4b2a59246d5bf369b4e2697733c13",
+  "score": null,
+  "status": "error",
+  "judge_calls": [
+    {
+      "status": "success",
+      "input_tokens": 692,
+      "output_tokens": 307,
+      "seconds": 0.9369999999998981,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "53f75365362519f00f28b096411c2e571126fd3e852075f0efbfbfd75e22da65",
+      "completion": "{\"statements\":[\"The Intelligent Cloud segment grew the fastest in Q3 FY26.\",\"Azure and other cloud services revenue grew 40% (up 39% constant currency) in Q3 FY26.\",\"Azure is the primary driver of the Intelligent Cloud segment.\",\"Revenue in Productivity and Business Processes was $35.0 billion and increased 17% (up 13% constant currency) in Q3 FY26.\",\"The More Personal Computing segment does not have a specific growth percentage provided in the context.\",\"The Intelligent Cloud segment\u2019s 40% growth is the highest specific growth rate provided for a major segment in the context.\"]}",
+      "finish_reason": "stop"
+    },
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    },
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    },
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    }
+  ],
+  "human_review": false,
+  "error_class": "RateLimitError",
+  "wall_seconds": 133.26499999999942
+}

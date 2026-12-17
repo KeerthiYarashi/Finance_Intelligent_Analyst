@@ -1,0 +1,52 @@
+{
+  "id": "Q07",
+  "system": "v1_graph",
+  "metric": "factual_correctness",
+  "trace_sha256": "4d68c25bec894adc4faf580c53fdbd1c07f03f1e253386c45656bde0e29812e4",
+  "score": 0.8,
+  "status": "scored",
+  "judge_calls": [
+    {
+      "status": "success",
+      "input_tokens": 501,
+      "output_tokens": 163,
+      "seconds": 0.9679999999998472,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "e8c26557991eb33d407381a89f7f7a9c1ae87a5cc9aa6cb3d13486cb539219a4",
+      "completion": "{\"claims\":[\"Microsoft's Q4 FY26 YoY revenue growth rate was 18%.\",\"Microsoft's Q4 FY26 revenue was $90.0 billion and increased 18%.\"]}",
+      "finish_reason": "stop"
+    },
+    {
+      "status": "success",
+      "input_tokens": 403,
+      "output_tokens": 84,
+      "seconds": 1.5469999999995707,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "9388a0d068206e0fa9e855edf1c1ba9abab94b60926dd5c4e303506fa2f8ea56",
+      "completion": "{\n  \"claims\": [\n    \"The amount increased by 18% from $76,441M to $90,007M.\"\n  ]\n}",
+      "finish_reason": "stop"
+    },
+    {
+      "status": "success",
+      "input_tokens": 927,
+      "output_tokens": 305,
+      "seconds": 1.1880000000001019,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "dc32e0db256dd22d436f6239da0e14de79e5d0679416a783967a26257345fd23",
+      "completion": "{\n  \"statements\": [\n    {\n      \"statement\": \"Microsoft's Q4 FY26 YoY revenue growth rate was 18%.\",\n      \"reason\": \"The context shows an 18% increase (from $76,441M to $90,007M), which directly indicates an 18% YoY revenue growth rate.\",\n      \"verdict\": 1\n    },\n    {\n      \"statement\": \"Microsoft's Q4 FY26 revenue was $90.0 billion and increased 18%.\",\n      \"reason\": \"The context lists $90,007M (approximately $90.0B) and notes an 18% increase, matching the statement.\",\n      \"verdict\": 1\n    }\n  ]\n}",
+      "finish_reason": "stop"
+    },
+    {
+      "status": "success",
+      "input_tokens": 1008,
+      "output_tokens": 183,
+      "seconds": 0.8590000000003783,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "b22af007611d4fc66e0305f6b79f12278c1d3f2e027959e253b440f9f08a03de",
+      "completion": "{\n  \"statements\": [\n    {\n      \"statement\": \"The amount increased by 18% from $76,441M to $90,007M.\",\n      \"reason\": \"The context states a YoY growth of 18% and a revenue of $90.0\u202fbillion, but it does not provide the prior period amount ($76,441\u202fmillion) needed to confirm the specific increase.\",\n      \"verdict\": 0\n    }\n  ]\n}",
+      "finish_reason": "stop"
+    }
+  ],
+  "human_review": false,
+  "wall_seconds": 26.375
+}

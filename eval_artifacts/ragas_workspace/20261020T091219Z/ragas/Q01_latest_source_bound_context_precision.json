@@ -1,0 +1,92 @@
+{
+  "id": "Q01",
+  "system": "latest_source_bound",
+  "metric": "context_precision",
+  "trace_sha256": "53ec2393a344f1e030c05ba72bbcc66ed2b6d378278a37e4633c5b9720b697f5",
+  "score": 0.49999999995,
+  "status": "scored",
+  "judge_calls": [
+    {
+      "status": "success",
+      "input_tokens": 1245,
+      "output_tokens": 131,
+      "seconds": 1.1880000000001019,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "707071a7617050095c79528627a5b6da1ec0f81cc9af584b1881bd90743ef99c",
+      "completion": "{\n  \"reason\": \"The context provides detailed segment revenues and other financial metrics for Q4 FY26, but it does not state the overall total revenue figure of $90.0 billion. Therefore, the context was not useful for arriving at the given answer.\",\n  \"verdict\": 0\n}",
+      "finish_reason": "stop"
+    },
+    {
+      "status": "success",
+      "input_tokens": 1337,
+      "output_tokens": 104,
+      "seconds": 0.7179999999998472,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "2ed30734bf9a39190b5b4c5b22d3c17c3f41164f0eaf4503e1fbffc3f23eecb5",
+      "completion": "{\n  \"reason\": \"The context explicitly states that revenue was $90.0 billion for the quarter ended June 30, 2026, which directly answers the question about Microsoft's total revenue in Q4 FY26. Therefore the context was useful.\",\n  \"verdict\": 1\n}",
+      "finish_reason": "stop"
+    },
+    {
+      "status": "success",
+      "input_tokens": 1234,
+      "output_tokens": 110,
+      "seconds": 0.9690000000000509,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "4514e6d576885d11963842cff1a44e2a53287eadd46127c745a731739a99ad66",
+      "completion": "{\n    \"reason\": \"The provided context contains detailed Microsoft cloud revenue and related metrics, but it does not include information about Microsoft's total revenue for Q4 FY26. Therefore, the context was not useful for arriving at the given answer of $90.0 billion.\",\n    \"verdict\": 0\n}",
+      "finish_reason": "stop"
+    },
+    {
+      "status": "success",
+      "input_tokens": 1277,
+      "output_tokens": 103,
+      "seconds": 0.9059999999999491,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "e0ea2cf738d15f03425774a327c461867fc4692a8548ca2e02935d6c2595155d",
+      "completion": "{\n  \"reason\": \"The provided context only contains growth percentages for various Microsoft services and does not include any information about total revenue for Q4 FY26, so it does not help derive the answer of $90.0 billion.\",\n  \"verdict\": 0\n}",
+      "finish_reason": "stop"
+    },
+    {
+      "status": "success",
+      "input_tokens": 1181,
+      "output_tokens": 113,
+      "seconds": 1.0470000000004802,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "3cf73a5079ef1ee10260bf49b4ee456cb12efe02f777e866d21ce09e1770fddf",
+      "completion": "{\n  \"reason\": \"The provided context only contains growth percentages for various segments and does not include any actual revenue figures for Microsoft in Q4 FY26, so it does not support the answer of $90.0 billion.\",\n  \"verdict\": 0\n}",
+      "finish_reason": "stop"
+    },
+    {
+      "status": "success",
+      "input_tokens": 1203,
+      "output_tokens": 105,
+      "seconds": 0.7809999999999491,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "b1f6b92fc4661cff659f3ef8b2f079272098b23653a14da17f48fc3b921a44ee",
+      "completion": "{\n  \"reason\": \"The provided context only contains growth percentages for various segments and does not include any information about Microsoft's total revenue for Q4 FY26, so it does not support the given answer.\",\n  \"verdict\": 0\n}",
+      "finish_reason": "stop"
+    },
+    {
+      "status": "success",
+      "input_tokens": 1145,
+      "output_tokens": 130,
+      "seconds": 4.390999999999622,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "09c0280afee6fdaad0375277c97ee642a7cb8a4cc5d293bd3941e6966a74243b",
+      "completion": "{\n    \"reason\": \"The context provides overall revenue figures ($281.7 billion) and other financial metrics for a quarter ending June 30, 2025, but does not contain any information about Microsoft's total revenue specifically for Q4 FY26. Therefore, it does not support the answer of $90.0 billion.\",\n    \"verdict\": 0\n}",
+      "finish_reason": "stop"
+    },
+    {
+      "status": "success",
+      "input_tokens": 1193,
+      "output_tokens": 126,
+      "seconds": 1.0470000000004802,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "1adecb47028d3cee5bcafcfddb6986fc3bbfb451972953183fe14af8a3e87f8d",
+      "completion": "{\n  \"reason\": \"The context provides revenue figures for fiscal year 2025 Q4 ($76.4 billion) and other FY25 details, but does not contain any information about Microsoft's total revenue in Q4 FY26. Therefore, the context was not useful for arriving at the answer of $90.0 billion.\",\n  \"verdict\": 0\n}",
+      "finish_reason": "stop"
+    }
+  ],
+  "human_review": false,
+  "wall_seconds": 107.04699999999957
+}

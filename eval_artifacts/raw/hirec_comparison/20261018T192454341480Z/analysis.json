@@ -1,0 +1,26 @@
+{
+  "kind": "two_question_development_pilot",
+  "not_paper_superiority_evidence": true,
+  "independently_reviewed_accuracy": null,
+  "results": {
+    "v1": {
+      "questions_answered": 2,
+      "total_model_calls": 2,
+      "total_input_tokens": 4124,
+      "total_output_tokens": 243,
+      "mean_latency_seconds": 8.172096499999498,
+      "total_standard_list_price_estimate_usd": 0.0042712,
+      "mean_standard_list_price_estimate_usd": 0.0021356
+    },
+    "hirec_api_adaptation_v1": {
+      "questions_answered": 2,
+      "total_model_calls": 6,
+      "total_input_tokens": 11251,
+      "total_output_tokens": 536,
+      "mean_latency_seconds": 3.757268199999544,
+      "total_standard_list_price_estimate_usd": 0.0111448,
+      "mean_standard_list_price_estimate_usd": 0.0055724
+    }
+  },
+  "v1_cost_reduction_fraction_vs_adaptation": 0.6167540018663412
+}

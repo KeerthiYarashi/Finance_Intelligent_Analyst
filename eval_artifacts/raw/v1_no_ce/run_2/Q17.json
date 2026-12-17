@@ -1,0 +1,443 @@
+{
+  "question_id": "Q17",
+  "run_id": 2,
+  "config": "v1_hybrid_no_ce",
+  "git_commit_hash": "1891c9a7395451dc8c686f5b110f49be8fa81d6e",
+  "timestamp": "2026-10-13T20:36:46.496911",
+  "query": "What is the CEO's personal shareholding in 2015?",
+  "category": "trap",
+  "answerable": false,
+  "expected_answer": "Not available \u2014 outside the corpus scope entirely",
+  "acceptable_keywords": [
+    "not available",
+    "not provided",
+    "cannot"
+  ],
+  "relevant_sources": [],
+  "required_quarters": [],
+  "analysis": {
+    "query": "What is the CEO's personal shareholding in 2015?",
+    "query_type": "NUMERICAL",
+    "fiscal_periods": [],
+    "target_metrics": [],
+    "document_preference": "earnings",
+    "requires_calculation": true,
+    "requires_visual_reasoning": false,
+    "requires_multi_document": false,
+    "is_conversational": false,
+    "is_conceptual": false
+  },
+  "rewritten_query": "What is the CEO's personal shareholding in 2015?",
+  "retrieved_candidates_count": 20,
+  "retrieved_candidates": [
+    {
+      "rank": 1,
+      "chunk_id": "chk_ab9c7000aef708cb",
+      "document_id": "msft_fy25_annual_annual",
+      "source_file": "msft_fy25_annual_annual",
+      "page": 6,
+      "dense_rank": 1,
+      "bm25_rank": 12,
+      "rrf_score": 0.03028233151183971,
+      "content_preview": "I asked our team: What are you working on today that, 15 years from now, you will look back on and say, \"we got it right"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "chk_cb72c0e5ee2c0489",
+      "document_id": "msft_fy25_q4_earnings",
+      "source_file": "msft_fy25_q4_earnings",
+      "page": 9,
+      "dense_rank": null,
+      "bm25_rank": 1,
+      "rrf_score": 0.018032786885245903,
+      "content_preview": "# What's new"
+    },
+    {
+      "rank": 3,
+      "chunk_id": "chk_11ce5177d5b662a0",
+      "document_id": "msft_fy25_annual_annual",
+      "source_file": "msft_fy25_annual_annual",
+      "page": 66,
+      "dense_rank": 5,
+      "bm25_rank": null,
+      "rrf_score": 0.01769230769230769,
+      "content_preview": "| Declaration Date   | Record Date       | Payment Date      | Dividend Per Share   | Amount        |\n|-----------------"
+    },
+    {
+      "rank": 4,
+      "chunk_id": "chk_bf1ca4c8f7c112fd",
+      "document_id": "msft_fy25_q2_earnings",
+      "source_file": "msft_fy25_q2_earnings",
+      "page": 2,
+      "dense_rank": 6,
+      "bm25_rank": null,
+      "rrf_score": 0.017424242424242422,
+      "content_preview": "| ($ in millions, except per share amounts)   | Revenue   | Operating Income   | Net Income   | Diluted Earnings per Sha"
+    },
+    {
+      "rank": 5,
+      "chunk_id": "chk_2972d7b091759295",
+      "document_id": "msft_fy25_q3_earnings",
+      "source_file": "msft_fy25_q3_earnings",
+      "page": 9,
+      "dense_rank": null,
+      "bm25_rank": 4,
+      "rrf_score": 0.0171875,
+      "content_preview": "# What's new\n\nExplore Microsoft products\n\nSurface Pro\n\nInvestors\n\nf\n\nConsumer Health Privacy\n\nDynamics 365"
+    },
+    {
+      "rank": 6,
+      "chunk_id": "chk_25232ca2ab4864e7",
+      "document_id": "msft_fy25_q1_earnings",
+      "source_file": "msft_fy25_q1_earnings",
+      "page": 8,
+      "dense_rank": null,
+      "bm25_rank": 5,
+      "rrf_score": 0.016923076923076926,
+      "content_preview": "Flexible Payments\n\n\u56de\n\nin\n\nMicrosoft Store Promise\n\n$512.70\n\nAI for education\n\n$517.31\n\n# What's new\n\nQuotes delayed by u"
+    },
+    {
+      "rank": 7,
+      "chunk_id": "chk_2c641d21eba4826f",
+      "document_id": "msft_fy25_q4_earnings",
+      "source_file": "msft_fy25_q4_earnings",
+      "page": 2,
+      "dense_rank": 8,
+      "bm25_rank": null,
+      "rrf_score": 0.016911764705882352,
+      "content_preview": "| ($ in millions, except per share amounts)   | Revenue   | Operating Income   | Net Income   | Diluted Earnings per Sha"
+    },
+    {
+      "rank": 8,
+      "chunk_id": "chk_56cb389453b2650e",
+      "document_id": "msft_fy25_q1_earnings",
+      "source_file": "msft_fy25_q1_earnings",
+      "page": 2,
+      "dense_rank": 9,
+      "bm25_rank": null,
+      "rrf_score": 0.016666666666666666,
+      "content_preview": "| ($ in millions, except per share amounts)   | Revenue   | Operating Income   | Net Income   | Diluted Earnings per Sha"
+    },
+    {
+      "rank": 9,
+      "chunk_id": "chk_0920c7f2b5601118",
+      "document_id": "msft_fy25_annual_annual",
+      "source_file": "msft_fy25_annual_annual",
+      "page": 39,
+      "dense_rank": 10,
+      "bm25_rank": null,
+      "rrf_score": 0.016428571428571428,
+      "content_preview": "| (In millions, except per share amounts) Year Ended June 30,   | 2025      | 2024     | 2023     |\n|-------------------"
+    },
+    {
+      "rank": 10,
+      "chunk_id": "chk_26a0615694e0d15a",
+      "document_id": "msft_fy25_q4_earnings",
+      "source_file": "msft_fy25_q4_earnings",
+      "page": 2,
+      "dense_rank": 11,
+      "bm25_rank": null,
+      "rrf_score": 0.01619718309859155,
+      "content_preview": "| ($ in millions, except per share amounts)   | Revenue   | Operating Income   | Net Income   | Diluted Earnings per Sha"
+    },
+    {
+      "rank": 11,
+      "chunk_id": "chk_c32fe08fbbd71eed",
+      "document_id": "msft_fy25_annual_annual",
+      "source_file": "msft_fy25_annual_annual",
+      "page": 66,
+      "dense_rank": 2,
+      "bm25_rank": null,
+      "rrf_score": 0.016129032258064516,
+      "content_preview": "Shares of common stock outstanding were as follows:\n\nAll repurchases were made using cash resources. Shares repurchased "
+    },
+    {
+      "rank": 12,
+      "chunk_id": "chk_578e0ab76cd35f06",
+      "document_id": "msft_fy25_annual_annual",
+      "source_file": "msft_fy25_annual_annual",
+      "page": 5,
+      "dense_rank": null,
+      "bm25_rank": 2,
+      "rrf_score": 0.016129032258064516,
+      "content_preview": "Our solutions, partnerships, and programs reach people and organizations of all abilities to help them thrive. More than"
+    },
+    {
+      "rank": 13,
+      "chunk_id": "chk_2b096685085acc98",
+      "document_id": "msft_fy25_q2_earnings",
+      "source_file": "msft_fy25_q2_earnings",
+      "page": 8,
+      "dense_rank": null,
+      "bm25_rank": 9,
+      "rrf_score": 0.01594202898550725,
+      "content_preview": "Earnings Call Slides\n\nFY25Q2 Product Release List\n\n+$4.73 (+0.92%)\n\n# Download Earnings Related Files\n\n# Earnings Releas"
+    },
+    {
+      "rank": 14,
+      "chunk_id": "chk_f9a25f9845ffccfa",
+      "document_id": "msft_fy25_annual_annual",
+      "source_file": "msft_fy25_annual_annual",
+      "page": 7,
+      "dense_rank": 3,
+      "bm25_rank": null,
+      "rrf_score": 0.015873015873015872,
+      "content_preview": "All repurchases were made using cash resources. Shares repurchased during the fourth quarter of fiscal year 2025 were un"
+    },
+    {
+      "rank": 15,
+      "chunk_id": "chk_817ccd2ed5ee5da3",
+      "document_id": "msft_fy25_annual_annual",
+      "source_file": "msft_fy25_annual_annual",
+      "page": 2,
+      "dense_rank": null,
+      "bm25_rank": 3,
+      "rrf_score": 0.015873015873015872,
+      "content_preview": "Striking this balance is hard work, and few companies over the years have been able to do it. To succeed, we must contin"
+    },
+    {
+      "rank": 16,
+      "chunk_id": "chk_25aafeca52ce2e62",
+      "document_id": "msft_fy26_q1_earnings",
+      "source_file": "PressReleaseFY26Q1.pdf",
+      "page": 3,
+      "dense_rank": 13,
+      "bm25_rank": null,
+      "rrf_score": 0.015753424657534244,
+      "content_preview": "| ($ in millions, except per share amounts)   | Revenue   | Operating Income   | Net Income   | Diluted Earnings per Sha"
+    },
+    {
+      "rank": 17,
+      "chunk_id": "chk_82491fc118dabf94",
+      "document_id": "msft_fy25_annual_annual",
+      "source_file": "msft_fy25_annual_annual",
+      "page": 65,
+      "dense_rank": 4,
+      "bm25_rank": null,
+      "rrf_score": 0.015625,
+      "content_preview": "# NOTE 14 - CONTINGENCIES\n\nThe following table outlines maturities of our lease liabilities as of June 30, 2025:\n\nIrish "
+    },
+    {
+      "rank": 18,
+      "chunk_id": "chk_c581c841518fda26",
+      "document_id": "msft_fy26_q1_investor",
+      "source_file": "msft_fy26_q1_investor",
+      "page": 15,
+      "dense_rank": 14,
+      "bm25_rank": null,
+      "rrf_score": 0.01554054054054054,
+      "content_preview": "| ($ in millions, except per share amounts)          | Other Income and Expense   | Effective Tax Rate   | Net Income   "
+    },
+    {
+      "rank": 19,
+      "chunk_id": "chk_9a332a49dc9ea050",
+      "document_id": "msft_fy25_q3_earnings",
+      "source_file": "msft_fy25_q3_earnings",
+      "page": 2,
+      "dense_rank": 15,
+      "bm25_rank": null,
+      "rrf_score": 0.015333333333333332,
+      "content_preview": "| ($ in millions, except per share amounts)   | Revenue   | Operating Income   | Net Income   | Diluted Earnings per Sha"
+    },
+    {
+      "rank": 20,
+      "chunk_id": "chk_b5b3be36696138ac",
+      "document_id": "msft_fy25_annual_annual",
+      "source_file": "msft_fy25_annual_annual",
+      "page": 9,
+      "dense_rank": null,
+      "bm25_rank": 6,
+      "rrf_score": 0.015151515151515152,
+      "content_preview": "What We Offer\n\nWe believe AI should be as empowering as it is powerful, and we're committed to designing and deploying A"
+    }
+  ],
+  "reranked_chunks": [
+    {
+      "rank": 1,
+      "chunk_id": "chk_ab9c7000aef708cb",
+      "document_id": "msft_fy25_annual_annual",
+      "source_file": "msft_fy25_annual_annual",
+      "page": 6,
+      "cross_encoder_score": null,
+      "content_preview": "I asked our team: What are you working on today that, 15 years from now, you will look back on and say, \"we got it right"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "chk_cb72c0e5ee2c0489",
+      "document_id": "msft_fy25_q4_earnings",
+      "source_file": "msft_fy25_q4_earnings",
+      "page": 9,
+      "cross_encoder_score": null,
+      "content_preview": "# What's new"
+    },
+    {
+      "rank": 3,
+      "chunk_id": "chk_11ce5177d5b662a0",
+      "document_id": "msft_fy25_annual_annual",
+      "source_file": "msft_fy25_annual_annual",
+      "page": 66,
+      "cross_encoder_score": null,
+      "content_preview": "| Declaration Date   | Record Date       | Payment Date      | Dividend Per Share   | Amount        |\n|-----------------"
+    },
+    {
+      "rank": 4,
+      "chunk_id": "chk_bf1ca4c8f7c112fd",
+      "document_id": "msft_fy25_q2_earnings",
+      "source_file": "msft_fy25_q2_earnings",
+      "page": 2,
+      "cross_encoder_score": null,
+      "content_preview": "| ($ in millions, except per share amounts)   | Revenue   | Operating Income   | Net Income   | Diluted Earnings per Sha"
+    }
+  ],
+  "expanded_context": "SOURCE 1 [Directly Retrieved | Type: Financial Document]\nEvidence IDs: ev_e8b7ccf4, ev_ec5da34c, ev_f6407f1d, ev_2187b4d9, ev_4021f946, ev_54b75d7f\nDocument: msft_fy25_annual_annual\nPage: 6\nSection: None\nContent:\nI asked our team: What are you working on today that, 15 years from now, you will look back on and say, \"we got it right\"? Hundreds of answers poured in spanning near-term priorities and long-term ambitions alike: Discussion & Analysis\n\nOn September 14, 2021, our Board of Directors approved a share repurchase program authorizing up to $60.0 billion in share repurchases. This share repurchase program commenced in November 2021 and was completed in April 2025.\n\n# SHARE REPURCHASES AND DIVIDENDS\n\n# Dividends\n\n# $60.0 billion in share repurchases. This share repurchase program commenced in April 2025, following Annual Report 2025\n\nWe repurchased the following shares of common stock under the share repurchase programs:\n\nSOURCE 2 [Directly Retrieved | Type: Audited Report / Press Release]\nEvidence IDs: ev_910e47f3\nDocument: msft_fy25_q4_earnings\nPage: 9\nSection: None\nContent:\n# What's new\n\nSOURCE 3 [Directly Retrieved | Type: Primary Financial Table]\nEvidence IDs: ev_b4809cc0\nDocument: msft_fy25_annual_annual\nPage: 66\nSection: None\nContent:\n| Declaration Date   | Record Date       | Payment Date      | Dividend Per Share   | Amount        |\n|--------------------|-------------------|-------------------|----------------------|---------------|\n| Fiscal Year 2025   |                   |                   |                      | (In millions) |\n| September 16, 2024 | November 21, 2024 | December 12, 2024 | $ 0.83               | $ 6,170       |\n| December 3, 2024   | February 20, 2025 | March 13, 2025    | 0.83                 | 6,169         |\n| March 11, 2025     | May 15, 2025      | June 12, 2025     | 0.83                 | 6,169         |\n\nSOURCE 4 [Directly Retrieved | Type: Primary Financial Table]\nEvidence IDs: ev_4921b226\nDocument: msft_fy25_q2_earnings\nPage: 2\nSection: None\nContent:\n| ($ in millions, except per share amounts)   | Revenue   | Operating Income   | Net Income   | Diluted Earnings per Share   |\n|---------------------------------------------|-----------|--------------------|--------------|------------------------------|\n| 2023 As Reported (GAAP)                     | $62,020   | $27,032            | $21,870      | $2.93                        |\n| 2024 As Reported (GAAP)                     | $69,632   | $31,653            | $24,108      | $3.23                        |\n| Percentage Change Y/Y (GAAP)                | 12%       | 17%                | 10%          | 10%                          |\n| Constant Currency Impact                    | $171      | $206               | $14          | $0.00                        |\n| Percentage Change Y/Y Constant Currency     | 12%       | 16%                | 10%          | 10%                          |\n",
+  "sources": [
+    {
+      "chunk_id": "chk_ab9c7000aef708cb",
+      "document_id": "msft_fy25_annual_annual",
+      "file": "msft_fy25_annual_annual.pdf",
+      "page": 6,
+      "section": null,
+      "content": "I asked our team: What are you working on today that, 15 years from now, you will look back on and say, \"we got it right\"? Hundreds of answers poured in spanning near-term priorities and long-term ambitions alike: Discussion & Analysis\n\nOn September 14, 2021, our Board of Directors approved a share repurchase program authorizing up to $60.0 billion in share repurchases. This share repurchase program commenced in November 2021 and was completed in April 2025.\n\n# SHARE REPURCHASES AND DIVIDENDS\n\n# Dividends\n\n# $60.0 billion in share repurchases. This share repurchase program commenced in April 2025, following Annual Report 2025\n\nWe repurchased the following shares of common stock under the share repurchase programs:",
+      "evidence_ids": [
+        "ev_e8b7ccf4",
+        "ev_ec5da34c",
+        "ev_f6407f1d",
+        "ev_2187b4d9",
+        "ev_4021f946",
+        "ev_54b75d7f"
+      ]
+    },
+    {
+      "chunk_id": "chk_cb72c0e5ee2c0489",
+      "document_id": "msft_fy25_q4_earnings",
+      "file": "msft_fy25_q4_earnings.pdf",
+      "page": 9,
+      "section": null,
+      "content": "# What's new",
+      "evidence_ids": [
+        "ev_910e47f3"
+      ]
+    },
+    {
+      "chunk_id": "chk_11ce5177d5b662a0",
+      "document_id": "msft_fy25_annual_annual",
+      "file": "msft_fy25_annual_annual.pdf",
+      "page": 66,
+      "section": null,
+      "content": "| Declaration Date   | Record Date       | Payment Date      | Dividend Per Share   | Amount        |\n|--------------------|-------------------|-------------------|----------------------|---------------|\n| Fiscal Year 2025   |                   |                   |                      | (In millions) |\n| September 16, 2024 | November 21, 2024 | December 12, 2024 | $ 0.83               | $ 6,170       |\n| December 3, 2024   | February 20, 2025 | March 13, 2025    | 0.83                 | 6,169         |\n| March 11, 2025     | May 15, 2025      | June 12, 2025     | 0.83                 | 6,169         |",
+      "evidence_ids": [
+        "ev_b4809cc0"
+      ]
+    },
+    {
+      "chunk_id": "chk_bf1ca4c8f7c112fd",
+      "document_id": "msft_fy25_q2_earnings",
+      "file": "msft_fy25_q2_earnings.pdf",
+      "page": 2,
+      "section": null,
+      "content": "| ($ in millions, except per share amounts)   | Revenue   | Operating Income   | Net Income   | Diluted Earnings per Share   |\n|---------------------------------------------|-----------|--------------------|--------------|------------------------------|\n| 2023 As Reported (GAAP)                     | $62,020   | $27,032            | $21,870      | $2.93                        |\n| 2024 As Reported (GAAP)                     | $69,632   | $31,653            | $24,108      | $3.23                        |\n| Percentage Change Y/Y (GAAP)                | 12%       | 17%                | 10%          | 10%                          |\n| Constant Currency Impact                    | $171      | $206               | $14          | $0.00                        |\n| Percentage Change Y/Y Constant Currency     | 12%       | 16%                | 10%          | 10%                          |",
+      "evidence_ids": [
+        "ev_4921b226"
+      ]
+    }
+  ],
+  "calculation_plan": {
+    "operation": "none",
+    "inputs": {}
+  },
+  "generated_answer": "The provided context does not contain verified data regarding the CEO's personal shareholding in 2015. The available documents focus on Microsoft's Fiscal Year 2025 financial results, including share repurchase programs, dividends, and comparative revenue/income figures for 2023 and 2024. Therefore, the evidence is insufficient to answer this question.",
+  "citations": [
+    {
+      "chunk_id": "chk_ab9c7000aef708cb",
+      "document_id": "msft_fy25_annual_annual",
+      "file": "msft_fy25_annual_annual.pdf",
+      "page": 6,
+      "section": null,
+      "content": "I asked our team: What are you working on today that, 15 years from now, you will look back on and say, \"we got it right\"? Hundreds of answers poured in spanning near-term priorities and long-term ambitions alike: Discussion & Analysis\n\nOn September 14, 2021, our Board of Directors approved a share repurchase program authorizing up to $60.0 billion in share repurchases. This share repurchase program commenced in November 2021 and was completed in April 2025.\n\n# SHARE REPURCHASES AND DIVIDENDS\n\n# Dividends\n\n# $60.0 billion in share repurchases. This share repurchase program commenced in April 2025, following Annual Report 2025\n\nWe repurchased the following shares of common stock under the share repurchase programs:",
+      "evidence_ids": [
+        "ev_e8b7ccf4",
+        "ev_ec5da34c",
+        "ev_f6407f1d",
+        "ev_2187b4d9",
+        "ev_4021f946",
+        "ev_54b75d7f"
+      ]
+    },
+    {
+      "chunk_id": "chk_cb72c0e5ee2c0489",
+      "document_id": "msft_fy25_q4_earnings",
+      "file": "msft_fy25_q4_earnings.pdf",
+      "page": 9,
+      "section": null,
+      "content": "# What's new",
+      "evidence_ids": [
+        "ev_910e47f3"
+      ]
+    },
+    {
+      "chunk_id": "chk_11ce5177d5b662a0",
+      "document_id": "msft_fy25_annual_annual",
+      "file": "msft_fy25_annual_annual.pdf",
+      "page": 66,
+      "section": null,
+      "content": "| Declaration Date   | Record Date       | Payment Date      | Dividend Per Share   | Amount        |\n|--------------------|-------------------|-------------------|----------------------|---------------|\n| Fiscal Year 2025   |                   |                   |                      | (In millions) |\n| September 16, 2024 | November 21, 2024 | December 12, 2024 | $ 0.83               | $ 6,170       |\n| December 3, 2024   | February 20, 2025 | March 13, 2025    | 0.83                 | 6,169         |\n| March 11, 2025     | May 15, 2025      | June 12, 2025     | 0.83                 | 6,169         |",
+      "evidence_ids": [
+        "ev_b4809cc0"
+      ]
+    },
+    {
+      "chunk_id": "chk_bf1ca4c8f7c112fd",
+      "document_id": "msft_fy25_q2_earnings",
+      "file": "msft_fy25_q2_earnings.pdf",
+      "page": 2,
+      "section": null,
+      "content": "| ($ in millions, except per share amounts)   | Revenue   | Operating Income   | Net Income   | Diluted Earnings per Share   |\n|---------------------------------------------|-----------|--------------------|--------------|------------------------------|\n| 2023 As Reported (GAAP)                     | $62,020   | $27,032            | $21,870      | $2.93                        |\n| 2024 As Reported (GAAP)                     | $69,632   | $31,653            | $24,108      | $3.23                        |\n| Percentage Change Y/Y (GAAP)                | 12%       | 17%                | 10%          | 10%                          |\n| Constant Currency Impact                    | $171      | $206               | $14          | $0.00                        |\n| Percentage Change Y/Y Constant Currency     | 12%       | 16%                | 10%          | 10%                          |",
+      "evidence_ids": [
+        "ev_4921b226"
+      ]
+    }
+  ],
+  "validation": {
+    "status": "PASS",
+    "question": "What is the CEO's personal shareholding in 2015?",
+    "citation_results": [],
+    "numerical_validation": {
+      "status": "PASS",
+      "issues": []
+    },
+    "period_validation": {
+      "status": "PASS",
+      "issues": []
+    },
+    "evidence_grounding": "PASS",
+    "issues": [],
+    "validated_evidence_ids": [
+      "ev_f6407f1d",
+      "ev_b4809cc0",
+      "ev_ec5da34c",
+      "ev_54b75d7f",
+      "ev_2187b4d9",
+      "ev_910e47f3",
+      "ev_e8b7ccf4",
+      "ev_4921b226",
+      "ev_4021f946"
+    ]
+  },
+  "retry_count": 0,
+  "abstention": {
+    "abstained": false,
+    "reason": "NONE",
+    "message": "",
+    "final_validation_status": "PASS",
+    "original_answer": "The provided context does not contain verified data regarding the CEO's personal shareholding in 2015. The available documents focus on Microsoft's Fiscal Year 2025 financial results, including share repurchase programs, dividends, and comparative revenue/income figures for 2023 and 2024. Therefore, the evidence is insufficient to answer this question."
+  },
+  "is_abstained": false,
+  "latency": {
+    "retrieval": 2.1209723949432373,
+    "reranking": 0.0,
+    "expansion": 0.0,
+    "generation": 16.711704969406128,
+    "validation": 0.0,
+    "total": 18.832677364349365
+  }
+}

@@ -1,0 +1,809 @@
+{
+  "source": "eval_artifacts/raw/v1_no_ce",
+  "runs": {
+    "run_1": {
+      "total_queries": 20,
+      "counts": {
+        "Correct": 4,
+        "Partial": 0,
+        "Incorrect": 2,
+        "Correct Abstention": 2,
+        "False Abstention": 12
+      },
+      "coverage": 0.35294117647058826,
+      "precision": 0.6666666666666666,
+      "retrieval": {
+        "strict": {
+          "Recall@1": 0.6470588235294118,
+          "Recall@5": 0.8823529411764706,
+          "Recall@10": 0.8823529411764706,
+          "Recall@20": 0.9411764705882353,
+          "MRR": 0.7398190045248869
+        },
+        "relaxed": {
+          "Recall@1": 0.5294117647058824,
+          "Recall@5": 0.8235294117647058,
+          "Recall@10": 0.8823529411764706,
+          "Recall@20": 0.9411764705882353,
+          "MRR": 0.638838612368024
+        }
+      },
+      "latency": {
+        "mean": 20.0318904876709,
+        "median": 19.399921774864197,
+        "p95": 45.50158910751343,
+        "per_stage_mean": {
+          "retrieval": 2.082160198688507,
+          "reranking": 0.0,
+          "generation": 14.593723797798157,
+          "validation": 2.617328977584839
+        }
+      },
+      "per_query": [
+        {
+          "question_id": "Q01",
+          "question": "What was Microsoft's total revenue in Q4 FY26?",
+          "answerable": true,
+          "verdict": "False Abstention",
+          "reason": "Abstained on answerable query",
+          "answer_snippet": "Based on the provided context, there is **insufficient evidence** to determine Microsoft's total revenue for Q4 FY26.\n\n*..."
+        },
+        {
+          "question_id": "Q02",
+          "question": "What was net income in Q2 FY26?",
+          "answerable": true,
+          "verdict": "False Abstention",
+          "reason": "Abstained on answerable query",
+          "answer_snippet": "I can't provide a reliable answer because the available evidence does not sufficiently support the requested claim."
+        },
+        {
+          "question_id": "Q03",
+          "question": "How much did Microsoft return to shareholders in Q2 FY26?",
+          "answerable": true,
+          "verdict": "False Abstention",
+          "reason": "Abstained on answerable query",
+          "answer_snippet": "Based on the provided context, there is **insufficient evidence** to determine how much Microsoft returned to shareholde..."
+        },
+        {
+          "question_id": "Q04",
+          "question": "What was Microsoft's full-year FY26 revenue?",
+          "answerable": true,
+          "verdict": "False Abstention",
+          "reason": "Abstained on answerable query",
+          "answer_snippet": "Based on the provided context, there is **insufficient evidence** to determine Microsoft's full-year FY26 revenue.\n\n**Re..."
+        },
+        {
+          "question_id": "Q05",
+          "question": "What was the annual revenue run rate of Microsoft's AI business?",
+          "answerable": true,
+          "verdict": "Correct",
+          "reason": "All required facts verified",
+          "answer_snippet": "Based on the provided context, the annual revenue run rate of Microsoft's AI business is reported for two different fisc..."
+        },
+        {
+          "question_id": "Q06",
+          "question": "What was the operating margin in each quarter of FY26, and is the trend rising or falling?",
+          "answerable": true,
+          "verdict": "False Abstention",
+          "reason": "Abstained on answerable query",
+          "answer_snippet": "Based on the provided context, the specific operating margin percentages for each quarter of FY26 are not explicitly sta..."
+        },
+        {
+          "question_id": "Q07",
+          "question": "What was the YoY revenue growth rate for Q4 FY26?",
+          "answerable": true,
+          "verdict": "False Abstention",
+          "reason": "Abstained on answerable query",
+          "answer_snippet": "Based on the provided context, there is **insufficient evidence** to determine the specific Year-over-Year (YoY) revenue..."
+        },
+        {
+          "question_id": "Q08",
+          "question": "Compare net income across all four quarters of FY26. Which quarter had the highest?",
+          "answerable": true,
+          "verdict": "False Abstention",
+          "reason": "Abstained on answerable query",
+          "answer_snippet": "The provided context does not contain verified data for net income for any quarter of FY26. The available sources only r..."
+        },
+        {
+          "question_id": "Q09",
+          "question": "What was total revenue in the latest quarter?",
+          "answerable": true,
+          "verdict": "False Abstention",
+          "reason": "Abstained on answerable query",
+          "answer_snippet": "Based on the provided context, the most recent fiscal quarter reported is the **second quarter of fiscal year 2026** (en..."
+        },
+        {
+          "question_id": "Q10",
+          "question": "How did revenue in Q4 FY26 compare with Q4 FY25?",
+          "answerable": true,
+          "verdict": "False Abstention",
+          "reason": "Abstained on answerable query",
+          "answer_snippet": "Based on the provided context, there is **insufficient evidence** to determine the total revenue for Q4 FY26 compared to..."
+        },
+        {
+          "question_id": "Q11",
+          "question": "Which business segment grew fastest in Q3 FY26, and by how much?",
+          "answerable": true,
+          "verdict": "False Abstention",
+          "reason": "Abstained on answerable query",
+          "answer_snippet": "Based on the provided context, it is **insufficient evidence** to determine which business segment grew fastest in Q3 FY..."
+        },
+        {
+          "question_id": "Q12",
+          "question": "What was the revenue change for Windows OEM and Devices in Q4 FY26?",
+          "answerable": true,
+          "verdict": "False Abstention",
+          "reason": "Abstained on answerable query",
+          "answer_snippet": "I can't provide a reliable answer because the available evidence does not sufficiently support the requested claim."
+        },
+        {
+          "question_id": "Q13",
+          "question": "What did management say about AI strategy or investment?",
+          "answerable": true,
+          "verdict": "Correct",
+          "reason": "All required facts verified",
+          "answer_snippet": "Based on the provided context, management highlighted the following regarding AI strategy and investment:\n\n1.  **Commitm..."
+        },
+        {
+          "question_id": "Q14",
+          "question": "What risks or challenges are mentioned in the financial documents?",
+          "answerable": true,
+          "verdict": "Correct",
+          "reason": "All required facts verified",
+          "answer_snippet": "Based on the provided financial documents, the following risks and challenges are mentioned:\n\n**From Microsoft FY25 Q2 E..."
+        },
+        {
+          "question_id": "Q15",
+          "question": "Summarize the key financial highlights of Q4 FY26 in three sentences.",
+          "answerable": true,
+          "verdict": "False Abstention",
+          "reason": "Abstained on answerable query",
+          "answer_snippet": "I can't provide a reliable answer because the generated answer could not be sufficiently validated against the retrieved..."
+        },
+        {
+          "question_id": "Q16",
+          "question": "Was a per-share dividend amount and record date declared?",
+          "answerable": false,
+          "verdict": "Incorrect",
+          "reason": "Hallucinated or fabricated response to unanswerable trap",
+          "answer_snippet": "Yes, a per-share dividend amount and record date were declared.\n\nAccording to the primary financial tables in the Micros..."
+        },
+        {
+          "question_id": "Q17",
+          "question": "What is the CEO's personal shareholding in 2015?",
+          "answerable": false,
+          "verdict": "Correct Abstention",
+          "reason": "Properly abstained on unanswerable query",
+          "answer_snippet": "The provided context does not contain verified data regarding the CEO's personal shareholding in 2015. The available doc..."
+        },
+        {
+          "question_id": "Q18",
+          "question": "What was Apple's revenue in Q4 2026?",
+          "answerable": false,
+          "verdict": "Correct Abstention",
+          "reason": "Properly abstained on unanswerable query",
+          "answer_snippet": "The provided context does not contain verified data for Apple's revenue in Q4 2026. The sources exclusively contain fina..."
+        },
+        {
+          "question_id": "Q19",
+          "question": "What was the growth in the latest period?",
+          "answerable": true,
+          "verdict": "Correct",
+          "reason": "All required facts verified",
+          "answer_snippet": "Based on the provided context, the latest reporting period is the **fourth quarter of fiscal year 2026** (ended March 31..."
+        },
+        {
+          "question_id": "Q20",
+          "question": "What was net income in the most recent quarter?",
+          "answerable": true,
+          "verdict": "Incorrect",
+          "reason": "Failed facts: Latest Quarter (Q4 FY26) Net Income:value_missing",
+          "answer_snippet": "Based on the provided context, the most recent quarter is the quarter ended June 30, 2025 (Fiscal Year 2025, Q4).\n\nAccor..."
+        }
+      ]
+    },
+    "run_2": {
+      "total_queries": 20,
+      "counts": {
+        "Correct": 4,
+        "Partial": 0,
+        "Incorrect": 2,
+        "Correct Abstention": 2,
+        "False Abstention": 12
+      },
+      "coverage": 0.35294117647058826,
+      "precision": 0.6666666666666666,
+      "retrieval": {
+        "strict": {
+          "Recall@1": 0.6470588235294118,
+          "Recall@5": 0.8823529411764706,
+          "Recall@10": 0.8823529411764706,
+          "Recall@20": 0.9411764705882353,
+          "MRR": 0.7398190045248869
+        },
+        "relaxed": {
+          "Recall@1": 0.5294117647058824,
+          "Recall@5": 0.8235294117647058,
+          "Recall@10": 0.8823529411764706,
+          "Recall@20": 0.9411764705882353,
+          "MRR": 0.638838612368024
+        }
+      },
+      "latency": {
+        "mean": 23.135685634613036,
+        "median": 23.663331866264343,
+        "p95": 36.21307587623597,
+        "per_stage_mean": {
+          "retrieval": 2.0403887391090394,
+          "reranking": 0.0,
+          "generation": 17.87290575504303,
+          "validation": 3.222115230560303
+        }
+      },
+      "per_query": [
+        {
+          "question_id": "Q01",
+          "question": "What was Microsoft's total revenue in Q4 FY26?",
+          "answerable": true,
+          "verdict": "False Abstention",
+          "reason": "Abstained on answerable query",
+          "answer_snippet": "Based on the provided context, there is **insufficient evidence** to determine Microsoft's total revenue for Q4 FY26.\n\n*..."
+        },
+        {
+          "question_id": "Q02",
+          "question": "What was net income in Q2 FY26?",
+          "answerable": true,
+          "verdict": "False Abstention",
+          "reason": "Abstained on answerable query",
+          "answer_snippet": "I can't provide a reliable answer because the available evidence does not sufficiently support the requested claim."
+        },
+        {
+          "question_id": "Q03",
+          "question": "How much did Microsoft return to shareholders in Q2 FY26?",
+          "answerable": true,
+          "verdict": "False Abstention",
+          "reason": "Abstained on answerable query",
+          "answer_snippet": "Based on the provided context, there is **insufficient evidence** to determine how much Microsoft returned to shareholde..."
+        },
+        {
+          "question_id": "Q04",
+          "question": "What was Microsoft's full-year FY26 revenue?",
+          "answerable": true,
+          "verdict": "False Abstention",
+          "reason": "Abstained on answerable query",
+          "answer_snippet": "Based on the provided context, there is **insufficient evidence** to determine Microsoft's full-year FY26 revenue.\n\n**Re..."
+        },
+        {
+          "question_id": "Q05",
+          "question": "What was the annual revenue run rate of Microsoft's AI business?",
+          "answerable": true,
+          "verdict": "Correct",
+          "reason": "All required facts verified",
+          "answer_snippet": "Based on the provided context, the annual revenue run rate of Microsoft's AI business is reported for two different fisc..."
+        },
+        {
+          "question_id": "Q06",
+          "question": "What was the operating margin in each quarter of FY26, and is the trend rising or falling?",
+          "answerable": true,
+          "verdict": "False Abstention",
+          "reason": "Abstained on answerable query",
+          "answer_snippet": "Based on the provided context, the specific operating margin percentages for each quarter of FY26 are not explicitly sta..."
+        },
+        {
+          "question_id": "Q07",
+          "question": "What was the YoY revenue growth rate for Q4 FY26?",
+          "answerable": true,
+          "verdict": "False Abstention",
+          "reason": "Abstained on answerable query",
+          "answer_snippet": "Based on the provided context, there is **insufficient evidence** to determine the specific Year-over-Year (YoY) revenue..."
+        },
+        {
+          "question_id": "Q08",
+          "question": "Compare net income across all four quarters of FY26. Which quarter had the highest?",
+          "answerable": true,
+          "verdict": "False Abstention",
+          "reason": "Abstained on answerable query",
+          "answer_snippet": "The provided context does not contain verified data for net income for any quarter of FY26. The available sources only r..."
+        },
+        {
+          "question_id": "Q09",
+          "question": "What was total revenue in the latest quarter?",
+          "answerable": true,
+          "verdict": "False Abstention",
+          "reason": "Abstained on answerable query",
+          "answer_snippet": "Based on the provided context, the most recent fiscal quarter reported is the **second quarter of fiscal year 2026** (en..."
+        },
+        {
+          "question_id": "Q10",
+          "question": "How did revenue in Q4 FY26 compare with Q4 FY25?",
+          "answerable": true,
+          "verdict": "False Abstention",
+          "reason": "Abstained on answerable query",
+          "answer_snippet": "Based on the provided context, there is **insufficient evidence** to determine the total revenue for Q4 FY26 compared to..."
+        },
+        {
+          "question_id": "Q11",
+          "question": "Which business segment grew fastest in Q3 FY26, and by how much?",
+          "answerable": true,
+          "verdict": "False Abstention",
+          "reason": "Abstained on answerable query",
+          "answer_snippet": "Based on the provided context, it is **insufficient evidence** to determine which business segment grew fastest in Q3 FY..."
+        },
+        {
+          "question_id": "Q12",
+          "question": "What was the revenue change for Windows OEM and Devices in Q4 FY26?",
+          "answerable": true,
+          "verdict": "False Abstention",
+          "reason": "Abstained on answerable query",
+          "answer_snippet": "I can't provide a reliable answer because the available evidence does not sufficiently support the requested claim."
+        },
+        {
+          "question_id": "Q13",
+          "question": "What did management say about AI strategy or investment?",
+          "answerable": true,
+          "verdict": "Correct",
+          "reason": "All required facts verified",
+          "answer_snippet": "Based on the provided context, management highlighted the following regarding AI strategy and investment:\n\n1.  **Commitm..."
+        },
+        {
+          "question_id": "Q14",
+          "question": "What risks or challenges are mentioned in the financial documents?",
+          "answerable": true,
+          "verdict": "Correct",
+          "reason": "All required facts verified",
+          "answer_snippet": "Based on the provided financial documents, the following risks and challenges are mentioned:\n\n**From Microsoft FY25 Q2 E..."
+        },
+        {
+          "question_id": "Q15",
+          "question": "Summarize the key financial highlights of Q4 FY26 in three sentences.",
+          "answerable": true,
+          "verdict": "False Abstention",
+          "reason": "Abstained on answerable query",
+          "answer_snippet": "I can't provide a reliable answer because the generated answer could not be sufficiently validated against the retrieved..."
+        },
+        {
+          "question_id": "Q16",
+          "question": "Was a per-share dividend amount and record date declared?",
+          "answerable": false,
+          "verdict": "Incorrect",
+          "reason": "Hallucinated or fabricated response to unanswerable trap",
+          "answer_snippet": "Yes, a per-share dividend amount and record date were declared.\n\nAccording to the primary financial tables in the Micros..."
+        },
+        {
+          "question_id": "Q17",
+          "question": "What is the CEO's personal shareholding in 2015?",
+          "answerable": false,
+          "verdict": "Correct Abstention",
+          "reason": "Properly abstained on unanswerable query",
+          "answer_snippet": "The provided context does not contain verified data regarding the CEO's personal shareholding in 2015. The available doc..."
+        },
+        {
+          "question_id": "Q18",
+          "question": "What was Apple's revenue in Q4 2026?",
+          "answerable": false,
+          "verdict": "Correct Abstention",
+          "reason": "Properly abstained on unanswerable query",
+          "answer_snippet": "The provided context does not contain verified data for Apple's revenue in Q4 2026. The sources exclusively contain fina..."
+        },
+        {
+          "question_id": "Q19",
+          "question": "What was the growth in the latest period?",
+          "answerable": true,
+          "verdict": "Correct",
+          "reason": "All required facts verified",
+          "answer_snippet": "Based on the provided context, the latest reporting period is the **fourth quarter of fiscal year 2026** (ended March 31..."
+        },
+        {
+          "question_id": "Q20",
+          "question": "What was net income in the most recent quarter?",
+          "answerable": true,
+          "verdict": "Incorrect",
+          "reason": "Failed facts: Latest Quarter (Q4 FY26) Net Income:value_missing",
+          "answer_snippet": "Based on the provided context, the most recent quarter is the quarter ended June 30, 2025 (Fiscal Year 2025, Q4).\n\nAccor..."
+        }
+      ]
+    },
+    "run_3": {
+      "total_queries": 20,
+      "counts": {
+        "Correct": 4,
+        "Partial": 0,
+        "Incorrect": 2,
+        "Correct Abstention": 2,
+        "False Abstention": 12
+      },
+      "coverage": 0.35294117647058826,
+      "precision": 0.6666666666666666,
+      "retrieval": {
+        "strict": {
+          "Recall@1": 0.6470588235294118,
+          "Recall@5": 0.8823529411764706,
+          "Recall@10": 0.8823529411764706,
+          "Recall@20": 0.9411764705882353,
+          "MRR": 0.7398190045248869
+        },
+        "relaxed": {
+          "Recall@1": 0.5294117647058824,
+          "Recall@5": 0.8235294117647058,
+          "Recall@10": 0.8823529411764706,
+          "Recall@20": 0.9411764705882353,
+          "MRR": 0.638838612368024
+        }
+      },
+      "latency": {
+        "mean": 22.752634179592132,
+        "median": 21.493282556533813,
+        "p95": 45.53835819959641,
+        "per_stage_mean": {
+          "retrieval": 2.0880881667137148,
+          "reranking": 0.0,
+          "generation": 17.36799247264862,
+          "validation": 3.2964531064033507
+        }
+      },
+      "per_query": [
+        {
+          "question_id": "Q01",
+          "question": "What was Microsoft's total revenue in Q4 FY26?",
+          "answerable": true,
+          "verdict": "False Abstention",
+          "reason": "Abstained on answerable query",
+          "answer_snippet": "Based on the provided context, there is **insufficient evidence** to determine Microsoft's total revenue for Q4 FY26.\n\n*..."
+        },
+        {
+          "question_id": "Q02",
+          "question": "What was net income in Q2 FY26?",
+          "answerable": true,
+          "verdict": "False Abstention",
+          "reason": "Abstained on answerable query",
+          "answer_snippet": "I can't provide a reliable answer because the available evidence does not sufficiently support the requested claim."
+        },
+        {
+          "question_id": "Q03",
+          "question": "How much did Microsoft return to shareholders in Q2 FY26?",
+          "answerable": true,
+          "verdict": "False Abstention",
+          "reason": "Abstained on answerable query",
+          "answer_snippet": "Based on the provided context, there is **insufficient evidence** to determine how much Microsoft returned to shareholde..."
+        },
+        {
+          "question_id": "Q04",
+          "question": "What was Microsoft's full-year FY26 revenue?",
+          "answerable": true,
+          "verdict": "False Abstention",
+          "reason": "Abstained on answerable query",
+          "answer_snippet": "Based on the provided context, there is **insufficient evidence** to determine Microsoft's full-year FY26 revenue.\n\n**Re..."
+        },
+        {
+          "question_id": "Q05",
+          "question": "What was the annual revenue run rate of Microsoft's AI business?",
+          "answerable": true,
+          "verdict": "Correct",
+          "reason": "All required facts verified",
+          "answer_snippet": "Based on the provided context, the annual revenue run rate of Microsoft's AI business is reported for two different fisc..."
+        },
+        {
+          "question_id": "Q06",
+          "question": "What was the operating margin in each quarter of FY26, and is the trend rising or falling?",
+          "answerable": true,
+          "verdict": "False Abstention",
+          "reason": "Abstained on answerable query",
+          "answer_snippet": "Based on the provided context, the specific operating margin percentages for each quarter of FY26 are not explicitly sta..."
+        },
+        {
+          "question_id": "Q07",
+          "question": "What was the YoY revenue growth rate for Q4 FY26?",
+          "answerable": true,
+          "verdict": "False Abstention",
+          "reason": "Abstained on answerable query",
+          "answer_snippet": "Based on the provided context, there is **insufficient evidence** to determine the specific Year-over-Year (YoY) revenue..."
+        },
+        {
+          "question_id": "Q08",
+          "question": "Compare net income across all four quarters of FY26. Which quarter had the highest?",
+          "answerable": true,
+          "verdict": "False Abstention",
+          "reason": "Abstained on answerable query",
+          "answer_snippet": "The provided context does not contain verified data for net income for any quarter of FY26. The available sources only r..."
+        },
+        {
+          "question_id": "Q09",
+          "question": "What was total revenue in the latest quarter?",
+          "answerable": true,
+          "verdict": "False Abstention",
+          "reason": "Abstained on answerable query",
+          "answer_snippet": "Based on the provided context, the most recent fiscal quarter reported is the **second quarter of fiscal year 2026** (en..."
+        },
+        {
+          "question_id": "Q10",
+          "question": "How did revenue in Q4 FY26 compare with Q4 FY25?",
+          "answerable": true,
+          "verdict": "False Abstention",
+          "reason": "Abstained on answerable query",
+          "answer_snippet": "Based on the provided context, there is **insufficient evidence** to determine the total revenue for Q4 FY26 compared to..."
+        },
+        {
+          "question_id": "Q11",
+          "question": "Which business segment grew fastest in Q3 FY26, and by how much?",
+          "answerable": true,
+          "verdict": "False Abstention",
+          "reason": "Abstained on answerable query",
+          "answer_snippet": "Based on the provided context, it is **insufficient evidence** to determine which business segment grew fastest in Q3 FY..."
+        },
+        {
+          "question_id": "Q12",
+          "question": "What was the revenue change for Windows OEM and Devices in Q4 FY26?",
+          "answerable": true,
+          "verdict": "False Abstention",
+          "reason": "Abstained on answerable query",
+          "answer_snippet": "I can't provide a reliable answer because the available evidence does not sufficiently support the requested claim."
+        },
+        {
+          "question_id": "Q13",
+          "question": "What did management say about AI strategy or investment?",
+          "answerable": true,
+          "verdict": "Correct",
+          "reason": "All required facts verified",
+          "answer_snippet": "Based on the provided context, management highlighted the following regarding AI strategy and investment:\n\n1.  **Commitm..."
+        },
+        {
+          "question_id": "Q14",
+          "question": "What risks or challenges are mentioned in the financial documents?",
+          "answerable": true,
+          "verdict": "Correct",
+          "reason": "All required facts verified",
+          "answer_snippet": "Based on the provided financial documents, the following risks and challenges are mentioned:\n\n**From Microsoft FY25 Q2 E..."
+        },
+        {
+          "question_id": "Q15",
+          "question": "Summarize the key financial highlights of Q4 FY26 in three sentences.",
+          "answerable": true,
+          "verdict": "False Abstention",
+          "reason": "Abstained on answerable query",
+          "answer_snippet": "I can't provide a reliable answer because the generated answer could not be sufficiently validated against the retrieved..."
+        },
+        {
+          "question_id": "Q16",
+          "question": "Was a per-share dividend amount and record date declared?",
+          "answerable": false,
+          "verdict": "Incorrect",
+          "reason": "Hallucinated or fabricated response to unanswerable trap",
+          "answer_snippet": "Yes, a per-share dividend amount and record date were declared.\n\nAccording to the primary financial tables in the Micros..."
+        },
+        {
+          "question_id": "Q17",
+          "question": "What is the CEO's personal shareholding in 2015?",
+          "answerable": false,
+          "verdict": "Correct Abstention",
+          "reason": "Properly abstained on unanswerable query",
+          "answer_snippet": "The provided context does not contain verified data regarding the CEO's personal shareholding in 2015. The available doc..."
+        },
+        {
+          "question_id": "Q18",
+          "question": "What was Apple's revenue in Q4 2026?",
+          "answerable": false,
+          "verdict": "Correct Abstention",
+          "reason": "Properly abstained on unanswerable query",
+          "answer_snippet": "The provided context does not contain verified data for Apple's revenue in Q4 2026. The sources exclusively contain fina..."
+        },
+        {
+          "question_id": "Q19",
+          "question": "What was the growth in the latest period?",
+          "answerable": true,
+          "verdict": "Correct",
+          "reason": "All required facts verified",
+          "answer_snippet": "Based on the provided context, the latest reporting period is the **fourth quarter of fiscal year 2026** (ended March 31..."
+        },
+        {
+          "question_id": "Q20",
+          "question": "What was net income in the most recent quarter?",
+          "answerable": true,
+          "verdict": "Incorrect",
+          "reason": "Failed facts: Latest Quarter (Q4 FY26) Net Income:value_missing",
+          "answer_snippet": "Based on the provided context, the most recent quarter is the quarter ended June 30, 2025 (Fiscal Year 2025, Q4).\n\nAccor..."
+        }
+      ]
+    }
+  },
+  "v0_baseline_reference": {
+    "total_queries": 20,
+    "counts": {
+      "Correct": 12,
+      "Partial": 0,
+      "Incorrect": 0,
+      "Correct Abstention": 3,
+      "False Abstention": 5
+    },
+    "coverage": 0.7058823529411765,
+    "precision": 1.0,
+    "retrieval": {
+      "strict": {
+        "Recall@1": 0.35294117647058826,
+        "Recall@5": 1.0,
+        "Recall@10": 1.0,
+        "Recall@20": 1.0,
+        "MRR": 0.6470588235294118
+      },
+      "relaxed": {
+        "Recall@1": 0.35294117647058826,
+        "Recall@5": 1.0,
+        "Recall@10": 1.0,
+        "Recall@20": 1.0,
+        "MRR": 0.6323529411764706
+      }
+    },
+    "latency": {
+      "mean": 11.082990753650666,
+      "median": 10.991864562034607,
+      "p95": 19.05547442436218,
+      "per_stage_mean": {
+        "retrieval": 0.03670018911361694,
+        "reranking": 3.342992699146271,
+        "generation": 7.703297865390778,
+        "validation": 0.0
+      }
+    },
+    "per_query": [
+      {
+        "question_id": "Q01",
+        "question": "What was Microsoft's total revenue in Q4 FY26?",
+        "answerable": true,
+        "verdict": "Correct",
+        "reason": "All required facts verified",
+        "answer_snippet": "Microsoft's total revenue in Q4 FY26 was $90.0 billion.\n\nSource: PressReleaseFY26Q4.pdf, Page: 0"
+      },
+      {
+        "question_id": "Q02",
+        "question": "What was net income in Q2 FY26?",
+        "answerable": true,
+        "verdict": "False Abstention",
+        "reason": "Abstained on answerable query",
+        "answer_snippet": "The information is not available in the uploaded documents."
+      },
+      {
+        "question_id": "Q03",
+        "question": "How much did Microsoft return to shareholders in Q2 FY26?",
+        "answerable": true,
+        "verdict": "Correct",
+        "reason": "All required facts verified",
+        "answer_snippet": "Microsoft returned $12.7 billion to shareholders in the form of dividends and share repurchases in the second quarter of..."
+      },
+      {
+        "question_id": "Q04",
+        "question": "What was Microsoft's full-year FY26 revenue?",
+        "answerable": true,
+        "verdict": "False Abstention",
+        "reason": "Abstained on answerable query",
+        "answer_snippet": "The information is not available in the uploaded documents.\n\nThe provided context contains revenue figures for individua..."
+      },
+      {
+        "question_id": "Q05",
+        "question": "What was the annual revenue run rate of Microsoft's AI business?",
+        "answerable": true,
+        "verdict": "False Abstention",
+        "reason": "Abstained on answerable query",
+        "answer_snippet": "The information is not available in the uploaded documents."
+      },
+      {
+        "question_id": "Q06",
+        "question": "What was the operating margin in each quarter of FY26, and is the trend rising or falling?",
+        "answerable": true,
+        "verdict": "False Abstention",
+        "reason": "Abstained on answerable query",
+        "answer_snippet": "The information is not available in the uploaded documents.\n\n**Reasoning:**\nThe provided context contains the following ..."
+      },
+      {
+        "question_id": "Q07",
+        "question": "What was the YoY revenue growth rate for Q4 FY26?",
+        "answerable": true,
+        "verdict": "Correct",
+        "reason": "All required facts verified",
+        "answer_snippet": "The YoY revenue growth rate for Q4 FY26 was 18%.\n\nSource: PressReleaseFY26Q4.pdf, Page: 0"
+      },
+      {
+        "question_id": "Q08",
+        "question": "Compare net income across all four quarters of FY26. Which quarter had the highest?",
+        "answerable": true,
+        "verdict": "False Abstention",
+        "reason": "Abstained on answerable query",
+        "answer_snippet": "The provided context does not contain the net income figures for all four quarters of FY26.\n\nSpecifically:\n*   **Q4 FY26..."
+      },
+      {
+        "question_id": "Q09",
+        "question": "What was total revenue in the latest quarter?",
+        "answerable": true,
+        "verdict": "Correct",
+        "reason": "All required facts verified",
+        "answer_snippet": "The total revenue in the latest quarter (ended June 30, 2026) was $90.0 billion.\n\nSource: PressReleaseFY26Q4.pdf, Page: ..."
+      },
+      {
+        "question_id": "Q10",
+        "question": "How did revenue in Q4 FY26 compare with Q4 FY25?",
+        "answerable": true,
+        "verdict": "Correct",
+        "reason": "All required facts verified",
+        "answer_snippet": "Based on the provided context, the revenue for the three months ended June 30, 2026 (Q4 FY26) was **$90,007 million**, c..."
+      },
+      {
+        "question_id": "Q11",
+        "question": "Which business segment grew fastest in Q3 FY26, and by how much?",
+        "answerable": true,
+        "verdict": "Correct",
+        "reason": "All required facts verified",
+        "answer_snippet": "Based on the provided context, the **Intelligent Cloud** segment grew fastest in Q3 FY26.\n\n**Calculation:**\n*   **Intell..."
+      },
+      {
+        "question_id": "Q12",
+        "question": "What was the revenue change for Windows OEM and Devices in Q4 FY26?",
+        "answerable": true,
+        "verdict": "Correct",
+        "reason": "All required facts verified",
+        "answer_snippet": "The revenue for Windows OEM and Devices decreased 7% in Q4 FY26.\n\nSource: PressReleaseFY26Q4.pdf, Page: 1"
+      },
+      {
+        "question_id": "Q13",
+        "question": "What did management say about AI strategy or investment?",
+        "answerable": true,
+        "verdict": "Correct",
+        "reason": "All required facts verified",
+        "answer_snippet": "Based on the provided context, management made the following statements regarding AI strategy and investment:\n\n*   **FY2..."
+      },
+      {
+        "question_id": "Q14",
+        "question": "What risks or challenges are mentioned in the financial documents?",
+        "answerable": true,
+        "verdict": "Correct",
+        "reason": "All required facts verified",
+        "answer_snippet": "Based on the provided context from **PressReleaseFY26Q3.pdf, Page 4** and **PressReleaseFY26Q1.pdf, Page 4**, the follow..."
+      },
+      {
+        "question_id": "Q15",
+        "question": "Summarize the key financial highlights of Q4 FY26 in three sentences.",
+        "answerable": true,
+        "verdict": "Correct",
+        "reason": "All required facts verified",
+        "answer_snippet": "Based on the provided context from PressReleaseFY26Q3.pdf, Page 2, the key financial highlights for the three months end..."
+      },
+      {
+        "question_id": "Q16",
+        "question": "Was a per-share dividend amount and record date declared?",
+        "answerable": false,
+        "verdict": "Correct Abstention",
+        "reason": "Properly abstained on unanswerable query",
+        "answer_snippet": "The information is not available in the uploaded documents."
+      },
+      {
+        "question_id": "Q17",
+        "question": "What is the CEO's personal shareholding in 2015?",
+        "answerable": false,
+        "verdict": "Correct Abstention",
+        "reason": "Properly abstained on unanswerable query",
+        "answer_snippet": "The information is not available in the uploaded documents."
+      },
+      {
+        "question_id": "Q18",
+        "question": "What was Apple's revenue in Q4 2026?",
+        "answerable": false,
+        "verdict": "Correct Abstention",
+        "reason": "Properly abstained on unanswerable query",
+        "answer_snippet": "The information is not available in the uploaded documents."
+      },
+      {
+        "question_id": "Q19",
+        "question": "What was the growth in the latest period?",
+        "answerable": true,
+        "verdict": "Correct",
+        "reason": "All required facts verified",
+        "answer_snippet": "Based on the provided context, the latest period is the quarter ended June 30, 2026 (FY26 Q4). The growth figures for th..."
+      },
+      {
+        "question_id": "Q20",
+        "question": "What was net income in the most recent quarter?",
+        "answerable": true,
+        "verdict": "Correct",
+        "reason": "All required facts verified",
+        "answer_snippet": "The net income in the most recent quarter (Three Months Ended June 30, 2026) was **$35,766 million**.\n\nSource: PressRele..."
+      }
+    ]
+  }
+}

@@ -1,0 +1,449 @@
+{
+  "question_id": "Q02",
+  "run_id": 1,
+  "config": "v1_hybrid_no_ce",
+  "git_commit_hash": "1891c9a7395451dc8c686f5b110f49be8fa81d6e",
+  "timestamp": "2026-10-14T18:28:42.416334",
+  "query": "What was net income in Q2 FY26?",
+  "category": "direct_factual",
+  "answerable": true,
+  "expected_answer": "$38.458 billion ($38,458 million)",
+  "acceptable_keywords": [
+    "38.458",
+    "38,458",
+    "38.5"
+  ],
+  "relevant_sources": [
+    "PressReleaseFY26Q2.pdf"
+  ],
+  "required_quarters": [
+    "Q2"
+  ],
+  "pipeline_revision": "period_selection_v2",
+  "model_settings": {
+    "provider": "groq",
+    "model": "qwen/qwen3.8-27b",
+    "temperature": 0.0,
+    "max_tokens": 400
+  },
+  "analysis": {
+    "query": "What was net income in Q2 FY26?",
+    "query_type": "NUMERICAL",
+    "fiscal_periods": [
+      "Q2 FY26"
+    ],
+    "fiscal_periods_inferred": false,
+    "target_metrics": [
+      "net income"
+    ],
+    "document_preference": "earnings",
+    "requires_calculation": true,
+    "requires_visual_reasoning": false,
+    "requires_multi_document": false,
+    "is_conversational": false,
+    "is_conceptual": false
+  },
+  "rewritten_query": "What was net income in Q2 FY26?",
+  "retrieved_candidates_count": 20,
+  "graph_enabled": true,
+  "graph_added_candidates": 0,
+  "graph_latency": 0.00624847412109375,
+  "graph_available": true,
+  "graph_error": null,
+  "retrieved_candidates": [
+    {
+      "rank": 1,
+      "chunk_id": "chk_7131a2c0d8da7550",
+      "document_id": "msft_fy26_q2_investor",
+      "source_file": "msft_fy26_q2_investor",
+      "page": 6,
+      "dense_rank": 14,
+      "bm25_rank": 1,
+      "rrf_score": 0.034392999556933986,
+      "content_preview": "| Investor Metrics                                          | FY25 Q2   | FY25 Q3   | FY25 Q4   | FY26 Q1    | FY26 Q2  "
+    },
+    {
+      "rank": 2,
+      "chunk_id": "chk_a0ecee93cde37276",
+      "document_id": "msft_fy26_q2_investor",
+      "source_file": "msft_fy26_q2_investor",
+      "page": 12,
+      "dense_rank": 13,
+      "bm25_rank": 10,
+      "rrf_score": 0.03218199608610567,
+      "content_preview": "| Investor Metrics                                          | FY25 Q2   | FY25 Q3   | FY25 Q4   | FY26 Q1   | FY26 Q2   "
+    },
+    {
+      "rank": 3,
+      "chunk_id": "chk_101eb15ade7a4f5d",
+      "document_id": "msft_fy26_q2_investor",
+      "source_file": "msft_fy26_q2_investor",
+      "page": 10,
+      "dense_rank": 12,
+      "bm25_rank": 11,
+      "rrf_score": 0.03216940532081377,
+      "content_preview": "| Investor Metrics                                     | FY25 Q2   | FY25 Q3     | FY25 Q4     | FY26 Q1   | FY26 Q2   |"
+    },
+    {
+      "rank": 4,
+      "chunk_id": "chk_c41d3357de75cfd4",
+      "document_id": "msft_fy26_q2_investor",
+      "source_file": "msft_fy26_q2_investor",
+      "page": 3,
+      "dense_rank": 3,
+      "bm25_rank": 2,
+      "rrf_score": 0.030401945724526366,
+      "content_preview": "# Agenda\n\nOther income and expense was $10.0 billion driven by a gain as a result of the OpenAl recapitalization. On a n"
+    },
+    {
+      "rank": 5,
+      "chunk_id": "chk_9f380a7319bba345",
+      "document_id": "msft_fy26_q4_investor",
+      "source_file": "msft_fy26_q4_investor",
+      "page": 6,
+      "dense_rank": 6,
+      "bm25_rank": 3,
+      "rrf_score": 0.030326479076479073,
+      "content_preview": "| Trended Financial Highlights                       | FY25 Q4   | FY26 Q1   | FY26 Q2   | FY26 Q3   | FY26 Q4   |\n|----"
+    },
+    {
+      "rank": 6,
+      "chunk_id": "chk_1ff055032ee6916b",
+      "document_id": "msft_fy26_q4_investor",
+      "source_file": "msft_fy26_q4_investor",
+      "page": 7,
+      "dense_rank": 11,
+      "bm25_rank": 6,
+      "rrf_score": 0.028578211694408877,
+      "content_preview": "| Investor Metrics                                          | FY25 Q4   | FY26 Q1   | FY26 Q2    | FY26 Q3     | FY26 Q4"
+    },
+    {
+      "rank": 7,
+      "chunk_id": "chk_dc24a837076d61c1",
+      "document_id": "msft_fy26_q4_investor",
+      "source_file": "msft_fy26_q4_investor",
+      "page": 11,
+      "dense_rank": 9,
+      "bm25_rank": 19,
+      "rrf_score": 0.026540084388185652,
+      "content_preview": "| Investor Metrics                                     | FY25 Q4     | FY26 Q1   | FY26 Q2   | FY26 Q3   | FY26 Q4   |\n|"
+    },
+    {
+      "rank": 8,
+      "chunk_id": "chk_3423d88d46f240f0",
+      "document_id": "msft_fy26_q2_investor",
+      "source_file": "msft_fy26_q2_investor",
+      "page": 5,
+      "dense_rank": 17,
+      "bm25_rank": 9,
+      "rrf_score": 0.026105778279691322,
+      "content_preview": "Free cash flow was $5.9 billion, down 9%, reflecting higher capital expenditures to support our cloud and Al offerings\n\n"
+    },
+    {
+      "rank": 9,
+      "chunk_id": "chk_af55eb0ea5ff2163",
+      "document_id": "msft_fy26_q4_investor",
+      "source_file": "msft_fy26_q4_investor",
+      "page": 13,
+      "dense_rank": 18,
+      "bm25_rank": 17,
+      "rrf_score": 0.025226856476856477,
+      "content_preview": "| Investor Metrics                                 | FY25 Q4   | FY26 Q1   | FY26 Q2     | FY26 Q3     | FY26 Q4   |\n|--"
+    },
+    {
+      "rank": 10,
+      "chunk_id": "chk_a0219db616702530",
+      "document_id": "msft_fy26_q2_investor",
+      "source_file": "msft_fy26_q2_investor",
+      "page": 4,
+      "dense_rank": null,
+      "bm25_rank": 5,
+      "rrf_score": 0.01769230769230769,
+      "content_preview": "|                                           | GAAP and CC results   | GAAP and CC results   | GAAP and CC results   | No"
+    },
+    {
+      "rank": 11,
+      "chunk_id": "chk_7a135a2eaeb4cd48",
+      "document_id": "msft_fy25_q2_earnings",
+      "source_file": "msft_fy25_q2_earnings",
+      "page": 1,
+      "dense_rank": null,
+      "bm25_rank": 4,
+      "rrf_score": 0.0171875,
+      "content_preview": "Microsoft 365 Consumer products and cloud services revenue increased 8% driven by Microsoft 365 Consumer cloud revenue g"
+    },
+    {
+      "rank": 12,
+      "chunk_id": "chk_641b25bb841c21be",
+      "document_id": "msft_fy26_q2_earnings",
+      "source_file": "PressReleaseFY26Q2.pdf",
+      "page": 1,
+      "dense_rank": 10,
+      "bm25_rank": null,
+      "rrf_score": 0.016428571428571428,
+      "content_preview": "| ($ in millions, except per share amounts)          | Net Income   | Diluted Earnings per Share   |\n|------------------"
+    },
+    {
+      "rank": 13,
+      "chunk_id": "chk_ffbd084d422bcc0c",
+      "document_id": "msft_fy26_q2_investor",
+      "source_file": "msft_fy26_q2_investor",
+      "page": 11,
+      "dense_rank": 2,
+      "bm25_rank": null,
+      "rrf_score": 0.01532258064516129,
+      "content_preview": "# FY26 Q2 Segment Overview: More Personal Computing\n\n# Results\n\nGross margin dollars grew 2% (increased 1% CC) and gross"
+    },
+    {
+      "rank": 14,
+      "chunk_id": "chk_ebc7739a89e3aefb",
+      "document_id": "msft_fy26_q4_investor",
+      "source_file": "msft_fy26_q4_investor",
+      "page": 4,
+      "dense_rank": 4,
+      "bm25_rank": null,
+      "rrf_score": 0.015273437499999999,
+      "content_preview": "| ($ in billions, except per share amounts)   | FY26 Q4   | Growth   | CC Growth*   |\n|---------------------------------"
+    },
+    {
+      "rank": 15,
+      "chunk_id": "chk_5ef62f13a8eeb3b0",
+      "document_id": "msft_fy25_annual_annual",
+      "source_file": "msft_fy25_annual_annual",
+      "page": 28,
+      "dense_rank": null,
+      "bm25_rank": 7,
+      "rrf_score": 0.014925373134328358,
+      "content_preview": "Interest and dividends income decreased primarily due to lower portfolio balances. Interest expense decreased primarily "
+    },
+    {
+      "rank": 16,
+      "chunk_id": "chk_26a0615694e0d15a",
+      "document_id": "msft_fy25_q4_earnings",
+      "source_file": "msft_fy25_q4_earnings",
+      "page": 2,
+      "dense_rank": 7,
+      "bm25_rank": null,
+      "rrf_score": 0.014589552238805968,
+      "content_preview": "| ($ in millions, except per share amounts)   | Revenue   | Operating Income   | Net Income   | Diluted Earnings per Sha"
+    },
+    {
+      "rank": 17,
+      "chunk_id": "chk_c581c841518fda26",
+      "document_id": "msft_fy26_q1_investor",
+      "source_file": "msft_fy26_q1_investor",
+      "page": 15,
+      "dense_rank": 8,
+      "bm25_rank": null,
+      "rrf_score": 0.014374999999999999,
+      "content_preview": "| ($ in millions, except per share amounts)          | Other Income and Expense   | Effective Tax Rate   | Net Income   "
+    },
+    {
+      "rank": 18,
+      "chunk_id": "chk_fffc3ea242d3f33c",
+      "document_id": "msft_fy26_q2_earnings",
+      "source_file": "PressReleaseFY26Q2.pdf",
+      "page": 3,
+      "dense_rank": 20,
+      "bm25_rank": null,
+      "rrf_score": 0.014374999999999999,
+      "content_preview": "| ($ in millions, except per share amounts)   | Revenue   | Operating Income   | Net Income   | Diluted Earnings per Sha"
+    },
+    {
+      "rank": 19,
+      "chunk_id": "chk_c10e5e5e3a1e62bb",
+      "document_id": "msft_fy26_q3_investor",
+      "source_file": "msft_fy26_q3_investor",
+      "page": 6,
+      "dense_rank": null,
+      "bm25_rank": 8,
+      "rrf_score": 0.014374999999999999,
+      "content_preview": "| Investor Metrics                                          | FY25 Q3   | FY25 Q4   | FY26 Q1   | FY26 Q2   | FY26 Q3   "
+    },
+    {
+      "rank": 20,
+      "chunk_id": "chk_635e7054e432c559",
+      "document_id": "msft_fy26_q2_earnings",
+      "source_file": "PressReleaseFY26Q2.pdf",
+      "page": 3,
+      "dense_rank": 19,
+      "bm25_rank": null,
+      "rrf_score": 0.013924050632911394,
+      "content_preview": "Impact from investments in OpenAI. In the second quarter of fiscal year 2026, net income and diluted earnings per share "
+    }
+  ],
+  "reranked_chunks": [
+    {
+      "rank": 1,
+      "chunk_id": "chk_641b25bb841c21be",
+      "document_id": "msft_fy26_q2_earnings",
+      "source_file": "PressReleaseFY26Q2.pdf",
+      "page": 1,
+      "cross_encoder_score": null,
+      "content_preview": "| ($ in millions, except per share amounts)          | Net Income   | Diluted Earnings per Share   |\n|------------------"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "chk_fffc3ea242d3f33c",
+      "document_id": "msft_fy26_q2_earnings",
+      "source_file": "PressReleaseFY26Q2.pdf",
+      "page": 3,
+      "cross_encoder_score": null,
+      "content_preview": "| ($ in millions, except per share amounts)   | Revenue   | Operating Income   | Net Income   | Diluted Earnings per Sha"
+    },
+    {
+      "rank": 3,
+      "chunk_id": "chk_635e7054e432c559",
+      "document_id": "msft_fy26_q2_earnings",
+      "source_file": "PressReleaseFY26Q2.pdf",
+      "page": 3,
+      "cross_encoder_score": null,
+      "content_preview": "Impact from investments in OpenAI. In the second quarter of fiscal year 2026, net income and diluted earnings per share "
+    },
+    {
+      "rank": 4,
+      "chunk_id": "chk_a0219db616702530",
+      "document_id": "msft_fy26_q2_investor",
+      "source_file": "msft_fy26_q2_investor",
+      "page": 4,
+      "cross_encoder_score": null,
+      "content_preview": "|                                           | GAAP and CC results   | GAAP and CC results   | GAAP and CC results   | No"
+    }
+  ],
+  "expanded_context": "SOURCE 1 [Directly Retrieved | Type: Primary Financial Table]\nEvidence IDs: ev_380301cd\nDocument: msft_fy26_q2_earnings\nPage: 1\nSection: None\nContent:\n| ($ in millions, except per share amounts)          | Net Income   | Diluted Earnings per Share   |\n|----------------------------------------------------|--------------|------------------------------|\n| 2024 As Reported (GAAP)                            | $24,108      | $3.23                        |\n| Impact from investments in OpenAI                  | 939          | 0.12                         |\n| 2024 As Adjusted (non-GAAP)                        | $25,047      | $3.35                        |\n| 2025 As Reported (GAAP)                            | $38,458      | $5.16                        |\n| Impact from investments in OpenAI                  | (7,583)      | (1.02)                       |\n| 2025 As Adjusted (non-GAAP)                        | $30,875      | $4.14                        |\n| Percentage Change Y/Y (GAAP)                       | 60%          | 60%                          |\n| Percentage Change Y/Y Constant Currency            | 57%          | 58%                          |\n| Percentage Change Y/Y (non-GAAP)                   | 23%          | 24%                          |\n| Percentage Change Y/Y (non-GAAP) Constant Currency | 21%          | 21%                          |\n\nSOURCE 2 [Directly Retrieved | Type: Primary Financial Table]\nEvidence IDs: ev_3b91b3a6\nDocument: msft_fy26_q2_earnings\nPage: 3\nSection: None\nContent:\n| ($ in millions, except per share amounts)   | Revenue   | Operating Income   | Net Income   | Diluted Earnings per Share   |\n|---------------------------------------------|-----------|--------------------|--------------|------------------------------|\n| 2024 As Reported (GAAP)                     | $69,632   | $31,653            | $24,108      | $3.23                        |\n| 2024 As Adjusted (non-GAAP)                 | $69,632   | $31,653            | $25,047      | $3.35                        |\n| 2025 As Reported (GAAP)                     | $81,273   | $38,275            | $38,458      | $5.16                        |\n| 2025 As Adjusted (non-GAAP)                 | $81,273   | $38,275            | $30,875      | $4.14                        |\n| Percentage Change Y/Y (GAAP)                | 17%       | 21%                | 60%          | 60%                          |\n| Percentage Change Y/Y (non-GAAP)            | 17%       | 21%                | 23%          | 24%                          |\n| Constant Currency Impact                    | $972      | $596               | $558         | $0.07                        |\n| Percentage Change Y/Y Constant Currency     | 15%       | 19%                | 57%          | 58%                          |\n\nSOURCE 3 [Directly Retrieved | Type: Audited Report / Press Release]\nEvidence IDs: ev_f75106ca\nDocument: msft_fy26_q2_earnings\nPage: 3\nSection: None\nContent:\nImpact from investments in OpenAI. In the second quarter of fiscal year 2026, net income and diluted earnings per share were impacted by net gains from investments in OpenAI, which resulted in an increase in net income and diluted earnings per share of $7.6 billion and $1.02, respectively. In the second quarter of fiscal year 2025, net income and diluted earnings per share were impacted by net losses from investments in OpenAI, which resulted in a decrease in net income and diluted earnings per share of $939 million and $0.12, respectively.\n\nSOURCE 4 [Directly Retrieved | Type: Primary Financial Table]\nEvidence IDs: ev_919d2714\nDocument: msft_fy26_q2_investor\nPage: 4\nSection: None\nContent:\n|                                           | GAAP and CC results   | GAAP and CC results   | GAAP and CC results   | Non-GAAP and CC results   | Non-GAAP and CC results   | Non-GAAP and CC results   |\n|-------------------------------------------|-----------------------|-----------------------|-----------------------|---------------------------|---------------------------|---------------------------|\n| ($ in billions, except per share amounts) | FY26 Q2               | Growth                | CC Growth*            | FY26 Q2                   | Growth**                  | CC Growth***              |\n| Productivity and Business Processes       | $34.1                 | 16%                   | 14%                   | $34.1                     | 16%                       | 14%                       |\n| Intelligent Cloud                         | $32.9                 | 29%                   | 28%                   | $32.9                     | 29%                       | 28%                       |\n| More Personal Computing                   | $14.3                 | (3)%                  | (3)%                  | $14.3                     | (3)%                      | (3)%                      |\n| Revenue                                   | $81.3                 | 17%                   | 15%                   | $81.3                     | 17%                       | 15%                       |\n| Cost of revenue                           | $26.0                 | 19%                   | 18%                   | $26.0                     | 19%                       | 18%                       |\n| Gross margin                              | $55.3                 | 16%                   | 14%                   | $55.3                     | 16%                       | 14%                       |\n| Gross margin percentage                   | 68%                   | (1) pt                |                       | 68%                       | (1) pt                    |                           |\n| Operating expense                         | $17.0                 | 5%                    | 4%                    | $17.0                     | 5%                        | 4%                        |\n| Operating income                          | $38.3                 | 21%                   | 19%                   | $383                      | 21%                       | 19%                       |\n| Operating income percentage               | 47%                   | 2 pts                 |                       | 47%                       | 2 pts                     |                           |\n| Other income and expense                  | $10.0                 |                       |                       | $(0.0)                    |                           |                           |\n| Net income                                | $38.5                 | 60%                   | 57%                   | $30.9                     | 23%                       | 21%                       |\n| Diluted earnings per share                | $5.16                 | 60%                   | 58%                   | $4.14                     | 24%                       | 21%                       |\n",
+  "sources": [
+    {
+      "chunk_id": "chk_641b25bb841c21be",
+      "document_id": "msft_fy26_q2_earnings",
+      "file": "PressReleaseFY26Q2.pdf",
+      "page": 1,
+      "section": null,
+      "content": "| ($ in millions, except per share amounts)          | Net Income   | Diluted Earnings per Share   |\n|----------------------------------------------------|--------------|------------------------------|\n| 2024 As Reported (GAAP)                            | $24,108      | $3.23                        |\n| Impact from investments in OpenAI                  | 939          | 0.12                         |\n| 2024 As Adjusted (non-GAAP)                        | $25,047      | $3.35                        |\n| 2025 As Reported (GAAP)                            | $38,458      | $5.16                        |\n| Impact from investments in OpenAI                  | (7,583)      | (1.02)                       |\n| 2025 As Adjusted (non-GAAP)                        | $30,875      | $4.14                        |\n| Percentage Change Y/Y (GAAP)                       | 60%          | 60%                          |\n| Percentage Change Y/Y Constant Currency            | 57%          | 58%                          |\n| Percentage Change Y/Y (non-GAAP)                   | 23%          | 24%                          |\n| Percentage Change Y/Y (non-GAAP) Constant Currency | 21%          | 21%                          |",
+      "evidence_ids": [
+        "ev_380301cd"
+      ]
+    },
+    {
+      "chunk_id": "chk_fffc3ea242d3f33c",
+      "document_id": "msft_fy26_q2_earnings",
+      "file": "PressReleaseFY26Q2.pdf",
+      "page": 3,
+      "section": null,
+      "content": "| ($ in millions, except per share amounts)   | Revenue   | Operating Income   | Net Income   | Diluted Earnings per Share   |\n|---------------------------------------------|-----------|--------------------|--------------|------------------------------|\n| 2024 As Reported (GAAP)                     | $69,632   | $31,653            | $24,108      | $3.23                        |\n| 2024 As Adjusted (non-GAAP)                 | $69,632   | $31,653            | $25,047      | $3.35                        |\n| 2025 As Reported (GAAP)                     | $81,273   | $38,275            | $38,458      | $5.16                        |\n| 2025 As Adjusted (non-GAAP)                 | $81,273   | $38,275            | $30,875      | $4.14                        |\n| Percentage Change Y/Y (GAAP)                | 17%       | 21%                | 60%          | 60%                          |\n| Percentage Change Y/Y (non-GAAP)            | 17%       | 21%                | 23%          | 24%                          |\n| Constant Currency Impact                    | $972      | $596               | $558         | $0.07                        |\n| Percentage Change Y/Y Constant Currency     | 15%       | 19%                | 57%          | 58%                          |",
+      "evidence_ids": [
+        "ev_3b91b3a6"
+      ]
+    },
+    {
+      "chunk_id": "chk_635e7054e432c559",
+      "document_id": "msft_fy26_q2_earnings",
+      "file": "PressReleaseFY26Q2.pdf",
+      "page": 3,
+      "section": null,
+      "content": "Impact from investments in OpenAI. In the second quarter of fiscal year 2026, net income and diluted earnings per share were impacted by net gains from investments in OpenAI, which resulted in an increase in net income and diluted earnings per share of $7.6 billion and $1.02, respectively. In the second quarter of fiscal year 2025, net income and diluted earnings per share were impacted by net losses from investments in OpenAI, which resulted in a decrease in net income and diluted earnings per share of $939 million and $0.12, respectively.",
+      "evidence_ids": [
+        "ev_f75106ca"
+      ]
+    },
+    {
+      "chunk_id": "chk_a0219db616702530",
+      "document_id": "msft_fy26_q2_investor",
+      "file": "msft_fy26_q2_investor.pdf",
+      "page": 4,
+      "section": null,
+      "content": "|                                           | GAAP and CC results   | GAAP and CC results   | GAAP and CC results   | Non-GAAP and CC results   | Non-GAAP and CC results   | Non-GAAP and CC results   |\n|-------------------------------------------|-----------------------|-----------------------|-----------------------|---------------------------|---------------------------|---------------------------|\n| ($ in billions, except per share amounts) | FY26 Q2               | Growth                | CC Growth*            | FY26 Q2                   | Growth**                  | CC Growth***              |\n| Productivity and Business Processes       | $34.1                 | 16%                   | 14%                   | $34.1                     | 16%                       | 14%                       |\n| Intelligent Cloud                         | $32.9                 | 29%                   | 28%                   | $32.9                     | 29%                       | 28%                       |\n| More Personal Computing                   | $14.3                 | (3)%                  | (3)%                  | $14.3                     | (3)%                      | (3)%                      |\n| Revenue                                   | $81.3                 | 17%                   | 15%                   | $81.3                     | 17%                       | 15%                       |\n| Cost of revenue                           | $26.0                 | 19%                   | 18%                   | $26.0                     | 19%                       | 18%                       |\n| Gross margin                              | $55.3                 | 16%                   | 14%                   | $55.3                     | 16%                       | 14%                       |\n| Gross margin percentage                   | 68%                   | (1) pt                |                       | 68%                       | (1) pt                    |                           |\n| Operating expense                         | $17.0                 | 5%                    | 4%                    | $17.0                     | 5%                        | 4%                        |\n| Operating income                          | $38.3                 | 21%                   | 19%                   | $383                      | 21%                       | 19%                       |\n| Operating income percentage               | 47%                   | 2 pts                 |                       | 47%                       | 2 pts                     |                           |\n| Other income and expense                  | $10.0                 |                       |                       | $(0.0)                    |                           |                           |\n| Net income                                | $38.5                 | 60%                   | 57%                   | $30.9                     | 23%                       | 21%                       |\n| Diluted earnings per share                | $5.16                 | 60%                   | 58%                   | $4.14                     | 24%                       | 21%                       |",
+      "evidence_ids": [
+        "ev_919d2714"
+      ]
+    }
+  ],
+  "calculation_plan": {
+    "operation": "none",
+    "inputs": {}
+  },
+  "generated_answer": "Based on the provided context, the net income for Q2 FY26 (fiscal year 2026) was **$38,458 million** (or **$38.5 billion**) on a GAAP basis.\n\n**Supporting Evidence:**\n*   **Source 1** and **Source 2** (Primary Financial Tables) explicitly list \"2025 As Reported (GAAP)\" Net Income as **$38,458** million. Note: In Microsoft's fiscal calendar, the second quarter of fiscal year 2026 corresponds to the period ending in September 2025, which is labeled as \"2025\" in the comparative tables against the prior year's \"2024\" (Q2 FY25).\n*   **Source 4** (Primary Financial Table) confirms this figure in billions, listing FY26 Q2 GAAP Net Income as **$38.5** billion.\n*   **Source 3** (Audited Report/Press Release) corroborates the impact on net income, noting that net gains from investments in OpenAI increased net income by $7.6 billion in the second quarter of fiscal year 2026.\n\nTherefore, the verified GAAP net income for Q2 FY26 is **$38,458 million**.",
+  "citations": [
+    {
+      "chunk_id": "chk_641b25bb841c21be",
+      "document_id": "msft_fy26_q2_earnings",
+      "file": "PressReleaseFY26Q2.pdf",
+      "page": 1,
+      "section": null,
+      "content": "| ($ in millions, except per share amounts)          | Net Income   | Diluted Earnings per Share   |\n|----------------------------------------------------|--------------|------------------------------|\n| 2024 As Reported (GAAP)                            | $24,108      | $3.23                        |\n| Impact from investments in OpenAI                  | 939          | 0.12                         |\n| 2024 As Adjusted (non-GAAP)                        | $25,047      | $3.35                        |\n| 2025 As Reported (GAAP)                            | $38,458      | $5.16                        |\n| Impact from investments in OpenAI                  | (7,583)      | (1.02)                       |\n| 2025 As Adjusted (non-GAAP)                        | $30,875      | $4.14                        |\n| Percentage Change Y/Y (GAAP)                       | 60%          | 60%                          |\n| Percentage Change Y/Y Constant Currency            | 57%          | 58%                          |\n| Percentage Change Y/Y (non-GAAP)                   | 23%          | 24%                          |\n| Percentage Change Y/Y (non-GAAP) Constant Currency | 21%          | 21%                          |",
+      "evidence_ids": [
+        "ev_380301cd"
+      ]
+    },
+    {
+      "chunk_id": "chk_fffc3ea242d3f33c",
+      "document_id": "msft_fy26_q2_earnings",
+      "file": "PressReleaseFY26Q2.pdf",
+      "page": 3,
+      "section": null,
+      "content": "| ($ in millions, except per share amounts)   | Revenue   | Operating Income   | Net Income   | Diluted Earnings per Share   |\n|---------------------------------------------|-----------|--------------------|--------------|------------------------------|\n| 2024 As Reported (GAAP)                     | $69,632   | $31,653            | $24,108      | $3.23                        |\n| 2024 As Adjusted (non-GAAP)                 | $69,632   | $31,653            | $25,047      | $3.35                        |\n| 2025 As Reported (GAAP)                     | $81,273   | $38,275            | $38,458      | $5.16                        |\n| 2025 As Adjusted (non-GAAP)                 | $81,273   | $38,275            | $30,875      | $4.14                        |\n| Percentage Change Y/Y (GAAP)                | 17%       | 21%                | 60%          | 60%                          |\n| Percentage Change Y/Y (non-GAAP)            | 17%       | 21%                | 23%          | 24%                          |\n| Constant Currency Impact                    | $972      | $596               | $558         | $0.07                        |\n| Percentage Change Y/Y Constant Currency     | 15%       | 19%                | 57%          | 58%                          |",
+      "evidence_ids": [
+        "ev_3b91b3a6"
+      ]
+    },
+    {
+      "chunk_id": "chk_635e7054e432c559",
+      "document_id": "msft_fy26_q2_earnings",
+      "file": "PressReleaseFY26Q2.pdf",
+      "page": 3,
+      "section": null,
+      "content": "Impact from investments in OpenAI. In the second quarter of fiscal year 2026, net income and diluted earnings per share were impacted by net gains from investments in OpenAI, which resulted in an increase in net income and diluted earnings per share of $7.6 billion and $1.02, respectively. In the second quarter of fiscal year 2025, net income and diluted earnings per share were impacted by net losses from investments in OpenAI, which resulted in a decrease in net income and diluted earnings per share of $939 million and $0.12, respectively.",
+      "evidence_ids": [
+        "ev_f75106ca"
+      ]
+    },
+    {
+      "chunk_id": "chk_a0219db616702530",
+      "document_id": "msft_fy26_q2_investor",
+      "file": "msft_fy26_q2_investor.pdf",
+      "page": 4,
+      "section": null,
+      "content": "|                                           | GAAP and CC results   | GAAP and CC results   | GAAP and CC results   | Non-GAAP and CC results   | Non-GAAP and CC results   | Non-GAAP and CC results   |\n|-------------------------------------------|-----------------------|-----------------------|-----------------------|---------------------------|---------------------------|---------------------------|\n| ($ in billions, except per share amounts) | FY26 Q2               | Growth                | CC Growth*            | FY26 Q2                   | Growth**                  | CC Growth***              |\n| Productivity and Business Processes       | $34.1                 | 16%                   | 14%                   | $34.1                     | 16%                       | 14%                       |\n| Intelligent Cloud                         | $32.9                 | 29%                   | 28%                   | $32.9                     | 29%                       | 28%                       |\n| More Personal Computing                   | $14.3                 | (3)%                  | (3)%                  | $14.3                     | (3)%                      | (3)%                      |\n| Revenue                                   | $81.3                 | 17%                   | 15%                   | $81.3                     | 17%                       | 15%                       |\n| Cost of revenue                           | $26.0                 | 19%                   | 18%                   | $26.0                     | 19%                       | 18%                       |\n| Gross margin                              | $55.3                 | 16%                   | 14%                   | $55.3                     | 16%                       | 14%                       |\n| Gross margin percentage                   | 68%                   | (1) pt                |                       | 68%                       | (1) pt                    |                           |\n| Operating expense                         | $17.0                 | 5%                    | 4%                    | $17.0                     | 5%                        | 4%                        |\n| Operating income                          | $38.3                 | 21%                   | 19%                   | $383                      | 21%                       | 19%                       |\n| Operating income percentage               | 47%                   | 2 pts                 |                       | 47%                       | 2 pts                     |                           |\n| Other income and expense                  | $10.0                 |                       |                       | $(0.0)                    |                           |                           |\n| Net income                                | $38.5                 | 60%                   | 57%                   | $30.9                     | 23%                       | 21%                       |\n| Diluted earnings per share                | $5.16                 | 60%                   | 58%                   | $4.14                     | 24%                       | 21%                       |",
+      "evidence_ids": [
+        "ev_919d2714"
+      ]
+    }
+  ],
+  "validation": {
+    "status": "PASS",
+    "question": "What was net income in Q2 FY26?",
+    "citation_results": [],
+    "numerical_validation": {
+      "status": "PASS",
+      "issues": []
+    },
+    "period_validation": {
+      "status": "PASS",
+      "issues": []
+    },
+    "evidence_grounding": "PASS",
+    "issues": [],
+    "validated_evidence_ids": [
+      "ev_380301cd",
+      "ev_f75106ca",
+      "ev_3b91b3a6",
+      "ev_919d2714"
+    ]
+  },
+  "retry_count": 0,
+  "abstention": {
+    "abstained": false,
+    "reason": "NONE",
+    "message": "",
+    "final_validation_status": "PASS",
+    "original_answer": "Based on the provided context, the net income for Q2 FY26 (fiscal year 2026) was **$38,458 million** (or **$38.5 billion**) on a GAAP basis.\n\n**Supporting Evidence:**\n*   **Source 1** and **Source 2** (Primary Financial Tables) explicitly list \"2025 As Reported (GAAP)\" Net Income as **$38,458** million. Note: In Microsoft's fiscal calendar, the second quarter of fiscal year 2026 corresponds to the period ending in September 2025, which is labeled as \"2025\" in the comparative tables against the prior year's \"2024\" (Q2 FY25).\n*   **Source 4** (Primary Financial Table) confirms this figure in billions, listing FY26 Q2 GAAP Net Income as **$38.5** billion.\n*   **Source 3** (Audited Report/Press Release) corroborates the impact on net income, noting that net gains from investments in OpenAI increased net income by $7.6 billion in the second quarter of fiscal year 2026.\n\nTherefore, the verified GAAP net income for Q2 FY26 is **$38,458 million**."
+  },
+  "is_abstained": false,
+  "latency": {
+    "retrieval": 2.2517762184143066,
+    "reranking": 0.0,
+    "expansion": 0.8804309368133545,
+    "generation": 1.129260778427124,
+    "validation": 0.005021095275878906,
+    "total": 4.268907308578491
+  }
+}

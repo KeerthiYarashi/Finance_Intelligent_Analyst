@@ -1,0 +1,87 @@
+============================= test session starts =============================
+platform win32 -- Python 3.11.9, pytest-9.1.1, pluggy-1.6.0 -- D:\HACK\college\RM-IPR\Finance-Intelligent-Analyst\venv\Scripts\python.exe
+cachedir: .pytest_cache
+rootdir: D:\HACK\college\RM-IPR\Finance-Intelligent-Analyst\finance-rag
+plugins: anyio-4.15.1, Faker-40.40.0, langsmith-0.14.4, platformdirs-4.12.3
+collecting ... collected 16 items
+
+v1/tests/test_api.py::test_health PASSED                                 [  6%]
+v1/tests/test_api.py::test_readiness_ok PASSED                           [ 12%]
+v1/tests/test_api.py::test_readiness_fail PASSED                         [ 18%]
+v1/tests/test_api.py::test_chat_validation_empty_message PASSED          [ 25%]
+v1/tests/test_api.py::test_chat_validation_missing_fields PASSED         [ 31%]
+v1/tests/test_api.py::test_chat_success PASSED                           [ 37%]
+v1/tests/test_api.py::test_chat_abstention PASSED                        [ 43%]
+v1/tests/test_api.py::test_chat_error PASSED                             [ 50%]
+v1/tests/test_api.py::test_document_upload_unsupported PASSED            [ 56%]
+v1/tests/test_api.py::test_document_upload_success FAILED                [ 62%]
+v1/tests/test_api_live.py::test_live_health PASSED                       [ 68%]
+v1/tests/test_api_live.py::test_live_readiness PASSED                    [ 75%]
+v1/tests/test_api_live.py::test_live_chat_abstention PASSED              [ 81%]
+v1/tests/test_api_live.py::test_live_chat_real PASSED                    [ 87%]
+v1/tests/test_api_live.py::test_live_upload FAILED                       [ 93%]
+v1/tests/test_api_live.py::test_live_chat_retrieval PASSED               [100%]
+
+================================== FAILURES ===================================
+________________________ test_document_upload_success _________________________
+
+mock_router = <MagicMock name='FileRouter' id='2226396508752'>
+mock_storage = <MagicMock name='get_storage' id='2226396265296'>
+
+    @patch('v1.services.document_service.get_storage')
+    @patch('v1.services.document_service.FileRouter')
+    def test_document_upload_success(mock_router, mock_storage):
+        mock_storage_instance = MagicMock()
+        mock_storage.return_value = mock_storage_instance
+    
+        mock_router_instance = MagicMock()
+        mock_router.return_value = mock_router_instance
+    
+        response = client.post("/api/v1/documents/upload",
+            data={"workspace_id": "ws1", "company_id": "comp1"},
+            files={"file": ("report.pdf", b"dummy content", "application/pdf")}
+        )
+    
+>       assert response.status_code == 200
+E       assert 500 == 200
+E        +  where 500 = <Response [500 Internal Server Error]>.status_code
+
+v1\tests\test_api.py:151: AssertionError
+______________________________ test_live_upload _______________________________
+
+    def test_live_upload():
+        fixture_path = os.path.join(os.path.dirname(__file__), "..", "..", "data", "PressReleaseFY26Q1.pdf")
+        if not os.path.exists(fixture_path):
+            pytest.skip("Fixture PDF not found, cannot run upload integration test.")
+    
+        with open(fixture_path, "rb") as f:
+            response = client.post(
+                "/api/v1/documents/upload",
+                data={"workspace_id": "live_test_ws", "company_id": "live_test_comp"},
+                files={"file": ("PressReleaseFY26Q1.pdf", f, "application/pdf")}
+            )
+    
+        assert response.status_code == 200
+        data = response.json()
+        print("Upload Response:", data)
+>       assert data["status"] == "COMPLETED"
+E       AssertionError: assert 'ALREADY_INDEXED' == 'COMPLETED'
+E         
+E         - COMPLETED
+E         + ALREADY_INDEXED
+
+v1\tests\test_api_live.py:65: AssertionError
+---------------------------- Captured stdout call -----------------------------
+Upload Response: {'document_id': 'doc_d2e96394', 'workspace_id': 'live_test_ws', 'company_id': 'live_test_comp', 'status': 'ALREADY_INDEXED', 'filename': 'PressReleaseFY26Q1.pdf', 'evidence_count': 96, 'chunks_count': 27, 'is_duplicate': True, 'message': "File 'PressReleaseFY26Q1.pdf' is already indexed and stored in the database for workspace 'live_test_ws' (Document ID: doc_d2e96394). Redundant re-indexing was skipped."}
+------------------------------ Captured log call ------------------------------
+WARNING  v1.services.document_service:document_service.py:48 Duplicate document upload blocked: 'PressReleaseFY26Q1.pdf' already indexed in workspace 'live_test_ws' as doc_d2e96394.
+============================== warnings summary ===============================
+v1\config.py:4
+  D:\HACK\college\RM-IPR\Finance-Intelligent-Analyst\finance-rag\v1\config.py:4: PydanticDeprecatedSince20: Support for class-based `config` is deprecated, use ConfigDict instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.13/migration/
+    class Settings(BaseSettings):
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+=========================== short test summary info ===========================
+FAILED v1/tests/test_api.py::test_document_upload_success - assert 500 == 200
+FAILED v1/tests/test_api_live.py::test_live_upload - AssertionError: assert '...
+============= 2 failed, 14 passed, 1 warning in 124.32s (0:02:04) =============

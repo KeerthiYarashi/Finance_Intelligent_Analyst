@@ -1,0 +1,27 @@
+{
+  "question": "Summarize the contents of \"FY26_Q4_PressRelease.pdf in compare to 25 q4",
+  "scope": {
+    "filenames": [
+      "fy26_q4_pressrelease.pdf"
+    ],
+    "document_ids": [
+      "msft_fy26_q4_earnings",
+      "msft_fy25_q4_earnings"
+    ],
+    "missing": []
+  },
+  "fiscal_periods": [
+    "FY26 Q4",
+    "Q4",
+    "FY25Q4"
+  ],
+  "query_type": "SUMMARY",
+  "candidate_chunks": 77,
+  "selected_document_ids": [
+    "msft_fy25_q4_earnings",
+    "msft_fy26_q4_earnings"
+  ],
+  "selected_chunks": 8,
+  "context_characters": 17990,
+  "external_llm_called": false
+}

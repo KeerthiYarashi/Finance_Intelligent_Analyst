@@ -1,0 +1,48 @@
+{
+  "id": "Q11",
+  "system": "hirec_adaptation",
+  "metric": "context_recall",
+  "trace_sha256": "879091265403c26339ec7eac1b24769b16b7140400d4f2536c3c751141badebb",
+  "score": null,
+  "status": "error",
+  "judge_calls": [
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    },
+    {
+      "status": "success",
+      "input_tokens": 399,
+      "output_tokens": 137,
+      "seconds": 121.09400000000096,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "bc53310574144af2d85ce6b679fc5fe01bcf8d192827daafb7f136c83a9f3851",
+      "completion": "{\"claims\":[\"Intelligent Cloud grew fastest.\",\"Intelligent Cloud grew at approximately 30%.\"]}",
+      "finish_reason": "stop"
+    },
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    },
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    },
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    },
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    }
+  ],
+  "human_review": false,
+  "error_class": "RateLimitError",
+  "wall_seconds": 120.29600000000028
+}

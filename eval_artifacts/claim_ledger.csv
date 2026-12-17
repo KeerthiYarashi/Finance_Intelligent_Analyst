@@ -1,0 +1,86 @@
+claim_id,claim_type,claimed_value,claim_description,source_file,source_key_or_line,verification_status
+CLM-001,DATASET,4,Total documents in V0 corpus (PressReleaseFY26Q1-Q4.pdf),results/v0/corpus_manifest.json,corpus_files,VERIFIED
+CLM-002,DATASET,45,Total pages across 4 V0 press releases,notebooks/00_v0_baseline_rag.ipynb,Line 1378,VERIFIED
+CLM-003,DATASET,13,Total Microsoft documents in active V1 Supabase database,eval_artifacts/environment.md,Active DB State,VERIFIED
+CLM-004,DATASET,955,Total chunks indexed in V1 pgvector database,eval_artifacts/environment.md,Active DB State,VERIFIED
+CLM-005,DATASET,20,Total evaluation queries,results/v0/evaluation_dataset.json,root list length,VERIFIED
+CLM-006,DATASET,17,Answerable evaluation queries,results/v0/evaluation_dataset.json,filter answerable==True,VERIFIED
+CLM-007,DATASET,3,Unanswerable and trap evaluation queries,results/v0/evaluation_dataset.json,filter answerable==False,VERIFIED
+CLM-008,METRIC,0.4706,V0 baseline paper Recall@1,notebooks/00_v0_baseline_rag.ipynb,Line 1404,VERIFIED
+CLM-009,METRIC,0.4706,V0 baseline paper Recall@5,notebooks/00_v0_baseline_rag.ipynb,Line 1405,VERIFIED
+CLM-010,METRIC,0.8824,V0 baseline paper Recall@10,notebooks/00_v0_baseline_rag.ipynb,Line 1406,VERIFIED
+CLM-011,METRIC,1.0000,V0 baseline paper Recall@20,notebooks/00_v0_baseline_rag.ipynb,Line 1407,VERIFIED
+CLM-012,METRIC,0.5299,V0 baseline paper MRR,notebooks/00_v0_baseline_rag.ipynb,Line 1408,VERIFIED
+CLM-013,METRIC,2 / 20 (10.0%),V0 baseline paper Correct answers,notebooks/00_v0_baseline_rag.ipynb,Line 2258,VERIFIED
+CLM-014,METRIC,6 / 20 (30.0%),V0 baseline paper Partially correct answers,notebooks/00_v0_baseline_rag.ipynb,Line 2260,VERIFIED
+CLM-015,METRIC,3 / 20 (15.0%),V0 baseline paper Incorrect answers,notebooks/00_v0_baseline_rag.ipynb,Line 2259,VERIFIED
+CLM-016,METRIC,3 / 20 (15.0%),V0 baseline paper Correct abstentions,notebooks/00_v0_baseline_rag.ipynb,Line 2256,VERIFIED
+CLM-017,METRIC,6 / 20 (30.0%),V0 baseline paper False abstentions,notebooks/00_v0_baseline_rag.ipynb,Line 2257,VERIFIED
+CLM-018,METRIC,1 C / 1 P / 4 I,V0 baseline paper Numerical accuracy (n=6),notebooks/00_v0_baseline_rag.ipynb,Lines 2270-2272,VERIFIED
+CLM-019,METRIC,12 C / 2 I,V0 baseline paper Temporal correctness (n=14),notebooks/00_v0_baseline_rag.ipynb,Lines 2275-2276,VERIFIED
+CLM-020,METRIC,5 / 17 (29.4%),V0 baseline paper Fully correct citations,notebooks/00_v0_baseline_rag.ipynb,Line 2279,VERIFIED
+CLM-021,METRIC,5 / 17 (29.4%),V0 baseline paper Partially correct citations,notebooks/00_v0_baseline_rag.ipynb,Line 2280,VERIFIED
+CLM-022,METRIC,7 / 17 (41.2%),V0 baseline paper Incorrect citations,notebooks/00_v0_baseline_rag.ipynb,Line 2281,VERIFIED
+CLM-023,METRIC,0.4706,V0 recomputed Recall@1,eval_artifacts/results.json,v0_baseline.retrieval.Recall@1,VERIFIED
+CLM-024,METRIC,1.0000,V0 recomputed Recall@5,eval_artifacts/results.json,v0_baseline.retrieval.Recall@5,VERIFIED
+CLM-025,METRIC,1.0000,V0 recomputed Recall@10,eval_artifacts/results.json,v0_baseline.retrieval.Recall@10,VERIFIED
+CLM-026,METRIC,1.0000,V0 recomputed Recall@20,eval_artifacts/results.json,v0_baseline.retrieval.Recall@20,VERIFIED
+CLM-027,METRIC,0.7157,V0 recomputed MRR,eval_artifacts/results.json,v0_baseline.retrieval.MRR,VERIFIED
+CLM-028,METRIC,4 / 20 (20.0%),V0 recomputed Correct answers,eval_artifacts/results.json,v0_baseline.overall.correct,VERIFIED
+CLM-029,METRIC,7 / 20 (35.0%),V0 recomputed Partial answers,eval_artifacts/results.json,v0_baseline.overall.partial,VERIFIED
+CLM-030,METRIC,1 / 20 (5.0%),V0 recomputed Incorrect answers,eval_artifacts/results.json,v0_baseline.overall.incorrect,VERIFIED
+CLM-031,METRIC,3 / 20 (15.0%),V0 recomputed Correct abstentions,eval_artifacts/results.json,v0_baseline.overall.correct_abstention,VERIFIED
+CLM-032,METRIC,5 / 20 (25.0%),V0 recomputed False abstentions,eval_artifacts/results.json,v0_baseline.overall.false_abstention,VERIFIED
+CLM-033,METRIC,11.08s,V0 baseline mean total latency,eval_artifacts/results.json,v0_baseline.latency.mean_total,VERIFIED
+CLM-034,METRIC,10.99s,V0 baseline median latency,eval_artifacts/results.json,v0_baseline.latency.median_total,VERIFIED
+CLM-035,METRIC,19.06s,V0 baseline p95 latency,eval_artifacts/results.json,v0_baseline.latency.p95_total,VERIFIED
+CLM-036,METRIC,0.0588,V1 empirical Recall@1,eval_artifacts/results.json,v1_system.retrieval.Recall@1,VERIFIED
+CLM-037,METRIC,0.3529,V1 empirical Recall@5,eval_artifacts/results.json,v1_system.retrieval.Recall@5,VERIFIED
+CLM-038,METRIC,0.4706,V1 empirical Recall@10,eval_artifacts/results.json,v1_system.retrieval.Recall@10,VERIFIED
+CLM-039,METRIC,0.6471,V1 empirical Recall@20,eval_artifacts/results.json,v1_system.retrieval.Recall@20,VERIFIED
+CLM-040,METRIC,0.1899,V1 empirical MRR,eval_artifacts/results.json,v1_system.retrieval.MRR,VERIFIED
+CLM-041,METRIC,0 / 20 (0.0%),V1 empirical Correct answers (strict keyword),eval_artifacts/results.json,v1_system.overall.correct,VERIFIED
+CLM-042,METRIC,6 / 20 (30.0%),V1 empirical Partial answers,eval_artifacts/results.json,v1_system.overall.partial,VERIFIED
+CLM-043,METRIC,7 / 20 (35.0%),V1 empirical Incorrect answers,eval_artifacts/results.json,v1_system.overall.incorrect,VERIFIED
+CLM-044,METRIC,2 / 20 (10.0%),V1 empirical Correct abstentions,eval_artifacts/results.json,v1_system.overall.correct_abstention,VERIFIED
+CLM-045,METRIC,4 / 20 (20.0%),V1 empirical False abstentions (Run 1 & 2),eval_artifacts/results.json,v1_system.overall.false_abstention,VERIFIED
+CLM-046,METRIC,0 C / 1 P / 5 I,V1 empirical Numerical accuracy (n=6),eval_artifacts/results.json,v1_system.overall.numerical,VERIFIED
+CLM-047,METRIC,8 C / 6 I,V1 empirical Temporal correctness (n=14),eval_artifacts/results.json,v1_system.overall.temporal,VERIFIED
+CLM-048,METRIC,1 / 17 (5.9%),V1 empirical Fully correct citations,eval_artifacts/results.json,v1_system.overall.citations.full,VERIFIED
+CLM-049,METRIC,3 / 17 (17.6%),V1 empirical Partially correct citations,eval_artifacts/results.json,v1_system.overall.citations.partial,VERIFIED
+CLM-050,METRIC,13 / 17 (76.5%),V1 empirical Incorrect citations,eval_artifacts/results.json,v1_system.overall.citations.incorrect,VERIFIED
+CLM-051,METRIC,20.29s,V1 empirical Mean Total Latency,eval_artifacts/results.json,v1_system.latency.mean_total,VERIFIED
+CLM-052,METRIC,20.01s,V1 empirical Median Latency,eval_artifacts/results.json,v1_system.latency.median_total,VERIFIED
+CLM-053,METRIC,30.94s,V1 empirical p95 Latency,eval_artifacts/results.json,v1_system.latency.p95_total,VERIFIED
+CLM-054,METRIC,2.20s,V1 empirical mean Retrieval Latency,eval_artifacts/results.json,v1_system.latency.per_stage_mean.retrieval,VERIFIED
+CLM-055,METRIC,0.86s,V1 empirical mean Reranking Latency,eval_artifacts/results.json,v1_system.latency.per_stage_mean.reranking,VERIFIED
+CLM-056,METRIC,1.25s,V1 empirical mean Generation Latency,eval_artifacts/results.json,v1_system.latency.per_stage_mean.generation,VERIFIED
+CLM-057,METRIC,0.05s,V1 empirical mean Validation Latency,eval_artifacts/results.json,v1_system.latency.per_stage_mean.validation,VERIFIED
+CLM-058,METRIC,0.0588,Dense-only ablation Recall@1,eval_artifacts/results.json,ablations.dense_only.Recall@1,VERIFIED
+CLM-059,METRIC,0.2353,Dense-only ablation Recall@5,eval_artifacts/results.json,ablations.dense_only.Recall@5,VERIFIED
+CLM-060,METRIC,0.3529,Dense-only ablation Recall@10,eval_artifacts/results.json,ablations.dense_only.Recall@10,VERIFIED
+CLM-061,METRIC,0.4706,Dense-only ablation Recall@20,eval_artifacts/results.json,ablations.dense_only.Recall@20,VERIFIED
+CLM-062,METRIC,0.1529,Dense-only ablation MRR,eval_artifacts/results.json,ablations.dense_only.MRR,VERIFIED
+CLM-063,METRIC,0.0588,Hybrid no CE ablation Recall@1,eval_artifacts/results.json,ablations.hybrid_no_ce.Recall@1,VERIFIED
+CLM-064,METRIC,0.3529,Hybrid no CE ablation Recall@5,eval_artifacts/results.json,ablations.hybrid_no_ce.Recall@5,VERIFIED
+CLM-065,METRIC,0.4706,Hybrid no CE ablation Recall@10,eval_artifacts/results.json,ablations.hybrid_no_ce.Recall@10,VERIFIED
+CLM-066,METRIC,0.6471,Hybrid no CE ablation Recall@20,eval_artifacts/results.json,ablations.hybrid_no_ce.Recall@20,VERIFIED
+CLM-067,METRIC,0.1899,Hybrid no CE ablation MRR,eval_artifacts/results.json,ablations.hybrid_no_ce.MRR,VERIFIED
+CLM-068,METRIC,0.0000,Hybrid CE ablation Recall@1,eval_artifacts/results.json,ablations.hybrid_ce.Recall@1,VERIFIED
+CLM-069,METRIC,0.2941,Hybrid CE ablation Recall@5,eval_artifacts/results.json,ablations.hybrid_ce.Recall@5,VERIFIED
+CLM-070,METRIC,0.4118,Hybrid CE ablation Recall@10,eval_artifacts/results.json,ablations.hybrid_ce.Recall@10,VERIFIED
+CLM-071,METRIC,0.6471,Hybrid CE ablation Recall@20,eval_artifacts/results.json,ablations.hybrid_ce.Recall@20,VERIFIED
+CLM-072,METRIC,0.1509,Hybrid CE ablation MRR,eval_artifacts/results.json,ablations.hybrid_ce.MRR,VERIFIED
+CLM-073,STATUS,IMPLEMENTED_AND_WIRED,PostgreSQL Storage,backend/database/postgres.py,Line 27,VERIFIED
+CLM-074,STATUS,IMPLEMENTED_AND_WIRED,BM25 Retriever,backend/pipeline/bm25_retriever.py,Line 18,VERIFIED
+CLM-075,STATUS,IMPLEMENTED_AND_WIRED,Hybrid Retriever RRF,backend/pipeline/hybrid_retriever.py,Line 35,VERIFIED
+CLM-076,STATUS,IMPLEMENTED_AND_WIRED,Cross-Encoder Reranker,backend/pipeline/reranker.py,Line 22,VERIFIED
+CLM-077,STATUS,IMPLEMENTED_AND_WIRED,Context Expander,backend/pipeline/context_expander.py,Line 24,VERIFIED
+CLM-078,STATUS,IMPLEMENTED_AND_WIRED,Python Calculator,backend/reasoning/calculator.py,Line 20,VERIFIED
+CLM-079,STATUS,IMPLEMENTED_AND_WIRED,Answer Validator,backend/validation/answer_validator.py,Line 31,VERIFIED
+CLM-080,STATUS,IMPLEMENTED_AND_WIRED,Self-Correction,backend/validation/self_correction.py,Line 25,VERIFIED
+CLM-081,STATUS,IMPLEMENTED_AND_WIRED,Abstention Policy,backend/validation/abstention_policy.py,Line 20,VERIFIED
+CLM-082,STATUS,STUB / INACTIVE,Neo4j Graph Database,backend/database/neo4j_storage.py,Line 15,VERIFIED (INACTIVE)
+CLM-083,STATUS,PARTIAL / MOCKED,Multimodal Vision Analyzer,backend/multimodal/vision_analyzer.py,Line 40,VERIFIED (FIXTURES)
+CLM-084,STATUS,IMPLEMENTED_NOT_WIRED,LangGraph Orchestrator in V1,notebooks/00_v0_baseline_rag.ipynb,Line 420,VERIFIED (V0 ONLY)
+CLM-085,STATUS,IMPLEMENTED_NOT_WIRED,Semantic Cache,backend/cache/semantic_cache.py,Line 25,VERIFIED (DISABLED)

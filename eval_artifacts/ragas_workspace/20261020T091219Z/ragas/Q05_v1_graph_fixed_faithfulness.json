@@ -1,0 +1,38 @@
+{
+  "id": "Q05",
+  "system": "v1_graph_fixed",
+  "metric": "faithfulness",
+  "trace_sha256": "2aa2b47ba1e61f0b2ed5d393398a661d793dc91b23fae42a75701bc3c4646cc3",
+  "score": null,
+  "status": "error",
+  "judge_calls": [
+    {
+      "status": "success",
+      "input_tokens": 583,
+      "output_tokens": 246,
+      "seconds": 0.9380000000001019,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "4ab4b55fe5f3e1b3169ae2d6de5ac6e6f1eee5ec1c006b0f5bf5b00063bfdf02",
+      "completion": "{\"statements\":[\"For the quarter ended December 31, 2024 (FY25 Q2), Microsoft's AI business surpassed an annual revenue run rate of $13 billion, which was up 175 percent year-over-year.\",\"For the quarter ended FY26 Q3, Microsoft's AI business surpassed an annual revenue run rate of $37 billion, which was up 123 percent year-over-year.\",\"The most recent verified figure from the provided sources is $37 billion.\"]}",
+      "finish_reason": "stop"
+    },
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    },
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    },
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    }
+  ],
+  "human_review": false,
+  "error_class": "RateLimitError",
+  "wall_seconds": 133.32800000000134
+}

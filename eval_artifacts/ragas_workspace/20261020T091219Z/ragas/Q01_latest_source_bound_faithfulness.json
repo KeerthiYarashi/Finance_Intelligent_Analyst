@@ -1,0 +1,32 @@
+{
+  "id": "Q01",
+  "system": "latest_source_bound",
+  "metric": "faithfulness",
+  "trace_sha256": "53ec2393a344f1e030c05ba72bbcc66ed2b6d378278a37e4633c5b9720b697f5",
+  "score": 0.5,
+  "status": "scored",
+  "judge_calls": [
+    {
+      "status": "success",
+      "input_tokens": 536,
+      "output_tokens": 117,
+      "seconds": 0.8900000000003274,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "c7b574c7ace866612755398e5e5df30c2185a30e988b59634aa1a883cf79de9d",
+      "completion": "{\n  \"statements\": [\n    \"Microsoft total revenue in Q4 FY26 was $90.0 billion.\",\n    \"The audited report or press release identified as Source 2 states that revenue was $90.0 billion and increased 18 percent, which corresponds to a 17 percent increase in constant currency, for the quarter ended June 30, 2026.\"\n  ]\n}",
+      "finish_reason": "stop"
+    },
+    {
+      "status": "success",
+      "input_tokens": 2934,
+      "output_tokens": 431,
+      "seconds": 1.5,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "fae8bab8d25acd3c9c3a5b8ec922d3ddc371414cf6295138dfca371c3e8b554f",
+      "completion": "{\n  \"statements\": [\n    {\n      \"statement\": \"Microsoft total revenue in Q4 FY26 was $90.0 billion.\",\n      \"reason\": \"The context states that revenue was $90.0 billion for the fiscal year ended June 30, 2026, which refers to the full fiscal year, not specifically the fourth quarter. Therefore the exact Q4 figure cannot be directly inferred.\",\n      \"verdict\": 0\n    },\n    {\n      \"statement\": \"The audited report or press release identified as Source 2 states that revenue was $90.0 billion and increased 18 percent, which corresponds to a 17 percent increase in constant currency, for the quarter ended June 30, 2026.\",\n      \"reason\": \"The context explicitly mentions that revenue was $90.0 billion and increased 18% (up 17% in constant currency) for the quarter ended June 30, 2026, matching the statement.\",\n      \"verdict\": 1\n    }\n  ]\n}",
+      "finish_reason": "stop"
+    }
+  ],
+  "human_review": false,
+  "wall_seconds": 26.35900000000038
+}

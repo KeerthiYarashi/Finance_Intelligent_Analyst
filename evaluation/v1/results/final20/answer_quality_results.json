@@ -1,0 +1,242 @@
+[
+  {
+    "question_id": "q002",
+    "phase": "phase8",
+    "execution_status": "SUCCESS",
+    "generated_answer": "Insufficient evidence to answer this question.",
+    "correctness": "INCORRECT",
+    "latency_llm": 0.33895373344421387
+  },
+  {
+    "question_id": "q002",
+    "phase": "phase9",
+    "execution_status": "SUCCESS",
+    "generated_answer": "Insufficient evidence to answer this question.",
+    "correctness": "INCORRECT",
+    "latency_llm": 0.37821531295776367
+  },
+  {
+    "question_id": "q002",
+    "phase": "phase10",
+    "execution_status": "SUCCESS",
+    "generated_answer": "Insufficient evidence to answer this question.",
+    "correctness": "INCORRECT",
+    "latency_llm": 0.22226667404174805
+  },
+  {
+    "question_id": "q007",
+    "phase": "phase8",
+    "execution_status": "SUCCESS",
+    "generated_answer": "Insufficient evidence to answer this question.",
+    "correctness": "INCORRECT",
+    "latency_llm": 0.2509884834289551
+  },
+  {
+    "question_id": "q007",
+    "phase": "phase9",
+    "execution_status": "SUCCESS",
+    "generated_answer": "Insufficient evidence to answer this question.",
+    "correctness": "INCORRECT",
+    "latency_llm": 0.3753790855407715
+  },
+  {
+    "question_id": "q007",
+    "phase": "phase10",
+    "execution_status": "SUCCESS",
+    "generated_answer": "Insufficient evidence to answer this question.",
+    "correctness": "INCORRECT",
+    "latency_llm": 0.24709773063659668
+  },
+  {
+    "question_id": "q005",
+    "phase": "phase8",
+    "execution_status": "SUCCESS",
+    "generated_answer": "Insufficient evidence to answer this question.",
+    "correctness": "CORRECT",
+    "latency_llm": 0.2538728713989258
+  },
+  {
+    "question_id": "q005",
+    "phase": "phase9",
+    "execution_status": "SUCCESS",
+    "generated_answer": "Insufficient evidence to answer this question.",
+    "correctness": "CORRECT",
+    "latency_llm": 0.25204896926879883
+  },
+  {
+    "question_id": "q005",
+    "phase": "phase10",
+    "execution_status": "SUCCESS",
+    "generated_answer": "Insufficient evidence to answer this question.",
+    "correctness": "CORRECT",
+    "latency_llm": 0.2555270195007324
+  },
+  {
+    "question_id": "q001",
+    "phase": "phase8",
+    "execution_status": "SUCCESS",
+    "generated_answer": "Insufficient evidence to answer this question.",
+    "correctness": "INCORRECT",
+    "latency_llm": 0.2115793228149414
+  },
+  {
+    "question_id": "q001",
+    "phase": "phase9",
+    "execution_status": "SUCCESS",
+    "generated_answer": "Insufficient evidence to answer this question.",
+    "correctness": "INCORRECT",
+    "latency_llm": 0.25133514404296875
+  },
+  {
+    "question_id": "q001",
+    "phase": "phase10",
+    "execution_status": "SUCCESS",
+    "generated_answer": "Insufficient evidence to answer this question.",
+    "correctness": "INCORRECT",
+    "latency_llm": 0.24243855476379395
+  },
+  {
+    "question_id": "q008",
+    "phase": "phase8",
+    "execution_status": "SUCCESS",
+    "generated_answer": "Insufficient evidence to answer this question.",
+    "correctness": "INCORRECT",
+    "latency_llm": 0.34237027168273926
+  },
+  {
+    "question_id": "q008",
+    "phase": "phase9",
+    "execution_status": "SUCCESS",
+    "generated_answer": "Insufficient evidence to answer this question.",
+    "correctness": "INCORRECT",
+    "latency_llm": 0.2692604064941406
+  },
+  {
+    "question_id": "q008",
+    "phase": "phase10",
+    "execution_status": "SUCCESS",
+    "generated_answer": "Insufficient evidence to answer this question.",
+    "correctness": "INCORRECT",
+    "latency_llm": 0.2245466709136963
+  },
+  {
+    "question_id": "q004",
+    "phase": "phase8",
+    "execution_status": "SUCCESS",
+    "generated_answer": "Insufficient evidence to answer this question.",
+    "correctness": "INCORRECT",
+    "latency_llm": 0.2467656135559082
+  },
+  {
+    "question_id": "q004",
+    "phase": "phase9",
+    "execution_status": "SUCCESS",
+    "generated_answer": "Insufficient evidence to answer this question.",
+    "correctness": "INCORRECT",
+    "latency_llm": 0.23081326484680176
+  },
+  {
+    "question_id": "q004",
+    "phase": "phase10",
+    "execution_status": "SUCCESS",
+    "generated_answer": "Insufficient evidence to answer this question.",
+    "correctness": "INCORRECT",
+    "latency_llm": 0.23779916763305664
+  },
+  {
+    "question_id": "q006",
+    "phase": "phase8",
+    "execution_status": "SUCCESS",
+    "generated_answer": "Insufficient evidence to answer this question.",
+    "correctness": "INCORRECT",
+    "latency_llm": 0.2556009292602539
+  },
+  {
+    "question_id": "q006",
+    "phase": "phase9",
+    "execution_status": "SUCCESS",
+    "generated_answer": "Insufficient evidence to answer this question.",
+    "correctness": "INCORRECT",
+    "latency_llm": 0.45482921600341797
+  },
+  {
+    "question_id": "q006",
+    "phase": "phase10",
+    "execution_status": "SUCCESS",
+    "generated_answer": "Insufficient evidence to answer this question.",
+    "correctness": "INCORRECT",
+    "latency_llm": 4.1242499351501465
+  },
+  {
+    "question_id": "q003",
+    "phase": "phase8",
+    "execution_status": "SUCCESS",
+    "generated_answer": "Insufficient evidence to answer this question.",
+    "correctness": "INCORRECT",
+    "latency_llm": 0.22112703323364258
+  },
+  {
+    "question_id": "q003",
+    "phase": "phase9",
+    "execution_status": "SUCCESS",
+    "generated_answer": "Insufficient evidence to answer this question.",
+    "correctness": "INCORRECT",
+    "latency_llm": 0.2527806758880615
+  },
+  {
+    "question_id": "q003",
+    "phase": "phase10",
+    "execution_status": "SUCCESS",
+    "generated_answer": "Insufficient evidence to answer this question.",
+    "correctness": "INCORRECT",
+    "latency_llm": 0.22859883308410645
+  },
+  {
+    "question_id": "q010",
+    "phase": "phase8",
+    "execution_status": "SUCCESS",
+    "generated_answer": "Insufficient evidence to answer this question.",
+    "correctness": "INCORRECT",
+    "latency_llm": 0.22020363807678223
+  },
+  {
+    "question_id": "q010",
+    "phase": "phase9",
+    "execution_status": "SUCCESS",
+    "generated_answer": "Insufficient evidence to answer this question.",
+    "correctness": "INCORRECT",
+    "latency_llm": 0.2579481601715088
+  },
+  {
+    "question_id": "q010",
+    "phase": "phase10",
+    "execution_status": "SUCCESS",
+    "generated_answer": "Insufficient evidence to answer this question.",
+    "correctness": "INCORRECT",
+    "latency_llm": 0.22015690803527832
+  },
+  {
+    "question_id": "q011",
+    "phase": "phase8",
+    "execution_status": "SUCCESS",
+    "generated_answer": "Insufficient evidence to answer this question.",
+    "correctness": "INCORRECT",
+    "latency_llm": 0.23224639892578125
+  },
+  {
+    "question_id": "q011",
+    "phase": "phase9",
+    "execution_status": "SUCCESS",
+    "generated_answer": "Insufficient evidence to answer this question.",
+    "correctness": "INCORRECT",
+    "latency_llm": 0.24319243431091309
+  },
+  {
+    "question_id": "q011",
+    "phase": "phase10",
+    "execution_status": "SUCCESS",
+    "generated_answer": "Insufficient evidence to answer this question.",
+    "correctness": "INCORRECT",
+    "latency_llm": 0.20593619346618652
+  }
+]

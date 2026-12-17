@@ -1,0 +1,1246 @@
+{
+  "documents": [
+    "msft_fy25_annual_annual",
+    "msft_fy25_q1_earnings",
+    "msft_fy25_q2_earnings",
+    "msft_fy25_q3_earnings",
+    "msft_fy25_q4_earnings",
+    "msft_fy26_q1_earnings",
+    "msft_fy26_q1_investor",
+    "msft_fy26_q2_earnings",
+    "msft_fy26_q2_investor",
+    "msft_fy26_q3_earnings",
+    "msft_fy26_q3_investor",
+    "msft_fy26_q4_earnings",
+    "msft_fy26_q4_investor"
+  ],
+  "evidence_counts": {
+    "msft_fy25_annual_annual": 1100,
+    "msft_fy25_q1_earnings": 229,
+    "msft_fy25_q2_earnings": 200,
+    "msft_fy25_q3_earnings": 198,
+    "msft_fy25_q4_earnings": 212,
+    "msft_fy26_q1_earnings": 96,
+    "msft_fy26_q1_investor": 159,
+    "msft_fy26_q2_earnings": 100,
+    "msft_fy26_q2_investor": 161,
+    "msft_fy26_q3_earnings": 96,
+    "msft_fy26_q3_investor": 164,
+    "msft_fy26_q4_earnings": 114,
+    "msft_fy26_q4_investor": 158
+  },
+  "samples": {
+    "msft_fy26_q2_investor": [
+      {
+        "id": "ev_001c59c0",
+        "type": "figure",
+        "content": ""
+      },
+      {
+        "id": "ev_005859fb",
+        "type": "heading",
+        "content": "Constant Currency Reconciliation"
+      },
+      {
+        "id": "ev_00ec36f2",
+        "type": "figure",
+        "content": ""
+      },
+      {
+        "id": "ev_01513d57",
+        "type": "text",
+        "content": "Linkedln revenue grew 11% (up 10% CC) driven by growth in Marketing Solutions"
+      },
+      {
+        "id": "ev_02e90aaa",
+        "type": "figure",
+        "content": ""
+      },
+      {
+        "id": "ev_08808a4e",
+        "type": "text",
+        "content": "Other income and expense was $10.0 billion driven by a gain as a result of the OpenAl recapitalization. On a nonGAAP basis, results were $(0.0) billio"
+      },
+      {
+        "id": "ev_117d27e5",
+        "type": "table",
+        "content": "| ($ in millions)                         | Productivity and Business Processes   | Intelligent pnolp   | More Personal Computing   | |---------------"
+      },
+      {
+        "id": "ev_13fd2e42",
+        "type": "heading",
+        "content": "Reconciliation of GAAP and Non-GAAP Financial Measures"
+      },
+      {
+        "id": "ev_145bea42",
+        "type": "heading",
+        "content": "Capital Expenditures"
+      },
+      {
+        "id": "ev_147f7d19",
+        "type": "heading",
+        "content": "Microsoft Cloud"
+      },
+      {
+        "id": "ev_18620951",
+        "type": "heading",
+        "content": "FY26 Q2 Segment Highlights: Productivity and Business Processes"
+      },
+      {
+        "id": "ev_1a97d15a",
+        "type": "text",
+        "content": "Microsoft 365 Commercial cloud revenue grew 17% (up 14% CC) with growth in revenue per user driven by E5 and M365 Copilot. Microsoft 365 Commercial se"
+      },
+      {
+        "id": "ev_1ef21ef2",
+        "type": "text",
+        "content": "Xbox content and services revenue declined 5% (down 6% CC) on a prior year comparable that benefited from strong first-party content performance"
+      },
+      {
+        "id": "ev_1faca520",
+        "type": "text",
+        "content": "Three Months Ended December 31,"
+      },
+      {
+        "id": "ev_2047b734",
+        "type": "text",
+        "content": "Constant currency reconciliations"
+      },
+      {
+        "id": "ev_240314ba",
+        "type": "heading",
+        "content": "Segment Cost of Revenue"
+      },
+      {
+        "id": "ev_260c7a3b",
+        "type": "text",
+        "content": "Capital expenditures including assets acquired under finance leases were $37.5 billion, up 66% to support customer demand for our cloud and Al offerin"
+      },
+      {
+        "id": "ev_262db1a6",
+        "type": "heading",
+        "content": "Summary of Results"
+      },
+      {
+        "id": "ev_262e0469",
+        "type": "figure",
+        "content": ""
+      },
+      {
+        "id": "ev_263d70b2",
+        "type": "heading",
+        "content": "FY26 Q2 Segment Overview: More Personal Computing"
+      },
+      {
+        "id": "ev_26892042",
+        "type": "text",
+        "content": "Cash flow from operations was $35.8 billion, up 60% driven by strong cloud billings and collections"
+      },
+      {
+        "id": "ev_2a231c41",
+        "type": "text",
+        "content": "Operating expenses grew 6% (up 5% CC) driven by R&D investments in compute capacity and Al talent as well as advertising spend"
+      },
+      {
+        "id": "ev_2a3dfb47",
+        "type": "text",
+        "content": "Azure and other cloud services revenue grew 39% (up 38% CC) driven by strong demand for our portfolio of services with continued growth across all wor"
+      },
+      {
+        "id": "ev_2ba7227f",
+        "type": "heading",
+        "content": "FY26 Q2 Segment Highlights: Intelligent Cloud"
+      },
+      {
+        "id": "ev_2bf24be3",
+        "type": "text",
+        "content": "Cost of revenue grew 44% (up 42% CC)"
+      },
+      {
+        "id": "ev_2e44d744",
+        "type": "table",
+        "content": "| Investor Metrics                                    | FY25 Q2   | FY25 Q3   | FY25 Q4   | FY26 Q1   | FY26 Q2   | |---------------------------------"
+      },
+      {
+        "id": "ev_30849c8c",
+        "type": "text",
+        "content": "January 28, 2026"
+      },
+      {
+        "id": "ev_3210a8b7",
+        "type": "table",
+        "content": "| ($ in millions)                     | 2025      | 2024      | Percentage Change Y/Y   | |-------------------------------------|-----------|---------"
+      },
+      {
+        "id": "ev_326515a3",
+        "type": "text",
+        "content": "Roughly 45% of the commercial RPO balance is driven by commitments from OpenAl. The remaining balance from our broad customer base grew 28%, with bene"
+      },
+      {
+        "id": "ev_341dd98f",
+        "type": "figure",
+        "content": ""
+      },
+      {
+        "id": "ev_347db229",
+        "type": "text",
+        "content": "Returned $12.7 billion to shareholders, up 32%, with $6.8 billion in dividends and $6.0 billion in share repurchases"
+      },
+      {
+        "id": "ev_3526e18f",
+        "type": "table",
+        "content": "| Investor Metrics                                          | FY25 Q2   | FY25 Q3   | FY25 Q4   | FY26 Q1   | FY26 Q2     | |-------------------------"
+      },
+      {
+        "id": "ev_38848c27",
+        "type": "figure",
+        "content": ""
+      },
+      {
+        "id": "ev_3b8be40e",
+        "type": "text",
+        "content": "We present constant currency information to provide a framework for assessing how our underlying businesses performed excluding the effect of foreign "
+      },
+      {
+        "id": "ev_3ceda137",
+        "type": "text",
+        "content": "Growth rates include non-GAAP CC growth (GAAP % / CC %)."
+      },
+      {
+        "id": "ev_424dc3f9",
+        "type": "heading",
+        "content": "FY26 Q2 Financial Summary"
+      },
+      {
+        "id": "ev_42eec177",
+        "type": "figure",
+        "content": ""
+      },
+      {
+        "id": "ev_440c717b",
+        "type": "text",
+        "content": "Gross margin dollars grew 20% (up 19% CC) and gross margin percentage decreased driven by the continued investments in Al infrastructure and sales mix"
+      },
+      {
+        "id": "ev_4534779f",
+        "type": "heading",
+        "content": "Segment Gross Margin"
+      },
+      {
+        "id": "ev_46d65535",
+        "type": "text",
+        "content": "Server products revenue grew 2% (up 1% CC) driven by demand for our hybrid solutions, with benefit from the launch of SQL Server 2025, and higher tran"
+      }
+    ],
+    "msft_fy26_q1_investor": [
+      {
+        "id": "ev_003a90a8",
+        "type": "figure",
+        "content": ""
+      },
+      {
+        "id": "ev_03d273fa",
+        "type": "text",
+        "content": "Diluted earnings per share was $3.72, up 13% (up 11% CC). On a non-G\u00c1AP basis, results were $4.13, up 23% (up 21% CC)."
+      },
+      {
+        "id": "ev_0630f2de",
+        "type": "heading",
+        "content": "Microsoft365 Consumer"
+      },
+      {
+        "id": "ev_06755b5b",
+        "type": "text",
+        "content": "Linkedln revenue grew 10% (up 9% CC) driven by growth in Marketing Solutions"
+      },
+      {
+        "id": "ev_0678dd52",
+        "type": "heading",
+        "content": "Constant Currency Reconciliation"
+      },
+      {
+        "id": "ev_0adbb154",
+        "type": "text",
+        "content": "Server products revenue grew 1% (relatively unchanged CC) driven by an increase in transactional purchasing of Windows Server 2025"
+      },
+      {
+        "id": "ev_0cf59733",
+        "type": "text",
+        "content": "The non-GAAP measures adjust for the impact from investments in OpenAl. We believe these non-GAAP measures aid investors by providing additional insig"
+      },
+      {
+        "id": "ev_0d21c0b9",
+        "type": "heading",
+        "content": "First Quarter Fiscal al Year r 2026 Results"
+      },
+      {
+        "id": "ev_0d2b5dc1",
+        "type": "heading",
+        "content": "Microsoft Cloud"
+      },
+      {
+        "id": "ev_15dad676",
+        "type": "text",
+        "content": "Operating income grew 27%"
+      },
+      {
+        "id": "ev_1a834f10",
+        "type": "text",
+        "content": "Gross margin dollars grew 19% (up 16% CC) and gross margin percentage increased driven by efficiency gains in Microsoft 365 Commercial cloud even with"
+      },
+      {
+        "id": "ev_1b7a61c6",
+        "type": "table",
+        "content": "|                                     | Percentage Change Y/Y (GAAP)   | Constant Currency Impact   | Percentage Change Y/Y Constant Currency   | |---"
+      },
+      {
+        "id": "ev_1c4457da",
+        "type": "heading",
+        "content": "Server Products and Cloud Services"
+      },
+      {
+        "id": "ev_1c8b154f",
+        "type": "heading",
+        "content": "Three Months Ended September 30,"
+      },
+      {
+        "id": "ev_1cdf53ae",
+        "type": "heading",
+        "content": "FY26 Q1 Segment Overview: More Personal Computing"
+      },
+      {
+        "id": "ev_235a2695",
+        "type": "figure",
+        "content": ""
+      },
+      {
+        "id": "ev_24222c23",
+        "type": "text",
+        "content": "Returned $10.7 billion to shareholders with $6.8 billion in dividends and $4.0 billion in share repurchases"
+      },
+      {
+        "id": "ev_2c358965",
+        "type": "figure",
+        "content": ""
+      },
+      {
+        "id": "ev_2f7f3d4f",
+        "type": "text",
+        "content": "Capital expenditures including assets acquired under finance leases were $34.9 billion, up 74% to support customer demand for our cloud and Al offerin"
+      },
+      {
+        "id": "ev_3155ed18",
+        "type": "heading",
+        "content": "Segment Cost of Revenue"
+      },
+      {
+        "id": "ev_32a9f531",
+        "type": "heading",
+        "content": "Three Months Ended September 30, 2025"
+      },
+      {
+        "id": "ev_341cba37",
+        "type": "heading",
+        "content": "FY26 Q1 Segment Overview: Productivity and Business Processes"
+      },
+      {
+        "id": "ev_3421d2d2",
+        "type": "text",
+        "content": "Microsoft6"
+      },
+      {
+        "id": "ev_34682a94",
+        "type": "text",
+        "content": "We present constant currency information to provide a framework for assessing how our underlying businesses performed excluding the effect of foreign "
+      },
+      {
+        "id": "ev_36154eec",
+        "type": "heading",
+        "content": "Cash Returned to Shareholders"
+      },
+      {
+        "id": "ev_37c85c56",
+        "type": "table",
+        "content": "| Investor Metrics                                          | FY25 Q1   | FY25 Q2   | FY25 Q3   | FY25 Q4   | FY26 Q1    | |--------------------------"
+      },
+      {
+        "id": "ev_3bd484f5",
+        "type": "figure",
+        "content": ""
+      },
+      {
+        "id": "ev_3c86b9e4",
+        "type": "text",
+        "content": "Azure and other cloud services revenue grew 40% (up 39% CC) driven by strong demand for our portfolio of services with continued growth across all wor"
+      },
+      {
+        "id": "ev_3d7eb15f",
+        "type": "heading",
+        "content": "Constant Currency Reconciliation"
+      },
+      {
+        "id": "ev_3dcb8f7e",
+        "type": "figure",
+        "content": ""
+      },
+      {
+        "id": "ev_3fd97793",
+        "type": "heading",
+        "content": "Results"
+      },
+      {
+        "id": "ev_41338030",
+        "type": "table",
+        "content": "| Investor Metrics                                    | FY25 Q1   | FY25 Q2   | FY25 Q3   | FY25 Q4   | FY26 Q1   | |---------------------------------"
+      },
+      {
+        "id": "ev_43f165f0",
+        "type": "heading",
+        "content": "FY26 Q1 Financial Highlights"
+      },
+      {
+        "id": "ev_4663e2d7",
+        "type": "text",
+        "content": "Growth rates include non-GAAP CC growth (GAAP % / CC %)."
+      },
+      {
+        "id": "ev_471ae3f8",
+        "type": "heading",
+        "content": "Segment Operating Income"
+      },
+      {
+        "id": "ev_4a737349",
+        "type": "figure",
+        "content": ""
+      },
+      {
+        "id": "ev_4bade8dd",
+        "type": "table",
+        "content": "| ($ in millions)                     | 2025      | 2024      | Percentage Change Y/Y   | |-------------------------------------|-----------|---------"
+      },
+      {
+        "id": "ev_4bbbc07b",
+        "type": "text",
+        "content": "Xbox content and services revenue grew 1% (relatively unchanged CC) on a strong prior year comparable driven by growth in Xbox Game Pass and third-par"
+      },
+      {
+        "id": "ev_4cd61560",
+        "type": "heading",
+        "content": "FY26 Q1 Financial Summary"
+      },
+      {
+        "id": "ev_4db85f81",
+        "type": "figure",
+        "content": ""
+      }
+    ],
+    "msft_fy26_q3_investor": [
+      {
+        "id": "ev_045c9eec",
+        "type": "figure",
+        "content": ""
+      },
+      {
+        "id": "ev_052003bf",
+        "type": "table",
+        "content": "| Investor Metrics                                     | FY25 Q3     | FY25 Q4     | FY26 Q1   | FY26 Q2   | FY26 Q3   | |----------------------------"
+      },
+      {
+        "id": "ev_057124c6",
+        "type": "heading",
+        "content": "Microsoft 365 Consumer"
+      },
+      {
+        "id": "ev_06c9997c",
+        "type": "figure",
+        "content": ""
+      },
+      {
+        "id": "ev_074eaf67",
+        "type": "heading",
+        "content": "Constant Currency Reconciliation"
+      },
+      {
+        "id": "ev_075f4132",
+        "type": "heading",
+        "content": "Reconciliation of GAAP and Non-GAAP Financial Measures"
+      },
+      {
+        "id": "ev_0dbe934e",
+        "type": "heading",
+        "content": "Appendix"
+      },
+      {
+        "id": "ev_0e6cc735",
+        "type": "heading",
+        "content": "Windows OEM and Devices"
+      },
+      {
+        "id": "ev_10f8a057",
+        "type": "table",
+        "content": "| Investor Metrics                                    | FY25 Q3   | FY25 Q4   | FY26 Q1   | FY26 Q2   | FY26 Q3   | |---------------------------------"
+      },
+      {
+        "id": "ev_140adc75",
+        "type": "heading",
+        "content": "Capital Expenditures"
+      },
+      {
+        "id": "ev_1588ccd1",
+        "type": "heading",
+        "content": "Selected Product and Service Information"
+      },
+      {
+        "id": "ev_15f4d42e",
+        "type": "text",
+        "content": "Cost of revenue grew 47% (up 44% CC) driven by investments in Al infrastructure to support growing customer demand and increased GitHub Copilot usage"
+      },
+      {
+        "id": "ev_1787828c",
+        "type": "text",
+        "content": "Revenue grew 30% (up 28% CC) driven by Azure"
+      },
+      {
+        "id": "ev_188047b2",
+        "type": "figure",
+        "content": ""
+      },
+      {
+        "id": "ev_2087ffe1",
+        "type": "heading",
+        "content": "Commercial Business"
+      },
+      {
+        "id": "ev_21adb627",
+        "type": "heading",
+        "content": "Constant Currency Reconciliation"
+      },
+      {
+        "id": "ev_22070ef4",
+        "type": "text",
+        "content": "Operating expenses grew 7% (up 6% CC) driven by impairment and other related expenses in our Gaming business as well as continued investments in R&D c"
+      },
+      {
+        "id": "ev_2403a6f2",
+        "type": "heading",
+        "content": "Server Products and Cloud Services"
+      },
+      {
+        "id": "ev_248855e7",
+        "type": "heading",
+        "content": "Segment Operating Expense"
+      },
+      {
+        "id": "ev_26186311",
+        "type": "text",
+        "content": "Cash flow reconciliation"
+      },
+      {
+        "id": "ev_2942e5e1",
+        "type": "heading",
+        "content": "Segment Cost of Revenue"
+      },
+      {
+        "id": "ev_29777027",
+        "type": "text",
+        "content": "Cost of revenue increased 22% (up 20% CC) driven by growth in Microsoft Cloud"
+      },
+      {
+        "id": "ev_2bf95683",
+        "type": "text",
+        "content": "Total Al revenue surpassed $37 billion in annual run rate (ARR), up 123%. This reflects customers building and running Al solutions on the Azure platf"
+      },
+      {
+        "id": "ev_2c449d4c",
+        "type": "text",
+        "content": "Effective tax rate was 19%"
+      },
+      {
+        "id": "ev_2f707915",
+        "type": "heading",
+        "content": "Three Months Ended March 31,"
+      },
+      {
+        "id": "ev_30cb7ba1",
+        "type": "heading",
+        "content": "Three Months Ended March 31,"
+      },
+      {
+        "id": "ev_3193e403",
+        "type": "text",
+        "content": "*Adjustment is the impact from investments in OpenAl"
+      },
+      {
+        "id": "ev_32573418",
+        "type": "figure",
+        "content": ""
+      },
+      {
+        "id": "ev_344af01c",
+        "type": "heading",
+        "content": "Three Months Ended March 31,"
+      },
+      {
+        "id": "ev_35d4c4cf",
+        "type": "text",
+        "content": "Windows OEM and Devices declined 2% (down 3% CC) driven by a decline in Devices, partially offset by growth in Windows OEM as OEM partners continued t"
+      },
+      {
+        "id": "ev_362bc294",
+        "type": "table",
+        "content": "|                                     | Percentage Change Y/Y (GAAP)   | Constant Currency Impact   | Percentage Change Y/Y Constant Currency   | |---"
+      },
+      {
+        "id": "ev_378d0f7d",
+        "type": "heading",
+        "content": "Constant Currency Reconciliation"
+      },
+      {
+        "id": "ev_3959b088",
+        "type": "text",
+        "content": "Microsoft 365 Commercial cloud revenue grew 19% (up 15% CC) with growth in revenue per user driven by E5 and M365 Copilot, which now exceeds 20 millio"
+      },
+      {
+        "id": "ev_3a64c1be",
+        "type": "heading",
+        "content": "Segment Gross Margin"
+      },
+      {
+        "id": "ev_416eaf5e",
+        "type": "text",
+        "content": "Operating income grew 4% (up 1% CC) and operating margins increased, driven by higher gross margins partially offset by higher operating expenses"
+      },
+      {
+        "id": "ev_458137a3",
+        "type": "text",
+        "content": "April 29, 2026"
+      },
+      {
+        "id": "ev_45e259aa",
+        "type": "heading",
+        "content": "Three Months Ended March 31, 2026"
+      },
+      {
+        "id": "ev_473ee982",
+        "type": "heading",
+        "content": "Agenda"
+      },
+      {
+        "id": "ev_4a74d008",
+        "type": "heading",
+        "content": "Cash Flow Reconciliation"
+      },
+      {
+        "id": "ev_4a82fee1",
+        "type": "text",
+        "content": "Operating income increased 20% (up 16% CC)"
+      }
+    ],
+    "msft_fy26_q4_investor": [
+      {
+        "id": "ev_01bc9b5f",
+        "type": "heading",
+        "content": "Capital Expenditures"
+      },
+      {
+        "id": "ev_02148fab",
+        "type": "heading",
+        "content": "Microsoft Cloud"
+      },
+      {
+        "id": "ev_0303c694",
+        "type": "text",
+        "content": "Revenue declined 4% (down 5% CC) driven by XBOX and Windows OEM and Devices, partially offset by growth in Search advertising"
+      },
+      {
+        "id": "ev_0413fcf7",
+        "type": "heading",
+        "content": "Linkedln"
+      },
+      {
+        "id": "ev_06cbea20",
+        "type": "text",
+        "content": "Microsoft 365 Commercial products revenue grew 19% driven by a higher mix of large, long-duration Microsoft 365 contracts that carry higher in-period "
+      },
+      {
+        "id": "ev_07d15490",
+        "type": "heading",
+        "content": "Selected Product and Service Information"
+      },
+      {
+        "id": "ev_08b88cb3",
+        "type": "table",
+        "content": "| Investor Metrics                                     | FY25 Q4     | FY26 Q1   | FY26 Q2   | FY26 Q3   | FY26 Q4   | |------------------------------"
+      },
+      {
+        "id": "ev_0d4b1d61",
+        "type": "text",
+        "content": "Enterprise and partner services revenue grew 6% (up 5% CC) driven by Enterprise Support Services"
+      },
+      {
+        "id": "ev_0faa7207",
+        "type": "text",
+        "content": "Operating expenses grew 8% (up 7% CC) driven by continued investments in R&D compute capacity, talent, and data to support product development that be"
+      },
+      {
+        "id": "ev_10e9dbae",
+        "type": "heading",
+        "content": "FY26 Q4 Business Highlights"
+      },
+      {
+        "id": "ev_1106c6cb",
+        "type": "text",
+        "content": "Microsoft 365 Consumer cloud revenue grew 24% (up 22% CC) driven by growth in revenue per user and Microsoft 365 Consumer subscriber growth of 7%"
+      },
+      {
+        "id": "ev_1407cefb",
+        "type": "heading",
+        "content": "Constant Currency Reconciliation"
+      },
+      {
+        "id": "ev_1b56bad4",
+        "type": "figure",
+        "content": ""
+      },
+      {
+        "id": "ev_1ccce394",
+        "type": "heading",
+        "content": "Results"
+      },
+      {
+        "id": "ev_1f696bae",
+        "type": "heading",
+        "content": "FY26 Q4 Financial Summary"
+      },
+      {
+        "id": "ev_230513ea",
+        "type": "text",
+        "content": "Returned $10.2 billion to shareholders with $6.8 billion in dividends and $3.4 billion in share repurchases"
+      },
+      {
+        "id": "ev_2539b7c8",
+        "type": "text",
+        "content": "Operating expenses grew 10% primarily driven by continued investments in R&D compute capacity, talent, and data to support product development that be"
+      },
+      {
+        "id": "ev_25baef82",
+        "type": "text",
+        "content": "Three Months Ended June 30, 2026"
+      },
+      {
+        "id": "ev_2620a038",
+        "type": "text",
+        "content": "copr sn  s o  rns f rut   s   o    vt ."
+      },
+      {
+        "id": "ev_2659e650",
+        "type": "table",
+        "content": "| ($ in millions)                     | 2026      | 2025      | Percentage Change Y/Y   | |-------------------------------------|-----------|---------"
+      },
+      {
+        "id": "ev_287a4597",
+        "type": "figure",
+        "content": ""
+      },
+      {
+        "id": "ev_289a825a",
+        "type": "text",
+        "content": "Server products revenue was relatively unchanged (down 1% CC) driven by continued customer shift to cloud, partially offset by higher purchasing of li"
+      },
+      {
+        "id": "ev_28e1ad86",
+        "type": "figure",
+        "content": ""
+      },
+      {
+        "id": "ev_2a0568d7",
+        "type": "text",
+        "content": "Operating expenses were $19.9 billion and increased 10% primarily driven by continued investments in R&D compute capacity, talent, and data to support"
+      },
+      {
+        "id": "ev_2ca130f7",
+        "type": "heading",
+        "content": "Agenda"
+      },
+      {
+        "id": "ev_2f0b088d",
+        "type": "text",
+        "content": "We present constant currency information to provide a framework for assessing how our underlying businesses performed excluding the effect of foreign "
+      },
+      {
+        "id": "ev_2f7515cb",
+        "type": "figure",
+        "content": ""
+      },
+      {
+        "id": "ev_308a57a3",
+        "type": "text",
+        "content": "We present constant currency information to provide a framework for assessing how our underlying businesses performed excluding the effect of foreign "
+      },
+      {
+        "id": "ev_319dfe99",
+        "type": "figure",
+        "content": ""
+      },
+      {
+        "id": "ev_32dbf88a",
+        "type": "text",
+        "content": "Operating expenses grew 11% primarily driven by continued investments in R&D compute capacity, talent, and data to support product development that be"
+      },
+      {
+        "id": "ev_33047403",
+        "type": "text",
+        "content": "LinkedIn revenue grew 12% (up 10% CC) primarily driven by growth in Marketing Solutions"
+      },
+      {
+        "id": "ev_34e2a024",
+        "type": "text",
+        "content": "The following table adjusts for the impact from investments in OpenAl and reconciles our financial results reported in accordance with generally accep"
+      },
+      {
+        "id": "ev_357528af",
+        "type": "text",
+        "content": "Three Months Ended June 30, 2026"
+      },
+      {
+        "id": "ev_36060df9",
+        "type": "heading",
+        "content": "GAAP and CC results"
+      },
+      {
+        "id": "ev_3758857d",
+        "type": "text",
+        "content": "Search advertising revenue excluding traffic acquisition costs grew 10% (up 9% CC) driven by higher revenue per search and search volume"
+      },
+      {
+        "id": "ev_38d0acc6",
+        "type": "text",
+        "content": "Cash flow reconciliation"
+      },
+      {
+        "id": "ev_3c33f274",
+        "type": "figure",
+        "content": ""
+      },
+      {
+        "id": "ev_3e5a0516",
+        "type": "heading",
+        "content": "Server Products and Cloud Services"
+      },
+      {
+        "id": "ev_400fdcf8",
+        "type": "text",
+        "content": "XBOX hardware revenue declined 13% (down 14% CC)"
+      },
+      {
+        "id": "ev_41a60549",
+        "type": "heading",
+        "content": "Three Months Ended June 30,"
+      }
+    ],
+    "msft_fy25_q2_earnings": [
+      {
+        "id": "ev_019ff215",
+        "type": "heading",
+        "content": "SEGMENT REVENUE AND OPERATING INCOME (In millions) (Unaudited)"
+      },
+      {
+        "id": "ev_01bc53e1",
+        "type": "text",
+        "content": "potential consequences of trade and anti-corruption laws;"
+      },
+      {
+        "id": "ev_02c933f0",
+        "type": "table",
+        "content": "|                                            | December 31, 2024   | June 30, 2024   | |--------------------------------------------|-----------------"
+      },
+      {
+        "id": "ev_02e4a42a",
+        "type": "text",
+        "content": "Microsoft Developer"
+      },
+      {
+        "id": "ev_0518ff88",
+        "type": "text",
+        "content": "Your Privacy Choices"
+      },
+      {
+        "id": "ev_05578311",
+        "type": "text",
+        "content": "Dynamics 365"
+      },
+      {
+        "id": "ev_08b849c8",
+        "type": "text",
+        "content": "cyberattacks and security vulnerabilities that could lead to reduced revenue, increased costs, liability claims, or harm to our reputation or competit"
+      },
+      {
+        "id": "ev_09fd4d1f",
+        "type": "text",
+        "content": "the dependence of our business on our ability to attract and retain talented employees."
+      },
+      {
+        "id": "ev_0a74a557",
+        "type": "text",
+        "content": "acquisitions, joint ventures, and strategic alliances that may have an adverse effect on our business;"
+      },
+      {
+        "id": "ev_0b6e98d1",
+        "type": "text",
+        "content": "\"We are innovating across our tech stack and helping customers unlock the full ROI of AI to capture the massive opportunity ahead, \" said Satya Nadell"
+      },
+      {
+        "id": "ev_0e367cf1",
+        "type": "text",
+        "content": "REDMOND, Wash. - January 29, 2025 - Microsoft Corp. today announced the following results for the quarter ended December 31, 2024, as compared to the "
+      },
+      {
+        "id": "ev_0e81e84a",
+        "type": "text",
+        "content": "abuse of our advertising, professional, marketplace, or gaming platforms that may harm our reputation or user engagement;"
+      },
+      {
+        "id": "ev_0ff868b0",
+        "type": "text",
+        "content": "Microsoft 365 Commercial products and cloud services revenue increased 15% driven by Microsoft 365 Commercial cloud revenue growth of 16% (up 15% in c"
+      },
+      {
+        "id": "ev_1155c1d4",
+        "type": "text",
+        "content": "Financial Statements \ue76c"
+      },
+      {
+        "id": "ev_11d91e2a",
+        "type": "text",
+        "content": "Performance \ue76c"
+      },
+      {
+        "id": "ev_128a3728",
+        "type": "text",
+        "content": "Earnings Call Transcript"
+      },
+      {
+        "id": "ev_1389e011",
+        "type": "text",
+        "content": "Revenue in Productivity and Business Processes was $29.4 billion and increased 14% (up 13% in constant currency), with the following business highligh"
+      },
+      {
+        "id": "ev_1412e5f4",
+        "type": "text",
+        "content": "Webcast \ue76c"
+      },
+      {
+        "id": "ev_1547a62f",
+        "type": "text",
+        "content": "Diluted earnings per share was $3.23 and increased 10%"
+      },
+      {
+        "id": "ev_1563806e",
+        "type": "table",
+        "content": "|                                     | Three Months Ended   | Three Months Ended   | Six Months Ended December 31,   | Six Months Ended December 31, "
+      },
+      {
+        "id": "ev_156ddd9a",
+        "type": "text",
+        "content": "Search and news advertising revenue excluding traffic acquisition costs increased 21% (up 20% in constant currency)"
+      },
+      {
+        "id": "ev_1634ba33",
+        "type": "text",
+        "content": "Press Release & Webcast \ue76c"
+      },
+      {
+        "id": "ev_170c1b67",
+        "type": "text",
+        "content": "damage to our reputation or our brands that may harm our business and results of operations;"
+      },
+      {
+        "id": "ev_17202308",
+        "type": "text",
+        "content": "Microsoft Teams"
+      },
+      {
+        "id": "ev_1749688e",
+        "type": "text",
+        "content": "uncertainties relating to our business with government customers;"
+      },
+      {
+        "id": "ev_192eb983",
+        "type": "text",
+        "content": "f"
+      },
+      {
+        "id": "ev_1971d37d",
+        "type": "figure",
+        "content": ""
+      },
+      {
+        "id": "ev_1a7a0990",
+        "type": "heading",
+        "content": "Business Highlights"
+      },
+      {
+        "id": "ev_1b53c1d8",
+        "type": "heading",
+        "content": "Top of Page"
+      },
+      {
+        "id": "ev_1c2287df",
+        "type": "text",
+        "content": "excessive outages, data losses, and disruptions of our online services if we fail to maintain an adequate operations infrastructure;"
+      },
+      {
+        "id": "ev_215591eb",
+        "type": "text",
+        "content": "Xbox content and services revenue increased 2%"
+      },
+      {
+        "id": "ev_23658c9c",
+        "type": "text",
+        "content": "supply or quality problems;"
+      },
+      {
+        "id": "ev_23b8397d",
+        "type": "heading",
+        "content": "Microsoft Cloud and AI Strength Drives Second Quarter Results"
+      },
+      {
+        "id": "ev_2468a1fb",
+        "type": "heading",
+        "content": "INCOME STATEMENTS"
+      },
+      {
+        "id": "ev_292fa12b",
+        "type": "heading",
+        "content": "Press Release & Webcast"
+      },
+      {
+        "id": "ev_298099de",
+        "type": "text",
+        "content": "intense competition in all of our markets that may adversely affect our results of operations;"
+      },
+      {
+        "id": "ev_29ff17ff",
+        "type": "text",
+        "content": "Sustainability"
+      },
+      {
+        "id": "ev_2a55a297",
+        "type": "table",
+        "content": "|                                      | Three Months Ended   | Three Months Ended   | Six Months Ended December 31,   | Six Months Ended December 31,"
+      },
+      {
+        "id": "ev_2ace9c89",
+        "type": "text",
+        "content": "Microsoft Security"
+      },
+      {
+        "id": "ev_2b341b98",
+        "type": "text",
+        "content": "XBRL \ue76c"
+      }
+    ],
+    "msft_fy25_annual_annual": [
+      {
+        "id": "ev_001a5f2d",
+        "type": "text",
+        "content": "Information on our business strategies, financial results, and metrics for investors."
+      },
+      {
+        "id": "ev_00595b53",
+        "type": "text",
+        "content": "(2)"
+      },
+      {
+        "id": "ev_00a08160",
+        "type": "text",
+        "content": "LinkedIn member engagement on the platform and our ability to continue offering insight and AI-enabled services that provide value for our members and"
+      },
+      {
+        "id": "ev_01848b1c",
+        "type": "text",
+        "content": "The critical audit matters communicated below are matters arising from the current-period audit of the financial statements that were communicated or "
+      },
+      {
+        "id": "ev_01b400dd",
+        "type": "text",
+        "content": "We operate our business and report our financial performance using three segments: Productivity and Business Processes, Intelligent Cloud, and More Pe"
+      },
+      {
+        "id": "ev_029cbc90",
+        "type": "text",
+        "content": "cornerstone of Xbox Game Pass, a subscription service and gaming community with access to a curated"
+      },
+      {
+        "id": "ev_02f99977",
+        "type": "heading",
+        "content": "headcount. Annual Report 2025"
+      },
+      {
+        "id": "ev_03489377",
+        "type": "text",
+        "content": "Time: 8:30 a.m. Pacific Time"
+      },
+      {
+        "id": "ev_0371ac4e",
+        "type": "text",
+        "content": "Supplemental balance sheet information related to leases was as follows:"
+      },
+      {
+        "id": "ev_03cec970",
+        "type": "figure",
+        "content": ""
+      },
+      {
+        "id": "ev_03eb1da7",
+        "type": "heading",
+        "content": "Directors & Officers"
+      },
+      {
+        "id": "ev_040177eb",
+        "type": "text",
+        "content": "Windows and Devices revenue increased $288 million or 2%. Windows OEM and Devices revenue increased 3% driven by growth in Windows OEM, offset in part"
+      },
+      {
+        "id": "ev_0422b4ca",
+        "type": "heading",
+        "content": "Annual Report 2025"
+      },
+      {
+        "id": "ev_045a3652",
+        "type": "text",
+        "content": "To achieve our vision, our research and development efforts focus on three interconnected ambitions:"
+      },
+      {
+        "id": "ev_046c1188",
+        "type": "text",
+        "content": "314"
+      },
+      {
+        "id": "ev_04724410",
+        "type": "table",
+        "content": "| Year Ended June 30,                                     | 2025      | 2024     | 2023     | |-------------------------------------------------------"
+      },
+      {
+        "id": "ev_048ab2b9",
+        "type": "text",
+        "content": "Satya Nadella Chairman and Chief Executive Officer"
+      },
+      {
+        "id": "ev_0491f6bd",
+        "type": "text",
+        "content": "There are few qualified suppliers for certain components of our servers and devices. Extended or unforeseen disruptions at these suppliers could impac"
+      },
+      {
+        "id": "ev_04b2d4de",
+        "type": "text",
+        "content": "of its inherent limitations, internal control over financial reporting is not intended to provide absolute assurance that a misstatement of our consol"
+      },
+      {
+        "id": "ev_04cb6b62",
+        "type": "text",
+        "content": "Windows and Devices, including Windows OEM licensing (Windows Pro and non-Pro licenses sold through the OEM channel) and Devices, comprising Surface a"
+      },
+      {
+        "id": "ev_04f16533",
+        "type": "heading",
+        "content": "Intangible assets Other assets Annual Report 2025"
+      },
+      {
+        "id": "ev_0561fa30",
+        "type": "text",
+        "content": "We determine if an arrangement is a lease at inception. Operating leases are included in operating lease right-of-use (\"ROU\") assets, other current li"
+      },
+      {
+        "id": "ev_0588acb1",
+        "type": "text",
+        "content": "Related Party Transactions"
+      },
+      {
+        "id": "ev_05a91d0f",
+        "type": "text",
+        "content": "Revenue is recognized upon transfer of control of promised products or services to customers in an amount that reflects the consideration we expect to"
+      },
+      {
+        "id": "ev_05ff9bb1",
+        "type": "text",
+        "content": "Operating expenses increased $1.5 billion or 7% driven by investments in cloud and AI engineering."
+      },
+      {
+        "id": "ev_062202ce",
+        "type": "heading",
+        "content": "GOVERNMENT REGULATION"
+      },
+      {
+        "id": "ev_069a3b14",
+        "type": "text",
+        "content": "Microsoft 365 Consumer products and cloud services revenue increased $756 million or 11%. Microsoft 365 Consumer cloud revenue grew 11% driven by Micr"
+      },
+      {
+        "id": "ev_069f6513",
+        "type": "heading",
+        "content": "Research and Development Discussion & Analysis"
+      },
+      {
+        "id": "ev_06fd50e9",
+        "type": "text",
+        "content": "Our More Personal Computing segment consists of products and services that put customers at the center of the experience with our technology. This seg"
+      },
+      {
+        "id": "ev_07326b0b",
+        "type": "text",
+        "content": "17.6% 18.2% 19.0%"
+      },
+      {
+        "id": "ev_07a74594",
+        "type": "table",
+        "content": "| (In millions) Discussion & Analysis   | Adjusted Cost Basis   | Estimated Fair Value   | |---------------------------------------|------------------"
+      },
+      {
+        "id": "ev_07a92775",
+        "type": "text",
+        "content": "Our commercial business primarily consists of Server products and cloud services, Microsoft 365 Commercial products and cloud services, the commercial"
+      },
+      {
+        "id": "ev_07cab7fb",
+        "type": "text",
+        "content": "incorporate into our products and services. At times, we make select intellectual property broadly available at no or low cost to achieve a strategic "
+      },
+      {
+        "id": "ev_07e77e5c",
+        "type": "text",
+        "content": "g"
+      },
+      {
+        "id": "ev_082e2237",
+        "type": "text",
+        "content": "highly differentiated and competitive within the market, and we also monitor pay equity across multiple dimensions. We have invested significantly in "
+      },
+      {
+        "id": "ev_083cf7cb",
+        "type": "heading",
+        "content": "Microsoft Experience Centers, and certain equipment. We have not engaged in any related party transactions Annual Report 2025"
+      },
+      {
+        "id": "ev_083d198b",
+        "type": "text",
+        "content": "These financial statements are the responsibility of the Company's management. Our responsibility is to express an opinion on the Company's financial "
+      },
+      {
+        "id": "ev_083f021e",
+        "type": "text",
+        "content": "Across the company, we are accelerating our pace of innovation and adapting to both a new tech stack and a new way of working. We are delivering our c"
+      },
+      {
+        "id": "ev_0847dc54",
+        "type": "heading",
+        "content": "CASH FLOWS STATEMENTS"
+      },
+      {
+        "id": "ev_091b9714",
+        "type": "heading",
+        "content": "businesses and the impracticability of determining the geographic source of the revenue. Annual Report 2025"
+      }
+    ]
+  }
+}

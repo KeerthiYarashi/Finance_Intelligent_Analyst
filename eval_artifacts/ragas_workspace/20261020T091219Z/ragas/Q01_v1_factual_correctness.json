@@ -1,0 +1,52 @@
+{
+  "id": "Q01",
+  "system": "v1",
+  "metric": "factual_correctness",
+  "trace_sha256": "313e2c5f791b7f6c3d71d3370549f1305e04d70f47b711ec87b8ae6fb29c0f71",
+  "score": 0.0,
+  "status": "scored",
+  "judge_calls": [
+    {
+      "status": "success",
+      "input_tokens": 399,
+      "output_tokens": 80,
+      "seconds": 0.8599999999996726,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "29e8cd2a082401b79b9a08dc5a37774370ea8ee32b5a6dbe277adbadf30f6d10",
+      "completion": "{\n  \"claims\": [\n    \"$90.0 billion is equivalent to $90,007 million.\"\n  ]\n}",
+      "finish_reason": "stop"
+    },
+    {
+      "status": "success",
+      "input_tokens": 632,
+      "output_tokens": 216,
+      "seconds": 0.9690000000000509,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "2c507a4e6f62f63fce42e6f6f7152691c5365024ae077edd379563f7a2a8136f",
+      "completion": "{\n  \"claims\": [\n    \"There is insufficient evidence to determine Microsoft's total revenue for Q4 FY26.\",\n    \"Source 1, Source 2, and Source 3 provide specific investor metrics for FY26 Q4 but do not list the total company revenue for that period.\",\n    \"Source 4 provides the total revenue for FY25 Q4, which is $76.4 billion.\",\n    \"Using the FY25 Q4 revenue figure for FY26 Q4 would violate the temporal grounding guideline.\"\n  ]\n}",
+      "finish_reason": "stop"
+    },
+    {
+      "status": "success",
+      "input_tokens": 981,
+      "output_tokens": 351,
+      "seconds": 1.094000000000051,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "480ca8500a7eefe5943abb5927270d648770d6eb5b0645d7a606e2df571c900f",
+      "completion": "{\n  \"statements\": [\n    {\n      \"statement\": \"There is insufficient evidence to determine Microsoft's total revenue for Q4 FY26.\",\n      \"reason\": \"The context only provides a monetary figure without specifying the company or period, so it does not allow determination of Microsoft's Q4 FY26 revenue.\",\n      \"verdict\": 0\n    },\n    {\n      \"statement\": \"Source 1, Source 2, and Source 3 provide specific investor metrics for FY26 Q4 but do not list the total company revenue for that period.\",\n      \"reason\": \"The context does not mention any sources or their content, so this statement cannot be inferred.\",\n      \"verdict\": 0\n    },\n    {\n      \"statement\": \"Source 4 provides the total revenue for FY25 Q4, which is $76.4 billion.\",\n      \"reason\": \"The context contains no information about any source or FY25 Q4 revenue, thus the statement cannot be inferred.\",\n      \"verdict\": 0\n    },\n    {\n      \"statement\": \"Using the FY25 Q4 revenue figure for FY26 Q4 would violate the temporal grounding guideline.\",\n      \"reason\": \"The context does not discuss any guidelines or comparisons between FY25 and FY26 revenues, so this statement cannot be inferred.\",\n      \"verdict\": 0\n    }\n  ]\n}",
+      "finish_reason": "stop"
+    },
+    {
+      "status": "success",
+      "input_tokens": 1132,
+      "output_tokens": 136,
+      "seconds": 2.0780000000004293,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "8b6affe64f6023d6808202c1c9775c8b1508a425a50645fdba8b6d0b7afe147c",
+      "completion": "{\n  \"statements\": [\n    {\n      \"statement\": \"$90.0 billion is equivalent to $90,007 million.\",\n      \"reason\": \"The context discusses Microsoft's revenue data and does not provide any information about the equivalence between $90.0 billion and $90,007 million, so the statement cannot be inferred.\",\n      \"verdict\": 0\n    }\n  ]\n}",
+      "finish_reason": "stop"
+    }
+  ],
+  "human_review": false,
+  "wall_seconds": 26.92200000000048
+}

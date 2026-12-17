@@ -1,0 +1,38 @@
+{
+  "id": "Q13",
+  "system": "v1_graph",
+  "metric": "faithfulness",
+  "trace_sha256": "c23eb7d23bd8c29315f0a064983dc356027896c89f49ed542ebac3066b88904e",
+  "score": null,
+  "status": "error",
+  "judge_calls": [
+    {
+      "status": "success",
+      "input_tokens": 716,
+      "output_tokens": 219,
+      "seconds": 0.9369999999998981,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "923f596c7200836c05a7f43e228596144facdf646385087ac4e45ff4de94b03e",
+      "completion": "{\n  \"statements\": [\n    \"Microsoft states that the company creates platforms and tools powered by AI to deliver innovative solutions that meet the evolving needs of customers.\",\n    \"Microsoft states that the company is committed to making AI available broadly and doing so responsibly.\",\n    \"Management identifies significant investments in products and services that may not achieve expected returns as a key risk.\",\n    \"Management identifies substantial investments in cloud and AI strategy that depend on customer demand, technological developments, competitive dynamics, and regulatory conditions as a key risk.\",\n    \"The company mentions learning how to make AI more sustainable by design and improve AI-powered solutions.\",\n    \"The company cites the Planetary Computer as an example of addressing global challenges.\",\n    \"The company cites the AI for Good Lab as an example of addressing global challenges.\",\n    \"The company notes a focus on cloud-based and AI services presenting execution and competitive risks.\"\n  ]\n}",
+      "finish_reason": "stop"
+    },
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    },
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    },
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    }
+  ],
+  "human_review": false,
+  "error_class": "RateLimitError",
+  "wall_seconds": 133.3119999999999
+}

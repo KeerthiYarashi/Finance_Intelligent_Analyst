@@ -1,0 +1,22 @@
+{
+  "id": "Q06",
+  "system": "v1_hybrid",
+  "metric": "context_recall",
+  "trace_sha256": "54c98b74bab510ee57e6188a51b525df8363bb4e8c90581efb6fa93c04108b61",
+  "score": 0.0,
+  "status": "scored",
+  "judge_calls": [
+    {
+      "status": "success",
+      "input_tokens": 2661,
+      "output_tokens": 356,
+      "seconds": 1.3589999999994689,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "c6c39e8876ce19eedc784e958a3a67c1af4d51e2b0b9ef3e07b6bfbe749ac1b2",
+      "completion": "{\n  \"classifications\": [\n    {\n      \"statement\": \"Q1: 48.87%; Q2: 47.09%; Q3: 46.33%; Q4: 45.11%.\",\n      \"reason\": \"The specific operating margin percentages for each quarter are not present in the provided context; only limited operating income percentages are given.\",\n      \"attributed\": 0\n    },\n    {\n      \"statement\": \"Decreasing each quarter.\",\n      \"reason\": \"The context does not contain a clear statement that operating margins decreased every quarter, so the trend cannot be confirmed from the given information.\",\n      \"attributed\": 0\n    }\n  ]\n}",
+      "finish_reason": "stop"
+    }
+  ],
+  "human_review": false,
+  "wall_seconds": 13.32799999999952
+}

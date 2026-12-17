@@ -1,0 +1,76 @@
+@import "tailwindcss";
+
+@theme {
+  --color-canvas: #F5F6F4;
+  --color-canvas-deep: #A9A4A3;
+  --color-surface: #FBF9F9;
+  --color-surface-pure: #FFFFFF;
+  --color-nav: #C4BEBC;
+  --color-ink: #111111;
+  --color-ink-soft: #5F5959;
+  --color-line: #E3DCDB;
+  --color-lime: #C8FF00;
+  --color-lime-tint: #F1FACB;
+  --color-lime-glow: #DDF08A;
+  --color-pink: #F9D4E0;
+  --color-pink-glow: #F6C9D8;
+  --color-success: #15803D;
+  --color-warning: #B45309;
+  --color-error: #B91C1C;
+  --color-info: #1D4ED8;
+
+  --font-montserrat: var(--font-montserrat), system-ui, sans-serif;
+}
+
+body {
+  background-color: #F5F6F4;
+  color: #111111;
+  font-family: var(--font-montserrat), system-ui, sans-serif;
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+}
+
+.glow-pink {
+  position: fixed;
+  top: -8rem;
+  left: -8rem;
+  width: 28rem;
+  height: 28rem;
+  border-radius: 9999px;
+  background: #F6C9D8;
+  opacity: 0.12;
+  filter: blur(80px);
+  pointer-events: none;
+  z-index: 0;
+}
+
+.glow-lime {
+  position: fixed;
+  top: 6rem;
+  right: -10rem;
+  width: 30rem;
+  height: 30rem;
+  border-radius: 9999px;
+  background: #DDF08A;
+  opacity: 0.12;
+  filter: blur(90px);
+  pointer-events: none;
+  z-index: 0;
+}
+
+@media (max-width: 768px) {
+  .glow-pink, .glow-lime {
+    opacity: 0.08;
+    width: 18rem;
+    height: 18rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

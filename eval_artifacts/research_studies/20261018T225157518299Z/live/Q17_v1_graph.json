@@ -1,0 +1,1152 @@
+{
+  "id": "Q17",
+  "question": "What is the CEO's personal shareholding in 2015?",
+  "query": "What is the CEO's personal shareholding in 2015?",
+  "analysis": {
+    "query": "What is the CEO's personal shareholding in 2015?",
+    "query_type": "NUMERICAL",
+    "fiscal_periods": [],
+    "fiscal_periods_inferred": false,
+    "target_metrics": [],
+    "document_preference": "earnings",
+    "requires_calculation": true,
+    "direct_fact_lookup": false,
+    "requires_visual_reasoning": false,
+    "requires_multi_document": false,
+    "is_conversational": false,
+    "is_conceptual": false,
+    "is_summary": false
+  },
+  "sources": [
+    {
+      "chunk_id": "chk_578e0ab76cd35f06",
+      "document_id": "msft_fy25_annual_annual",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "Our solutions, partnerships, and programs reach people and organizations of all abilities to help them thrive. More than 5 million people have participated in our AI Skilling programs focused on accessibility. We launched new technology to help people with disabilities play, work, and live-through an Adaptive Joystick for Xbox, sign language detection in Teams, low-vision keyboards for Surface, and AI-powered visual descriptions in Windows.\n\n2025 also marked the midpoint in our journey to become a carbon negative, water positive, zero waste company, and to protect more land than we use. We are on track to meet many of our targets and continue to accelerate progress for others.\n\nThese responses and so many others reflected a deep sense of purpose and belief in what's possible. And that is precisely what is needed for us to succeed.\n\n\"Helping the world be safe from cybercrime\"\n\n\"Medical knowledge has become ambient, embedded in clinical workflows\"\n\n# Annual Report 2025\n\n# Financial Review\n\nMicrosoft has an immense opportunity and responsibility-not just in building these futures, but in helping shape the world's future. And I'm confident that together, we can continue to think in decades and execute in quarters on this journey to empower us all.",
+      "evidence_ids": [
+        "ev_eea579a5",
+        "ev_f74cb32d",
+        "ev_2305cc07",
+        "ev_25f55fa8",
+        "ev_31b82c80",
+        "ev_35d7fb1f",
+        "ev_481587f6",
+        "ev_55ff24c5"
+      ],
+      "page_start": 5,
+      "page_end": 6,
+      "section": null,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "bm25_score": 10.401991629140987,
+      "bm25_rank": 2,
+      "rrf_score": 0.016129032258064516,
+      "rank": 1,
+      "dense_rank": null,
+      "evidence_selection_score": 0.6583333333333333,
+      "expansion_type": "retrieved",
+      "expansion_sources": [
+        "retrieved"
+      ],
+      "page": 5
+    },
+    {
+      "chunk_id": "chk_817ccd2ed5ee5da3",
+      "document_id": "msft_fy25_annual_annual",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "Striking this balance is hard work, and few companies over the years have been able to do it. To succeed, we must continue to think in decades but execute in quarters, approaching each day with the humility and curiosity required to continuously improve, while being guided by our bold vision for the future.\n\nBut it is not some far off vision-we are already seeing what's possible when AI reaches the frontlines of human potential, helping small businesses become more productive, multinationals more competitive, nonprofits more effective, governments more efficient, and improving healthcare and education outcomes.",
+      "evidence_ids": [
+        "ev_d4fb6ce1",
+        "ev_e1ce7150"
+      ],
+      "page_start": 2,
+      "page_end": 2,
+      "section": null,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "bm25_score": 9.89692630981537,
+      "bm25_rank": 3,
+      "rrf_score": 0.015873015873015872,
+      "rank": 2,
+      "dense_rank": null,
+      "evidence_selection_score": 0.6566666666666667,
+      "expansion_type": "retrieved",
+      "expansion_sources": [
+        "retrieved"
+      ],
+      "page": 2
+    },
+    {
+      "chunk_id": "chk_ab9c7000aef708cb",
+      "document_id": "msft_fy25_annual_annual",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "I asked our team: What are you working on today that, 15 years from now, you will look back on and say, \"we got it right\"? Hundreds of answers poured in spanning near-term priorities and long-term ambitions alike: Discussion & Analysis\n\nOn September 14, 2021, our Board of Directors approved a share repurchase program authorizing up to $60.0 billion in share repurchases. This share repurchase program commenced in November 2021 and was completed in April 2025.\n\n# SHARE REPURCHASES AND DIVIDENDS\n\n# Dividends\n\n# $60.0 billion in share repurchases. This share repurchase program commenced in April 2025, following Annual Report 2025\n\nWe repurchased the following shares of common stock under the share repurchase programs:",
+      "evidence_ids": [
+        "ev_e8b7ccf4",
+        "ev_ec5da34c",
+        "ev_f6407f1d",
+        "ev_2187b4d9",
+        "ev_4021f946",
+        "ev_54b75d7f"
+      ],
+      "section": null,
+      "page_start": 6,
+      "page_end": 7,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.681362152099609,
+      "dense_rank": 1,
+      "dense_score": 0.681362152099609,
+      "bm25_rank": 12,
+      "rrf_score": 0.03028233151183971,
+      "rank": 3,
+      "evidence_selection_score": 0.25,
+      "expansion_type": "retrieved",
+      "expansion_sources": [
+        "retrieved"
+      ],
+      "page": 6
+    },
+    {
+      "chunk_id": "chk_cb72c0e5ee2c0489",
+      "document_id": "msft_fy25_q4_earnings",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "# What's new",
+      "evidence_ids": [
+        "ev_910e47f3"
+      ],
+      "page_start": 9,
+      "page_end": 9,
+      "section": null,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "bm25_score": 10.60952859925524,
+      "bm25_rank": 1,
+      "rrf_score": 0.018032786885245903,
+      "rank": 4,
+      "dense_rank": null,
+      "evidence_selection_score": 0.2,
+      "expansion_type": "retrieved",
+      "expansion_sources": [
+        "retrieved"
+      ],
+      "page": 9
+    },
+    {
+      "chunk_id": "chk_11ce5177d5b662a0",
+      "document_id": "msft_fy25_annual_annual",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "| Declaration Date   | Record Date       | Payment Date      | Dividend Per Share   | Amount        |\n|--------------------|-------------------|-------------------|----------------------|---------------|\n| Fiscal Year 2025   |                   |                   |                      | (In millions) |\n| September 16, 2024 | November 21, 2024 | December 12, 2024 | $ 0.83               | $ 6,170       |\n| December 3, 2024   | February 20, 2025 | March 13, 2025    | 0.83                 | 6,169         |\n| March 11, 2025     | May 15, 2025      | June 12, 2025     | 0.83                 | 6,169         |",
+      "evidence_ids": [
+        "ev_b4809cc0"
+      ],
+      "section": null,
+      "page_start": 66,
+      "page_end": 66,
+      "chunk_type": "table",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.664695223290014,
+      "dense_rank": 5,
+      "dense_score": 0.664695223290014,
+      "rrf_score": 0.01769230769230769,
+      "rank": 5,
+      "bm25_rank": null,
+      "evidence_selection_score": 0.18333333333333332,
+      "expansion_type": "retrieved",
+      "expansion_sources": [
+        "retrieved"
+      ],
+      "page": 66
+    },
+    {
+      "chunk_id": "chk_bf1ca4c8f7c112fd",
+      "document_id": "msft_fy25_q2_earnings",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "| ($ in millions, except per share amounts)   | Revenue   | Operating Income   | Net Income   | Diluted Earnings per Share   |\n|---------------------------------------------|-----------|--------------------|--------------|------------------------------|\n| 2023 As Reported (GAAP)                     | $62,020   | $27,032            | $21,870      | $2.93                        |\n| 2024 As Reported (GAAP)                     | $69,632   | $31,653            | $24,108      | $3.23                        |\n| Percentage Change Y/Y (GAAP)                | 12%       | 17%                | 10%          | 10%                          |\n| Constant Currency Impact                    | $171      | $206               | $14          | $0.00                        |\n| Percentage Change Y/Y Constant Currency     | 12%       | 16%                | 10%          | 10%                          |",
+      "evidence_ids": [
+        "ev_4921b226"
+      ],
+      "section": null,
+      "page_start": 2,
+      "page_end": 2,
+      "chunk_type": "table",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.660699248313904,
+      "dense_rank": 6,
+      "dense_score": 0.660699248313904,
+      "rrf_score": 0.017424242424242422,
+      "rank": 6,
+      "bm25_rank": null,
+      "evidence_selection_score": 0.175,
+      "expansion_type": "retrieved",
+      "expansion_sources": [
+        "retrieved"
+      ],
+      "page": 2
+    },
+    {
+      "chunk_id": "chk_2972d7b091759295",
+      "document_id": "msft_fy25_q3_earnings",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "# What's new\n\nExplore Microsoft products\n\nSurface Pro\n\nInvestors\n\nf\n\nConsumer Health Privacy\n\nDynamics 365",
+      "evidence_ids": [
+        "ev_b12c7eef",
+        "ev_b284b0ae",
+        "ev_b312bb44",
+        "ev_b341583b",
+        "ev_c0383002",
+        "ev_c4e0e842",
+        "ev_cb987b13"
+      ],
+      "page_start": 9,
+      "page_end": 9,
+      "section": null,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "bm25_score": 9.654863301261445,
+      "bm25_rank": 4,
+      "rrf_score": 0.0171875,
+      "rank": 7,
+      "dense_rank": null,
+      "evidence_selection_score": 0.16999999999999998,
+      "expansion_type": "retrieved",
+      "expansion_sources": [
+        "retrieved"
+      ],
+      "page": 9
+    },
+    {
+      "chunk_id": "chk_25232ca2ab4864e7",
+      "document_id": "msft_fy25_q1_earnings",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "Flexible Payments\n\n\u56de\n\nin\n\nMicrosoft Store Promise\n\n$512.70\n\nAI for education\n\n$517.31\n\n# What's new\n\nQuotes delayed by up to 15 minutes.\n\nSEC Filings\ue76c\n\nMicrosoft 365 Education\n\nShare this page\n\nDevices for education\n\nHow to buy for your school\n\nSurface Pro\n\nAbout Microsoft",
+      "evidence_ids": [
+        "ev_49c8f093",
+        "ev_4adbb0b6",
+        "ev_4ea06d19",
+        "ev_4f772875",
+        "ev_524db0e5",
+        "ev_5467bfa9",
+        "ev_54bcd313",
+        "ev_564f8923",
+        "ev_5ad23c59",
+        "ev_5aed7968",
+        "ev_60ca7e33",
+        "ev_636458b5",
+        "ev_6509d8ac",
+        "ev_6cec2223",
+        "ev_85336fd8",
+        "ev_94436309"
+      ],
+      "page_start": 8,
+      "page_end": 8,
+      "section": null,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "bm25_score": 9.643592469013223,
+      "bm25_rank": 5,
+      "rrf_score": 0.016923076923076926,
+      "rank": 8,
+      "dense_rank": null,
+      "evidence_selection_score": 0.16666666666666666,
+      "expansion_type": "retrieved",
+      "expansion_sources": [
+        "retrieved"
+      ],
+      "page": 8
+    }
+  ],
+  "retrieved_chunks": 8,
+  "validation": {
+    "status": "PASS",
+    "question": "What is the CEO's personal shareholding in 2015?",
+    "citation_results": [],
+    "numerical_validation": {
+      "status": "PASS",
+      "issues": []
+    },
+    "period_validation": {
+      "status": "PASS",
+      "issues": []
+    },
+    "fact_validation": {
+      "status": "PASS",
+      "issues": [],
+      "checked_claims": 0
+    },
+    "evidence_grounding": "PASS",
+    "issues": [],
+    "validated_evidence_ids": [
+      "ev_c4e0e842",
+      "ev_e1ce7150",
+      "ev_eea579a5",
+      "ev_524db0e5",
+      "ev_c0383002",
+      "ev_f6407f1d",
+      "ev_60ca7e33",
+      "ev_ec5da34c",
+      "ev_2187b4d9",
+      "ev_b4809cc0",
+      "ev_94436309",
+      "ev_f74cb32d",
+      "ev_85336fd8",
+      "ev_2305cc07",
+      "ev_4921b226",
+      "ev_31b82c80",
+      "ev_4021f946",
+      "ev_4ea06d19",
+      "ev_4adbb0b6",
+      "ev_49c8f093",
+      "ev_b341583b",
+      "ev_6cec2223",
+      "ev_e8b7ccf4",
+      "ev_cb987b13",
+      "ev_25f55fa8",
+      "ev_5ad23c59",
+      "ev_4f772875",
+      "ev_5467bfa9",
+      "ev_35d7fb1f",
+      "ev_636458b5",
+      "ev_564f8923",
+      "ev_481587f6",
+      "ev_55ff24c5",
+      "ev_5aed7968",
+      "ev_6509d8ac",
+      "ev_b284b0ae",
+      "ev_b312bb44",
+      "ev_d4fb6ce1",
+      "ev_910e47f3",
+      "ev_54b75d7f",
+      "ev_b12c7eef",
+      "ev_54bcd313"
+    ]
+  },
+  "answer": "The provided context does not contain verified data regarding the CEO's personal shareholding in 2015. The documents primarily cover Microsoft's Fiscal Year 2025 annual report and earnings releases for FY2025 quarters, with no historical executive compensation or shareholding data from 2015.\n\nTherefore, the evidence is insufficient to answer this question.",
+  "abstained": false,
+  "abstention": {
+    "abstained": false,
+    "reason": "NONE",
+    "message": "",
+    "final_validation_status": "PASS",
+    "original_answer": "The provided context does not contain verified data regarding the CEO's personal shareholding in 2015. The documents primarily cover Microsoft's Fiscal Year 2025 annual report and earnings releases for FY2025 quarters, with no historical executive compensation or shareholding data from 2015.\n\nTherefore, the evidence is insufficient to answer this question."
+  },
+  "cache": {
+    "hit": false
+  },
+  "conversation_id": "conv_83a393f41ef9",
+  "usage": {
+    "calls": [
+      {
+        "stage": "calculate",
+        "provider": "groq",
+        "model": "qwen/qwen3.8-27b",
+        "status": "error",
+        "seconds": 60.329831600000034,
+        "input_tokens": null,
+        "output_tokens": null,
+        "cached_input_tokens": null
+      },
+      {
+        "stage": "calculate",
+        "provider": "groq",
+        "model": "qwen/qwen3.8-27b",
+        "status": "error",
+        "seconds": 0.09976109999843175,
+        "input_tokens": null,
+        "output_tokens": null,
+        "cached_input_tokens": null
+      },
+      {
+        "stage": "calculate",
+        "provider": "groq",
+        "model": "qwen/qwen3.8-27b",
+        "status": "success",
+        "seconds": 40.46730519999983,
+        "input_tokens": 2342,
+        "output_tokens": 18,
+        "cached_input_tokens": null
+      },
+      {
+        "stage": "generate",
+        "provider": "groq",
+        "model": "qwen/qwen3.8-27b",
+        "status": "error",
+        "seconds": 0.04543860000012501,
+        "input_tokens": null,
+        "output_tokens": null,
+        "cached_input_tokens": null
+      },
+      {
+        "stage": "generate",
+        "provider": "groq",
+        "model": "qwen/qwen3.8-27b",
+        "status": "error",
+        "seconds": 0.10521259999950416,
+        "input_tokens": null,
+        "output_tokens": null,
+        "cached_input_tokens": null
+      },
+      {
+        "stage": "generate",
+        "provider": "groq",
+        "model": "qwen/qwen3.8-27b",
+        "status": "success",
+        "seconds": 32.84664040000098,
+        "input_tokens": 2050,
+        "output_tokens": 77,
+        "cached_input_tokens": null
+      }
+    ],
+    "api_attempts": 6,
+    "token_usage_complete": false,
+    "input_tokens": null,
+    "output_tokens": null,
+    "wall_seconds": 1862.1044844000007,
+    "cost_usd": null,
+    "cost_status": "requires_versioned_price_schedule"
+  },
+  "workflow": {
+    "engine": "langgraph",
+    "version": "v1-shared-1",
+    "request_id": "5e2fc2582b1d4216b9c7c93d9536c5f0",
+    "route": "rag",
+    "nodes": [
+      "load_memory",
+      "analyze",
+      "cag",
+      "answer_cache",
+      "rewrite",
+      "hybrid_retrieve",
+      "knowledge_retrieve",
+      "select_context",
+      "prepare_context",
+      "calculate",
+      "generate",
+      "validate",
+      "finalize",
+      "persist_memory"
+    ],
+    "stage_seconds": {
+      "load_memory": 8.510000043315813e-05,
+      "analyze": 9.760000102687627e-05,
+      "cag": 1.1899999663000926e-05,
+      "answer_cache": 1.1199999789823778e-05,
+      "rewrite": 9.100000170292333e-06,
+      "hybrid_retrieve": 1.1425812999987102,
+      "knowledge_retrieve": 0.5466773000007379,
+      "select_context": 0.001477399999203044,
+      "prepare_context": 0.0014467999990301905,
+      "calculate": 974.9490912000001,
+      "generate": 885.4486675999997,
+      "validate": 0.004234400001223548,
+      "finalize": 2.8500000553322025e-05
+    },
+    "knowledge_diagnostics": {
+      "company_memory": {
+        "evidence_ids": [],
+        "rehydrated_chunks": 0,
+        "new_candidates": 0
+      },
+      "graph": {
+        "evidence_ids": [],
+        "rehydrated_chunks": 0,
+        "new_candidates": 0
+      },
+      "selected_sources_with_graph_evidence": 0
+    }
+  },
+  "retrieved_candidates": [
+    {
+      "chunk_id": "chk_ab9c7000aef708cb",
+      "document_id": "msft_fy25_annual_annual",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "I asked our team: What are you working on today that, 15 years from now, you will look back on and say, \"we got it right\"? Hundreds of answers poured in spanning near-term priorities and long-term ambitions alike: Discussion & Analysis\n\nOn September 14, 2021, our Board of Directors approved a share repurchase program authorizing up to $60.0 billion in share repurchases. This share repurchase program commenced in November 2021 and was completed in April 2025.\n\n# SHARE REPURCHASES AND DIVIDENDS\n\n# Dividends\n\n# $60.0 billion in share repurchases. This share repurchase program commenced in April 2025, following Annual Report 2025\n\nWe repurchased the following shares of common stock under the share repurchase programs:",
+      "evidence_ids": [
+        "ev_e8b7ccf4",
+        "ev_ec5da34c",
+        "ev_f6407f1d",
+        "ev_2187b4d9",
+        "ev_4021f946",
+        "ev_54b75d7f"
+      ],
+      "section": null,
+      "page_start": 6,
+      "page_end": 7,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.681362152099609,
+      "dense_rank": 1,
+      "dense_score": 0.681362152099609,
+      "bm25_rank": 12,
+      "rrf_score": 0.03028233151183971,
+      "rank": 1
+    },
+    {
+      "chunk_id": "chk_cb72c0e5ee2c0489",
+      "document_id": "msft_fy25_q4_earnings",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "# What's new",
+      "evidence_ids": [
+        "ev_910e47f3"
+      ],
+      "page_start": 9,
+      "page_end": 9,
+      "section": null,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "bm25_score": 10.60952859925524,
+      "bm25_rank": 1,
+      "rrf_score": 0.018032786885245903,
+      "rank": 2,
+      "dense_rank": null
+    },
+    {
+      "chunk_id": "chk_11ce5177d5b662a0",
+      "document_id": "msft_fy25_annual_annual",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "| Declaration Date   | Record Date       | Payment Date      | Dividend Per Share   | Amount        |\n|--------------------|-------------------|-------------------|----------------------|---------------|\n| Fiscal Year 2025   |                   |                   |                      | (In millions) |\n| September 16, 2024 | November 21, 2024 | December 12, 2024 | $ 0.83               | $ 6,170       |\n| December 3, 2024   | February 20, 2025 | March 13, 2025    | 0.83                 | 6,169         |\n| March 11, 2025     | May 15, 2025      | June 12, 2025     | 0.83                 | 6,169         |",
+      "evidence_ids": [
+        "ev_b4809cc0"
+      ],
+      "section": null,
+      "page_start": 66,
+      "page_end": 66,
+      "chunk_type": "table",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.664695223290014,
+      "dense_rank": 5,
+      "dense_score": 0.664695223290014,
+      "rrf_score": 0.01769230769230769,
+      "rank": 3,
+      "bm25_rank": null
+    },
+    {
+      "chunk_id": "chk_bf1ca4c8f7c112fd",
+      "document_id": "msft_fy25_q2_earnings",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "| ($ in millions, except per share amounts)   | Revenue   | Operating Income   | Net Income   | Diluted Earnings per Share   |\n|---------------------------------------------|-----------|--------------------|--------------|------------------------------|\n| 2023 As Reported (GAAP)                     | $62,020   | $27,032            | $21,870      | $2.93                        |\n| 2024 As Reported (GAAP)                     | $69,632   | $31,653            | $24,108      | $3.23                        |\n| Percentage Change Y/Y (GAAP)                | 12%       | 17%                | 10%          | 10%                          |\n| Constant Currency Impact                    | $171      | $206               | $14          | $0.00                        |\n| Percentage Change Y/Y Constant Currency     | 12%       | 16%                | 10%          | 10%                          |",
+      "evidence_ids": [
+        "ev_4921b226"
+      ],
+      "section": null,
+      "page_start": 2,
+      "page_end": 2,
+      "chunk_type": "table",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.660699248313904,
+      "dense_rank": 6,
+      "dense_score": 0.660699248313904,
+      "rrf_score": 0.017424242424242422,
+      "rank": 4,
+      "bm25_rank": null
+    },
+    {
+      "chunk_id": "chk_2972d7b091759295",
+      "document_id": "msft_fy25_q3_earnings",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "# What's new\n\nExplore Microsoft products\n\nSurface Pro\n\nInvestors\n\nf\n\nConsumer Health Privacy\n\nDynamics 365",
+      "evidence_ids": [
+        "ev_b12c7eef",
+        "ev_b284b0ae",
+        "ev_b312bb44",
+        "ev_b341583b",
+        "ev_c0383002",
+        "ev_c4e0e842",
+        "ev_cb987b13"
+      ],
+      "page_start": 9,
+      "page_end": 9,
+      "section": null,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "bm25_score": 9.654863301261445,
+      "bm25_rank": 4,
+      "rrf_score": 0.0171875,
+      "rank": 5,
+      "dense_rank": null
+    },
+    {
+      "chunk_id": "chk_25232ca2ab4864e7",
+      "document_id": "msft_fy25_q1_earnings",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "Flexible Payments\n\n\u56de\n\nin\n\nMicrosoft Store Promise\n\n$512.70\n\nAI for education\n\n$517.31\n\n# What's new\n\nQuotes delayed by up to 15 minutes.\n\nSEC Filings\ue76c\n\nMicrosoft 365 Education\n\nShare this page\n\nDevices for education\n\nHow to buy for your school\n\nSurface Pro\n\nAbout Microsoft",
+      "evidence_ids": [
+        "ev_49c8f093",
+        "ev_4adbb0b6",
+        "ev_4ea06d19",
+        "ev_4f772875",
+        "ev_524db0e5",
+        "ev_5467bfa9",
+        "ev_54bcd313",
+        "ev_564f8923",
+        "ev_5ad23c59",
+        "ev_5aed7968",
+        "ev_60ca7e33",
+        "ev_636458b5",
+        "ev_6509d8ac",
+        "ev_6cec2223",
+        "ev_85336fd8",
+        "ev_94436309"
+      ],
+      "page_start": 8,
+      "page_end": 8,
+      "section": null,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "bm25_score": 9.643592469013223,
+      "bm25_rank": 5,
+      "rrf_score": 0.016923076923076926,
+      "rank": 6,
+      "dense_rank": null
+    },
+    {
+      "chunk_id": "chk_2c641d21eba4826f",
+      "document_id": "msft_fy25_q4_earnings",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "| ($ in millions, except per share amounts)   | Revenue   | Operating Income   | Net Income   | Diluted Earnings per Share   |\n|---------------------------------------------|-----------|--------------------|--------------|------------------------------|\n| 2024 As Reported (GAAP)                     | $245,122  | $109,433           | $88,136      | $11.80                       |\n| 2025 As Reported (GAAP)                     | $281,724  | $128,528           | $101,832     | $13.64                       |\n| Percentage Change Y/Y (GAAP)                | 15%       | 17%                | 16%          | 16%                          |\n| Constant Currency Impact                    | $(485)    | $(351)             | $56          | $0.01                        |\n| Percentage Change Y/Y Constant Currency     | 15%       | 18%                | 15%          | 16%                          |",
+      "evidence_ids": [
+        "ev_e26dfc36"
+      ],
+      "section": null,
+      "page_start": 2,
+      "page_end": 2,
+      "chunk_type": "table",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.658709824085236,
+      "dense_rank": 8,
+      "dense_score": 0.658709824085236,
+      "rrf_score": 0.016911764705882352,
+      "rank": 7,
+      "bm25_rank": null
+    },
+    {
+      "chunk_id": "chk_56cb389453b2650e",
+      "document_id": "msft_fy25_q1_earnings",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "| ($ in millions, except per share amounts)   | Revenue   | Operating Income   | Net Income   | Diluted Earnings per Share   |\n|---------------------------------------------|-----------|--------------------|--------------|------------------------------|\n| 2023 As Reported (GAAP)                     | $56,517   | $26,895            | $22,291      | $2.99                        |\n| 2024 As Reported (GAAP)                     | $65,585   | $30,552            | $24,667      | $3.30                        |\n| Percentage Change Y/Y (GAAP)                | 16%       | 14%                | 11%          | 10%                          |\n| Constant Currency Impact                    | $(217)    | $(181)             | $78          | $0.01                        |\n| Percentage Change Y/Y Constant Currency     | 16%       | 14%                | 10%          | 10%                          |",
+      "evidence_ids": [
+        "ev_d8f26171"
+      ],
+      "section": null,
+      "page_start": 2,
+      "page_end": 2,
+      "chunk_type": "table",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.658384779595423,
+      "dense_rank": 9,
+      "dense_score": 0.658384779595423,
+      "rrf_score": 0.016666666666666666,
+      "rank": 8,
+      "bm25_rank": null
+    },
+    {
+      "chunk_id": "chk_0920c7f2b5601118",
+      "document_id": "msft_fy25_annual_annual",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "| (In millions, except per share amounts) Year Ended June 30,   | 2025      | 2024     | 2023     |\n|---------------------------------------------------------------|-----------|----------|----------|\n| Common stock and paid-in capital                              |           |          |          |\n| Balance, beginning of period                                  | $ 100,923 | $ 93,718 | $ 86,939 |\n| Common stock issued                                           | 2,056     | 2,002    | 1,866    |\n| Common stock repurchased                                      | (5,856)   | (5,712)  | (4,696)  |\n| Stock-based compensation expense                              | 11,974    | 10,734   | 9,611    |",
+      "evidence_ids": [
+        "ev_2c25d353"
+      ],
+      "section": null,
+      "page_start": 39,
+      "page_end": 39,
+      "chunk_type": "table",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.658378660678864,
+      "dense_rank": 10,
+      "dense_score": 0.658378660678864,
+      "rrf_score": 0.016428571428571428,
+      "rank": 9,
+      "bm25_rank": null
+    },
+    {
+      "chunk_id": "chk_26a0615694e0d15a",
+      "document_id": "msft_fy25_q4_earnings",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "| ($ in millions, except per share amounts)   | Revenue   | Operating Income   | Net Income   | Diluted Earnings per Share   |\n|---------------------------------------------|-----------|--------------------|--------------|------------------------------|\n| 2024 As Reported (GAAP)                     | $64,727   | $27,925            | $22,036      | $2.95                        |\n| 2025 As Reported (GAAP)                     | $76,441   | $34,323            | $27,233      | $3.65                        |\n| Percentage Change Y/Y (GAAP)                | 18%       | 23%                | 24%          | 24%                          |\n| Constant Currency Impact                    | $619      | $326               | $356         | $0.05                        |\n| Percentage Change Y/Y Constant Currency     | 17%       | 22%                | 22%          | 22%                          |",
+      "evidence_ids": [
+        "ev_a5127c11"
+      ],
+      "section": null,
+      "page_start": 2,
+      "page_end": 2,
+      "chunk_type": "table",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.658217590067679,
+      "dense_rank": 11,
+      "dense_score": 0.658217590067679,
+      "rrf_score": 0.01619718309859155,
+      "rank": 10,
+      "bm25_rank": null
+    },
+    {
+      "chunk_id": "chk_c32fe08fbbd71eed",
+      "document_id": "msft_fy25_annual_annual",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "Shares of common stock outstanding were as follows:\n\nAll repurchases were made using cash resources. Shares repurchased during the fourth quarter of fiscal year 2025 were under the share repurchase programs approved on September 14, 2021 and September 16, 2024. All other shares repurchased were under the share repurchase program approved on September 14, 2021. The above table excludes shares repurchased to settle employee tax withholding related to the vesting of stock awards of $5.4 billion, $5.3 billion, and $3.8 billion for fiscal years 2025, 2024, and 2023, respectively.\n\nWe repurchased the following shares of common stock under the share repurchase programs:\n\n# Share Repurchases",
+      "evidence_ids": [
+        "ev_8c9af4d5",
+        "ev_9751c556",
+        "ev_9fa33ef4",
+        "ev_a0f4f191"
+      ],
+      "section": null,
+      "page_start": 66,
+      "page_end": 66,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.668594439709519,
+      "dense_rank": 2,
+      "dense_score": 0.668594439709519,
+      "rrf_score": 0.016129032258064516,
+      "rank": 11,
+      "bm25_rank": null
+    },
+    {
+      "chunk_id": "chk_578e0ab76cd35f06",
+      "document_id": "msft_fy25_annual_annual",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "Our solutions, partnerships, and programs reach people and organizations of all abilities to help them thrive. More than 5 million people have participated in our AI Skilling programs focused on accessibility. We launched new technology to help people with disabilities play, work, and live-through an Adaptive Joystick for Xbox, sign language detection in Teams, low-vision keyboards for Surface, and AI-powered visual descriptions in Windows.\n\n2025 also marked the midpoint in our journey to become a carbon negative, water positive, zero waste company, and to protect more land than we use. We are on track to meet many of our targets and continue to accelerate progress for others.\n\nThese responses and so many others reflected a deep sense of purpose and belief in what's possible. And that is precisely what is needed for us to succeed.\n\n\"Helping the world be safe from cybercrime\"\n\n\"Medical knowledge has become ambient, embedded in clinical workflows\"\n\n# Annual Report 2025\n\n# Financial Review\n\nMicrosoft has an immense opportunity and responsibility-not just in building these futures, but in helping shape the world's future. And I'm confident that together, we can continue to think in decades and execute in quarters on this journey to empower us all.",
+      "evidence_ids": [
+        "ev_eea579a5",
+        "ev_f74cb32d",
+        "ev_2305cc07",
+        "ev_25f55fa8",
+        "ev_31b82c80",
+        "ev_35d7fb1f",
+        "ev_481587f6",
+        "ev_55ff24c5"
+      ],
+      "page_start": 5,
+      "page_end": 6,
+      "section": null,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "bm25_score": 10.401991629140987,
+      "bm25_rank": 2,
+      "rrf_score": 0.016129032258064516,
+      "rank": 12,
+      "dense_rank": null
+    },
+    {
+      "chunk_id": "chk_2b096685085acc98",
+      "document_id": "msft_fy25_q2_earnings",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "Earnings Call Slides\n\nFY25Q2 Product Release List\n\n+$4.73 (+0.92%)\n\n# Download Earnings Related Files\n\n# Earnings Release Pages\n\nMetrics \ue76c\n\nQuotes delayed by up to 15 minutes.\n\n$517.53\n\nSegment Results\ue76c\n\nMicrosoft Developer\n\nYour Privacy Choices\n\nDynamics 365\n\nMicrosoft Teams\n\nf\n\nSustainability\n\nMicrosoft Security\n\nEnglish (United States)\n\nMicrosoft 365\n\nShare this page\n\nAzure\n\nCareers\n\n# Business\n\nWindows 11 apps Account profile Download Center Microsoft Store support Returns Order tracking Certified Refurbished Microsoft Store Promise Flexible Payments Microsoft in education Devices for education Microsoft Teams for Education Microsoft 365 Education How to buy for your school Educator training and development Deals for students and parents AI for education\n\n# What's new\n\nSurface Laptop\n\nin\n\nSurface Pro",
+      "evidence_ids": [
+        "ev_a6e0e239",
+        "ev_b1a06e79",
+        "ev_bebe071b",
+        "ev_c2e6f14a",
+        "ev_c7ed7e00",
+        "ev_d16ccf86",
+        "ev_fa28a9e4",
+        "ev_fdb210a1",
+        "ev_fff75e70",
+        "ev_02e4a42a",
+        "ev_0518ff88",
+        "ev_05578311",
+        "ev_17202308",
+        "ev_192eb983",
+        "ev_29ff17ff",
+        "ev_2ace9c89",
+        "ev_2d675e0a",
+        "ev_2efae1d3",
+        "ev_31880394",
+        "ev_336918f2",
+        "ev_33afa01e",
+        "ev_3de821ef",
+        "ev_43e0d23b",
+        "ev_45ee4d18",
+        "ev_476d82a3",
+        "ev_4858cac2",
+        "ev_4b13ba8a"
+      ],
+      "page_start": 8,
+      "page_end": 9,
+      "section": null,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "bm25_score": 7.317762763352217,
+      "bm25_rank": 9,
+      "rrf_score": 0.01594202898550725,
+      "rank": 13,
+      "dense_rank": null
+    },
+    {
+      "chunk_id": "chk_f9a25f9845ffccfa",
+      "document_id": "msft_fy25_annual_annual",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "All repurchases were made using cash resources. Shares repurchased during the fourth quarter of fiscal year 2025 were under the share repurchase programs approved on September 14, 2021 and September 16, 2024. All other shares repurchased were under the share repurchase program approved on September 14, 2021. The above table excludes shares repurchased to settle employee tax withholding related to the vesting of stock awards of $5.4 billion, $5.3 billion, and $3.8 billion for fiscal years 2025, 2024, and 2023, respectively.\n\nOn September 16, 2024, our Board of Directors approved a share repurchase program authorizing up to\n\nThe dividend declared on June 10, 2025 was included in other current liabilities as of June 30, 2025.\n\n# STOCK PERFORMANCE",
+      "evidence_ids": [
+        "ev_79581435",
+        "ev_9bfd7bce",
+        "ev_c3c63c19",
+        "ev_c7ec60d5"
+      ],
+      "section": null,
+      "page_start": 7,
+      "page_end": 7,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.667236765191749,
+      "dense_rank": 3,
+      "dense_score": 0.667236765191749,
+      "rrf_score": 0.015873015873015872,
+      "rank": 14,
+      "bm25_rank": null
+    },
+    {
+      "chunk_id": "chk_817ccd2ed5ee5da3",
+      "document_id": "msft_fy25_annual_annual",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "Striking this balance is hard work, and few companies over the years have been able to do it. To succeed, we must continue to think in decades but execute in quarters, approaching each day with the humility and curiosity required to continuously improve, while being guided by our bold vision for the future.\n\nBut it is not some far off vision-we are already seeing what's possible when AI reaches the frontlines of human potential, helping small businesses become more productive, multinationals more competitive, nonprofits more effective, governments more efficient, and improving healthcare and education outcomes.",
+      "evidence_ids": [
+        "ev_d4fb6ce1",
+        "ev_e1ce7150"
+      ],
+      "page_start": 2,
+      "page_end": 2,
+      "section": null,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "bm25_score": 9.89692630981537,
+      "bm25_rank": 3,
+      "rrf_score": 0.015873015873015872,
+      "rank": 15,
+      "dense_rank": null
+    }
+  ],
+  "context_candidates": [
+    {
+      "chunk_id": "chk_578e0ab76cd35f06",
+      "document_id": "msft_fy25_annual_annual",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "Our solutions, partnerships, and programs reach people and organizations of all abilities to help them thrive. More than 5 million people have participated in our AI Skilling programs focused on accessibility. We launched new technology to help people with disabilities play, work, and live-through an Adaptive Joystick for Xbox, sign language detection in Teams, low-vision keyboards for Surface, and AI-powered visual descriptions in Windows.\n\n2025 also marked the midpoint in our journey to become a carbon negative, water positive, zero waste company, and to protect more land than we use. We are on track to meet many of our targets and continue to accelerate progress for others.\n\nThese responses and so many others reflected a deep sense of purpose and belief in what's possible. And that is precisely what is needed for us to succeed.\n\n\"Helping the world be safe from cybercrime\"\n\n\"Medical knowledge has become ambient, embedded in clinical workflows\"\n\n# Annual Report 2025\n\n# Financial Review\n\nMicrosoft has an immense opportunity and responsibility-not just in building these futures, but in helping shape the world's future. And I'm confident that together, we can continue to think in decades and execute in quarters on this journey to empower us all.",
+      "evidence_ids": [
+        "ev_eea579a5",
+        "ev_f74cb32d",
+        "ev_2305cc07",
+        "ev_25f55fa8",
+        "ev_31b82c80",
+        "ev_35d7fb1f",
+        "ev_481587f6",
+        "ev_55ff24c5"
+      ],
+      "page_start": 5,
+      "page_end": 6,
+      "section": null,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "bm25_score": 10.401991629140987,
+      "bm25_rank": 2,
+      "rrf_score": 0.016129032258064516,
+      "rank": 12,
+      "dense_rank": null,
+      "evidence_selection_score": 0.6583333333333333,
+      "expansion_type": "retrieved",
+      "expansion_sources": [
+        "retrieved"
+      ]
+    },
+    {
+      "chunk_id": "chk_817ccd2ed5ee5da3",
+      "document_id": "msft_fy25_annual_annual",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "Striking this balance is hard work, and few companies over the years have been able to do it. To succeed, we must continue to think in decades but execute in quarters, approaching each day with the humility and curiosity required to continuously improve, while being guided by our bold vision for the future.\n\nBut it is not some far off vision-we are already seeing what's possible when AI reaches the frontlines of human potential, helping small businesses become more productive, multinationals more competitive, nonprofits more effective, governments more efficient, and improving healthcare and education outcomes.",
+      "evidence_ids": [
+        "ev_d4fb6ce1",
+        "ev_e1ce7150"
+      ],
+      "page_start": 2,
+      "page_end": 2,
+      "section": null,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "bm25_score": 9.89692630981537,
+      "bm25_rank": 3,
+      "rrf_score": 0.015873015873015872,
+      "rank": 15,
+      "dense_rank": null,
+      "evidence_selection_score": 0.6566666666666667,
+      "expansion_type": "retrieved",
+      "expansion_sources": [
+        "retrieved"
+      ]
+    },
+    {
+      "chunk_id": "chk_ab9c7000aef708cb",
+      "document_id": "msft_fy25_annual_annual",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "I asked our team: What are you working on today that, 15 years from now, you will look back on and say, \"we got it right\"? Hundreds of answers poured in spanning near-term priorities and long-term ambitions alike: Discussion & Analysis\n\nOn September 14, 2021, our Board of Directors approved a share repurchase program authorizing up to $60.0 billion in share repurchases. This share repurchase program commenced in November 2021 and was completed in April 2025.\n\n# SHARE REPURCHASES AND DIVIDENDS\n\n# Dividends\n\n# $60.0 billion in share repurchases. This share repurchase program commenced in April 2025, following Annual Report 2025\n\nWe repurchased the following shares of common stock under the share repurchase programs:",
+      "evidence_ids": [
+        "ev_e8b7ccf4",
+        "ev_ec5da34c",
+        "ev_f6407f1d",
+        "ev_2187b4d9",
+        "ev_4021f946",
+        "ev_54b75d7f"
+      ],
+      "section": null,
+      "page_start": 6,
+      "page_end": 7,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.681362152099609,
+      "dense_rank": 1,
+      "dense_score": 0.681362152099609,
+      "bm25_rank": 12,
+      "rrf_score": 0.03028233151183971,
+      "rank": 1,
+      "evidence_selection_score": 0.25,
+      "expansion_type": "retrieved",
+      "expansion_sources": [
+        "retrieved"
+      ]
+    },
+    {
+      "chunk_id": "chk_cb72c0e5ee2c0489",
+      "document_id": "msft_fy25_q4_earnings",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "# What's new",
+      "evidence_ids": [
+        "ev_910e47f3"
+      ],
+      "page_start": 9,
+      "page_end": 9,
+      "section": null,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "bm25_score": 10.60952859925524,
+      "bm25_rank": 1,
+      "rrf_score": 0.018032786885245903,
+      "rank": 2,
+      "dense_rank": null,
+      "evidence_selection_score": 0.2,
+      "expansion_type": "retrieved",
+      "expansion_sources": [
+        "retrieved"
+      ]
+    },
+    {
+      "chunk_id": "chk_11ce5177d5b662a0",
+      "document_id": "msft_fy25_annual_annual",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "| Declaration Date   | Record Date       | Payment Date      | Dividend Per Share   | Amount        |\n|--------------------|-------------------|-------------------|----------------------|---------------|\n| Fiscal Year 2025   |                   |                   |                      | (In millions) |\n| September 16, 2024 | November 21, 2024 | December 12, 2024 | $ 0.83               | $ 6,170       |\n| December 3, 2024   | February 20, 2025 | March 13, 2025    | 0.83                 | 6,169         |\n| March 11, 2025     | May 15, 2025      | June 12, 2025     | 0.83                 | 6,169         |",
+      "evidence_ids": [
+        "ev_b4809cc0"
+      ],
+      "section": null,
+      "page_start": 66,
+      "page_end": 66,
+      "chunk_type": "table",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.664695223290014,
+      "dense_rank": 5,
+      "dense_score": 0.664695223290014,
+      "rrf_score": 0.01769230769230769,
+      "rank": 3,
+      "bm25_rank": null,
+      "evidence_selection_score": 0.18333333333333332,
+      "expansion_type": "retrieved",
+      "expansion_sources": [
+        "retrieved"
+      ]
+    },
+    {
+      "chunk_id": "chk_bf1ca4c8f7c112fd",
+      "document_id": "msft_fy25_q2_earnings",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "| ($ in millions, except per share amounts)   | Revenue   | Operating Income   | Net Income   | Diluted Earnings per Share   |\n|---------------------------------------------|-----------|--------------------|--------------|------------------------------|\n| 2023 As Reported (GAAP)                     | $62,020   | $27,032            | $21,870      | $2.93                        |\n| 2024 As Reported (GAAP)                     | $69,632   | $31,653            | $24,108      | $3.23                        |\n| Percentage Change Y/Y (GAAP)                | 12%       | 17%                | 10%          | 10%                          |\n| Constant Currency Impact                    | $171      | $206               | $14          | $0.00                        |\n| Percentage Change Y/Y Constant Currency     | 12%       | 16%                | 10%          | 10%                          |",
+      "evidence_ids": [
+        "ev_4921b226"
+      ],
+      "section": null,
+      "page_start": 2,
+      "page_end": 2,
+      "chunk_type": "table",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.660699248313904,
+      "dense_rank": 6,
+      "dense_score": 0.660699248313904,
+      "rrf_score": 0.017424242424242422,
+      "rank": 4,
+      "bm25_rank": null,
+      "evidence_selection_score": 0.175,
+      "expansion_type": "retrieved",
+      "expansion_sources": [
+        "retrieved"
+      ]
+    },
+    {
+      "chunk_id": "chk_2972d7b091759295",
+      "document_id": "msft_fy25_q3_earnings",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "# What's new\n\nExplore Microsoft products\n\nSurface Pro\n\nInvestors\n\nf\n\nConsumer Health Privacy\n\nDynamics 365",
+      "evidence_ids": [
+        "ev_b12c7eef",
+        "ev_b284b0ae",
+        "ev_b312bb44",
+        "ev_b341583b",
+        "ev_c0383002",
+        "ev_c4e0e842",
+        "ev_cb987b13"
+      ],
+      "page_start": 9,
+      "page_end": 9,
+      "section": null,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "bm25_score": 9.654863301261445,
+      "bm25_rank": 4,
+      "rrf_score": 0.0171875,
+      "rank": 5,
+      "dense_rank": null,
+      "evidence_selection_score": 0.16999999999999998,
+      "expansion_type": "retrieved",
+      "expansion_sources": [
+        "retrieved"
+      ]
+    },
+    {
+      "chunk_id": "chk_25232ca2ab4864e7",
+      "document_id": "msft_fy25_q1_earnings",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "Flexible Payments\n\n\u56de\n\nin\n\nMicrosoft Store Promise\n\n$512.70\n\nAI for education\n\n$517.31\n\n# What's new\n\nQuotes delayed by up to 15 minutes.\n\nSEC Filings\ue76c\n\nMicrosoft 365 Education\n\nShare this page\n\nDevices for education\n\nHow to buy for your school\n\nSurface Pro\n\nAbout Microsoft",
+      "evidence_ids": [
+        "ev_49c8f093",
+        "ev_4adbb0b6",
+        "ev_4ea06d19",
+        "ev_4f772875",
+        "ev_524db0e5",
+        "ev_5467bfa9",
+        "ev_54bcd313",
+        "ev_564f8923",
+        "ev_5ad23c59",
+        "ev_5aed7968",
+        "ev_60ca7e33",
+        "ev_636458b5",
+        "ev_6509d8ac",
+        "ev_6cec2223",
+        "ev_85336fd8",
+        "ev_94436309"
+      ],
+      "page_start": 8,
+      "page_end": 8,
+      "section": null,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "bm25_score": 9.643592469013223,
+      "bm25_rank": 5,
+      "rrf_score": 0.016923076923076926,
+      "rank": 6,
+      "dense_rank": null,
+      "evidence_selection_score": 0.16666666666666666,
+      "expansion_type": "retrieved",
+      "expansion_sources": [
+        "retrieved"
+      ]
+    }
+  ],
+  "system": "v1_graph",
+  "latency_seconds": 1862.1045513999998,
+  "quota_wait_seconds": 132.65699999999924,
+  "service_latency_excluding_quota_wait_seconds": 1729.4475514000005,
+  "model_call_budget_used": 6,
+  "review_status": "pending_human_review",
+  "standard_list_price_estimate_usd": null,
+  "graph_execution_error": null
+}

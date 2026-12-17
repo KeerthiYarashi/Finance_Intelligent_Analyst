@@ -1,0 +1,136 @@
+{
+  "synthetic_smoke": true,
+  "retrieval_used": false,
+  "traces": [
+    {
+      "answer": "- **Synthetic Test Company FY26 Q1 Revenue**: $10 billion (SOURCE 1).",
+      "sources": [
+        {
+          "chunk_id": "cag_ev_cag_fixture",
+          "document_id": "synthetic_kv_test",
+          "content": "Synthetic Test Company: FY26 Q1 revenue was $10 billion. FY26 Q2 revenue was $12 billion.",
+          "page_start": 1,
+          "page": 1,
+          "evidence_ids": [
+            "ev_cag_fixture"
+          ],
+          "chunk_type": "text",
+          "section": null,
+          "metadata": {
+            "source_filename": "synthetic_fixture.txt",
+            "origin": "cag_corpus"
+          }
+        }
+      ],
+      "context": "SOURCE 1\nDocument: synthetic_kv_test\nFile: synthetic_fixture.txt\nPage: 1\nEvidence IDs: ev_cag_fixture\nContent:\nSynthetic Test Company: FY26 Q1 revenue was $10 billion. FY26 Q2 revenue was $12 billion.",
+      "cag": {
+        "mode": "cag",
+        "kv_cache_hit": false,
+        "corpus_hash": "8429305d1fc20e3688565f4bead297fe73b0f09d457f070d574a76b533d489a5",
+        "model": "C:\\Users\\Yaras\\.ollama\\models\\blobs\\sha256-a3de86cd1c132c822487ededd47a324c50491393e6565cd14bafa40d0b8e686f:5225374496:1788294068141512900:ctx=2048",
+        "template_version": "financial-cag-qwen-chatml-v1",
+        "scope_document_ids": [
+          "synthetic_kv_test"
+        ],
+        "evidence_records": 1,
+        "prefix_tokens": 163,
+        "question_tokens": 28,
+        "usage": {
+          "prompt_tokens": 191,
+          "completion_tokens": 22,
+          "total_tokens": 213
+        },
+        "prefill_seconds": 5.268913700000667,
+        "generation_seconds": 4.357626900000469,
+        "total_seconds": 9.628038299999389,
+        "retrieval_used": false,
+        "answer_cache_used": false,
+        "corpus_truncated": false
+      },
+      "validation": {
+        "status": "PASS",
+        "question": "What was Synthetic Test Company revenue in FY26 Q1?",
+        "citation_results": [],
+        "numerical_validation": {
+          "status": "PASS",
+          "issues": []
+        },
+        "period_validation": {
+          "status": "PASS",
+          "issues": []
+        },
+        "evidence_grounding": "PASS",
+        "issues": [],
+        "validated_evidence_ids": [
+          "ev_cag_fixture"
+        ]
+      },
+      "question": "What was Synthetic Test Company revenue in FY26 Q1?"
+    },
+    {
+      "answer": "- **Synthetic Test Company FY26 Q2 Revenue**: $12 billion (SOURCE 1).",
+      "sources": [
+        {
+          "chunk_id": "cag_ev_cag_fixture",
+          "document_id": "synthetic_kv_test",
+          "content": "Synthetic Test Company: FY26 Q1 revenue was $10 billion. FY26 Q2 revenue was $12 billion.",
+          "page_start": 1,
+          "page": 1,
+          "evidence_ids": [
+            "ev_cag_fixture"
+          ],
+          "chunk_type": "text",
+          "section": null,
+          "metadata": {
+            "source_filename": "synthetic_fixture.txt",
+            "origin": "cag_corpus"
+          }
+        }
+      ],
+      "context": "SOURCE 1\nDocument: synthetic_kv_test\nFile: synthetic_fixture.txt\nPage: 1\nEvidence IDs: ev_cag_fixture\nContent:\nSynthetic Test Company: FY26 Q1 revenue was $10 billion. FY26 Q2 revenue was $12 billion.",
+      "cag": {
+        "mode": "cag",
+        "kv_cache_hit": true,
+        "corpus_hash": "8429305d1fc20e3688565f4bead297fe73b0f09d457f070d574a76b533d489a5",
+        "model": "C:\\Users\\Yaras\\.ollama\\models\\blobs\\sha256-a3de86cd1c132c822487ededd47a324c50491393e6565cd14bafa40d0b8e686f:5225374496:1788294068141512900:ctx=2048",
+        "template_version": "financial-cag-qwen-chatml-v1",
+        "scope_document_ids": [
+          "synthetic_kv_test"
+        ],
+        "evidence_records": 1,
+        "prefix_tokens": 163,
+        "question_tokens": 28,
+        "usage": {
+          "prompt_tokens": 191,
+          "completion_tokens": 22,
+          "total_tokens": 213
+        },
+        "prefill_seconds": 0.0,
+        "generation_seconds": 3.83286710000084,
+        "total_seconds": 3.834285099999761,
+        "retrieval_used": false,
+        "answer_cache_used": false,
+        "corpus_truncated": false
+      },
+      "validation": {
+        "status": "PASS",
+        "question": "What was Synthetic Test Company revenue in FY26 Q2?",
+        "citation_results": [],
+        "numerical_validation": {
+          "status": "PASS",
+          "issues": []
+        },
+        "period_validation": {
+          "status": "PASS",
+          "issues": []
+        },
+        "evidence_grounding": "PASS",
+        "issues": [],
+        "validated_evidence_ids": [
+          "ev_cag_fixture"
+        ]
+      },
+      "question": "What was Synthetic Test Company revenue in FY26 Q2?"
+    }
+  ]
+}

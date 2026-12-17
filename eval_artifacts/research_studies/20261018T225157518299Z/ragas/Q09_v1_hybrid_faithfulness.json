@@ -1,0 +1,38 @@
+{
+  "id": "Q09",
+  "system": "v1_hybrid",
+  "metric": "faithfulness",
+  "trace_sha256": "0eb6058be97af001d808c6f7a89dd41d422f1529cb3ebedc0b6957ebf100d81d",
+  "score": null,
+  "status": "error",
+  "judge_calls": [
+    {
+      "status": "success",
+      "input_tokens": 557,
+      "output_tokens": 212,
+      "seconds": 0.7350000000005821,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "53cbfb9545e0e991513af570e75f51eae89c5f6beee869e1e603e4822e2daad8",
+      "completion": "{\"statements\":[\"The latest quarter reported is the quarter ended June 30, 2026 (Fiscal Year 2026, Q4).\",\"Source 1 indicates that revenue was $90.0 billion.\",\"Revenue increased 18 percent, which is up 17 percent in constant currency.\",\"Total revenue in the latest quarter (ended June 30, 2026) was $90.0 billion.\"]}",
+      "finish_reason": "stop"
+    },
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    },
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    },
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    }
+  ],
+  "human_review": false,
+  "error_class": "RateLimitError",
+  "wall_seconds": 133.11000000000058
+}

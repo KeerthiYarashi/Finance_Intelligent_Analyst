@@ -1,0 +1,249 @@
+{
+  "question_id": "Q01",
+  "question": "What was Microsoft's total revenue in Q4 FY26?",
+  "answerable": true,
+  "expected_answer": "$90.0 billion ($90,007 million)",
+  "acceptable_keywords": [
+    "90",
+    "90,007",
+    "90.0"
+  ],
+  "generated_answer": "The information is not available in the uploaded documents.\n\n**Reasoning:**\nThe provided context contains the following relevant sources:\n1.  **FY25_Q2_PressRelease.pdf**: Mentions Intelligent Cloud revenue for Q2 FY25.\n2.  **FY25_Q4_PressRelease.pdf**: The snippet only shows the header \"Fiscal Year 2025 Quarter Q4\" and does not contain the specific revenue figures.\n3.  **FY26_Q1_PressRelease.pdf**: Contains an income statement header for \"Three Month\" but does not provide the specific total revenue figure for Q4 FY26 (which would be the prior quarter to Q1 FY26, or potentially included in a comparative column not shown in the snippet).\n4.  **FY25_Annual_Report.pdf**: Contains revenue classification for FY25, not FY26.\n\nNone of the provided snippets explicitly state Microsoft's total revenue for **Q4 FY26**.",
+  "citations": [
+    {
+      "file": "FY25_Q2_PressRelease.pdf",
+      "page": 1,
+      "quarter": "Q2"
+    },
+    {
+      "file": "FY25_Q4_PressRelease.pdf",
+      "page": 1,
+      "quarter": "Q4"
+    },
+    {
+      "file": "FY26_Q1_PressRelease.pdf",
+      "page": 7,
+      "quarter": "Q1"
+    },
+    {
+      "file": "FY25_Annual_Report.pdf",
+      "page": 72,
+      "quarter": "Annual"
+    }
+  ],
+  "retrieved_top20": [
+    {
+      "rank": 1,
+      "source": "FY25_Q4_PressRelease.pdf",
+      "page": 1,
+      "quarter": "Q4",
+      "year": 2025,
+      "score": 0.7591,
+      "snippet": "Twelve Months Ended June 30, \u00a0 \u00a0($ in millions, except per share amounts) Revenue Operating Income Net Income Diluted Ea"
+    },
+    {
+      "rank": 2,
+      "source": "FY25_Q4_PressRelease.pdf",
+      "page": 0,
+      "quarter": "Q4",
+      "year": 2025,
+      "score": 0.7332,
+      "snippet": "Microsoft returned $9.4 billion to shareholders in the form of dividends and share repurchases in the fourth quarter of "
+    },
+    {
+      "rank": 3,
+      "source": "FY26_Q3_PressRelease.pdf",
+      "page": 3,
+      "quarter": "Q3",
+      "year": 2026,
+      "score": 0.7264,
+      "snippet": "Productivity and Business Processes $35,013   $29,944   17% $1,325  13%  Intelligent Cloud $34,681   $26,751   30% $506 "
+    },
+    {
+      "rank": 4,
+      "source": "FY25_Annual_Report.pdf",
+      "page": 71,
+      "quarter": "Annual",
+      "year": 2025,
+      "score": 0.7196,
+      "snippet": "$ $ $ $ $ $ $ $ $ $ $ $ Revenue, classified by significant product and service offerings, was as follows: (In millions) "
+    },
+    {
+      "rank": 5,
+      "source": "FY26_Q4_PressRelease.pdf",
+      "page": 1,
+      "quarter": "Q4",
+      "year": 2026,
+      "score": 0.7165,
+      "snippet": "currency), with the following business highlights:  \u2022 Windows OEM and Devices revenue decreased 7%   \u2022 XBOX content and "
+    },
+    {
+      "rank": 6,
+      "source": "FY26_Q2_PressRelease.pdf",
+      "page": 6,
+      "quarter": "Q2",
+      "year": 2026,
+      "score": 0.7132,
+      "snippet": "MICROSOFT CORPORATION                  INCOME STATEMENTS  (In millions, except per share amounts) (Unaudited)           "
+    },
+    {
+      "rank": 7,
+      "source": "FY25_Q2_PressRelease.pdf",
+      "page": 6,
+      "quarter": "Q2",
+      "year": 2025,
+      "score": 0.7099,
+      "snippet": "Total \u00a0$31,653 \u00a0 \u00a0$27,032 \u00a0 \u00a0$62,205 \u00a0 \u00a0$53,927 We have recast certain prior period amounts to conform to the way we int"
+    },
+    {
+      "rank": 8,
+      "source": "FY26_Q4_PressRelease.pdf",
+      "page": 1,
+      "quarter": "Q4",
+      "year": 2026,
+      "score": 0.7097,
+      "snippet": "Microsoft Cloud revenue was $59.3 billion and increased 27%, and commercial remaining performance  obligation increased "
+    },
+    {
+      "rank": 9,
+      "source": "FY26_Q1_PressRelease.pdf",
+      "page": 6,
+      "quarter": "Q1",
+      "year": 2026,
+      "score": 0.7096,
+      "snippet": "MICROSOFT CORPORATION          INCOME STATEMENTS  (In millions, except per share amounts) (Unaudited)        Three Month"
+    },
+    {
+      "rank": 10,
+      "source": "FY25_Q1_PressRelease.pdf",
+      "page": 0,
+      "quarter": "Q1",
+      "year": 2025,
+      "score": 0.7087,
+      "snippet": "Revenue in Intelligent Cloud was $24.1\u00a0billion and increased 20% (up 21% in constant currency), with the following busin"
+    },
+    {
+      "rank": 11,
+      "source": "FY26_Q3_PressRelease.pdf",
+      "page": 1,
+      "quarter": "Q3",
+      "year": 2026,
+      "score": 0.7037,
+      "snippet": "\u2022 Microsoft 365 Consumer cloud revenue increased 33% (up 29% in constant currency)   \u2022 LinkedIn revenue increased 12% (u"
+    },
+    {
+      "rank": 12,
+      "source": "FY26_Q4_PressRelease.pdf",
+      "page": 0,
+      "quarter": "Q4",
+      "year": 2026,
+      "score": 0.7031,
+      "snippet": "Microsoft Cloud and AI Strength Fuels Fourth Quarter Results  REDMOND, Wash. \u2014 July 29, 2026 \u2014 Microsoft Corp. today ann"
+    },
+    {
+      "rank": 13,
+      "source": "FY26_Q1_PressRelease.pdf",
+      "page": 1,
+      "quarter": "Q1",
+      "year": 2026,
+      "score": 0.6988,
+      "snippet": "Microsoft Cloud revenue was $49.1 billion and increased 26% (up 25% in constant currency), and  commercial remaining per"
+    },
+    {
+      "rank": 14,
+      "source": "FY25_Annual_Report.pdf",
+      "page": 24,
+      "quarter": "Annual",
+      "year": 2025,
+      "score": 0.6988,
+      "snippet": "$ $ $ $ $ $ $ $ $ $ $ $ $ $ $ $ Revenue 120,810 106,820 13% Cost of revenue 22,422 19,611 14% Operating expenses 28,615 "
+    },
+    {
+      "rank": 15,
+      "source": "FY26_Q3_PressRelease.pdf",
+      "page": 6,
+      "quarter": "Q3",
+      "year": 2026,
+      "score": 0.6986,
+      "snippet": "MICROSOFT CORPORATION                  INCOME STATEMENTS  (In millions, except per share amounts) (Unaudited)           "
+    },
+    {
+      "rank": 16,
+      "source": "FY25_Q3_PressRelease.pdf",
+      "page": 0,
+      "quarter": "Q3",
+      "year": 2025,
+      "score": 0.6978,
+      "snippet": "Microsoft. \u201cFrom AI infra and platforms to apps, we are innovating across the stack to deliver for our customers.\u201d \u201cWe d"
+    },
+    {
+      "rank": 17,
+      "source": "FY25_Q1_PressRelease.pdf",
+      "page": 2,
+      "quarter": "Q1",
+      "year": 2025,
+      "score": 0.6973,
+      "snippet": "with investors and analysts, is available at\u00a0http://www.microsoft.com/en-us/investor. \u00a0 MICROSOFT CORPORATION INCOME STA"
+    },
+    {
+      "rank": 18,
+      "source": "FY25_Q3_PressRelease.pdf",
+      "page": 6,
+      "quarter": "Q3",
+      "year": 2025,
+      "score": 0.6951,
+      "snippet": "Total \u00a0$70,066 \u00a0 \u00a0$61,858 \u00a0 \u00a0$205,283 \u00a0 \u00a0$180,395 Operating Income \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 Productivity and Business Processes \u00a0$1"
+    },
+    {
+      "rank": 19,
+      "source": "FY25_Q4_PressRelease.pdf",
+      "page": 0,
+      "quarter": "Q4",
+      "year": 2025,
+      "score": 0.695,
+      "snippet": "\ue700 Investor Relations Browse Prior Earnings Releases: Fiscal Year 2025 Quarter Q4 GO RESET FILTER \ue721 \ue70d Press Release & Web"
+    },
+    {
+      "rank": 20,
+      "source": "FY25_Q2_PressRelease.pdf",
+      "page": 0,
+      "quarter": "Q2",
+      "year": 2025,
+      "score": 0.6912,
+      "snippet": "Revenue in Intelligent Cloud was $25.5 billion and increased 19%, with the following business highlights: \u00b7         Serv"
+    }
+  ],
+  "reranked_top4": [
+    {
+      "source": "FY25_Q2_PressRelease.pdf",
+      "page": 0,
+      "quarter": "Q2",
+      "snippet": "Revenue in Intelligent Cloud was $25.5 billion and increased 19%, with the following business highlights: \u00b7         Serv"
+    },
+    {
+      "source": "FY25_Q4_PressRelease.pdf",
+      "page": 0,
+      "quarter": "Q4",
+      "snippet": "\ue700 Investor Relations Browse Prior Earnings Releases: Fiscal Year 2025 Quarter Q4 GO RESET FILTER \ue721 \ue70d Press Release & Web"
+    },
+    {
+      "source": "FY26_Q1_PressRelease.pdf",
+      "page": 6,
+      "quarter": "Q1",
+      "snippet": "MICROSOFT CORPORATION          INCOME STATEMENTS  (In millions, except per share amounts) (Unaudited)        Three Month"
+    },
+    {
+      "source": "FY25_Annual_Report.pdf",
+      "page": 71,
+      "quarter": "Annual",
+      "snippet": "$ $ $ $ $ $ $ $ $ $ $ $ Revenue, classified by significant product and service offerings, was as follows: (In millions) "
+    }
+  ],
+  "latency": {
+    "retrieval": 0.043120384216308594,
+    "reranking": 3.0402183532714844,
+    "generation": 1.5787603855133057,
+    "total": 4.662099123001099
+  },
+  "llm_model": "qwen/qwen3.8-27b (Groq)"
+}

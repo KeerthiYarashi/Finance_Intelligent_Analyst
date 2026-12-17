@@ -1,0 +1,528 @@
+{
+  "question_id": "Q12",
+  "run_id": 1,
+  "config": "v1_hybrid_no_ce",
+  "git_commit_hash": "1891c9a7395451dc8c686f5b110f49be8fa81d6e",
+  "timestamp": "2026-10-14T18:34:53.015084",
+  "query": "What was the revenue change for Windows OEM and Devices in Q4 FY26?",
+  "category": "segment_analysis",
+  "answerable": true,
+  "expected_answer": "Increased 6%",
+  "acceptable_keywords": [
+    "6%",
+    "increased 6"
+  ],
+  "relevant_sources": [
+    "PressReleaseFY26Q4.pdf"
+  ],
+  "required_quarters": [
+    "Q4"
+  ],
+  "pipeline_revision": "period_selection_v2",
+  "model_settings": {
+    "provider": "groq",
+    "model": "qwen/qwen3.8-27b",
+    "temperature": 0.0,
+    "max_tokens": 400
+  },
+  "analysis": {
+    "query": "What was the revenue change for Windows OEM and Devices in Q4 FY26?",
+    "query_type": "NUMERICAL",
+    "fiscal_periods": [
+      "Q4 FY26"
+    ],
+    "fiscal_periods_inferred": false,
+    "target_metrics": [
+      "revenue"
+    ],
+    "document_preference": "earnings",
+    "requires_calculation": true,
+    "requires_visual_reasoning": false,
+    "requires_multi_document": false,
+    "is_conversational": false,
+    "is_conceptual": false
+  },
+  "rewritten_query": "What was the revenue change for Windows OEM and Devices in Q4 FY26?",
+  "retrieved_candidates_count": 23,
+  "graph_enabled": true,
+  "graph_added_candidates": 3,
+  "graph_latency": 1.0030748844146729,
+  "graph_available": true,
+  "graph_error": null,
+  "retrieved_candidates": [
+    {
+      "rank": 1,
+      "chunk_id": "chk_af55eb0ea5ff2163",
+      "document_id": "msft_fy26_q4_investor",
+      "source_file": "msft_fy26_q4_investor",
+      "page": 13,
+      "dense_rank": 2,
+      "bm25_rank": 1,
+      "rrf_score": 0.037400846113167636,
+      "content_preview": "| Investor Metrics                                 | FY25 Q4   | FY26 Q1   | FY26 Q2     | FY26 Q3     | FY26 Q4   |\n|--"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "chk_47a2168df9dbe47c",
+      "document_id": "msft_fy26_q3_investor",
+      "source_file": "msft_fy26_q3_investor",
+      "page": 12,
+      "dense_rank": 3,
+      "bm25_rank": 2,
+      "rrf_score": 0.03128200204813108,
+      "content_preview": "| Investor Metrics                                 | FY25 Q3   | FY25 Q4   | FY26 Q1   | FY26 Q2     | FY26 Q3     |\n|--"
+    },
+    {
+      "rank": 3,
+      "chunk_id": "chk_a0ecee93cde37276",
+      "document_id": "msft_fy26_q2_investor",
+      "source_file": "msft_fy26_q2_investor",
+      "page": 12,
+      "dense_rank": 6,
+      "bm25_rank": 3,
+      "rrf_score": 0.030326479076479073,
+      "content_preview": "| Investor Metrics                                          | FY25 Q2   | FY25 Q3   | FY25 Q4   | FY26 Q1   | FY26 Q2   "
+    },
+    {
+      "rank": 4,
+      "chunk_id": "chk_a74dd0d51ddd120a",
+      "document_id": "msft_fy25_annual_annual",
+      "source_file": "msft_fy25_annual_annual",
+      "page": 14,
+      "dense_rank": 5,
+      "bm25_rank": 11,
+      "rrf_score": 0.02946912242686891,
+      "content_preview": "The Windows operating system is designed to deliver a more personal computing experience for users by enabling consisten"
+    },
+    {
+      "rank": 5,
+      "chunk_id": "chk_77e3603e2a4f8e1d",
+      "document_id": "msft_fy26_q1_investor",
+      "source_file": "msft_fy26_q1_investor",
+      "page": 12,
+      "dense_rank": 8,
+      "bm25_rank": 5,
+      "rrf_score": 0.029413461538461538,
+      "content_preview": "| Investor Metrics                                          | FY25 Q1   | FY25 Q2   | FY25 Q3   | FY25 Q4   | FY26 Q1   "
+    },
+    {
+      "rank": 6,
+      "chunk_id": "chk_db26fb9bfab8e888",
+      "document_id": "msft_fy26_q1_investor",
+      "source_file": "msft_fy26_q1_investor",
+      "page": 12,
+      "dense_rank": 1,
+      "bm25_rank": 6,
+      "rrf_score": 0.025472553402881275,
+      "content_preview": "Xbox hardware revenue declined 29% (down 30% CC)\n\n# Gaming\n\nWindows OEM and Devices revenue grew 6% driven by Windows OE"
+    },
+    {
+      "rank": 7,
+      "chunk_id": "chk_17ac22ddf377ccb6",
+      "document_id": "msft_fy26_q3_investor",
+      "source_file": "msft_fy26_q3_investor",
+      "page": 11,
+      "dense_rank": 4,
+      "bm25_rank": 8,
+      "rrf_score": 0.0244921875,
+      "content_preview": "Gross margin dollars grew 6% (up 4% CC) and gross margin percentage increased, driven by sales mix shift to higher margi"
+    },
+    {
+      "rank": 8,
+      "chunk_id": "chk_59cb9169fe10dfee",
+      "document_id": "msft_fy25_q3_earnings",
+      "source_file": "msft_fy25_q3_earnings",
+      "page": 1,
+      "dense_rank": 19,
+      "bm25_rank": 18,
+      "rrf_score": 0.023822622525154172,
+      "content_preview": "Investor Relations \ue70d\n\nEvery quarter Microsoft delivers hundreds of products, either as new releases, services, or enhanc"
+    },
+    {
+      "rank": 9,
+      "chunk_id": "chk_da5976b57b556709",
+      "document_id": "msft_fy26_q2_investor",
+      "source_file": "msft_fy26_q2_investor",
+      "page": 12,
+      "dense_rank": 13,
+      "bm25_rank": 7,
+      "rrf_score": 0.023113882641586588,
+      "content_preview": "Growth rates include non-GAAP CC growth (GAAP % / CC %).\n\n# Gaming\n\n# WindowsOEM and Devices\n\nXbox hardware revenue decl"
+    },
+    {
+      "rank": 10,
+      "chunk_id": "chk_40bdc511abf71880",
+      "document_id": "msft_fy25_q4_earnings",
+      "source_file": "msft_fy25_q4_earnings",
+      "page": 1,
+      "dense_rank": null,
+      "bm25_rank": 9,
+      "rrf_score": 0.01594202898550725,
+      "content_preview": "# Fiscal Year 2025 Results\n\nDynamics products and cloud services revenue increased 18% (up 17% in constant currency) dri"
+    },
+    {
+      "rank": 11,
+      "chunk_id": "chk_f4a1a1629ff77f6f",
+      "document_id": "msft_fy26_q4_investor",
+      "source_file": "msft_fy26_q4_investor",
+      "page": 13,
+      "dense_rank": null,
+      "bm25_rank": 4,
+      "rrf_score": 0.01484375,
+      "content_preview": "# FY26 Q4 Segment Highlights: More Personal Computing\n\n# Windows OEM and Devices\n\n# Search\n\n# Appendix\n\nCash flow reconc"
+    },
+    {
+      "rank": 12,
+      "chunk_id": "chk_cfeeed9d83fc8736",
+      "document_id": "msft_fy26_q1_earnings",
+      "source_file": "PressReleaseFY26Q1.pdf",
+      "page": 2,
+      "dense_rank": 7,
+      "bm25_rank": null,
+      "rrf_score": 0.013955223880597015,
+      "content_preview": "Windows OEM and Devices revenue increased 6%\n\n# Business Outlook\n\nRevenue in More Personal Computing was $13.8 billion a"
+    },
+    {
+      "rank": 13,
+      "chunk_id": "chk_a41557cdb7f13a29",
+      "document_id": "msft_fy25_annual_annual",
+      "source_file": "msft_fy25_annual_annual",
+      "page": 14,
+      "dense_rank": null,
+      "bm25_rank": 12,
+      "rrf_score": 0.013888888888888888,
+      "content_preview": "We design and sell devices, such as Surface (including Copilot+ PCs) and PC accessories. Our devices are designed to ena"
+    },
+    {
+      "rank": 14,
+      "chunk_id": "chk_f48845e3e76488c7",
+      "document_id": "msft_fy25_annual_annual",
+      "source_file": "msft_fy25_annual_annual",
+      "page": 25,
+      "dense_rank": null,
+      "bm25_rank": 13,
+      "rrf_score": 0.0136986301369863,
+      "content_preview": "$\n\nDynamics products and cloud services revenue increased $996 million or 15% driven by growth in Dynamics 365, offset i"
+    },
+    {
+      "rank": 15,
+      "chunk_id": "chk_0cd5b1de3c9ed407",
+      "document_id": "msft_fy25_q2_earnings",
+      "source_file": "msft_fy25_q2_earnings",
+      "page": 1,
+      "dense_rank": 9,
+      "bm25_rank": null,
+      "rrf_score": 0.01355072463768116,
+      "content_preview": "# Business Outlook\n\nWindows OEM and Devices revenue increased 4%\n\nTo learn more about Microsoft's corporate governance a"
+    },
+    {
+      "rank": 16,
+      "chunk_id": "chk_ca3f54748ee22e6b",
+      "document_id": "msft_fy26_q3_earnings",
+      "source_file": "PressReleaseFY26Q3.pdf",
+      "page": 2,
+      "dense_rank": null,
+      "bm25_rank": 10,
+      "rrf_score": 0.013357142857142857,
+      "content_preview": "Dynamics 365 revenue increased 22% (up 17% in constant currency)\n\nXbox content and services revenue decreased 5% (down 7"
+    },
+    {
+      "rank": 17,
+      "chunk_id": "chk_509ecedb26b6957d",
+      "document_id": "msft_fy25_annual_annual",
+      "source_file": "msft_fy25_annual_annual",
+      "page": 22,
+      "dense_rank": null,
+      "bm25_rank": 15,
+      "rrf_score": 0.013333333333333334,
+      "content_preview": "We report our financial performance based on the following segments: Productivity and Business Processes, Intelligent Cl"
+    },
+    {
+      "rank": 18,
+      "chunk_id": "chk_c15b59b64de5b451",
+      "document_id": "msft_fy26_q4_investor",
+      "source_file": "msft_fy26_q4_investor",
+      "page": 12,
+      "dense_rank": 12,
+      "bm25_rank": null,
+      "rrf_score": 0.013194444444444443,
+      "content_preview": "Cost of revenue declined 8% driven by lower amortization of acquired intangible assets from the Activision acquisition\n\n"
+    },
+    {
+      "rank": 19,
+      "chunk_id": "chk_c91910e5da935c1e",
+      "document_id": "msft_fy25_annual_annual",
+      "source_file": "msft_fy25_annual_annual",
+      "page": 24,
+      "dense_rank": 16,
+      "bm25_rank": null,
+      "rrf_score": 0.013157894736842105,
+      "content_preview": "Fiscal Year 2025 Compared with Fiscal Year 2024\n\nXbox content and services revenue growth\n\nDiscussion & Analysis\n\n# Wind"
+    },
+    {
+      "rank": 20,
+      "chunk_id": "chk_602569a894018e2c",
+      "document_id": "msft_fy25_annual_annual",
+      "source_file": "msft_fy25_annual_annual",
+      "page": 69,
+      "dense_rank": null,
+      "bm25_rank": 16,
+      "rrf_score": 0.013157894736842105,
+      "content_preview": "We have savings plans in the U.S. that qualify under Section 401(k) of the Internal Revenue Code, and a number of saving"
+    },
+    {
+      "rank": 21,
+      "chunk_id": "chk_c10e5e5e3a1e62bb",
+      "document_id": "msft_fy26_q3_investor",
+      "source_file": "msft_fy26_q3_investor",
+      "page": 6,
+      "dense_rank": null,
+      "bm25_rank": null,
+      "rrf_score": null,
+      "content_preview": "| Investor Metrics                                          | FY25 Q3   | FY25 Q4   | FY26 Q1   | FY26 Q2   | FY26 Q3   "
+    },
+    {
+      "rank": 22,
+      "chunk_id": "chk_1ff055032ee6916b",
+      "document_id": "msft_fy26_q4_investor",
+      "source_file": "msft_fy26_q4_investor",
+      "page": 7,
+      "dense_rank": null,
+      "bm25_rank": null,
+      "rrf_score": null,
+      "content_preview": "| Investor Metrics                                          | FY25 Q4   | FY26 Q1   | FY26 Q2    | FY26 Q3     | FY26 Q4"
+    },
+    {
+      "rank": 23,
+      "chunk_id": "chk_6162dbb1c80fff90",
+      "document_id": "msft_fy26_q4_investor",
+      "source_file": "msft_fy26_q4_investor",
+      "page": 9,
+      "dense_rank": null,
+      "bm25_rank": null,
+      "rrf_score": null,
+      "content_preview": "| Investor Metrics                                    | FY25 Q4   | FY26 Q1   | FY26 Q2   | FY26 Q3   | FY26 Q4   |\n|---"
+    }
+  ],
+  "reranked_chunks": [
+    {
+      "rank": 1,
+      "chunk_id": "chk_af55eb0ea5ff2163",
+      "document_id": "msft_fy26_q4_investor",
+      "source_file": "msft_fy26_q4_investor",
+      "page": 13,
+      "cross_encoder_score": null,
+      "content_preview": "| Investor Metrics                                 | FY25 Q4   | FY26 Q1   | FY26 Q2     | FY26 Q3     | FY26 Q4   |\n|--"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "chk_c15b59b64de5b451",
+      "document_id": "msft_fy26_q4_investor",
+      "source_file": "msft_fy26_q4_investor",
+      "page": 12,
+      "cross_encoder_score": null,
+      "content_preview": "Cost of revenue declined 8% driven by lower amortization of acquired intangible assets from the Activision acquisition\n\n"
+    },
+    {
+      "rank": 3,
+      "chunk_id": "chk_f4a1a1629ff77f6f",
+      "document_id": "msft_fy26_q4_investor",
+      "source_file": "msft_fy26_q4_investor",
+      "page": 13,
+      "cross_encoder_score": null,
+      "content_preview": "# FY26 Q4 Segment Highlights: More Personal Computing\n\n# Windows OEM and Devices\n\n# Search\n\n# Appendix\n\nCash flow reconc"
+    },
+    {
+      "rank": 4,
+      "chunk_id": "chk_1ff055032ee6916b",
+      "document_id": "msft_fy26_q4_investor",
+      "source_file": "msft_fy26_q4_investor",
+      "page": 7,
+      "cross_encoder_score": null,
+      "content_preview": "| Investor Metrics                                          | FY25 Q4   | FY26 Q1   | FY26 Q2    | FY26 Q3     | FY26 Q4"
+    }
+  ],
+  "expanded_context": "SOURCE 1 [Directly Retrieved | Type: Primary Financial Table]\nEvidence IDs: ev_d51df7c7\nDocument: msft_fy26_q4_investor\nPage: 13\nSection: None\nContent:\n| Investor Metrics                                 | FY25 Q4   | FY26 Q1   | FY26 Q2     | FY26 Q3     | FY26 Q4   |\n|--------------------------------------------------|-----------|-----------|-------------|-------------|-----------|\n| Windows OEM and Devices revenue growth (y/y)     | 3%        | 6%        | 1%/0%       | (2)% / (3)% | (7)%      |\n| XBOX content and services revenue growth (y/y)   | 13%/12%   | 1%/0%     | (5)% / (6)% | (5)% / (7)% | (10)%     |\n| Search advertising revenue (ex TAC) growth (y/y) | 21%/20%   | 16%/15%   | 10%/9%      | 12%/9%      | 10%/9%    |\n\nSOURCE 2 [Directly Retrieved | Type: Investor Presentation Slide]\nEvidence IDs: ev_8ac89449, ev_cddc5981, ev_3758857d, ev_400fdcf8, ev_4bc4b7ad\nDocument: msft_fy26_q4_investor\nPage: 12\nSection: None\nContent:\nCost of revenue declined 8% driven by lower amortization of acquired intangible assets from the Activision acquisition\n\nGross margin dollars declined 2% and gross margin percentage increased, driven by lower amortization of acquired intangible assets from the Activision acquisition\n\nSearch advertising revenue excluding traffic acquisition costs grew 10% (up 9% CC) driven by higher revenue per search and search volume\n\nXBOX hardware revenue declined 13% (down 14% CC)\n\nWindows OEM and Devices declined 7% driven by lower PC market demand and a high prior year comparable from Windows 10 end of support, partially offset by inventory builds\n\nSOURCE 3 [Directly Retrieved | Type: Investor Presentation Slide]\nEvidence IDs: ev_d6a411cd, ev_dbb5ba91, ev_f951e7e7, ev_5545e11b, ev_38d0acc6, ev_51e4ba4b, ev_6e56b646, ev_813c6c08, ev_8a24188e, ev_41a60549, ev_b19f8633\nDocument: msft_fy26_q4_investor\nPage: 13\nSection: None\nContent:\n# FY26 Q4 Segment Highlights: More Personal Computing\n\n# Windows OEM and Devices\n\n# Search\n\n# Appendix\n\nCash flow reconciliation\n\nConstant currency reconciliations\n\nThe following slides provide reconciliations between the GAAP and non-GAAP financial measures presented:\n\nImpact from investments in OpenAl\n\nReconciliation of GAAP and Non-GAAP Financial Measures Our presentation of fourth-quarter performance includes non-GAAP financial measures.\n\n# Three Months Ended June 30,\n\n*Adjustment is the impact from investments in OpenAl\n\nSOURCE 4 [Directly Retrieved | Type: Primary Financial Table]\nEvidence IDs: ev_f601d653\nDocument: msft_fy26_q4_investor\nPage: 7\nSection: None\nContent:\n| Investor Metrics                                          | FY25 Q4   | FY26 Q1   | FY26 Q2    | FY26 Q3     | FY26 Q4   |\n|-----------------------------------------------------------|-----------|-----------|------------|-------------|-----------|\n| Commercial bookings growth (y/y)                          | 37%/30%   | 112%/111% | 230% /228% | (4)% / (6)% | 10%/11%   |\n| Commercial remaining performance obligation (in billions) | $368      | $392      | $625       | $627        | $678      |\n| Microsoft Cloud revenue (in billions)                     | $46.7     | $49.1     | $51.5      | $54.5       | $59.3     |\n| Microsoft Cloud revenue growth (y/y)                      | 27% / 25% | 26%/25%   | 26% / 24%  | 29% /25%    | 27%       |\n| Microsoft Cloud gross margin percentage                   | 68%       | 68%       | 67%        | 66%         | 65%       |\n",
+  "sources": [
+    {
+      "chunk_id": "chk_af55eb0ea5ff2163",
+      "document_id": "msft_fy26_q4_investor",
+      "file": "msft_fy26_q4_investor.pdf",
+      "page": 13,
+      "section": null,
+      "content": "| Investor Metrics                                 | FY25 Q4   | FY26 Q1   | FY26 Q2     | FY26 Q3     | FY26 Q4   |\n|--------------------------------------------------|-----------|-----------|-------------|-------------|-----------|\n| Windows OEM and Devices revenue growth (y/y)     | 3%        | 6%        | 1%/0%       | (2)% / (3)% | (7)%      |\n| XBOX content and services revenue growth (y/y)   | 13%/12%   | 1%/0%     | (5)% / (6)% | (5)% / (7)% | (10)%     |\n| Search advertising revenue (ex TAC) growth (y/y) | 21%/20%   | 16%/15%   | 10%/9%      | 12%/9%      | 10%/9%    |",
+      "evidence_ids": [
+        "ev_d51df7c7"
+      ]
+    },
+    {
+      "chunk_id": "chk_c15b59b64de5b451",
+      "document_id": "msft_fy26_q4_investor",
+      "file": "msft_fy26_q4_investor.pdf",
+      "page": 12,
+      "section": null,
+      "content": "Cost of revenue declined 8% driven by lower amortization of acquired intangible assets from the Activision acquisition\n\nGross margin dollars declined 2% and gross margin percentage increased, driven by lower amortization of acquired intangible assets from the Activision acquisition\n\nSearch advertising revenue excluding traffic acquisition costs grew 10% (up 9% CC) driven by higher revenue per search and search volume\n\nXBOX hardware revenue declined 13% (down 14% CC)\n\nWindows OEM and Devices declined 7% driven by lower PC market demand and a high prior year comparable from Windows 10 end of support, partially offset by inventory builds",
+      "evidence_ids": [
+        "ev_8ac89449",
+        "ev_cddc5981",
+        "ev_3758857d",
+        "ev_400fdcf8",
+        "ev_4bc4b7ad"
+      ]
+    },
+    {
+      "chunk_id": "chk_f4a1a1629ff77f6f",
+      "document_id": "msft_fy26_q4_investor",
+      "file": "msft_fy26_q4_investor.pdf",
+      "page": 13,
+      "section": null,
+      "content": "# FY26 Q4 Segment Highlights: More Personal Computing\n\n# Windows OEM and Devices\n\n# Search\n\n# Appendix\n\nCash flow reconciliation\n\nConstant currency reconciliations\n\nThe following slides provide reconciliations between the GAAP and non-GAAP financial measures presented:\n\nImpact from investments in OpenAl\n\nReconciliation of GAAP and Non-GAAP Financial Measures Our presentation of fourth-quarter performance includes non-GAAP financial measures.\n\n# Three Months Ended June 30,\n\n*Adjustment is the impact from investments in OpenAl",
+      "evidence_ids": [
+        "ev_d6a411cd",
+        "ev_dbb5ba91",
+        "ev_f951e7e7",
+        "ev_5545e11b",
+        "ev_38d0acc6",
+        "ev_51e4ba4b",
+        "ev_6e56b646",
+        "ev_813c6c08",
+        "ev_8a24188e",
+        "ev_41a60549",
+        "ev_b19f8633"
+      ]
+    },
+    {
+      "chunk_id": "chk_1ff055032ee6916b",
+      "document_id": "msft_fy26_q4_investor",
+      "file": "msft_fy26_q4_investor.pdf",
+      "page": 7,
+      "section": null,
+      "content": "| Investor Metrics                                          | FY25 Q4   | FY26 Q1   | FY26 Q2    | FY26 Q3     | FY26 Q4   |\n|-----------------------------------------------------------|-----------|-----------|------------|-------------|-----------|\n| Commercial bookings growth (y/y)                          | 37%/30%   | 112%/111% | 230% /228% | (4)% / (6)% | 10%/11%   |\n| Commercial remaining performance obligation (in billions) | $368      | $392      | $625       | $627        | $678      |\n| Microsoft Cloud revenue (in billions)                     | $46.7     | $49.1     | $51.5      | $54.5       | $59.3     |\n| Microsoft Cloud revenue growth (y/y)                      | 27% / 25% | 26%/25%   | 26% / 24%  | 29% /25%    | 27%       |\n| Microsoft Cloud gross margin percentage                   | 68%       | 68%       | 67%        | 66%         | 65%       |",
+      "evidence_ids": [
+        "ev_f601d653"
+      ]
+    }
+  ],
+  "calculation_plan": {
+    "operation": "none",
+    "inputs": {}
+  },
+  "generated_answer": "Based on the provided context, the revenue change for Windows OEM and Devices in Q4 FY26 was a **7% decline** (reported as **(7)%** year-over-year).\n\n**Source:**\n*   **SOURCE 1** (Primary Financial Table, Page 13): The table explicitly lists \"Windows OEM and Devices revenue growth (y/y)\" for **FY26 Q4** as **(7)%**.\n*   **SOURCE 2** (Investor Presentation Slide, Page 12): Confirms that \"Windows OEM and Devices declined 7% driven by lower PC market demand and a high prior year comparable from Windows 10 end of support, partially offset by inventory builds.\"",
+  "citations": [
+    {
+      "chunk_id": "chk_af55eb0ea5ff2163",
+      "document_id": "msft_fy26_q4_investor",
+      "file": "msft_fy26_q4_investor.pdf",
+      "page": 13,
+      "section": null,
+      "content": "| Investor Metrics                                 | FY25 Q4   | FY26 Q1   | FY26 Q2     | FY26 Q3     | FY26 Q4   |\n|--------------------------------------------------|-----------|-----------|-------------|-------------|-----------|\n| Windows OEM and Devices revenue growth (y/y)     | 3%        | 6%        | 1%/0%       | (2)% / (3)% | (7)%      |\n| XBOX content and services revenue growth (y/y)   | 13%/12%   | 1%/0%     | (5)% / (6)% | (5)% / (7)% | (10)%     |\n| Search advertising revenue (ex TAC) growth (y/y) | 21%/20%   | 16%/15%   | 10%/9%      | 12%/9%      | 10%/9%    |",
+      "evidence_ids": [
+        "ev_d51df7c7"
+      ]
+    },
+    {
+      "chunk_id": "chk_c15b59b64de5b451",
+      "document_id": "msft_fy26_q4_investor",
+      "file": "msft_fy26_q4_investor.pdf",
+      "page": 12,
+      "section": null,
+      "content": "Cost of revenue declined 8% driven by lower amortization of acquired intangible assets from the Activision acquisition\n\nGross margin dollars declined 2% and gross margin percentage increased, driven by lower amortization of acquired intangible assets from the Activision acquisition\n\nSearch advertising revenue excluding traffic acquisition costs grew 10% (up 9% CC) driven by higher revenue per search and search volume\n\nXBOX hardware revenue declined 13% (down 14% CC)\n\nWindows OEM and Devices declined 7% driven by lower PC market demand and a high prior year comparable from Windows 10 end of support, partially offset by inventory builds",
+      "evidence_ids": [
+        "ev_8ac89449",
+        "ev_cddc5981",
+        "ev_3758857d",
+        "ev_400fdcf8",
+        "ev_4bc4b7ad"
+      ]
+    },
+    {
+      "chunk_id": "chk_f4a1a1629ff77f6f",
+      "document_id": "msft_fy26_q4_investor",
+      "file": "msft_fy26_q4_investor.pdf",
+      "page": 13,
+      "section": null,
+      "content": "# FY26 Q4 Segment Highlights: More Personal Computing\n\n# Windows OEM and Devices\n\n# Search\n\n# Appendix\n\nCash flow reconciliation\n\nConstant currency reconciliations\n\nThe following slides provide reconciliations between the GAAP and non-GAAP financial measures presented:\n\nImpact from investments in OpenAl\n\nReconciliation of GAAP and Non-GAAP Financial Measures Our presentation of fourth-quarter performance includes non-GAAP financial measures.\n\n# Three Months Ended June 30,\n\n*Adjustment is the impact from investments in OpenAl",
+      "evidence_ids": [
+        "ev_d6a411cd",
+        "ev_dbb5ba91",
+        "ev_f951e7e7",
+        "ev_5545e11b",
+        "ev_38d0acc6",
+        "ev_51e4ba4b",
+        "ev_6e56b646",
+        "ev_813c6c08",
+        "ev_8a24188e",
+        "ev_41a60549",
+        "ev_b19f8633"
+      ]
+    },
+    {
+      "chunk_id": "chk_1ff055032ee6916b",
+      "document_id": "msft_fy26_q4_investor",
+      "file": "msft_fy26_q4_investor.pdf",
+      "page": 7,
+      "section": null,
+      "content": "| Investor Metrics                                          | FY25 Q4   | FY26 Q1   | FY26 Q2    | FY26 Q3     | FY26 Q4   |\n|-----------------------------------------------------------|-----------|-----------|------------|-------------|-----------|\n| Commercial bookings growth (y/y)                          | 37%/30%   | 112%/111% | 230% /228% | (4)% / (6)% | 10%/11%   |\n| Commercial remaining performance obligation (in billions) | $368      | $392      | $625       | $627        | $678      |\n| Microsoft Cloud revenue (in billions)                     | $46.7     | $49.1     | $51.5      | $54.5       | $59.3     |\n| Microsoft Cloud revenue growth (y/y)                      | 27% / 25% | 26%/25%   | 26% / 24%  | 29% /25%    | 27%       |\n| Microsoft Cloud gross margin percentage                   | 68%       | 68%       | 67%        | 66%         | 65%       |",
+      "evidence_ids": [
+        "ev_f601d653"
+      ]
+    }
+  ],
+  "validation": {
+    "status": "PASS",
+    "question": "What was the revenue change for Windows OEM and Devices in Q4 FY26?",
+    "citation_results": [],
+    "numerical_validation": {
+      "status": "PASS",
+      "issues": []
+    },
+    "period_validation": {
+      "status": "PASS",
+      "issues": []
+    },
+    "evidence_grounding": "PASS",
+    "issues": [],
+    "validated_evidence_ids": [
+      "ev_cddc5981",
+      "ev_dbb5ba91",
+      "ev_4bc4b7ad",
+      "ev_6e56b646",
+      "ev_f951e7e7",
+      "ev_38d0acc6",
+      "ev_5545e11b",
+      "ev_8a24188e",
+      "ev_f601d653",
+      "ev_b19f8633",
+      "ev_8ac89449",
+      "ev_d51df7c7",
+      "ev_d6a411cd",
+      "ev_3758857d",
+      "ev_813c6c08",
+      "ev_51e4ba4b",
+      "ev_41a60549",
+      "ev_400fdcf8"
+    ]
+  },
+  "retry_count": 0,
+  "abstention": {
+    "abstained": false,
+    "reason": "NONE",
+    "message": "",
+    "final_validation_status": "PASS",
+    "original_answer": "Based on the provided context, the revenue change for Windows OEM and Devices in Q4 FY26 was a **7% decline** (reported as **(7)%** year-over-year).\n\n**Source:**\n*   **SOURCE 1** (Primary Financial Table, Page 13): The table explicitly lists \"Windows OEM and Devices revenue growth (y/y)\" for **FY26 Q4** as **(7)%**.\n*   **SOURCE 2** (Investor Presentation Slide, Page 12): Confirms that \"Windows OEM and Devices declined 7% driven by lower PC market demand and a high prior year comparable from Windows 10 end of support, partially offset by inventory builds.\""
+  },
+  "is_abstained": false,
+  "latency": {
+    "retrieval": 3.5416696071624756,
+    "reranking": 0.0,
+    "expansion": 1.0766663551330566,
+    "generation": 16.94593334197998,
+    "validation": 0.0,
+    "total": 21.56870174407959
+  },
+  "id": "Q12",
+  "answer": "Based on the provided context, the revenue change for Windows OEM and Devices in Q4 FY26 was a **7% decline** (reported as **(7)%** year-over-year).\n\n**Source:**\n*   **SOURCE 1** (Primary Financial Table, Page 13): The table explicitly lists \"Windows OEM and Devices revenue growth (y/y)\" for **FY26 Q4** as **(7)%**.\n*   **SOURCE 2** (Investor Presentation Slide, Page 12): Confirms that \"Windows OEM and Devices declined 7% driven by lower PC market demand and a high prior year comparable from Windows 10 end of support, partially offset by inventory builds.\"",
+  "full_context_unavailable": false,
+  "original_trace_sha256": "69f932a3bc61829b8c6943dd42a4f406ad06915746682c0e3f4eb4c8d2a5bdd8",
+  "original_trace": "eval_artifacts\\raw\\v1_graph_fixed\\run_1\\Q12.json"
+}

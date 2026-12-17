@@ -1,0 +1,18 @@
+{
+  "id": "Q02",
+  "stage": "answer",
+  "blind_label": "Response 2",
+  "source_checked": true,
+  "reviewed_by": "User-submitted review recommendations",
+  "reviewer_role": "user_submitted_ai_assisted_review",
+  "review_status": "ai_assisted_pending_human_confirmation",
+  "reviewed_at_utc": "2026-10-18T23:44:53.963355+00:00",
+  "not_external_expert_certification": true,
+  "source": "User chat submission, 2026-10-19",
+  "trace_sha256": "bb0b53a048b22e965354d38163641a521826c6e63ad0788abc4f6bd3786e6d10",
+  "note": "Transcribed explicit supplied verdicts; not represented as independent human certification.",
+  "correct": false,
+  "supported": true,
+  "wrong_period": false,
+  "wrong_unit": false
+}

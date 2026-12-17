@@ -1,0 +1,22 @@
+{
+  "id": "Q04",
+  "system": "v1_hybrid",
+  "metric": "context_recall",
+  "trace_sha256": "bd1e02edd02b6a0ff338becaec8271bcc1e7ed7c36728ee686a413a31a6205dd",
+  "score": 0.0,
+  "status": "scored",
+  "judge_calls": [
+    {
+      "status": "success",
+      "input_tokens": 2762,
+      "output_tokens": 140,
+      "seconds": 0.8590000000003783,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "729c0bf3f784a7ac927d899f533cdacfb11202eb8bfba526d89e9698e2e08b1b",
+      "completion": "{\n  \"classifications\": [\n    {\n      \"statement\": \"$331.8 billion ($331,839 million)\",\n      \"reason\": \"The context provides segment revenues and growth percentages but does not state the full-year FY26 revenue amount of $331.8\u202fbillion, so the statement cannot be attributed to the given context.\",\n      \"attributed\": 0\n    }\n  ]\n}",
+      "finish_reason": "stop"
+    }
+  ],
+  "human_review": false,
+  "wall_seconds": 12.82800000000043
+}

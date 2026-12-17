@@ -1,0 +1,52 @@
+{
+  "id": "Q03",
+  "system": "v1_graph_end_to_end",
+  "metric": "factual_correctness",
+  "trace_sha256": "ee5d0be785ccd460ec687468528f1bdb659953f603cadc9185ef234db85be06d",
+  "score": 0.0,
+  "status": "scored",
+  "judge_calls": [
+    {
+      "status": "success",
+      "input_tokens": 400,
+      "output_tokens": 78,
+      "seconds": 0.6719999999986612,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "7247d97ff4d9effd94ada0564c0f07760245544f9c83a535e2742482d2a22b82",
+      "completion": "{\n  \"claims\": [\n    \"$12.7 billion was allocated for dividends and share repurchases.\"\n  ]\n}",
+      "finish_reason": "stop"
+    },
+    {
+      "status": "success",
+      "input_tokens": 542,
+      "output_tokens": 254,
+      "seconds": 2.063000000000102,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "e0136601d46ed2a1b8e8a1b92d690c9f574eb3e9070fea8ff53ce802662fd12d",
+      "completion": "{\n  \"claims\": [\n    \"There is insufficient evidence to determine how much Microsoft returned to shareholders in Q2 FY26.\",\n    \"The provided sources contain data regarding commercial bookings growth, commercial remaining performance obligation (RPO), Microsoft Cloud revenue and growth, Microsoft Cloud gross margin, and specific product revenue growth for Microsoft 365, LinkedIn, and Dynamics 365.\",\n    \"None of the tables or text in the provided context include data on shareholder returns such as dividends paid, share repurchases, or total capital returned to shareholders.\",\n    \"Therefore, the question cannot be answered using the verified facts provided.\"\n  ]\n}",
+      "finish_reason": "stop"
+    },
+    {
+      "status": "success",
+      "input_tokens": 1042,
+      "output_tokens": 98,
+      "seconds": 0.9060000000008586,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "3d8a487f5357b5027dcd898055e42c93991597d1fc600e0d27534dccc15c9967",
+      "completion": "{\n  \"statements\": [\n    {\n      \"statement\": \"$12.7 billion was allocated for dividends and share repurchases.\",\n      \"reason\": \"The context explicitly states that there is insufficient evidence and no data on shareholder returns such as dividends or share repurchases, so this amount cannot be inferred.\",\n      \"verdict\": 0\n    }\n  ]\n}",
+      "finish_reason": "stop"
+    },
+    {
+      "status": "success",
+      "input_tokens": 1002,
+      "output_tokens": 633,
+      "seconds": 2.1719999999986612,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "c8d0912af1870b3db8b94aa528d0b33797888ca4a4fc9329d4ccd7e7c7e77d19",
+      "completion": "{\n  \"statements\": [\n    {\n      \"statement\": \"There is insufficient evidence to determine how much Microsoft returned to shareholders in Q2 FY26.\",\n      \"reason\": \"The context provides a specific amount ($12.7 billion) for dividends and share repurchases, which constitutes evidence of shareholder returns, so the claim of insufficient evidence is not supported.\",\n      \"verdict\": 0\n    },\n    {\n      \"statement\": \"The provided sources contain data regarding commercial bookings growth, commercial remaining performance obligation (RPO), Microsoft Cloud revenue and growth, Microsoft Cloud gross margin, and specific product revenue growth for Microsoft 365, LinkedIn, and Dynamics 365.\",\n      \"reason\": \"The context only mentions a dollar amount for dividends and share repurchases and contains no information about bookings, RPO, cloud revenue, margins, or product revenue growth.\",\n      \"verdict\": 0\n    },\n    {\n      \"statement\": \"None of the tables or text in the provided context include data on shareholder returns such as dividends paid, share repurchases, or total capital returned to shareholders.\",\n      \"reason\": \"The context explicitly includes \\\"$12.7 billion in dividends and share repurchases,\\\" which is data on shareholder returns, contradicting the statement.\",\n      \"verdict\": 0\n    },\n    {\n      \"statement\": \"Therefore, the question cannot be answered using the verified facts provided.\",\n      \"reason\": \"Since the context provides a concrete figure for dividends and share repurchases, a question about shareholder returns can be answered; thus the statement is not supported by the context.\",\n      \"verdict\": 0\n    }\n  ]\n}",
+      "finish_reason": "stop"
+    }
+  ],
+  "human_review": false,
+  "wall_seconds": 28.218000000000757
+}

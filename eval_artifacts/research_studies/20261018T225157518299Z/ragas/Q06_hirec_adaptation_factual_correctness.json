@@ -1,0 +1,52 @@
+{
+  "id": "Q06",
+  "system": "hirec_adaptation",
+  "metric": "factual_correctness",
+  "trace_sha256": "0f40f47e194065ab2fcfdd74b9a8553b8d7ebd39adc2532b9b91c226376a53fb",
+  "score": 0.0,
+  "status": "scored",
+  "judge_calls": [
+    {
+      "status": "success",
+      "input_tokens": 426,
+      "output_tokens": 143,
+      "seconds": 0.7809999999999491,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "0bd316be5496d8175fb576683add3141e7c445ac33fb5e9a102c94c24698a66f",
+      "completion": "{\n  \"claims\": [\n    \"Q1 was 48.87%.\",\n    \"Q2 was 47.09%.\",\n    \"Q3 was 46.33%.\",\n    \"Q4 was 45.11%.\",\n    \"The percentages decrease each quarter.\"\n  ]\n}",
+      "finish_reason": "stop"
+    },
+    {
+      "status": "success",
+      "input_tokens": 764,
+      "output_tokens": 436,
+      "seconds": 1.844000000000051,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "81b77e5d64e693079ac1d18e2379b50d378cefe445786234847cdd466da6ca00",
+      "completion": "{\n  \"claims\": [\n    \"There is insufficient evidence to determine the operating margin for each quarter of Fiscal Year 2026 (FY26).\",\n    \"The provided context only includes financial data for the first two quarters of FY26 (Q1 and Q2) from Source 4.\",\n    \"Source 4 provides data for the three months ended December 31, 2025 (FY26 Q2) and the six months ended December 31, 2025 (FY26 H1).\",\n    \"Source 4 does not provide data for FY26 Q3 or Q4.\",\n    \"Source 4 does not explicitly list standalone figures for FY26 Q1 (three months ended September 30, 2025).\",\n    \"The operating margin for FY26 Q1 cannot be directly verified from the provided tables without performing a subtraction, which is not stated as a verified fact.\",\n    \"A complete trend analysis for the entire fiscal year cannot be performed because data for all four quarters of FY26 is not available.\",\n    \"FY26 Q2 revenue is $81,273 million.\"\n  ]\n}",
+      "finish_reason": "stop"
+    },
+    {
+      "status": "success",
+      "input_tokens": 1301,
+      "output_tokens": 325,
+      "seconds": 1.344000000000051,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "1254db2f2abdd41ce562f70aaaebc2ecccaab4fda970712be87bd561547094f0",
+      "completion": "{\n  \"statements\": [\n    {\n      \"statement\": \"Q1 was 48.87%.\",\n      \"reason\": \"The context does not provide any operating margin percentage for FY26 Q1, so this cannot be inferred.\",\n      \"verdict\": 0\n    },\n    {\n      \"statement\": \"Q2 was 47.09%.\",\n      \"reason\": \"The context does not include an operating margin percentage for FY26 Q2; only revenue is mentioned, so this cannot be inferred.\",\n      \"verdict\": 0\n    },\n    {\n      \"statement\": \"Q3 was 46.33%.\",\n      \"reason\": \"No data for FY26 Q3 is present in the context, thus the statement cannot be inferred.\",\n      \"verdict\": 0\n    },\n    {\n      \"statement\": \"Q4 was 45.11%.\",\n      \"reason\": \"The context provides no information about FY26 Q4 operating margin, so this cannot be inferred.\",\n      \"verdict\": 0\n    },\n    {\n      \"statement\": \"The percentages decrease each quarter.\",\n      \"reason\": \"Since the context does not supply any quarterly percentages, a trend of decreasing percentages cannot be established.\",\n      \"verdict\": 0\n    }\n  ]\n}",
+      "finish_reason": "stop"
+    },
+    {
+      "status": "success",
+      "input_tokens": 1129,
+      "output_tokens": 968,
+      "seconds": 2.780999999999949,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "956aba780aaac5701a4bbac7fc03331aca8a2b7930171afb252bdebc4c931948",
+      "completion": "{\n    \"statements\": [\n        {\n            \"statement\": \"There is insufficient evidence to determine the operating margin for each quarter of Fiscal Year 2026 (FY26).\",\n            \"reason\": \"The context provides operating margin percentages for all four quarters (Q1\u2013Q4), so evidence is sufficient.\",\n            \"verdict\": 0\n        },\n        {\n            \"statement\": \"The provided context only includes financial data for the first two quarters of FY26 (Q1 and Q2) from Source 4.\",\n            \"reason\": \"The context lists percentages for Q1, Q2, Q3, and Q4, not just the first two quarters.\",\n            \"verdict\": 0\n        },\n        {\n            \"statement\": \"Source 4 provides data for the three months ended December 31, 2025 (FY26 Q2) and the six months ended December 31, 2025 (FY26 H1).\",\n            \"reason\": \"The context does not mention Source 4 or any specific date ranges, so this cannot be inferred.\",\n            \"verdict\": 0\n        },\n        {\n            \"statement\": \"Source 4 does not provide data for FY26 Q3 or Q4.\",\n            \"reason\": \"There is no information about Source 4 in the context, so this cannot be inferred.\",\n            \"verdict\": 0\n        },\n        {\n            \"statement\": \"Source 4 does not explicitly list standalone figures for FY26 Q1 (three months ended September 30, 2025).\",\n            \"reason\": \"The context contains no reference to Source 4, making this statement unverifiable.\",\n            \"verdict\": 0\n        },\n        {\n            \"statement\": \"The operating margin for FY26 Q1 cannot be directly verified from the provided tables without performing a subtraction, which is not stated as a verified fact.\",\n            \"reason\": \"The context directly provides the operating margin for Q1 as 48.87%, so it can be verified without any subtraction.\",\n            \"verdict\": 0\n        },\n        {\n            \"statement\": \"A complete trend analysis for the entire fiscal year cannot be performed because data for all four quarters of FY26 is not available.\",\n            \"reason\": \"The context includes data for all four quarters (Q1\u2013Q4), so a trend analysis could be performed.\",\n            \"verdict\": 0\n        },\n        {\n            \"statement\": \"FY26 Q2 revenue is $81,273 million.\",\n            \"reason\": \"The context only provides percentage figures, not revenue amounts, so this cannot be inferred.\",\n            \"verdict\": 0\n        }\n    ]\n}",
+      "finish_reason": "stop"
+    }
+  ],
+  "human_review": false,
+  "wall_seconds": 28.609999999999673
+}

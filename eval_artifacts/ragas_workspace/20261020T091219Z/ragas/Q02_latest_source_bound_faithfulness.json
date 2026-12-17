@@ -1,0 +1,32 @@
+{
+  "id": "Q02",
+  "system": "latest_source_bound",
+  "metric": "faithfulness",
+  "trace_sha256": "22b8be02c28c6e1a990ae47b2da5e03939ea9e6c86f954a340827abe4b3be44c",
+  "score": 0.0,
+  "status": "scored",
+  "judge_calls": [
+    {
+      "status": "success",
+      "input_tokens": 462,
+      "output_tokens": 149,
+      "seconds": 0.6720000000004802,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "46f7a0943ad268e3e37c2840ae3c3f47b52100ff0d2c4107048506130e874f52",
+      "completion": "{\n  \"statements\": [\n    \"The responder cannot provide a reliable answer.\",\n    \"The generated answer could not be sufficiently validated against the retrieved evidence.\"\n  ]\n}",
+      "finish_reason": "stop"
+    },
+    {
+      "status": "success",
+      "input_tokens": 2614,
+      "output_tokens": 176,
+      "seconds": 0.8119999999998981,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "37c8af88c022a973b1f7c60004cc8e87820a93dcccfc8026a907ff7f6e94d993",
+      "completion": "{\n  \"statements\": [\n    {\n      \"statement\": \"The responder cannot provide a reliable answer.\",\n      \"reason\": \"The context provides financial data and does not contain any information about the responder's ability to provide a reliable answer, so this cannot be inferred.\",\n      \"verdict\": 0\n    },\n    {\n      \"statement\": \"The generated answer could not be sufficiently validated against the retrieved evidence.\",\n      \"reason\": \"The context contains no discussion of validation of generated answers, thus this statement cannot be inferred from the given information.\",\n      \"verdict\": 0\n    }\n  ]\n}",
+      "finish_reason": "stop"
+    }
+  ],
+  "human_review": false,
+  "wall_seconds": 25.467999999999847
+}

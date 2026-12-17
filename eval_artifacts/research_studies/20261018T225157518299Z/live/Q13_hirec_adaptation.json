@@ -1,0 +1,658 @@
+{
+  "id": "Q13",
+  "question": "What did management say about AI strategy or investment?",
+  "answer": "Based on the provided context, management highlighted several key aspects of Microsoft\u2019s AI strategy and investment:\n\n1.  **Core Business Priority:** Management stated that **AI innovation** is one of the company\u2019s three core business priorities (alongside security and quality), serving as their \"North Star\" to deliver on their mission.\n2.  **Financial Performance & Demand:** They noted that the AI platform shift is driving record performance, specifically citing that **Azure surpassed $75 billion in revenue** for the first time, up 34 percent, reflecting growing demand for their AI-enabled platform.\n3.  **Investment in Skills and Education:**\n    *   Microsoft launched **Microsoft Elevate**, an initiative uniting technology, skills, research, and philanthropy.\n    *   The company committed to investing **$4 billion in cash and AI cloud technology** over the next five years to support schools, community and technical colleges, and nonprofit organizations.\n    *   They aim to help **20 million people earn AI credentials** over the next two years through skilling initiatives.\n4.  **Internal Adoption (\"Customer Zero\"):** Management emphasized applying AI internally to reduce toil and improve workflow, creating a playbook to share with customers.\n5.  **Sustainability and Safety:** They are focused on making AI more sustainable by design (using platforms like Planetary Computer) and addressing risks related to abusive AI-generated content to protect users, particularly children.\n\nThese points are grounded in the FY25 Annual Report excerpts (Sources 1, 2, 4, 5, and 6).",
+  "abstained": false,
+  "sources": [
+    {
+      "chunk_id": "chk_81d1192896605f67",
+      "document_id": "msft_fy25_annual_annual",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "Fifty years after our founding, Microsoft is once again at the heart of a generational moment in technology as we find ourselves in the midst of the AI platform shift. More than any transformation before it, this generation of AI is radically changing every layer of the tech stack, and we are changing with it.\n\nWe must earn our permission to operate every day, in every country, every community, and every customer interaction. That's why we remain grounded in our mission: to empower every person and every organization on the planet to achieve more.\n\n# OUR PRIORITIES\n\nTo deliver on our mission, we remain focused on three core business priorities as our North Star: security, quality, and AI innovation.\n\nFinancially, it was a year of record performance. Revenue was $281.7 billion, up 15 percent. Operating income grew 17 percent to $128.5 billion. And Azure surpassed $75 billion in revenue for the first time, up 34 percent. These results reflect the growing demand for our platform and the trust customers are placing in us. We take neither for granted.",
+      "evidence_ids": [
+        "ev_abaa246b",
+        "ev_c12a0cc2",
+        "ev_cab37a8c",
+        "ev_cf0b21ba",
+        "ev_d1e2cddd"
+      ],
+      "section": null,
+      "page_start": 2,
+      "page_end": 2,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.684819819166048,
+      "dense_rank": 5,
+      "dense_score": 0.684819819166048,
+      "rrf_score": 0.015384615384615385,
+      "rank": 10,
+      "bm25_rank": null
+    },
+    {
+      "chunk_id": "chk_e99bc2d83f135ed7",
+      "document_id": "msft_fy25_annual_annual",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "\" Agent Mode gets to work deciding\n\nOur skilling initiatives will help 20 million people earn AI credentials over the next two years, from foundational fluency to advanced technical training. And to support our work with deeper research and policy insights, our new AI Economy Institute will explore how AI is reshaping education and work, helping us bridge the gap between technological innovation and societal impact.\n\nThis means that as we drive the AI economy, we are also providing the skills and opportunities for everyone to participate in it. That's why we launched Microsoft Elevate this year, an initiative that unites our technology, skills, research, and philanthropic investments, so AI can benefit every classroom, community, and cause. Over the next five years, we will invest $4 billion in cash and AI cloud technology to schools, community and technical colleges, and nonprofit organizations. And we will partner with organizations like UNICEF, Code.org, and more to extend AI skilling opportunities to people around the globe.",
+      "evidence_ids": [
+        "ev_283b8ff1",
+        "ev_369d8b66",
+        "ev_6f7f548d"
+      ],
+      "section": null,
+      "page_start": 4,
+      "page_end": 4,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.724506421357777,
+      "dense_rank": 2,
+      "dense_score": 0.724506421357777,
+      "rrf_score": 0.016129032258064516,
+      "rank": 4,
+      "bm25_rank": null
+    },
+    {
+      "chunk_id": "chk_349fb57c25eb614a",
+      "document_id": "msft_fy26_q4_earnings",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "Microsoft (Nasdaq \"MSFT\" @microsoft) creates platforms and tools powered by AI to deliver innovative solutions that meet the evolving needs of our customers. The technology company is committed to making AI available broadly and doing so responsibly, with a mission to empower every person and every organization on the planet to achieve more.\n\n# Selected Product and Service Information Constant Currency Reconciliation\n\ndevelopment, delivery, and maintenance of competitive cloud-based and AI products and services that achieve broad customer adoption and sustainable revenue growth;\n\n# About Microsoft\n\nsignificant investments in products and services that may not achieve expected returns;\n\nsubstantial investments in cloud and AI strategy that depend on customer demand, technological developments, competitive dynamics, and regulatory condition;\n\n# Forward-Looking Statements\n\nThree Months Ended June 30,\n\nintense competition in all of our markets that could adversely affect our results of operations;",
+      "evidence_ids": [
+        "ev_50f39a19",
+        "ev_5a889d56",
+        "ev_736d06ba",
+        "ev_95f9d605",
+        "ev_ac8ed071",
+        "ev_c51fae3c",
+        "ev_c9559c10",
+        "ev_cdf88c0f",
+        "ev_d3e410cb"
+      ],
+      "section": null,
+      "page_start": 5,
+      "page_end": 5,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.670287191867833,
+      "dense_rank": 14,
+      "dense_score": 0.670287191867833,
+      "bm25_rank": 1,
+      "rrf_score": 0.03289765175011077,
+      "rank": 1
+    },
+    {
+      "chunk_id": "chk_817ccd2ed5ee5da3",
+      "document_id": "msft_fy25_annual_annual",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "Striking this balance is hard work, and few companies over the years have been able to do it. To succeed, we must continue to think in decades but execute in quarters, approaching each day with the humility and curiosity required to continuously improve, while being guided by our bold vision for the future.\n\nBut it is not some far off vision-we are already seeing what's possible when AI reaches the frontlines of human potential, helping small businesses become more productive, multinationals more competitive, nonprofits more effective, governments more efficient, and improving healthcare and education outcomes.",
+      "evidence_ids": [
+        "ev_d4fb6ce1",
+        "ev_e1ce7150"
+      ],
+      "section": null,
+      "page_start": 2,
+      "page_end": 2,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.73929107189179,
+      "dense_rank": 1,
+      "dense_score": 0.73929107189179,
+      "rrf_score": 0.01639344262295082,
+      "rank": 2,
+      "bm25_rank": null
+    },
+    {
+      "chunk_id": "chk_ea706a6cbf82cbad",
+      "document_id": "msft_fy25_annual_annual",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "Our growth mindset is essential to our ability to continue leading this AI era. It enables us to innovate both within Microsoft and with those we serve. We must be learn-it-alls, willing to experiment, guided by evaluations, and committed to continuous improvement. I am continually impressed by how our people do just that.\n\nWe are focused on being Customer Zero, applying AI to reduce toil and improve flow in our own work while creating a playbook we can share with the world.\n\n**\n\nMaking progress on these commitments takes time. But here, too-we are guided by a bold vision, thinking in decades and executing in quarters.\n\nAnother key component of earning trust is contributing to a safer online ecosystem, including protecting those who use our services from illegal and harmful content and conduct. We continue to take new steps to advance safety, especially for children, while balancing our commitments to free expression and privacy. Over the past year, we've focused on addressing risks related to abusive AI-generated content and partnered with StopNCII.org to detect victim-reported imagery in Bing. Discussion & Analysis",
+      "evidence_ids": [
+        "ev_4ad7383c",
+        "ev_5e5b302c",
+        "ev_646e4f5b",
+        "ev_89ef3733",
+        "ev_9fc27768"
+      ],
+      "section": null,
+      "page_start": 5,
+      "page_end": 5,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.716494875163157,
+      "dense_rank": 3,
+      "dense_score": 0.716494875163157,
+      "rrf_score": 0.015873015873015872,
+      "rank": 6,
+      "bm25_rank": null
+    },
+    {
+      "chunk_id": "chk_9e5246b619153a7c",
+      "document_id": "msft_fy25_annual_annual",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "In July, after we reported our earnings results-including surpassing $75 billion in annual Azure revenue for the first time-I shared a reflection with all employees. Fifteen years ago, when we set out on our cloud journey, we had a bold vision, and we persisted through all the ups and downs.\n\nWe're also embracing a new way of working-one that expands job scopes, reduces handoffs, and gives teams tools to scale productivity in nonlinear ways. This isn't just about driving efficiency. It's about empowering our people to dream bigger and get to \"job complete\" faster, with less friction and greater impact than ever before.\n\nWe are learning how to make AI more sustainable by design and improve AI-powered solutions. Platforms like our Planetary Computer and our AI for Good Lab are helping us find new ways to address the world's most pressing challenges.",
+      "evidence_ids": [
+        "ev_b11e21ed",
+        "ev_c6129479",
+        "ev_dc6980e9"
+      ],
+      "section": null,
+      "page_start": 5,
+      "page_end": 5,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.710021478535026,
+      "dense_rank": 4,
+      "dense_score": 0.710021478535026,
+      "rrf_score": 0.015625,
+      "rank": 8,
+      "bm25_rank": null
+    }
+  ],
+  "system": "hirec_adaptation",
+  "faithful_paper_reproduction": false,
+  "rounds": [
+    {
+      "iteration": 1,
+      "retrieval": {
+        "query": "management AI strategy investment",
+        "selected_documents": [
+          "msft_fy26_q4_earnings",
+          "msft_fy26_q1_earnings",
+          "msft_fy25_annual_annual",
+          "msft_fy25_q2_earnings",
+          "msft_fy25_q3_earnings"
+        ]
+      },
+      "candidate_chunk_ids": [
+        "chk_349fb57c25eb614a",
+        "chk_817ccd2ed5ee5da3",
+        "chk_f2e19a2128ca9603",
+        "chk_e99bc2d83f135ed7",
+        "chk_67cfdcc685885613",
+        "chk_ea706a6cbf82cbad",
+        "chk_b8518d93fdbfdf36",
+        "chk_9e5246b619153a7c",
+        "chk_ab11fdaeffed7e1d",
+        "chk_81d1192896605f67"
+      ],
+      "selected_chunk_ids": [
+        "chk_81d1192896605f67",
+        "chk_e99bc2d83f135ed7",
+        "chk_349fb57c25eb614a",
+        "chk_817ccd2ed5ee5da3",
+        "chk_ea706a6cbf82cbad",
+        "chk_9e5246b619153a7c"
+      ],
+      "decision": {
+        "selected_source_numbers": [
+          10,
+          4,
+          1,
+          2,
+          6,
+          8
+        ],
+        "is_answerable": true,
+        "missing_information": "",
+        "complementary_query": ""
+      }
+    }
+  ],
+  "retrieved_candidates": [
+    {
+      "chunk_id": "chk_349fb57c25eb614a",
+      "document_id": "msft_fy26_q4_earnings",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "Microsoft (Nasdaq \"MSFT\" @microsoft) creates platforms and tools powered by AI to deliver innovative solutions that meet the evolving needs of our customers. The technology company is committed to making AI available broadly and doing so responsibly, with a mission to empower every person and every organization on the planet to achieve more.\n\n# Selected Product and Service Information Constant Currency Reconciliation\n\ndevelopment, delivery, and maintenance of competitive cloud-based and AI products and services that achieve broad customer adoption and sustainable revenue growth;\n\n# About Microsoft\n\nsignificant investments in products and services that may not achieve expected returns;\n\nsubstantial investments in cloud and AI strategy that depend on customer demand, technological developments, competitive dynamics, and regulatory condition;\n\n# Forward-Looking Statements\n\nThree Months Ended June 30,\n\nintense competition in all of our markets that could adversely affect our results of operations;",
+      "evidence_ids": [
+        "ev_50f39a19",
+        "ev_5a889d56",
+        "ev_736d06ba",
+        "ev_95f9d605",
+        "ev_ac8ed071",
+        "ev_c51fae3c",
+        "ev_c9559c10",
+        "ev_cdf88c0f",
+        "ev_d3e410cb"
+      ],
+      "section": null,
+      "page_start": 5,
+      "page_end": 5,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.670287191867833,
+      "dense_rank": 14,
+      "dense_score": 0.670287191867833,
+      "bm25_rank": 1,
+      "rrf_score": 0.03289765175011077,
+      "rank": 1
+    },
+    {
+      "chunk_id": "chk_817ccd2ed5ee5da3",
+      "document_id": "msft_fy25_annual_annual",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "Striking this balance is hard work, and few companies over the years have been able to do it. To succeed, we must continue to think in decades but execute in quarters, approaching each day with the humility and curiosity required to continuously improve, while being guided by our bold vision for the future.\n\nBut it is not some far off vision-we are already seeing what's possible when AI reaches the frontlines of human potential, helping small businesses become more productive, multinationals more competitive, nonprofits more effective, governments more efficient, and improving healthcare and education outcomes.",
+      "evidence_ids": [
+        "ev_d4fb6ce1",
+        "ev_e1ce7150"
+      ],
+      "section": null,
+      "page_start": 2,
+      "page_end": 2,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.73929107189179,
+      "dense_rank": 1,
+      "dense_score": 0.73929107189179,
+      "rrf_score": 0.01639344262295082,
+      "rank": 2,
+      "bm25_rank": null
+    },
+    {
+      "chunk_id": "chk_f2e19a2128ca9603",
+      "document_id": "msft_fy25_q2_earnings",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "Support for AI marketplace apps\n\n# Company\n\nMicrosoft AI\n\nSoftware companies\n\nCompany news",
+      "evidence_ids": [
+        "ev_81ece17b",
+        "ev_897cc153",
+        "ev_9bbbb263",
+        "ev_9d520795",
+        "ev_a2f14458"
+      ],
+      "section": null,
+      "page_start": 9,
+      "page_end": 9,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.679169199367666,
+      "dense_rank": 8,
+      "dense_score": 0.679169199367666,
+      "rrf_score": 0.016176470588235296,
+      "rank": 3,
+      "bm25_rank": null
+    },
+    {
+      "chunk_id": "chk_e99bc2d83f135ed7",
+      "document_id": "msft_fy25_annual_annual",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "\" Agent Mode gets to work deciding\n\nOur skilling initiatives will help 20 million people earn AI credentials over the next two years, from foundational fluency to advanced technical training. And to support our work with deeper research and policy insights, our new AI Economy Institute will explore how AI is reshaping education and work, helping us bridge the gap between technological innovation and societal impact.\n\nThis means that as we drive the AI economy, we are also providing the skills and opportunities for everyone to participate in it. That's why we launched Microsoft Elevate this year, an initiative that unites our technology, skills, research, and philanthropic investments, so AI can benefit every classroom, community, and cause. Over the next five years, we will invest $4 billion in cash and AI cloud technology to schools, community and technical colleges, and nonprofit organizations. And we will partner with organizations like UNICEF, Code.org, and more to extend AI skilling opportunities to people around the globe.",
+      "evidence_ids": [
+        "ev_283b8ff1",
+        "ev_369d8b66",
+        "ev_6f7f548d"
+      ],
+      "section": null,
+      "page_start": 4,
+      "page_end": 4,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.724506421357777,
+      "dense_rank": 2,
+      "dense_score": 0.724506421357777,
+      "rrf_score": 0.016129032258064516,
+      "rank": 4,
+      "bm25_rank": null
+    },
+    {
+      "chunk_id": "chk_67cfdcc685885613",
+      "document_id": "msft_fy25_annual_annual",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "Our consolidated financial statements and accompanying notes are prepared in accordance with GAAP. Preparing consolidated financial statements requires management to make estimates and assumptions that affect the reported amounts of assets, liabilities, revenue, and expenses. Critical accounting estimates are those estimates that involve a significant level of estimation uncertainty and could have a material impact on our financial condition or results of operations. We have critical accounting estimates in the areas of revenue recognition, impairment of investment securities, goodwill, research and development costs, legal and other contingencies, and income taxes.\n\nRefer to Note 1 - Accounting Policies of the Notes to Financial Statements.\n\nImpairment of Investment Securities",
+      "evidence_ids": [
+        "ev_1f3645f8",
+        "ev_2dc6bbc3",
+        "ev_2e17ce97"
+      ],
+      "page_start": 32,
+      "page_end": 32,
+      "section": null,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "bm25_score": 6.962577427587272,
+      "bm25_rank": 2,
+      "rrf_score": 0.016129032258064516,
+      "rank": 5,
+      "dense_rank": null
+    },
+    {
+      "chunk_id": "chk_ea706a6cbf82cbad",
+      "document_id": "msft_fy25_annual_annual",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "Our growth mindset is essential to our ability to continue leading this AI era. It enables us to innovate both within Microsoft and with those we serve. We must be learn-it-alls, willing to experiment, guided by evaluations, and committed to continuous improvement. I am continually impressed by how our people do just that.\n\nWe are focused on being Customer Zero, applying AI to reduce toil and improve flow in our own work while creating a playbook we can share with the world.\n\n**\n\nMaking progress on these commitments takes time. But here, too-we are guided by a bold vision, thinking in decades and executing in quarters.\n\nAnother key component of earning trust is contributing to a safer online ecosystem, including protecting those who use our services from illegal and harmful content and conduct. We continue to take new steps to advance safety, especially for children, while balancing our commitments to free expression and privacy. Over the past year, we've focused on addressing risks related to abusive AI-generated content and partnered with StopNCII.org to detect victim-reported imagery in Bing. Discussion & Analysis",
+      "evidence_ids": [
+        "ev_4ad7383c",
+        "ev_5e5b302c",
+        "ev_646e4f5b",
+        "ev_89ef3733",
+        "ev_9fc27768"
+      ],
+      "section": null,
+      "page_start": 5,
+      "page_end": 5,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.716494875163157,
+      "dense_rank": 3,
+      "dense_score": 0.716494875163157,
+      "rrf_score": 0.015873015873015872,
+      "rank": 6,
+      "bm25_rank": null
+    },
+    {
+      "chunk_id": "chk_b8518d93fdbfdf36",
+      "document_id": "msft_fy25_annual_annual",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "# Investment Components\n\nThe components of investments were as follows:",
+      "evidence_ids": [
+        "ev_9b7e1a05",
+        "ev_b4ac558a"
+      ],
+      "page_start": 49,
+      "page_end": 49,
+      "section": null,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "bm25_score": 5.559391060008785,
+      "bm25_rank": 3,
+      "rrf_score": 0.015873015873015872,
+      "rank": 7,
+      "dense_rank": null
+    },
+    {
+      "chunk_id": "chk_9e5246b619153a7c",
+      "document_id": "msft_fy25_annual_annual",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "In July, after we reported our earnings results-including surpassing $75 billion in annual Azure revenue for the first time-I shared a reflection with all employees. Fifteen years ago, when we set out on our cloud journey, we had a bold vision, and we persisted through all the ups and downs.\n\nWe're also embracing a new way of working-one that expands job scopes, reduces handoffs, and gives teams tools to scale productivity in nonlinear ways. This isn't just about driving efficiency. It's about empowering our people to dream bigger and get to \"job complete\" faster, with less friction and greater impact than ever before.\n\nWe are learning how to make AI more sustainable by design and improve AI-powered solutions. Platforms like our Planetary Computer and our AI for Good Lab are helping us find new ways to address the world's most pressing challenges.",
+      "evidence_ids": [
+        "ev_b11e21ed",
+        "ev_c6129479",
+        "ev_dc6980e9"
+      ],
+      "section": null,
+      "page_start": 5,
+      "page_end": 5,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.710021478535026,
+      "dense_rank": 4,
+      "dense_score": 0.710021478535026,
+      "rrf_score": 0.015625,
+      "rank": 8,
+      "bm25_rank": null
+    },
+    {
+      "chunk_id": "chk_ab11fdaeffed7e1d",
+      "document_id": "msft_fy25_annual_annual",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "This report includes estimates, projections, statements relating to our business plans, objectives, and expected operating results that are \"forward-looking statements\" within the meaning of the Private Securities Litigation Reform Act of 1995, Section 27A of the Securities Act of 1933, and Section 21E of the Securities Exchange Act of 1934. Forward-looking statements may appear throughout this report, including the following sections: \"Business\" , and \"Management's Discussion and Analysis of Financial Condition and Results of Operations\" . These forward-looking statements generally are identified by the words \"believe, \" \"project, \" \"expect, \" \"anticipate, \" \"estimate, \" \"intend, \" \"strategy, \" \"future, \" \"opportunity, \" \"plan, \" \"may, \" \"should, \" \"will, \" \"would, \" \"will be, \" \"will continue, \" \"will likely result, \" and similar expressions. Forward-looking statements are based on current expectations and assumptions that are subject to risks and uncertainties that may cause actual results to differ materially. We describe risks and uncertainties that could cause actual results and events to differ materially in \"Risk Factors,\n\nCOMPARISON OF 5 YEAR CUMULATIVE TOTAL RETURN*",
+      "evidence_ids": [
+        "ev_a531e559",
+        "ev_ab2a8e81"
+      ],
+      "page_start": 8,
+      "page_end": 8,
+      "section": null,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "bm25_score": 5.536419862801352,
+      "bm25_rank": 4,
+      "rrf_score": 0.015625,
+      "rank": 9,
+      "dense_rank": null
+    },
+    {
+      "chunk_id": "chk_81d1192896605f67",
+      "document_id": "msft_fy25_annual_annual",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "Fifty years after our founding, Microsoft is once again at the heart of a generational moment in technology as we find ourselves in the midst of the AI platform shift. More than any transformation before it, this generation of AI is radically changing every layer of the tech stack, and we are changing with it.\n\nWe must earn our permission to operate every day, in every country, every community, and every customer interaction. That's why we remain grounded in our mission: to empower every person and every organization on the planet to achieve more.\n\n# OUR PRIORITIES\n\nTo deliver on our mission, we remain focused on three core business priorities as our North Star: security, quality, and AI innovation.\n\nFinancially, it was a year of record performance. Revenue was $281.7 billion, up 15 percent. Operating income grew 17 percent to $128.5 billion. And Azure surpassed $75 billion in revenue for the first time, up 34 percent. These results reflect the growing demand for our platform and the trust customers are placing in us. We take neither for granted.",
+      "evidence_ids": [
+        "ev_abaa246b",
+        "ev_c12a0cc2",
+        "ev_cab37a8c",
+        "ev_cf0b21ba",
+        "ev_d1e2cddd"
+      ],
+      "section": null,
+      "page_start": 2,
+      "page_end": 2,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.684819819166048,
+      "dense_rank": 5,
+      "dense_score": 0.684819819166048,
+      "rrf_score": 0.015384615384615385,
+      "rank": 10,
+      "bm25_rank": null
+    },
+    {
+      "chunk_id": "chk_d3ab5d973dcd4d85",
+      "document_id": "msft_fy25_annual_annual",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "With QEI, we created frameworks that increase accountability and accelerate progress against our engineering objectives to ensure we deliver durable, high quality-experiences at global scale. This includes improvements to change management, incident management, platform resiliency, and service health.\n\nWe rolled out a major update to Microsoft 365 Copilot this spring, bringing together chat, search, create, notebooks, and role-specific agents like Analyst and Researcher into a single experience. And earlier this month, we announced Agent Mode, which allows you to start with a simple prompt and then work iteratively with Copilot-steering it as it orchestrates multistep tasks to deliver high-quality Office documents, spreadsheets, and presentations.\n\nOur Copilot family of products is helping people thrive at home, at school, and at work. This year, we surpassed 100 million monthly active users across both commercial and consumer.\n\n# Our Cloud and AI infrastructure\n\n# Annual Report 2025\n\nIn data and analytics, Microsoft Fabric is becoming the unified platform for the AI era. It is now our fastestgrowing analytics product ever, with 25,000 paid customers. OneLake spans all databases and clouds, including Power BI semantic models, making it the best foundation for building enterprise AI applications.",
+      "evidence_ids": [
+        "ev_3da4ab96",
+        "ev_6563e600",
+        "ev_7bcb1870",
+        "ev_7c53c7a3",
+        "ev_90d4f575",
+        "ev_9c87c9f1"
+      ],
+      "page_start": 3,
+      "page_end": 3,
+      "section": null,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "bm25_score": 5.082862604006064,
+      "bm25_rank": 5,
+      "rrf_score": 0.015384615384615385,
+      "rank": 11,
+      "dense_rank": null
+    },
+    {
+      "chunk_id": "chk_ac992aba9c84400f",
+      "document_id": "msft_fy25_annual_annual",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "Create more personal computing to enable users to interact with technology in more intuitive, engaging, and dynamic ways.\n\nBuild the intelligent cloud and intelligent edge platform to provide a foundation for our customers'\n\nTransforming the workplace to deliver new, modern, modular business applications, drive deeper insights, and improve how people communicate, collaborate, learn, work, and interact with one another.\n\n# OPERATING SEGMENTS\n\n# Commitment to Sustainability\n\nInventing new gaming experiences that bring people together around their shared love for games on any device and pushing the boundaries of innovation with console and PC gaming.\n\nProviding training on generative AI and greater access to digital learning and resources through skilling programs and initiatives, grants, and LinkedIn learning pathways.\n\nLeveraging Windows to fuel our cloud business, grow our share of the PC market, and drive increased engagement with our services like Microsoft Edge, Bing, Copilot, Microsoft Teams, Microsoft 365 Consumer, Xbox Game Pass, and more.\n\nOur future growth depends on our ability to transcend current product category definitions, business models, and sales motions.\n\nDiscussion & Analysis",
+      "evidence_ids": [
+        "ev_4adcf2a2",
+        "ev_509a4f08",
+        "ev_6472e02a",
+        "ev_78f14be5",
+        "ev_7fb193fb",
+        "ev_923056d8",
+        "ev_b0d7cb62",
+        "ev_b18de8c3",
+        "ev_c2440daf",
+        "ev_ce1666e4"
+      ],
+      "section": null,
+      "page_start": 10,
+      "page_end": 10,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.684781115340062,
+      "dense_rank": 6,
+      "dense_score": 0.684781115340062,
+      "rrf_score": 0.015151515151515152,
+      "rank": 12,
+      "bm25_rank": null
+    },
+    {
+      "chunk_id": "chk_452b7f61a93012dd",
+      "document_id": "msft_fy25_annual_annual",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "The outcomes of legal proceedings and claims brought against us are subject to significant uncertainty. An estimated loss from a loss contingency such as a legal proceeding or claim is accrued by a charge to income if it is probable that an asset has been impaired or a liability has been incurred and the amount of the loss can be reasonably estimated. In determining whether a loss should be accrued we evaluate, among other factors, the degree of probability of an unfavorable outcome and the ability to make a reasonable estimate of the amount of loss. Changes in these factors could materially impact our consolidated financial statements.\n\n# Research and Development Costs\n\nEquity investments without readily determinable fair values are written down to fair value if a qualitative assessment indicates that the investment is impaired and the fair value of the investment is less than carrying value. We perform a qualitative assessment on a periodic basis. We are required to estimate the fair value of the investment to determine the amount of the impairment loss. Once an investment is determined to be impaired, an impairment charge is recorded in other income (expense), net.\n\n# Goodwill\n\n# If we have plans to sell the security or it is more likely than not that we will be required to sell the security Annual Report 2025\n\nbefore recovery, then a decline in fair value below cost is recorded as an impairment charge in other income (expense), net and a new cost basis in the investment is established. If market, industry, and/or investee conditions deteriorate, we may incur future impairments. Discussion & Analysis",
+      "evidence_ids": [
+        "ev_35ba2999",
+        "ev_3c31c4c2",
+        "ev_4f6f1275",
+        "ev_50df209a",
+        "ev_808c8bbb",
+        "ev_9cace66e"
+      ],
+      "page_start": 33,
+      "page_end": 33,
+      "section": null,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "bm25_score": 5.0424708220473535,
+      "bm25_rank": 6,
+      "rrf_score": 0.015151515151515152,
+      "rank": 13,
+      "dense_rank": null
+    },
+    {
+      "chunk_id": "chk_7fe96358efd9df4e",
+      "document_id": "msft_fy25_annual_annual",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "As a multinational company, we remain dedicated to creating jobs, promoting economic opportunities, and strengthening cybersecurity, digital stability, sovereignty, and resilience globally. In Europe, we announced five commitments to strengthen digital stability this year. They start with an expansion of our cloud and AI infrastructure, so every country can compete in the global economy. And they include a promise to uphold Europe's digital resilience regardless of geopolitical and trade volatility.\n\nwhich formulas to use, producing new sheets, and creating data visualizations. It's pretty remarkable. Discussion & Analysis\n\nMore broadly, we continue to expand our reach with consumers. LinkedIn is now home to 1.2 billion members, and we are bringing AI agents into the core workflows of sales, hiring, and learning. And across gaming, we have 500 million monthly active users across platforms and devices.\n\n# OUR CULTURE\n\nOur employees also continue to find ways to bring their purpose and passion to the causes and communities they care deeply about. This year, they volunteered over 1.2 million hours and gave $263 million (including company match) to 37,000 nonprofit organizations in 110 countries.",
+      "evidence_ids": [
+        "ev_da7eed56",
+        "ev_eb629c1a",
+        "ev_f0edd2b2",
+        "ev_1510fdae",
+        "ev_211e62f3"
+      ],
+      "section": null,
+      "page_start": 4,
+      "page_end": 5,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.683965742588048,
+      "dense_rank": 7,
+      "dense_score": 0.683965742588048,
+      "rrf_score": 0.014925373134328358,
+      "rank": 14,
+      "bm25_rank": null
+    },
+    {
+      "chunk_id": "chk_2bf01f2630629505",
+      "document_id": "msft_fy25_annual_annual",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "Our database, business intelligence, and data warehousing solutions offerings compete with products from providers in the data and analytics industry. Our system management solutions compete with server management and server virtualization platform providers. Our products for software developers compete against offerings from major technology providers, as well as open source alternatives.\n\nEnterprise and partner services, including Enterprise Support Services, Industry Solutions, Nuance professional services, Microsoft Partner Network, and Learning Experience, assist customers in developing, deploying, and managing Microsoft server solutions, Microsoft desktop solutions, and Nuance conversational AI and ambient intelligent solutions, along with providing training and certification to developers and IT professionals on various Microsoft products.",
+      "evidence_ids": [
+        "ev_13c8af66",
+        "ev_51ea63c9"
+      ],
+      "page_start": 13,
+      "page_end": 13,
+      "section": null,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "bm25_score": 5.0181793059181174,
+      "bm25_rank": 7,
+      "rrf_score": 0.014925373134328358,
+      "rank": 15,
+      "dense_rank": null
+    }
+  ],
+  "usage": {
+    "calls": [
+      {
+        "stage": "hirec_retrieve",
+        "provider": "groq",
+        "model": "qwen/qwen3.8-27b",
+        "status": "success",
+        "seconds": 0.16458899999997811,
+        "input_tokens": 54,
+        "output_tokens": 5,
+        "cached_input_tokens": null
+      },
+      {
+        "stage": "hirec_curate",
+        "provider": "groq",
+        "model": "qwen/qwen3.8-27b",
+        "status": "success",
+        "seconds": 61.26311519999945,
+        "input_tokens": 2469,
+        "output_tokens": 69,
+        "cached_input_tokens": null
+      },
+      {
+        "stage": "generate",
+        "provider": "groq",
+        "model": "qwen/qwen3.8-27b",
+        "status": "success",
+        "seconds": 62.988365299999714,
+        "input_tokens": 1783,
+        "output_tokens": 330,
+        "cached_input_tokens": null
+      }
+    ],
+    "api_attempts": 3,
+    "token_usage_complete": true,
+    "input_tokens": 4306,
+    "output_tokens": 404,
+    "wall_seconds": 125.55646400000023,
+    "cost_usd": null,
+    "cost_status": "requires_versioned_price_schedule"
+  },
+  "latency_seconds": 125.55662130000019,
+  "quota_wait_seconds": 122.65599999999995,
+  "service_latency_excluding_quota_wait_seconds": 2.900621300000239,
+  "model_call_budget_used": 3,
+  "review_status": "pending_human_review",
+  "standard_list_price_estimate_usd": 0.0050608
+}

@@ -1,0 +1,22 @@
+{
+  "id": "Q02",
+  "system": "hirec_adaptation",
+  "metric": "context_recall",
+  "trace_sha256": "e23a540d9ac3d2886e6449f972523838e348762c335d9611710db1275c068895",
+  "score": 1.0,
+  "status": "scored",
+  "judge_calls": [
+    {
+      "status": "success",
+      "input_tokens": 1644,
+      "output_tokens": 152,
+      "seconds": 0.9070000000001528,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "8299a775c8db72e8c16eda18403eba78f4e6955842308387d4cef4c37b95755a",
+      "completion": "{\n  \"classifications\": [\n    {\n      \"statement\": \"$38.458 billion ($38,458 million)\",\n      \"reason\": \"The context provides the 2025 reported GAAP net income as $38,458 million, which equals $38.458 billion, matching the statement.\",\n      \"attributed\": 1\n    }\n  ]\n}",
+      "finish_reason": "stop"
+    }
+  ],
+  "human_review": false,
+  "wall_seconds": 12.875
+}

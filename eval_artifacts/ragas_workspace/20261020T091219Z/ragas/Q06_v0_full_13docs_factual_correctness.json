@@ -1,0 +1,48 @@
+{
+  "id": "Q06",
+  "system": "v0_full_13docs",
+  "metric": "factual_correctness",
+  "trace_sha256": "706b34261935fcf8acc76b9d776bda6eddf4d654a63f0bba294b8bbaf4695f3d",
+  "score": null,
+  "status": "error",
+  "judge_calls": [
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    },
+    {
+      "status": "success",
+      "input_tokens": 502,
+      "output_tokens": 267,
+      "seconds": 1.3430000000007567,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "4ef794cfe33230861ee7958d3e856b8f21cd886af6b750b5ad3d82fc93048373",
+      "completion": "{\n  \"claims\": [\n    \"The information is not available in the uploaded documents.\",\n    \"The provided context contains the Fiscal Year 2026 total operating income ($155.2 billion) and revenue ($331.8 billion) from the FY26 Q4 Press Release.\",\n    \"The provided context does not provide the quarterly operating income or revenue figures required to calculate the operating margin for each individual quarter of FY26.\",\n    \"The FY25 Annual Report provides data for FY25, not FY26.\",\n    \"The quarterly operating margins and their trend cannot be determined from the provided text.\"\n  ]\n}",
+      "finish_reason": "stop"
+    },
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    },
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    },
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    },
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    }
+  ],
+  "human_review": false,
+  "error_class": "RateLimitError",
+  "wall_seconds": 120.32799999999952
+}

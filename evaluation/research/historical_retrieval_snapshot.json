@@ -1,0 +1,47 @@
+{
+  "provenance": "User-supplied historical relaxed source-matching table, preserved on 2026-10-20; not recomputed from current traces.",
+  "answerable_questions": 17,
+  "status": "provisional historical snapshot",
+  "rows": [
+    [
+      "V0 \u2014 13 docs",
+      "0.0%",
+      "58.8%",
+      "82.4%",
+      "94.1%",
+      "0.252"
+    ],
+    [
+      "Earlier V1 \u2014 hybrid + CE\u00b9",
+      "29.4%",
+      "76.5%",
+      "94.1%",
+      "100%",
+      "0.519"
+    ],
+    [
+      "V1 \u2014 hybrid, CE removed",
+      "52.9%",
+      "82.4%",
+      "88.2%",
+      "94.1%",
+      "0.639"
+    ],
+    [
+      "V1 \u2014 hybrid + graph, before fixes",
+      "47.1%",
+      "94.1%",
+      "100%",
+      "100%",
+      "0.674"
+    ],
+    [
+      "V1-R \u2014 hybrid + graph, no CE",
+      "58.8%",
+      "88.2%",
+      "100%",
+      "100%",
+      "0.713"
+    ]
+  ]
+}

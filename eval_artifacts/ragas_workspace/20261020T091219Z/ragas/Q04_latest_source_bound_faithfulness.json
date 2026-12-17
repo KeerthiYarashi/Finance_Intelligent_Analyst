@@ -1,0 +1,43 @@
+{
+  "id": "Q04",
+  "system": "latest_source_bound",
+  "metric": "faithfulness",
+  "trace_sha256": "61454f923c4785196375895574dfbaf36ce8bf1e76b09ce1d5f5c7b6268df5c6",
+  "score": null,
+  "status": "error",
+  "judge_calls": [
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    },
+    {
+      "status": "success",
+      "input_tokens": 459,
+      "output_tokens": 100,
+      "seconds": 60.82899999999972,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "6128c84d0c47f2fe2c1d2d55bd75b53deff8a182e796c7595a987629549096e5",
+      "completion": "{\n  \"statements\": [\n    \"The responder cannot provide a reliable answer because the available evidence does not sufficiently support the requested claim.\"\n  ]\n}",
+      "finish_reason": "stop"
+    },
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    },
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    },
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    }
+  ],
+  "human_review": false,
+  "error_class": "RateLimitError",
+  "wall_seconds": 193.3130000000001
+}

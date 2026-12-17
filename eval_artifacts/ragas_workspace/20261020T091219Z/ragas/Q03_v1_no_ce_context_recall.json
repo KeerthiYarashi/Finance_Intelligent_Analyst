@@ -1,0 +1,22 @@
+{
+  "id": "Q03",
+  "system": "v1_no_ce",
+  "metric": "context_recall",
+  "trace_sha256": "de14a45b4650023fce798539c5251c4c0beb68c4af7a90aa6018d11f5dcc240a",
+  "score": 0.0,
+  "status": "scored",
+  "judge_calls": [
+    {
+      "status": "success",
+      "input_tokens": 1947,
+      "output_tokens": 125,
+      "seconds": 0.7039999999997235,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "21c85de989330753afc7084bd9e394b88a9538990cf8a72767f7851bd884dd13",
+      "completion": "{\n  \"classifications\": [\n    {\n      \"statement\": \"$12.7 billion in dividends and share repurchases\",\n      \"reason\": \"The provided context contains financial metrics tables but does not mention any dividend or share repurchase amounts for FY26 Q2.\",\n      \"attributed\": 0\n    }\n  ]\n}",
+      "finish_reason": "stop"
+    }
+  ],
+  "human_review": false,
+  "wall_seconds": 12.67200000000048
+}

@@ -1,0 +1,320 @@
+{
+  "question_id": "q016",
+  "phase": "phase9",
+  "retrieval_mode": "hybrid",
+  "expected_evidence_ids": [
+    "ev_0303c694"
+  ],
+  "ranked_chunks": [
+    {
+      "rank": 1,
+      "chunk_id": "chk_dc24a837076d61c1",
+      "document_id": "msft_fy26_q4_investor",
+      "evidence_ids": [
+        "ev_08b88cb3"
+      ],
+      "similarity": 0.721296310424805,
+      "dense_rank": 4,
+      "bm25_rank": 2,
+      "rrf_score": 0.031754032258064516,
+      "cross_encoder_score": null,
+      "content_preview": "| Investor Metrics                                     | FY25 Q4     | FY26 Q1   | FY26 Q2   | FY26 Q3   | FY26 Q4   |\n|------------------------------------------------------|-------------|-----------"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "chk_1ff055032ee6916b",
+      "document_id": "msft_fy26_q4_investor",
+      "evidence_ids": [
+        "ev_f601d653"
+      ],
+      "similarity": 0.711064002247572,
+      "dense_rank": 10,
+      "bm25_rank": 3,
+      "rrf_score": 0.030158730158730156,
+      "cross_encoder_score": null,
+      "content_preview": "| Investor Metrics                                          | FY25 Q4   | FY26 Q1   | FY26 Q2    | FY26 Q3     | FY26 Q4   |\n|-----------------------------------------------------------|-----------|--"
+    },
+    {
+      "rank": 3,
+      "chunk_id": "chk_e5c882d9e8611c66",
+      "document_id": "msft_fy26_q1_investor",
+      "evidence_ids": [
+        "ev_ae7a3153",
+        "ev_b2a36078",
+        "ev_d12cb0aa",
+        "ev_dd710d98",
+        "ev_dffc84c9",
+        "ev_f858c573",
+        "ev_4bbbc07b"
+      ],
+      "similarity": 0.713337182998657,
+      "dense_rank": 9,
+      "bm25_rank": 6,
+      "rrf_score": 0.02964426877470356,
+      "cross_encoder_score": null,
+      "content_preview": "Cost of revenue declined 3% driven by lower hardware sales, partially offset by growth in Search and news advertising\n\nOperating income grew 18% (up 16% CC)\n\nRevenue grew 4% driven by Windows OEM and "
+    },
+    {
+      "rank": 4,
+      "chunk_id": "chk_af55eb0ea5ff2163",
+      "document_id": "msft_fy26_q4_investor",
+      "evidence_ids": [
+        "ev_d51df7c7"
+      ],
+      "similarity": 0.717908816462231,
+      "dense_rank": 5,
+      "bm25_rank": 13,
+      "rrf_score": 0.029083245521601686,
+      "cross_encoder_score": null,
+      "content_preview": "| Investor Metrics                                 | FY25 Q4   | FY26 Q1   | FY26 Q2     | FY26 Q3     | FY26 Q4   |\n|--------------------------------------------------|-----------|-----------|-------"
+    },
+    {
+      "rank": 5,
+      "chunk_id": "chk_8f55ed5481c4e38b",
+      "document_id": "msft_fy26_q3_investor",
+      "evidence_ids": [
+        "ev_052003bf"
+      ],
+      "similarity": 0.702542543411255,
+      "dense_rank": 12,
+      "bm25_rank": 7,
+      "rrf_score": 0.028814262023217248,
+      "cross_encoder_score": null,
+      "content_preview": "| Investor Metrics                                     | FY25 Q3     | FY25 Q4     | FY26 Q1   | FY26 Q2   | FY26 Q3   |\n|------------------------------------------------------|-------------|---------"
+    },
+    {
+      "rank": 6,
+      "chunk_id": "chk_17ac22ddf377ccb6",
+      "document_id": "msft_fy26_q3_investor",
+      "evidence_ids": [
+        "ev_a00ae23b",
+        "ev_c04d35e2",
+        "ev_e620ae04",
+        "ev_0e6cc735",
+        "ev_35d4c4cf",
+        "ev_4ad670ac",
+        "ev_526c89c7"
+      ],
+      "similarity": 0.701444882068344,
+      "dense_rank": 14,
+      "bm25_rank": 10,
+      "rrf_score": 0.027799227799227798,
+      "cross_encoder_score": null,
+      "content_preview": "Gross margin dollars grew 6% (up 4% CC) and gross margin percentage increased, driven by sales mix shift to higher margin businesses\n\n# Results\n\nCost of revenue declined 10% (down 11% CC) with lower h"
+    },
+    {
+      "rank": 7,
+      "chunk_id": "chk_a0ecee93cde37276",
+      "document_id": "msft_fy26_q2_investor",
+      "evidence_ids": [
+        "ev_3526e18f"
+      ],
+      "similarity": 0.695872565980928,
+      "dense_rank": 19,
+      "bm25_rank": 8,
+      "rrf_score": 0.027364110201042444,
+      "cross_encoder_score": null,
+      "content_preview": "| Investor Metrics                                          | FY25 Q2   | FY25 Q3   | FY25 Q4   | FY26 Q1   | FY26 Q2     |\n|-----------------------------------------------------------|-----------|---"
+    },
+    {
+      "rank": 8,
+      "chunk_id": "chk_6162dbb1c80fff90",
+      "document_id": "msft_fy26_q4_investor",
+      "evidence_ids": [
+        "ev_537fc293"
+      ],
+      "similarity": 0.703709065914154,
+      "dense_rank": 11,
+      "bm25_rank": 20,
+      "rrf_score": 0.02658450704225352,
+      "cross_encoder_score": null,
+      "content_preview": "| Investor Metrics                                    | FY25 Q4   | FY26 Q1   | FY26 Q2   | FY26 Q3   | FY26 Q4   |\n|-----------------------------------------------------|-----------|-----------|-----"
+    },
+    {
+      "rank": 9,
+      "chunk_id": "chk_6b15d84ae6124dcc",
+      "document_id": "msft_fy26_q4_investor",
+      "evidence_ids": [
+        "ev_1f696bae"
+      ],
+      "similarity": 0.795614957809448,
+      "dense_rank": 1,
+      "bm25_rank": null,
+      "rrf_score": 0.01639344262295082,
+      "cross_encoder_score": null,
+      "content_preview": "# FY26 Q4 Financial Summary"
+    },
+    {
+      "rank": 10,
+      "chunk_id": "chk_737161f7c414d679",
+      "document_id": "msft_fy26_q4_investor",
+      "evidence_ids": [
+        "ev_34e2a024",
+        "ev_478285c7"
+      ],
+      "similarity": null,
+      "dense_rank": null,
+      "bm25_rank": 1,
+      "rrf_score": 0.01639344262295082,
+      "cross_encoder_score": null,
+      "content_preview": "The following table adjusts for the impact from investments in OpenAl and reconciles our financial results reported in accordance with generally accepted accounting principles (GAAP) to non-GAAP finan"
+    },
+    {
+      "rank": 11,
+      "chunk_id": "chk_be7b5f4d11f22e64",
+      "document_id": "msft_fy26_q4_investor",
+      "evidence_ids": [
+        "ev_48a01c86",
+        "ev_57ef3780",
+        "ev_70d19847"
+      ],
+      "similarity": 0.752572342906735,
+      "dense_rank": 2,
+      "bm25_rank": null,
+      "rrf_score": 0.016129032258064516,
+      "cross_encoder_score": null,
+      "content_preview": "Operating income declined 14% (down 15% CC) and operating margins decreased driven by R&D investments, partially offset by higher gross margins\n\n# Results\n\n# FY26 Q4 Segment Overview: More Personal Co"
+    },
+    {
+      "rank": 12,
+      "chunk_id": "chk_a4ef5109cd5dae10",
+      "document_id": "msft_fy26_q4_investor",
+      "evidence_ids": [
+        "ev_0303c694",
+        "ev_0faa7207"
+      ],
+      "similarity": 0.7213054895401,
+      "dense_rank": 3,
+      "bm25_rank": null,
+      "rrf_score": 0.015873015873015872,
+      "cross_encoder_score": null,
+      "content_preview": "Revenue declined 4% (down 5% CC) driven by XBOX and Windows OEM and Devices, partially offset by growth in Search advertising\n\nOperating expenses grew 8% (up 7% CC) driven by continued investments in "
+    },
+    {
+      "rank": 13,
+      "chunk_id": "chk_ff7ab1007a2c22df",
+      "document_id": "msft_fy26_q1_investor",
+      "evidence_ids": [
+        "ev_9805df1b",
+        "ev_ad7cdc12",
+        "ev_c5dcfc37",
+        "ev_d223acb4"
+      ],
+      "similarity": null,
+      "dense_rank": null,
+      "bm25_rank": 4,
+      "rrf_score": 0.015625,
+      "cross_encoder_score": null,
+      "content_preview": "# Enterprise and Partner Services\n\nGrowth rates include non-GAAP CC growth (GAAP % / CC %).\n\nEnterprise and partner services revenue grew 5% (up 3% CC) with growth in Enterprise Support Services, part"
+    },
+    {
+      "rank": 14,
+      "chunk_id": "chk_9f380a7319bba345",
+      "document_id": "msft_fy26_q4_investor",
+      "evidence_ids": [
+        "ev_8eeefe96"
+      ],
+      "similarity": null,
+      "dense_rank": null,
+      "bm25_rank": 5,
+      "rrf_score": 0.015384615384615385,
+      "cross_encoder_score": null,
+      "content_preview": "| Trended Financial Highlights                       | FY25 Q4   | FY26 Q1   | FY26 Q2   | FY26 Q3   | FY26 Q4   |\n|----------------------------------------------------|-----------|-----------|-------"
+    },
+    {
+      "rank": 15,
+      "chunk_id": "chk_ebc7739a89e3aefb",
+      "document_id": "msft_fy26_q4_investor",
+      "evidence_ids": [
+        "ev_eeed4671"
+      ],
+      "similarity": 0.71776445402119,
+      "dense_rank": 6,
+      "bm25_rank": null,
+      "rrf_score": 0.015151515151515152,
+      "cross_encoder_score": null,
+      "content_preview": "| ($ in billions, except per share amounts)   | FY26 Q4   | Growth   | CC Growth*   |\n|---------------------------------------------|-----------|----------|--------------|\n| Productivity and Business "
+    },
+    {
+      "rank": 16,
+      "chunk_id": "chk_ffbd084d422bcc0c",
+      "document_id": "msft_fy26_q2_investor",
+      "evidence_ids": [
+        "ev_263d70b2",
+        "ev_5f8cf9a0",
+        "ev_7dc91d7d",
+        "ev_a6c1870f"
+      ],
+      "similarity": 0.717300593852997,
+      "dense_rank": 7,
+      "bm25_rank": null,
+      "rrf_score": 0.014925373134328358,
+      "cross_encoder_score": null,
+      "content_preview": "# FY26 Q2 Segment Overview: More Personal Computing\n\n# Results\n\nGross margin dollars grew 2% (increased 1% CC) and gross margin percentage increased driven by sales mix shift to higher margin business"
+    },
+    {
+      "rank": 17,
+      "chunk_id": "chk_173f4880b54933e6",
+      "document_id": "msft_fy26_q4_investor",
+      "evidence_ids": [
+        "ev_56124f3d",
+        "ev_732497e9",
+        "ev_8a1ff2e2"
+      ],
+      "similarity": 0.717206631039788,
+      "dense_rank": 8,
+      "bm25_rank": null,
+      "rrf_score": 0.014705882352941176,
+      "cross_encoder_score": null,
+      "content_preview": "XBOX content and services revenue declined 10% on a prior year comparable that benefited from strong first-party content performance\n\nGrowth rates include non-GAAP CC growth (GAAP % / CC %).\n\n# XBOX"
+    },
+    {
+      "rank": 18,
+      "chunk_id": "chk_c10e5e5e3a1e62bb",
+      "document_id": "msft_fy26_q3_investor",
+      "evidence_ids": [
+        "ev_bcfbe922"
+      ],
+      "similarity": null,
+      "dense_rank": null,
+      "bm25_rank": 9,
+      "rrf_score": 0.014492753623188406,
+      "cross_encoder_score": null,
+      "content_preview": "| Investor Metrics                                          | FY25 Q3   | FY25 Q4   | FY26 Q1   | FY26 Q2   | FY26 Q3     |\n|-----------------------------------------------------------|-----------|---"
+    },
+    {
+      "rank": 19,
+      "chunk_id": "chk_7131a2c0d8da7550",
+      "document_id": "msft_fy26_q2_investor",
+      "evidence_ids": [
+        "ev_9efb0e31"
+      ],
+      "similarity": null,
+      "dense_rank": null,
+      "bm25_rank": 11,
+      "rrf_score": 0.014084507042253521,
+      "cross_encoder_score": null,
+      "content_preview": "| Investor Metrics                                          | FY25 Q2   | FY25 Q3   | FY25 Q4   | FY26 Q1    | FY26 Q2    |\n|-----------------------------------------------------------|-----------|---"
+    },
+    {
+      "rank": 20,
+      "chunk_id": "chk_77e3603e2a4f8e1d",
+      "document_id": "msft_fy26_q1_investor",
+      "evidence_ids": [
+        "ev_63e1ec71"
+      ],
+      "similarity": null,
+      "dense_rank": null,
+      "bm25_rank": 12,
+      "rrf_score": 0.013888888888888888,
+      "cross_encoder_score": null,
+      "content_preview": "| Investor Metrics                                          | FY25 Q1   | FY25 Q2   | FY25 Q3   | FY25 Q4   | FY26 Q1   |\n|-----------------------------------------------------------|-----------|-----"
+    }
+  ],
+  "latency": 2.241766929626465,
+  "recall_at_1": 0,
+  "recall_at_5": 0,
+  "recall_at_10": 0,
+  "mrr": 0.08333333333333333,
+  "first_relevant_chunk_rank": 12
+}

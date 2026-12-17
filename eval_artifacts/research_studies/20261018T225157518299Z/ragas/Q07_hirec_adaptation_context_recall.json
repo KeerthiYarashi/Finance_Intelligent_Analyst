@@ -1,0 +1,22 @@
+{
+  "id": "Q07",
+  "system": "hirec_adaptation",
+  "metric": "context_recall",
+  "trace_sha256": "8b3a72904ae40eda79ce4f901e55e515020598f03998051c88bf21c1a865ad75",
+  "score": 1.0,
+  "status": "scored",
+  "judge_calls": [
+    {
+      "status": "success",
+      "input_tokens": 1301,
+      "output_tokens": 157,
+      "seconds": 0.5469999999995707,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "d36ea6a0204d1ee0f7dd7215eaaedcfb47024490c289eeab1bafcdfeeca98fd7",
+      "completion": "{\n  \"classifications\": [\n    {\n      \"statement\": \"18% ($90,007M vs $76,441M)\",\n      \"reason\": \"The context states revenue was $90.0 billion and increased 18%, providing the YoY growth rate of 18% which matches the statement.\",\n      \"attributed\": 1\n    }\n  ]\n}",
+      "finish_reason": "stop"
+    }
+  ],
+  "human_review": false,
+  "wall_seconds": 12.514999999999418
+}

@@ -1,0 +1,48 @@
+{
+  "id": "Q14",
+  "system": "v1_hybrid",
+  "metric": "faithfulness",
+  "trace_sha256": "c830dda99aef7438d3be39b4a8f590acbd204ae525f24bee24653298586ad798",
+  "score": null,
+  "status": "error",
+  "judge_calls": [
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    },
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    },
+    {
+      "status": "success",
+      "input_tokens": 841,
+      "output_tokens": 503,
+      "seconds": 121.89099999999962,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "afda80d6f33a9513b8416c1783e7f425a4108f149f39cb3ee838d01aa2d7efb4",
+      "completion": "{\n  \"statements\": [\n    \"Microsoft identifies several key risks and challenges that could materially impact its business, financial condition, or results of operations.\",\n    \"These risks are consistently cited across multiple fiscal periods FY25 Q2, FY25 Q3, FY26 Q2, and FY26 Q4.\",\n    \"Operational and infrastructure risks include service disruptions.\",\n    \"Service disruptions involve excessive outages, data losses, disruptions, or capacity constraints of online services if adequate operations infrastructure is not maintained or necessary resources are not secured.\",\n    \"Operational and infrastructure risks include infrastructure development challenges.\",\n    \"Infrastructure development challenges involve inability to develop and expand adequate infrastructure to support business growth.\",\n    \"Operational and infrastructure risks include supply chain issues.\",\n    \"Supply chain issues involve supply or quality problems related to products and services.\",\n    \"Legal, regulatory, and compliance risks include legal disputes.\",\n    \"Legal disputes involve claims against Microsoft that may result in adverse outcomes in legal disputes.\",\n    \"Legal, regulatory, and compliance risks include intellectual property claims.\",\n    \"Intellectual property claims involve allegations that Microsoft has infringed the intellectual property rights of others.\",\n    \"Legal, regulatory, and compliance risks include data privacy and security concerns.\",\n    \"Data privacy and security concerns involve disclosure and misuse of personal data, which could cause liability and harm to reputation.\",\n    \"Legal, regulatory, and compliance risks include regulatory changes.\",\n    \"Regulatory changes involve potential consequences of new, existing, and evolving legal and regulatory requirements, including laws and regulations relating to the handling of personal data that may impede service adoption or result in increased costs, legal claims, fines, or reputational damage.\",\n    \"Legal, regulatory, and compliance risks include sustainability regulations and expectations.\",\n    \"Sustainability regulations and expectations may expose the company to increased costs and legal and reputational risk.\",\n    \"Financial and accounting risks include asset impairment.\",\n    \"Asset impairment involves impairment of goodwill or amortizable intangible assets, which could cause a significant charge to earnings.\",\n    \"Financial and accounting risks include tax liabilities.\",\n    \"Tax liabilities involve additional tax liabilities arising from variations in the actual outcome of future tax consequences or assessments by taxing authorities.\",\n    \"Financial and accounting risks include market risk exposure.\",\n    \"Market risk exposure involves exposure to economic risks from foreign exchange rates, interest rates, and credit risk.\"\n  ]\n}",
+      "finish_reason": "stop"
+    },
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    },
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    },
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    }
+  ],
+  "human_review": false,
+  "error_class": "RateLimitError",
+  "wall_seconds": 254.32799999999952
+}

@@ -1,0 +1,52 @@
+{
+  "id": "Q01",
+  "system": "hirec_adaptation",
+  "metric": "factual_correctness",
+  "trace_sha256": "a2a1e98ed0e3375c738cfd02fe2409749e4537ec179ced5efd07f5460e92a55e",
+  "score": 0.55,
+  "status": "scored",
+  "judge_calls": [
+    {
+      "status": "success",
+      "input_tokens": 399,
+      "output_tokens": 84,
+      "seconds": 0.7029999999995198,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "29e8cd2a082401b79b9a08dc5a37774370ea8ee32b5a6dbe277adbadf30f6d10",
+      "completion": "{\n  \"claims\": [\n    \"$90.0\u202fbillion is equivalent to $90,007\u202fmillion.\"\n  ]\n}",
+      "finish_reason": "stop"
+    },
+    {
+      "status": "success",
+      "input_tokens": 651,
+      "output_tokens": 356,
+      "seconds": 1.3119999999998981,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "1902afda9d73ab74b7be71f494add9265f28e5408c9451591cb6a5760eeba8f1",
+      "completion": "{\n  \"claims\": [\n    \"The specific total revenue figure for Q4 FY26 is not explicitly stated in the provided text.\",\n    \"Full Year FY26 Net Income was $133.7 billion, an increase of 31% on a GAAP basis.\",\n    \"Q4 FY26 Microsoft Cloud Revenue was $59.3 billion, an increase of 27%.\",\n    \"Q4 FY26 Shareholder Returns were $10.2 billion.\",\n    \"The document does not provide the total consolidated revenue figure for either the full year or Q4 FY26.\",\n    \"The only total revenue figures provided are for the three and six months ended December 31, 2025 (Q2 FY26), not Q4 FY26.\",\n    \"Based on the provided context, the evidence is insufficient to state Microsoft's total revenue for Q4 FY26.\"\n  ]\n}",
+      "finish_reason": "stop"
+    },
+    {
+      "status": "success",
+      "input_tokens": 1154,
+      "output_tokens": 157,
+      "seconds": 0.7030000000004293,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "4a85571df00c647aee8f867d693b7e50de75aea7966eaadd6d59e25834e024f1",
+      "completion": "{\n  \"statements\": [\n    {\n      \"statement\": \"$90.0\u202fbillion is equivalent to $90,007\u202fmillion.\",\n      \"reason\": \"The context provides no information about the conversion between billions and millions, nor does it mention the specific figure $90.0\u202fbillion or $90,007\u202fmillion, so the statement cannot be inferred.\",\n      \"verdict\": 0\n    }\n  ]\n}",
+      "finish_reason": "stop"
+    },
+    {
+      "status": "success",
+      "input_tokens": 1052,
+      "output_tokens": 873,
+      "seconds": 2.2349999999996726,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "cdd12957ae7ac09e69056598e9ab1be52409ae0e36bc857cf7e6bd36276733f4",
+      "completion": "{\n  \"statements\": [\n    {\n      \"statement\": \"The specific total revenue figure for Q4 FY26 is not explicitly stated in the provided text.\",\n      \"reason\": \"The context only contains a single figure \\\"$90.0 billion ($90,007 million)\\\" with no indication that it refers to Q4 FY26 revenue, so the statement that the Q4 FY26 figure is not explicitly stated is correct.\",\n      \"verdict\": 1\n    },\n    {\n      \"statement\": \"Full Year FY26 Net Income was $133.7 billion, an increase of 31% on a GAAP basis.\",\n      \"reason\": \"The context does not mention any net income figure or percentage increase, so this statement cannot be inferred.\",\n      \"verdict\": 0\n    },\n    {\n      \"statement\": \"Q4 FY26 Microsoft Cloud Revenue was $59.3 billion, an increase of 27%.\",\n      \"reason\": \"No cloud revenue figure or growth percentage is present in the context, thus the statement cannot be inferred.\",\n      \"verdict\": 0\n    },\n    {\n      \"statement\": \"Q4 FY26 Shareholder Returns were $10.2 billion.\",\n      \"reason\": \"The context provides no information about shareholder returns, so this statement cannot be inferred.\",\n      \"verdict\": 0\n    },\n    {\n      \"statement\": \"The document does not provide the total consolidated revenue figure for either the full year or Q4 FY26.\",\n      \"reason\": \"Since the only figure given is \\\"$90.0 billion ($90,007 million)\\\" without any label indicating it is a total consolidated revenue for the full year or Q4 FY26, we can conclude the document does not provide such a figure.\",\n      \"verdict\": 1\n    },\n    {\n      \"statement\": \"The only total revenue figures provided are for the three and six months ended December 31, 2025 (Q2 FY26), not Q4 FY26.\",\n      \"reason\": \"The context does not specify any time period (e.g., three or six months ended December 31, 2025), so this statement cannot be inferred.\",\n      \"verdict\": 0\n    },\n    {\n      \"statement\": \"Based on the provided context, the evidence is insufficient to state Microsoft's total revenue for Q4 FY26.\",\n      \"reason\": \"The context lacks any explicit reference to Q4 FY26 revenue, making it impossible to state that figure; therefore the statement about insufficient evidence is correct.\",\n      \"verdict\": 1\n    }\n  ]\n}",
+      "finish_reason": "stop"
+    }
+  ],
+  "human_review": false,
+  "wall_seconds": 27.51599999999962
+}

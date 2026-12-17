@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+streamlit
+langchain
+langchain-google-genai
+langchain-community
+langgraph==1.2.12
+pypdf
+chromadb
+python-dotenv
+yfinance
+
+fastembed
+onnxruntime-gpu

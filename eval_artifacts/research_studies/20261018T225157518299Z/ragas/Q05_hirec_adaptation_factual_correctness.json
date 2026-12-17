@@ -1,0 +1,52 @@
+{
+  "id": "Q05",
+  "system": "hirec_adaptation",
+  "metric": "factual_correctness",
+  "trace_sha256": "b5801ebc96acb2f928e05d3c61b48f9958889179bcf7b21703981c01053f4bba",
+  "score": 0.0,
+  "status": "scored",
+  "judge_calls": [
+    {
+      "status": "success",
+      "input_tokens": 459,
+      "output_tokens": 97,
+      "seconds": 0.7030000000004293,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "6b5ea846fb3db58db5f817278a047cb12a2fec81b48c3597d9c1410986d9ba65",
+      "completion": "{\"claims\":[\"Microsoft's AI business had an annual revenue run rate of $37 billion.\",\"The AI business revenue was up 123% year-over-year, as stated by Satya Nadella.\"]}",
+      "finish_reason": "stop"
+    },
+    {
+      "status": "success",
+      "input_tokens": 396,
+      "output_tokens": 85,
+      "seconds": 0.7820000000001528,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "6ed4e0aa1f1b947d832dae4bcab2aed3f89b577b89317d12218ffd526558111a",
+      "completion": "{\"claims\":[\"The amount is $37 billion.\",\"It increased by 123%.\"]}",
+      "finish_reason": "stop"
+    },
+    {
+      "status": "success",
+      "input_tokens": 921,
+      "output_tokens": 219,
+      "seconds": 1.0,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "f61aa3cfb275b449f1d8899d1018a4315ac6b13a484a4944197d1226a2b335a2",
+      "completion": "{\n  \"statements\": [\n    {\n      \"statement\": \"Microsoft's AI business had an annual revenue run rate of $37 billion.\",\n      \"reason\": \"The context only provides the figure \\\"$37 billion, up 123%\\\" without specifying the company or business segment, so the statement cannot be directly inferred.\",\n      \"verdict\": 0\n    },\n    {\n      \"statement\": \"The AI business revenue was up 123% year-over-year, as stated by Satya Nadella.\",\n      \"reason\": \"The context mentions \\\"up 123%\\\" but does not identify the business as AI, nor attribute the information to Satya Nadella, thus the statement cannot be directly inferred.\",\n      \"verdict\": 0\n    }\n  ]\n}",
+      "finish_reason": "stop"
+    },
+    {
+      "status": "success",
+      "input_tokens": 962,
+      "output_tokens": 156,
+      "seconds": 0.9679999999998472,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "1c85218781cd4ad2da405bbff94ec18ddd83406048fba13f3700c0feb868c298",
+      "completion": "{\n  \"statements\": [\n    {\n      \"statement\": \"The amount is $37 billion.\",\n      \"reason\": \"The context explicitly states that the annual revenue run rate of Microsoft's AI business was $37 billion.\",\n      \"verdict\": 1\n    },\n    {\n      \"statement\": \"It increased by 123%.\",\n      \"reason\": \"The context includes the quote indicating the AI business was up 123% year-over-year.\",\n      \"verdict\": 1\n    }\n  ]\n}",
+      "finish_reason": "stop"
+    }
+  ],
+  "human_review": false,
+  "wall_seconds": 25.717999999999847
+}

@@ -1,0 +1,52 @@
+{
+  "id": "Q04",
+  "system": "v1_hybrid",
+  "metric": "factual_correctness",
+  "trace_sha256": "bd1e02edd02b6a0ff338becaec8271bcc1e7ed7c36728ee686a413a31a6205dd",
+  "score": 0.0,
+  "status": "scored",
+  "judge_calls": [
+    {
+      "status": "success",
+      "input_tokens": 719,
+      "output_tokens": 260,
+      "seconds": 1.0630000000001019,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "4d98bfe9e5caaadad70a9dc393b4fbe0bd2c081a06cbde60f9d6ffd45456239a",
+      "completion": "{\n  \"claims\": [\n    \"There is insufficient evidence to determine Microsoft's full-year FY26 revenue.\",\n    \"Guidelines require grounding facts in Primary Financial Tables or Audited Press Releases for the specific fiscal period requested.\",\n    \"Source 1 (Audited Report/Press Release) states that Microsoft announced results for the fiscal year ended June 30, 2026, but does not contain the total revenue figure for the full year.\",\n    \"Source 3 (Investor Presentation) provides Q4 FY26 revenue growth and operating expenses, but not the full-year total revenue.\",\n    \"Source 6 (Primary Financial Table) provides quarterly Microsoft Cloud revenue and RPO, but not total company revenue for the full year.\",\n    \"Source 4 and Source 2 provide Q2 FY26 specific data, not full-year totals.\"\n  ]\n}",
+      "finish_reason": "stop"
+    },
+    {
+      "status": "success",
+      "input_tokens": 399,
+      "output_tokens": 94,
+      "seconds": 3.5159999999996217,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "450bca4b57fabde0ff552ac2cda4b6f4567c8c63112bce3fb89e759c1d2e27bc",
+      "completion": "{\"claims\":[\"$331.8\u202fbillion equals $331,839\u202fmillion.\"]}",
+      "finish_reason": "stop"
+    },
+    {
+      "status": "success",
+      "input_tokens": 1045,
+      "output_tokens": 434,
+      "seconds": 2.0150000000003274,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "f867002780c1759003db04c90306a18fcac2455bd5285ea6dbdeaf667667951c",
+      "completion": "{\n  \"statements\": [\n    {\n      \"statement\": \"There is insufficient evidence to determine Microsoft's full-year FY26 revenue.\",\n      \"reason\": \"The context only provides a single monetary figure and does not discuss evidence or sufficiency regarding Microsoft's FY26 revenue.\",\n      \"verdict\": 0\n    },\n    {\n      \"statement\": \"Guidelines require grounding facts in Primary Financial Tables or Audited Press Releases for the specific fiscal period requested.\",\n      \"reason\": \"The context does not mention any guidelines or requirements for grounding facts.\",\n      \"verdict\": 0\n    },\n    {\n      \"statement\": \"Source 1 (Audited Report/Press Release) states that Microsoft announced results for the fiscal year ended June 30, 2026, but does not contain the total revenue figure for the full year.\",\n      \"reason\": \"The context provides no information about any sources or their contents.\",\n      \"verdict\": 0\n    },\n    {\n      \"statement\": \"Source 3 (Investor Presentation) provides Q4 FY26 revenue growth and operating expenses, but not the full-year total revenue.\",\n      \"reason\": \"The context does not reference any investor presentations or their details.\",\n      \"verdict\": 0\n    },\n    {\n      \"statement\": \"Source 6 (Primary Financial Table) provides quarterly Microsoft Cloud revenue and RPO, but not total company revenue for the full year.\",\n      \"reason\": \"The context contains no mention of Source 6 or its contents.\",\n      \"verdict\": 0\n    },\n    {\n      \"statement\": \"Source 4 and Source 2 provide Q2 FY26 specific data, not full-year totals.\",\n      \"reason\": \"The context does not include any information about Source 4, Source 2, or their data.\",\n      \"verdict\": 0\n    }\n  ]\n}",
+      "finish_reason": "stop"
+    },
+    {
+      "status": "success",
+      "input_tokens": 1220,
+      "output_tokens": 135,
+      "seconds": 3.1719999999995707,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "27bab25eddc3c618abe2b0f428cca2c3d7059499fb9b7b24fa85e2dec6f6fdbd",
+      "completion": "{\n  \"statements\": [\n    {\n      \"statement\": \"$331.8\u202fbillion equals $331,839\u202fmillion.\",\n      \"reason\": \"The context does not provide any information about the value $331.8\u202fbillion or $331,839\u202fmillion, so the equivalence cannot be inferred.\",\n      \"verdict\": 0\n    }\n  ]\n}",
+      "finish_reason": "stop"
+    }
+  ],
+  "human_review": false,
+  "wall_seconds": 30.67199999999957
+}

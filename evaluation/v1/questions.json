@@ -1,0 +1,64 @@
+[
+  {
+    "question_id": "q001",
+    "question": "What was the Microsoft 365 Commercial cloud revenue growth (y/y) in FY26 Q2?",
+    "question_type": "numerical",
+    "answerable": true,
+    "expected_answer": "17% (14% in constant currency)",
+    "expected_evidence_ids": [
+      "ev_2e44d744",
+      "ev_01513d57",
+      "ev_18620951",
+      "ev_1a97d15a"
+    ],
+    "keywords": ["17", "14", "17%"]
+  },
+  {
+    "question_id": "q002",
+    "question": "How much did operating expenses grow in FY26 Q2, and what drove the growth?",
+    "question_type": "factual",
+    "answerable": true,
+    "expected_answer": "Operating expenses grew 6% (up 5% CC) driven by R&D investments in compute capacity and AI talent as well as advertising spend.",
+    "expected_evidence_ids": [
+      "ev_2a231c41"
+    ],
+    "keywords": ["6", "6%", "5", "5%", "r&d", "advertising", "compute", "talent"]
+  },
+  {
+    "question_id": "q003",
+    "question": "What was Microsoft Cloud revenue in FY26 Q2 and how much did it grow?",
+    "question_type": "numerical",
+    "answerable": true,
+    "expected_answer": "$51.5 billion, up 26% (up 24% CC)",
+    "expected_evidence_ids": [
+      "ev_5eddc808",
+      "ev_66e07489",
+      "ev_866f7e0f",
+      "ev_8ed8e9e0",
+      "ev_9d4f6c8e",
+      "ev_9ebbab0e",
+      "ev_9efb0e31"
+    ],
+    "keywords": ["51.5", "26", "26%", "24", "24%"]
+  },
+  {
+    "question_id": "q004",
+    "question": "Compare the LinkedIn revenue growth between FY25 Q2 and FY26 Q2.",
+    "question_type": "comparison",
+    "answerable": true,
+    "expected_answer": "In FY25 Q2 it was 9%, and in FY26 Q2 it was 11% (10% CC).",
+    "expected_evidence_ids": [
+      "ev_2e44d744"
+    ],
+    "keywords": ["9", "9%", "11", "11%", "10", "10%"]
+  },
+  {
+    "question_id": "q005",
+    "question": "What is the name of Microsoft's next gaming console releasing in FY26?",
+    "question_type": "factual",
+    "answerable": false,
+    "expected_answer": "Insufficient evidence",
+    "expected_evidence_ids": [],
+    "keywords": ["insufficient", "not provided", "cannot determine", "no mention"]
+  }
+]

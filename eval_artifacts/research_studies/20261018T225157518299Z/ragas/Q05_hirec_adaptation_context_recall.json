@@ -1,0 +1,22 @@
+{
+  "id": "Q05",
+  "system": "hirec_adaptation",
+  "metric": "context_recall",
+  "trace_sha256": "b5801ebc96acb2f928e05d3c61b48f9958889179bcf7b21703981c01053f4bba",
+  "score": 1.0,
+  "status": "scored",
+  "judge_calls": [
+    {
+      "status": "success",
+      "input_tokens": 1136,
+      "output_tokens": 120,
+      "seconds": 0.75,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "f3009371e350c0eb27e1b2501e6ee37c7c61716773f8896460bf126e7307c069",
+      "completion": "{\n  \"classifications\": [\n    {\n      \"statement\": \"$37 billion, up 123%\",\n      \"reason\": \"The context explicitly states \\\"Our AI business surpassed an annual revenue run rate of $37 billion, up 123% yearover-year.\\\" which directly matches the answer.\",\n      \"attributed\": 1\n    }\n  ]\n}",
+      "finish_reason": "stop"
+    }
+  ],
+  "human_review": false,
+  "wall_seconds": 12.717999999999847
+}

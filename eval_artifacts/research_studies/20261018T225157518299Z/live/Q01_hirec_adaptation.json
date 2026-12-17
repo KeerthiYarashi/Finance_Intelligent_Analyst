@@ -1,0 +1,696 @@
+{
+  "id": "Q01",
+  "question": "What was Microsoft's total revenue in Q4 FY26?",
+  "answer": "Based on the provided context, the specific total revenue figure for the fourth quarter of fiscal year 2026 (Q4 FY26) is **not explicitly stated** in the text.\n\nHowever, the context provides the following verified data points for the **fiscal year ended June 30, 2026** (Full Year FY26) and **Q4 FY26** highlights:\n\n*   **Full Year FY26 Net Income:** $133.7 billion (increased 31% on a GAAP basis).\n*   **Q4 FY26 Microsoft Cloud Revenue:** $59.3 billion (increased 27%).\n*   **Q4 FY26 Shareholder Returns:** $10.2 billion.\n\nWhile the document mentions that Microsoft announced results for the fiscal year ended June 30, 2026, it does not provide the total consolidated revenue figure for either the full year or the specific fourth quarter in the provided excerpts. The only total revenue figures provided in the tables are for the three and six months ended December 31, 2025 (which corresponds to Q2 FY26), not Q4 FY26.\n\nTherefore, based strictly on the provided context, the evidence is insufficient to state Microsoft's total revenue for Q4 FY26.",
+  "abstained": true,
+  "sources": [
+    {
+      "chunk_id": "chk_40bdc511abf71880",
+      "document_id": "msft_fy25_q4_earnings",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "# Fiscal Year 2025 Results\n\nDynamics products and cloud services revenue increased 18% (up 17% in constant currency) driven by Dynamics 365 revenue growth of 23% (up 21% in constant currency)\n\nRevenue in Intelligent Cloud was $29.9 billion and increased 26% (up 25% in constant currency), with the following business highlights:\n\nMicrosoft returned $9.4 billion to shareholders in the form of dividends and share repurchases in the fourth quarter of fiscal year 2025.\n\n# Earnings Release FY25 Q4\n\nRevenue was $76.4 billion and increased 18% (up 17% in constant currency)\n\nGO\n\n\"We closed out the fiscal year with a strong quarter, highlighted by Microsoft Cloud revenue reaching $46.7 billion, up 27% (up 25% in constant currency) year-over-year, \" said Amy Hood, executive vice president and chief financial officer of Microsoft.\n\nWindows OEM and Devices revenue increased 3%",
+      "evidence_ids": [
+        "ev_69a49a52",
+        "ev_6c4a12e2",
+        "ev_7466b2ba",
+        "ev_75d5b25f",
+        "ev_7af2efb7",
+        "ev_832245db",
+        "ev_8755cb02",
+        "ev_97c3708a",
+        "ev_9c522a98"
+      ],
+      "section": null,
+      "page_start": 1,
+      "page_end": 1,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.799540007100702,
+      "dense_rank": 5,
+      "dense_score": 0.799540007100702,
+      "bm25_rank": 1,
+      "rrf_score": 0.034955863808322836,
+      "rank": 1
+    },
+    {
+      "chunk_id": "chk_69827f3232b94220",
+      "document_id": "msft_fy25_q4_earnings",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "|                                                                                          | June 30, 2025   | June 30, 2024   |\n|------------------------------------------------------------------------------------------|-----------------|-----------------|\n| Short-term income taxes                                                                  | 7,211           | 5,017           |\n| Short-term unearned revenue                                                              | 64,555          | 57,582          |\n| Other current liabilities                                                                | 25,020          | 19,185          |\n| Total current liabilities                                                                | 141,218         | 125,286         |\n| Long-term debt                                                                           | 40,152          | 42,688          |\n| Long-term income taxes                                                                   | 25,986          | 27,931          |\n| Long-term unearned revenue                                                               | 2,710           | 2,602           |\n| Deferred income taxes                                                                    | 2,835           | 2,618           |\n| Operating lease liabilities                                                              | 17,437          | 15,497          |\n| Other long-term liabilities                                                              | 45,186          | 27,064          |\n| Total liabilities                                                                        | 275,524         | 243,686         |\n| Commitments and contingencies                                                            |                 |                 |\n| Stockholders' equity:                                                                    |                 |                 |\n| Common stock and paid-in capital - shares authorized 24,000; outstanding 7,434 and 7,434 | 109,095         | 100,923         |\n| Retained earnings                                                                        | 237,731         | 173,144         |\n| Accumulated other comprehensive loss                                                     | (3,347)         | (5,590)         |\n| Total stockholders' equity                                                               | 343,479         | 268,477         |\n| Total liabilities and stockholders' equity                                               | $619,003        | $512,163        |",
+      "evidence_ids": [
+        "ev_57328732"
+      ],
+      "page_start": 6,
+      "page_end": 6,
+      "section": null,
+      "chunk_type": "table",
+      "metadata": {
+        "version": "v1"
+      },
+      "bm25_score": 4.205190847925347,
+      "bm25_rank": 2,
+      "rrf_score": 0.018548387096774192,
+      "rank": 2,
+      "dense_rank": null
+    },
+    {
+      "chunk_id": "chk_4c2d01acb3502931",
+      "document_id": "msft_fy26_q2_earnings",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "|                                     | Three Months Ended December 31,     | Three Months Ended December 31,     | Six Months Ended December 31,       | Six Months Ended December 31,       |\n|-------------------------------------|-------------------------------------|-------------------------------------|-------------------------------------|-------------------------------------|\n|                                     | 2025                                | 2024                                | 2025                                | 2024                                |\n| Productivity and Business Processes | Productivity and Business Processes | Productivity and Business Processes | Productivity and Business Processes | Productivity and Business Processes |\n| Revenue                             | $34,116                             | $29,437                             | $67,136                             | $57,754                             |\n| Cost of revenue                     | 6,110                               | 5,569                               | 11,831                              | 10,863                              |\n| Operating expenses                  | 7,407                               | 6,983                               | 14,299                              | 13,490                              |\n| Operating income                    | $20,599                             | $16,885                             | $41,006                             | $33,401                             |\n| Intelligent Cloud                   | Intelligent Cloud                   | Intelligent Cloud                   | Intelligent Cloud                   | Intelligent Cloud                   |\n| Revenue                             | $32,907                             | $25,544                             | $63,804                             | $49,636                             |\n| Cost of revenue                     | 13,566                              | 9,405                               | 25,880                              | 18,019                              |\n| Operating expenses                  | 5,468                               | 5,288                               | 10,660                              | 10,263                              |\n| Operating income                    | $13,873                             | $10,851                             | $27,264                             | $21,354                             |\n| More Personal Computing             | More Personal Computing             | More Personal Computing             | More Personal Computing             | More Personal Computing             |\n| Revenue                             | $14,250                             | $14,651                             | $28,006                             | $27,827                             |\n| Cost of revenue                     | 6,302                               | 6,825                               | 12,310                              | 13,016                              |\n| Operating expenses                  | 4,145                               | 3,909                               | 7,730                               | 7,361                               |\n| Operating income                    | $3,803                              | $3,917                              | $7,966                              | $7,450                              |\n| Total                               | Total                               | Total                               | Total                               | Total                               |\n| Revenue                             | $81,273                             | $69,632                             | $158,946                            | $135,217                            |\n| Cost of revenue                     | 25,978                              | 21,799                              | 50,021                              | 41,898                              |\n| Operating expenses                  | 17,020                              | 16,180                              | 32,689                              | 31,114                              |\n| Operating income                    | $38,275                             | $31,653                             | $76,236                             | $62,205                             |",
+      "evidence_ids": [
+        "ev_926c206a"
+      ],
+      "page_start": 11,
+      "page_end": 11,
+      "section": null,
+      "chunk_type": "table",
+      "metadata": {
+        "version": "v1"
+      },
+      "bm25_score": 4.173018889456845,
+      "bm25_rank": 3,
+      "rrf_score": 0.01825396825396825,
+      "rank": 3,
+      "dense_rank": null
+    },
+    {
+      "chunk_id": "chk_1f9d39e1a45b0dc5",
+      "document_id": "msft_fy26_q4_earnings",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "Microsoft returned $10.2 billion to shareholders in the form of dividends and share repurchases in the fourth quarter of fiscal year 2026.\n\nMicrosoft 365 Consumer cloud revenue increased 24% (up 22% in constant currency)\n\nMicrosoft 365 Commercial cloud revenue increased 16% when adjusted for the prior year comparable that benefited from 2 points of in-period revenue recognition. On a reported basis, Microsoft 365 Commercial cloud revenue increased 14%.\n\nSearch advertising revenue excluding traffic acquisition costs increased 10% (up 9% in constant currency)\n\nAzure and other cloud services revenue increased 43%\n\nMicrosoft Cloud revenue was $59.3 billion and increased 27%, and commercial remaining performance obligation increased 84% to $678 billion.\n\nWindows OEM and Devices revenue decreased 7%\n\nDynamics 365 revenue increased 13% (up 12% in constant currency)\n\nNet income was $133.7 billion and increased 31% on a GAAP basis, and increased 22% (up 20% in constant currency) on a non-GAAP basis\n\nMicrosoft Corp. today announced the following results for the fiscal year ended June 30, 2026, as compared to the corresponding period of last fiscal year:",
+      "evidence_ids": [
+        "ev_74349d74",
+        "ev_7616eb66",
+        "ev_894937c3",
+        "ev_a3784530",
+        "ev_a8b74020",
+        "ev_aea79c68",
+        "ev_b98f940c",
+        "ev_c94b8652",
+        "ev_da02fa3f",
+        "ev_de43eecb"
+      ],
+      "section": null,
+      "page_start": 2,
+      "page_end": 2,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.821140587329865,
+      "dense_rank": 1,
+      "dense_score": 0.821140587329865,
+      "rrf_score": 0.018032786885245903,
+      "rank": 4,
+      "bm25_rank": null
+    }
+  ],
+  "system": "hirec_adaptation",
+  "faithful_paper_reproduction": false,
+  "rounds": [
+    {
+      "iteration": 1,
+      "retrieval": {
+        "query": "Microsoft total revenue Q4 FY26",
+        "selected_documents": [
+          "msft_fy25_q4_earnings",
+          "msft_fy26_q2_earnings",
+          "msft_fy26_q3_earnings",
+          "msft_fy25_q2_earnings",
+          "msft_fy26_q4_earnings"
+        ]
+      },
+      "candidate_chunk_ids": [
+        "chk_40bdc511abf71880",
+        "chk_69827f3232b94220",
+        "chk_4c2d01acb3502931",
+        "chk_1f9d39e1a45b0dc5"
+      ],
+      "selected_chunk_ids": [
+        "chk_1f9d39e1a45b0dc5"
+      ],
+      "decision": {
+        "selected_source_numbers": [
+          4
+        ],
+        "is_answerable": false,
+        "missing_information": "Total revenue for Q4 FY26",
+        "complementary_query": "Microsoft total revenue Q4 FY26"
+      }
+    },
+    {
+      "iteration": 2,
+      "retrieval": {
+        "query": "Microsoft total revenue Q4 FY26",
+        "selected_documents": [
+          "msft_fy25_q4_earnings",
+          "msft_fy26_q2_earnings",
+          "msft_fy26_q3_earnings",
+          "msft_fy25_q2_earnings",
+          "msft_fy26_q4_earnings"
+        ]
+      },
+      "candidate_chunk_ids": [
+        "chk_40bdc511abf71880",
+        "chk_69827f3232b94220",
+        "chk_4c2d01acb3502931",
+        "chk_1f9d39e1a45b0dc5"
+      ],
+      "selected_chunk_ids": [
+        "chk_1f9d39e1a45b0dc5"
+      ],
+      "decision": {
+        "selected_source_numbers": [
+          4
+        ],
+        "is_answerable": false,
+        "missing_information": "Total revenue for Q4 FY26",
+        "complementary_query": "Microsoft total revenue Q4 FY26"
+      }
+    },
+    {
+      "iteration": 3,
+      "retrieval": {
+        "query": "Microsoft total revenue Q4 FY26",
+        "selected_documents": [
+          "msft_fy25_q4_earnings",
+          "msft_fy26_q2_earnings",
+          "msft_fy26_q3_earnings",
+          "msft_fy25_q2_earnings",
+          "msft_fy26_q4_earnings"
+        ]
+      },
+      "candidate_chunk_ids": [
+        "chk_40bdc511abf71880",
+        "chk_69827f3232b94220",
+        "chk_4c2d01acb3502931",
+        "chk_1f9d39e1a45b0dc5"
+      ],
+      "selected_chunk_ids": [
+        "chk_1f9d39e1a45b0dc5"
+      ],
+      "decision": {
+        "selected_source_numbers": [
+          4
+        ],
+        "is_answerable": false,
+        "missing_information": "Total revenue for Q4 FY26",
+        "complementary_query": "Microsoft total revenue Q4 FY26"
+      }
+    }
+  ],
+  "retrieved_candidates": [
+    {
+      "chunk_id": "chk_40bdc511abf71880",
+      "document_id": "msft_fy25_q4_earnings",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "# Fiscal Year 2025 Results\n\nDynamics products and cloud services revenue increased 18% (up 17% in constant currency) driven by Dynamics 365 revenue growth of 23% (up 21% in constant currency)\n\nRevenue in Intelligent Cloud was $29.9 billion and increased 26% (up 25% in constant currency), with the following business highlights:\n\nMicrosoft returned $9.4 billion to shareholders in the form of dividends and share repurchases in the fourth quarter of fiscal year 2025.\n\n# Earnings Release FY25 Q4\n\nRevenue was $76.4 billion and increased 18% (up 17% in constant currency)\n\nGO\n\n\"We closed out the fiscal year with a strong quarter, highlighted by Microsoft Cloud revenue reaching $46.7 billion, up 27% (up 25% in constant currency) year-over-year, \" said Amy Hood, executive vice president and chief financial officer of Microsoft.\n\nWindows OEM and Devices revenue increased 3%",
+      "evidence_ids": [
+        "ev_69a49a52",
+        "ev_6c4a12e2",
+        "ev_7466b2ba",
+        "ev_75d5b25f",
+        "ev_7af2efb7",
+        "ev_832245db",
+        "ev_8755cb02",
+        "ev_97c3708a",
+        "ev_9c522a98"
+      ],
+      "section": null,
+      "page_start": 1,
+      "page_end": 1,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.799540007100702,
+      "dense_rank": 5,
+      "dense_score": 0.799540007100702,
+      "bm25_rank": 1,
+      "rrf_score": 0.034955863808322836,
+      "rank": 1
+    },
+    {
+      "chunk_id": "chk_69827f3232b94220",
+      "document_id": "msft_fy25_q4_earnings",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "|                                                                                          | June 30, 2025   | June 30, 2024   |\n|------------------------------------------------------------------------------------------|-----------------|-----------------|\n| Short-term income taxes                                                                  | 7,211           | 5,017           |\n| Short-term unearned revenue                                                              | 64,555          | 57,582          |\n| Other current liabilities                                                                | 25,020          | 19,185          |\n| Total current liabilities                                                                | 141,218         | 125,286         |\n| Long-term debt                                                                           | 40,152          | 42,688          |\n| Long-term income taxes                                                                   | 25,986          | 27,931          |\n| Long-term unearned revenue                                                               | 2,710           | 2,602           |\n| Deferred income taxes                                                                    | 2,835           | 2,618           |\n| Operating lease liabilities                                                              | 17,437          | 15,497          |\n| Other long-term liabilities                                                              | 45,186          | 27,064          |\n| Total liabilities                                                                        | 275,524         | 243,686         |\n| Commitments and contingencies                                                            |                 |                 |\n| Stockholders' equity:                                                                    |                 |                 |\n| Common stock and paid-in capital - shares authorized 24,000; outstanding 7,434 and 7,434 | 109,095         | 100,923         |\n| Retained earnings                                                                        | 237,731         | 173,144         |\n| Accumulated other comprehensive loss                                                     | (3,347)         | (5,590)         |\n| Total stockholders' equity                                                               | 343,479         | 268,477         |\n| Total liabilities and stockholders' equity                                               | $619,003        | $512,163        |",
+      "evidence_ids": [
+        "ev_57328732"
+      ],
+      "page_start": 6,
+      "page_end": 6,
+      "section": null,
+      "chunk_type": "table",
+      "metadata": {
+        "version": "v1"
+      },
+      "bm25_score": 4.205190847925347,
+      "bm25_rank": 2,
+      "rrf_score": 0.018548387096774192,
+      "rank": 2,
+      "dense_rank": null
+    },
+    {
+      "chunk_id": "chk_4c2d01acb3502931",
+      "document_id": "msft_fy26_q2_earnings",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "|                                     | Three Months Ended December 31,     | Three Months Ended December 31,     | Six Months Ended December 31,       | Six Months Ended December 31,       |\n|-------------------------------------|-------------------------------------|-------------------------------------|-------------------------------------|-------------------------------------|\n|                                     | 2025                                | 2024                                | 2025                                | 2024                                |\n| Productivity and Business Processes | Productivity and Business Processes | Productivity and Business Processes | Productivity and Business Processes | Productivity and Business Processes |\n| Revenue                             | $34,116                             | $29,437                             | $67,136                             | $57,754                             |\n| Cost of revenue                     | 6,110                               | 5,569                               | 11,831                              | 10,863                              |\n| Operating expenses                  | 7,407                               | 6,983                               | 14,299                              | 13,490                              |\n| Operating income                    | $20,599                             | $16,885                             | $41,006                             | $33,401                             |\n| Intelligent Cloud                   | Intelligent Cloud                   | Intelligent Cloud                   | Intelligent Cloud                   | Intelligent Cloud                   |\n| Revenue                             | $32,907                             | $25,544                             | $63,804                             | $49,636                             |\n| Cost of revenue                     | 13,566                              | 9,405                               | 25,880                              | 18,019                              |\n| Operating expenses                  | 5,468                               | 5,288                               | 10,660                              | 10,263                              |\n| Operating income                    | $13,873                             | $10,851                             | $27,264                             | $21,354                             |\n| More Personal Computing             | More Personal Computing             | More Personal Computing             | More Personal Computing             | More Personal Computing             |\n| Revenue                             | $14,250                             | $14,651                             | $28,006                             | $27,827                             |\n| Cost of revenue                     | 6,302                               | 6,825                               | 12,310                              | 13,016                              |\n| Operating expenses                  | 4,145                               | 3,909                               | 7,730                               | 7,361                               |\n| Operating income                    | $3,803                              | $3,917                              | $7,966                              | $7,450                              |\n| Total                               | Total                               | Total                               | Total                               | Total                               |\n| Revenue                             | $81,273                             | $69,632                             | $158,946                            | $135,217                            |\n| Cost of revenue                     | 25,978                              | 21,799                              | 50,021                              | 41,898                              |\n| Operating expenses                  | 17,020                              | 16,180                              | 32,689                              | 31,114                              |\n| Operating income                    | $38,275                             | $31,653                             | $76,236                             | $62,205                             |",
+      "evidence_ids": [
+        "ev_926c206a"
+      ],
+      "page_start": 11,
+      "page_end": 11,
+      "section": null,
+      "chunk_type": "table",
+      "metadata": {
+        "version": "v1"
+      },
+      "bm25_score": 4.173018889456845,
+      "bm25_rank": 3,
+      "rrf_score": 0.01825396825396825,
+      "rank": 3,
+      "dense_rank": null
+    },
+    {
+      "chunk_id": "chk_1f9d39e1a45b0dc5",
+      "document_id": "msft_fy26_q4_earnings",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "Microsoft returned $10.2 billion to shareholders in the form of dividends and share repurchases in the fourth quarter of fiscal year 2026.\n\nMicrosoft 365 Consumer cloud revenue increased 24% (up 22% in constant currency)\n\nMicrosoft 365 Commercial cloud revenue increased 16% when adjusted for the prior year comparable that benefited from 2 points of in-period revenue recognition. On a reported basis, Microsoft 365 Commercial cloud revenue increased 14%.\n\nSearch advertising revenue excluding traffic acquisition costs increased 10% (up 9% in constant currency)\n\nAzure and other cloud services revenue increased 43%\n\nMicrosoft Cloud revenue was $59.3 billion and increased 27%, and commercial remaining performance obligation increased 84% to $678 billion.\n\nWindows OEM and Devices revenue decreased 7%\n\nDynamics 365 revenue increased 13% (up 12% in constant currency)\n\nNet income was $133.7 billion and increased 31% on a GAAP basis, and increased 22% (up 20% in constant currency) on a non-GAAP basis\n\nMicrosoft Corp. today announced the following results for the fiscal year ended June 30, 2026, as compared to the corresponding period of last fiscal year:",
+      "evidence_ids": [
+        "ev_74349d74",
+        "ev_7616eb66",
+        "ev_894937c3",
+        "ev_a3784530",
+        "ev_a8b74020",
+        "ev_aea79c68",
+        "ev_b98f940c",
+        "ev_c94b8652",
+        "ev_da02fa3f",
+        "ev_de43eecb"
+      ],
+      "section": null,
+      "page_start": 2,
+      "page_end": 2,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.821140587329865,
+      "dense_rank": 1,
+      "dense_score": 0.821140587329865,
+      "rrf_score": 0.018032786885245903,
+      "rank": 4,
+      "bm25_rank": null
+    },
+    {
+      "chunk_id": "chk_b4052ade578270ec",
+      "document_id": "msft_fy26_q4_earnings",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "|                                     | Three Months Ended June 30,         | Three Months Ended June 30,         | Twelve Months Ended June 30,        | Twelve Months Ended June 30,        |\n|-------------------------------------|-------------------------------------|-------------------------------------|-------------------------------------|-------------------------------------|\n|                                     | 2026                                | 2025                                | 2026                                | 2025                                |\n| Productivity and Business Processes | Productivity and Business Processes | Productivity and Business Processes | Productivity and Business Processes | Productivity and Business Processes |\n| Revenue                             | $37,847                             | $33,112                             | $139,996                            | $120,810                            |\n| Cost of revenue                     | 6,989                               | 6,042                               | 25,017                              | 22,422                              |\n| Operating expenses                  | 8,958                               | 8,077                               | 31,100                              | 28,615                              |\n| Operating income                    | $21,900                             | $18,993                             | $83,879                             | $69,773                             |\n| Intelligent Cloud                   | Intelligent Cloud                   | Intelligent Cloud                   | Intelligent Cloud                   | Intelligent Cloud                   |\n| Revenue                             | $39,306                             | $29,878                             | $137,791                            | $106,265                            |\n| Cost of revenue                     | 16,876                              | 11,845                              | 57,876                              | 40,171                              |\n| Operating expenses                  | 6,475                               | 5,893                               | 22,943                              | 21,505                              |\n| Operating income                    | $15,955                             | $12,140                             | $56,972                             | $44,589                             |\n| More Personal Computing             | More Personal Computing             | More Personal Computing             | More Personal Computing             | More Personal Computing             |\n| Revenue                             | $12,854                             | $13,451                             | $54,052                             | $54,649                             |\n| Cost of revenue                     | 5,660                               | 6,127                               | 23,481                              | 25,238                              |\n| Operating expenses                  | 4,446                               | 4,134                               | 16,185                              | 15,245                              |\n| Operating income                    | $2,748                              | $3,190                              | $14,386                             | $14,166                             |\n| Total                               | Total                               | Total                               | Total                               | Total                               |\n| Revenue                             | $90,007                             | $76,441                             | $331,839                            | $281,724                            |\n| Cost of revenue                     | 29,525                              | 24,014                              | 106,374                             | 87,831                              |\n| Operating expenses                  | 19,879                              | 18,104                              | 70,228                              | 65,365                              |\n| Operating income                    | $40,603                             | $34,323                             | $155,237                            | $128,528                            |",
+      "evidence_ids": [
+        "ev_a4b66624"
+      ],
+      "page_start": 12,
+      "page_end": 12,
+      "section": null,
+      "chunk_type": "table",
+      "metadata": {
+        "version": "v1"
+      },
+      "bm25_score": 4.173018889456845,
+      "bm25_rank": 4,
+      "rrf_score": 0.01796875,
+      "rank": 5,
+      "dense_rank": null
+    },
+    {
+      "chunk_id": "chk_409a0dda422040c0",
+      "document_id": "msft_fy25_q2_earnings",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "\"We are innovating across our tech stack and helping customers unlock the full ROI of AI to capture the massive opportunity ahead, \" said Satya Nadella, chairman and chief executive officer of Microsoft. \"Already, our AI business has surpassed an annual revenue run rate of $13 billion, up 175% year-over-year. \"\n\nREDMOND, Wash. - January 29, 2025 - Microsoft Corp. today announced the following results for the quarter ended December 31, 2024, as compared to the corresponding period of last fiscal year:\n\nMicrosoft 365 Commercial products and cloud services revenue increased 15% driven by Microsoft 365 Commercial cloud revenue growth of 16% (up 15% in constant currency)\n\nRevenue in Productivity and Business Processes was $29.4 billion and increased 14% (up 13% in constant currency), with the following business highlights:\n\nDiluted earnings per share was $3.23 and increased 10%\n\nSearch and news advertising revenue excluding traffic acquisition costs increased 21% (up 20% in constant currency)\n\n# Business Highlights\n\nXbox content and services revenue increased 2%\n\n# Microsoft Cloud and AI Strength Drives Second Quarter Results\n\n# Press Release & Webcast\n\nRevenue in More Personal Computing was $14.7 billion and was relatively unchanged, with the following business highlights:",
+      "evidence_ids": [
+        "ev_0b6e98d1",
+        "ev_0e367cf1",
+        "ev_0ff868b0",
+        "ev_1389e011",
+        "ev_1547a62f",
+        "ev_156ddd9a",
+        "ev_1a7a0990",
+        "ev_215591eb",
+        "ev_23b8397d",
+        "ev_292fa12b",
+        "ev_2f25ce03"
+      ],
+      "section": null,
+      "page_start": 1,
+      "page_end": 1,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.812960337820034,
+      "dense_rank": 2,
+      "dense_score": 0.812960337820034,
+      "rrf_score": 0.017741935483870968,
+      "rank": 6,
+      "bm25_rank": null
+    },
+    {
+      "chunk_id": "chk_465f27e451740570",
+      "document_id": "msft_fy26_q2_earnings",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "|                                                                                          | December 31, 2025   | June 30, 2025   |\n|------------------------------------------------------------------------------------------|---------------------|-----------------|\n| Assets                                                                                   |                     |                 |\n| Current assets:                                                                          |                     |                 |\n| Cash and cash equivalents                                                                | $24,296             | $30,242         |\n| Short-term investments                                                                   | 65,166              | 64,323          |\n| Total cash, cash equivalents, and short-term investments                                 | 89,462              | 94,565          |\n| Accounts receivable, net of allowance for doubtful accounts of $729 and $944             | 56,535              | 69,905          |\n| Inventories                                                                              | 1,059               | 938             |\n| Other current assets                                                                     | 33,134              | 25,723          |\n| Total current assets                                                                     | 180,190             | 191,131         |\n| Property and equipment, net of accumulated depreciation of $104,950 and $93,653          |                     |                 |\n|                                                                                          | 261,126             | 204,966         |\n| Operating lease right-of-use assets                                                      | 25,103              | 24,823          |\n| Equity and other investments                                                             | 21,202              | 15,405          |\n| Goodwill                                                                                 | 119,622             | 119,509         |\n| Intangible assets, net                                                                   | 20,289              | 22,604          |\n| Other long-term assets                                                                   | 37,770              | 40,565          |\n| Total assets                                                                             | $665,302            | $619,003        |\n| Liabilities and stockholders' equity                                                     |                     |                 |\n| Current liabilities:                                                                     |                     |                 |\n| Accounts payable                                                                         | $37,328             | $27,724         |\n| Current portion of long-term debt                                                        | 4,837               | 2,999           |\n| Accrued compensation                                                                     | 10,103              | 13,709          |\n| Short-term income taxes                                                                  | 2,050               | 7,211           |\n| Short-term unearned revenue                                                              | 51,376              | 64,555          |\n| Other current liabilities                                                                | 24,311              | 25,020          |\n| Total current liabilities                                                                | 130,005             | 141,218         |\n| Long-term debt                                                                           | 35,425              | 40,152          |\n| Long-term income taxes                                                                   | 27,256              | 25,986          |\n| Long-term unearned revenue                                                               | 2,668               | 2,710           |\n| Deferred income taxes                                                                    | 2,876               | 2,835           |\n| Operating lease liabilities                                                              | 17,345              | 17,437          |\n| Other long-term liabilities                                                              | 58,852              | 45,186          |\n| Total liabilities                                                                        | 274,427             | 275,524         |\n| Commitments and contingencies                                                            |                     |                 |\n| Stockholders' equity:                                                                    |                     |                 |\n| Common stock and paid-in capital - shares authorized 24,000; outstanding 7,429 and 7,434 | 112,788             | 109,095         |\n| Retained earnings                                                                        | 280,789             | 237,731         |\n| Accumulated other comprehensive loss                                                     | (2,702)             | (3,347)         |\n| Total stockholders' equity                                                               | 390,875             | 343,479         |\n| Total liabilities and stockholders' equity                                               | $665,302            | $619,003        |",
+      "evidence_ids": [
+        "ev_715bed27"
+      ],
+      "page_start": 9,
+      "page_end": 9,
+      "section": null,
+      "chunk_type": "table",
+      "metadata": {
+        "version": "v1"
+      },
+      "bm25_score": 3.951940948926502,
+      "bm25_rank": 5,
+      "rrf_score": 0.01769230769230769,
+      "rank": 7,
+      "dense_rank": null
+    },
+    {
+      "chunk_id": "chk_48dfa8488ec50446",
+      "document_id": "msft_fy25_q4_earnings",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "Revenue was $281.7 billion and increased 15%\n\nDiluted earnings per share was $3.65 and increased 24% (up 22% in constant currency)\n\n# Business Outlook\n\n# Microsoft\n\nRevenue in Productivity and Business Processes was $33.1 billion and increased 16% (up 14% in constant currency), with the following business highlights:\n\nREDMOND, Wash. - July 30, 2025 - Microsoft Corp. today announced the following results for the quarter ended June 30, 2025, as compared to the corresponding period of last fiscal year:\n\nHere are the major product releases and other highlights for the quarter, organized by product categories, to help illustrate how we are accelerating innovation across our businesses while expanding our market opportunities.",
+      "evidence_ids": [
+        "ev_455f8ef1",
+        "ev_46f4f6f4",
+        "ev_4738f50f",
+        "ev_484f95dc",
+        "ev_4b35d612",
+        "ev_52cdd375",
+        "ev_63b821dd"
+      ],
+      "section": null,
+      "page_start": 1,
+      "page_end": 1,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.808557737383709,
+      "dense_rank": 3,
+      "dense_score": 0.808557737383709,
+      "rrf_score": 0.01746031746031746,
+      "rank": 8,
+      "bm25_rank": null
+    },
+    {
+      "chunk_id": "chk_4e7521c65ee9c90b",
+      "document_id": "msft_fy26_q3_earnings",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "|                                                                                 | March 31, 2026   | June 30, 2025   |\n|---------------------------------------------------------------------------------|------------------|-----------------|\n| Assets                                                                          |                  |                 |\n| Current assets:                                                                 |                  |                 |\n| Cash and cash equivalents                                                       | $32,105          | $30,242         |\n| Short-term investments                                                          | 46,167           | 64,323          |\n| Total cash, cash equivalents, and short-term investments                        | 78,272           | 94,565          |\n| Accounts receivable, net of allowance for doubtful accounts of $794 and $944    | 60,041           | 69,905          |\n| Inventories                                                                     | 1,219            | 938             |\n| Other current assets                                                            | 35,797           | 25,723          |\n| Total current assets                                                            | 175,329          | 191,131         |\n| Property and equipment, net of accumulated depreciation of $111,723 and $93,653 |                  |                 |\n|                                                                                 | 283,228          | 204,966         |\n| Operating lease right-of-use assets                                             | 24,403           | 24,823          |\n| Equity and other investments                                                    | 33,683           | 15,405          |\n| Goodwill                                                                        | 119,661          | 119,509         |\n| Intangible assets, net                                                          | 19,325           | 22,604          |\n| Other long-term assets                                                          | 38,599           | 40,565          |\n| Total assets                                                                    | $694,228         | $619,003        |\n| Liabilities and stockholders' equity                                            |                  |                 |\n| Current liabilities:                                                            |                  |                 |\n| Accounts payable                                                                | $37,513          | $27,724         |\n| Current portion of long-term debt                                               | 8,839            | 2,999           |\n| Accrued compensation                                                            | 11,270           | 13,709          |\n| Short-term income taxes                                                         | 3,563            | 7,211           |\n| Short-term unearned revenue                                                     | 50,924           | 64,555          |\n| Other current liabilities                                                       | 24,552           | 25,020          |\n| Total current liabilities                                                       | 136,661          | 141,218         |\n| Long-term debt                                                                  | 31,423           | 40,152          |\n| Long-term income taxes                                                          | 27,941           | 25,986          |\n| Long-term unearned revenue                                                      | 2,753            | 2,710           |\n| Deferred income taxes                                                           | 2,899            | 2,835           |\n| Operating lease liabilities                                                     | 16,703           | 17,437          |\n| Other long-term liabilities                                                     | 61,481           | 45,186          |\n| Total liabilities                                                               | 279,861          | 275,524         |\n| Commitments and contingencies                                                   |                  |                 |\n| Stockholders' equity:                                                           |                  |                 |\n| Common stock and paid-in capital - shares authorized                            |                  |                 |\n| 24,000; outstanding 7,429 and 7,434                                             | 115,069          | 109,095         |\n| Retained earnings                                                               | 302,526          | 237,731         |\n| Accumulated other comprehensive loss                                            | (3,228)          | (3,347)         |\n| Total stockholders' equity                                                      | 414,367          | 343,479         |\n| Total liabilities and stockholders' equity                                      | $694,228         | $619,003        |",
+      "evidence_ids": [
+        "ev_47c824b8"
+      ],
+      "page_start": 9,
+      "page_end": 9,
+      "section": null,
+      "chunk_type": "table",
+      "metadata": {
+        "version": "v1"
+      },
+      "bm25_score": 3.951940948926502,
+      "bm25_rank": 6,
+      "rrf_score": 0.017424242424242422,
+      "rank": 9,
+      "dense_rank": null
+    },
+    {
+      "chunk_id": "chk_cadf5075da1747ce",
+      "document_id": "msft_fy26_q2_earnings",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "Revenue in More Personal Computing was $14.3 billion and decreased 3%, with the following business highlights:\n\nRevenue in Productivity and Business Processes was $34.1 billion and increased 16% (up 14% in constant currency), with the following business highlights:\n\nLinkedIn revenue increased 11% (up 10% in constant currency)\n\n# Webcast Details\n\n# Business Outlook\n\nThis momentum is reflected in stories that showcase how our technology is shaping industries and driving customer success. We share innovation updates on our product blogs across Azure, Microsoft 365, and more on our Official Microsoft blog.\n\nMicrosoft returned $12.7 billion to shareholders in the form of dividends and share repurchases in the second quarter of fiscal year 2026, an increase of 32% compared to the second quarter of fiscal year 2025.\n\nMicrosoft 365 Commercial cloud revenue increased 17% (up 14% in constant currency)\n\nRevenue in Intelligent Cloud was $32.9 billion and increased 29% (up 28% in constant currency), with the following business highlights:\n\n# Quarterly Highlights, Product Releases, and Customer Stories\n\nWindows OEM and Devices revenue increased 1% (relatively unchanged in constant currency)\n\nThree Months Ended December 31,",
+      "evidence_ids": [
+        "ev_6550fd6b",
+        "ev_6d88958a",
+        "ev_72cb72e0",
+        "ev_7661eaec",
+        "ev_8a1e2a68",
+        "ev_9dad65f5",
+        "ev_b3e6ace3",
+        "ev_b3f7cf36",
+        "ev_b45ff33e",
+        "ev_b9b61a6d",
+        "ev_eeb6297e",
+        "ev_0c526fb7"
+      ],
+      "section": null,
+      "page_start": 2,
+      "page_end": 3,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.808489203453064,
+      "dense_rank": 4,
+      "dense_score": 0.808489203453064,
+      "rrf_score": 0.0171875,
+      "rank": 10,
+      "bm25_rank": null
+    },
+    {
+      "chunk_id": "chk_bb7af0906f4cd6ce",
+      "document_id": "msft_fy26_q4_earnings",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "|                                                                                          | June 30, 2026   | June 30, 2025   |\n|------------------------------------------------------------------------------------------|-----------------|-----------------|\n| Assets                                                                                   |                 |                 |\n| Current assets:                                                                          |                 |                 |\n| Cash and cash equivalents                                                                | $20,935         | $30,242         |\n| Short-term investments                                                                   | 55,908          | 64,323          |\n| Total cash, cash equivalents, and short-term investments                                 | 76,843          | 94,565          |\n| Accounts receivable, net of allowance for doubtful accounts of $1,040 and $944           | 80,876          | 69,905          |\n| Inventories                                                                              | 1,397           | 938             |\n| Other current assets                                                                     | 48,594          | 25,723          |\n| Total current assets                                                                     | 207,710         | 191,131         |\n| Property and equipment, net of accumulated depreciation of $118,691 and $93,653          | 313,076         | 204,966         |\n| Operating lease right-of-use assets                                                      | 24,177          | 24,823          |\n| Equity and other investments                                                             | 36,348          | 15,405          |\n| Goodwill                                                                                 | 119,651         | 119,509         |\n| Intangible assets, net                                                                   | 18,609          | 22,604          |\n| Other long-term assets                                                                   | 38,805          | 40,565          |\n| Total assets                                                                             | $758,376        | $619,003        |\n| Liabilities and stockholders' equity                                                     |                 |                 |\n| Current liabilities:                                                                     |                 |                 |\n| Accounts payable                                                                         | $42,416         | $27,724         |\n| Current portion of long-term debt                                                        | 9,227           | 2,999           |\n| Accrued compensation                                                                     | 14,945          | 13,709          |\n| Short-term income taxes                                                                  | 2,534           | 7,211           |\n| Short-term unearned revenue                                                              | 72,965          | 64,555          |\n| Other current liabilities                                                                | 26,738          | 25,020          |\n| Total current liabilities                                                                | 168,825         | 141,218         |\n| Long-term debt                                                                           | 31,067          | 40,152          |\n| Long-term income taxes                                                                   | 28,647          | 25,986          |\n| Long-term unearned revenue                                                               | 2,747           | 2,710           |\n| Deferred income taxes                                                                    | 3,054           | 2,835           |\n| Operating lease liabilities                                                              | 16,532          | 17,437          |\n| Other long-term liabilities                                                              | 65,117          | 45,186          |\n| Total liabilities                                                                        | 315,989         | 275,524         |\n| Commitments and contingencies                                                            |                 |                 |\n| Stockholders' equity:                                                                    |                 |                 |\n| Common stock and paid-in capital - shares authorized 24,000; outstanding 7,427 and 7,434 | 117,406         | 109,095         |\n| Retained earnings                                                                        | 328,265         | 237,731         |\n| Accumulated other comprehensive loss                                                     | (3,284)         | (3,347)         |\n| Total stockholders' equity                                                               | 442,387         | 343,479         |\n| Total liabilities and stockholders' equity                                               | $758,376        | $619,003        |",
+      "evidence_ids": [
+        "ev_922053df"
+      ],
+      "page_start": 10,
+      "page_end": 10,
+      "section": null,
+      "chunk_type": "table",
+      "metadata": {
+        "version": "v1"
+      },
+      "bm25_score": 3.947416583547747,
+      "bm25_rank": 7,
+      "rrf_score": 0.01716417910447761,
+      "rank": 11,
+      "dense_rank": null
+    },
+    {
+      "chunk_id": "chk_43fa3b043414055f",
+      "document_id": "msft_fy25_q2_earnings",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "|                                            | December 31, 2024   | June 30, 2024   |\n|--------------------------------------------|---------------------|-----------------|\n| Accumulated other comprehensive loss       | (5,616)             | (5,590)         |\n| Total stockholders' equity                 | 302,695             | 268,477         |\n| Total liabilities and stockholders' equity | $533,898            | $512,163        |",
+      "evidence_ids": [
+        "ev_02c933f0"
+      ],
+      "page_start": 6,
+      "page_end": 6,
+      "section": null,
+      "chunk_type": "table",
+      "metadata": {
+        "version": "v1"
+      },
+      "bm25_score": 3.891740891471421,
+      "bm25_rank": 8,
+      "rrf_score": 0.016911764705882352,
+      "rank": 12,
+      "dense_rank": null
+    },
+    {
+      "chunk_id": "chk_2eed269032b79abf",
+      "document_id": "msft_fy25_q4_earnings",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "# Press Release & Webcast\n\nMicrosoft 365 Consumer products and cloud services revenue increased 21% driven by Microsoft 365 Consumer cloud revenue growth of 20%\n\nXbox content and services revenue increased 13% (up 12% in constant currency)\n\nRESET FILTER\n\nBrowse Prior Earnings Releases:\n\nOperating income was $34.3 billion and increased 23% (up 22% in constant currency)\n\nThree Months Ended June 30,\n\nTwelve Months Ended June 30,\n\n# Selected Product and Service Revenue Constant Currency Reconciliation",
+      "evidence_ids": [
+        "ev_d692c2aa",
+        "ev_e19a8fef",
+        "ev_e3a6db64",
+        "ev_f7af381e",
+        "ev_fad657db",
+        "ev_ffdcf76c",
+        "ev_09ed38af",
+        "ev_1484ccec",
+        "ev_3f363d0f"
+      ],
+      "section": null,
+      "page_start": 1,
+      "page_end": 2,
+      "chunk_type": "text",
+      "metadata": {
+        "version": "v1"
+      },
+      "similarity": 0.797301530838013,
+      "dense_rank": 6,
+      "dense_score": 0.797301530838013,
+      "rrf_score": 0.01666666666666667,
+      "rank": 13,
+      "bm25_rank": null
+    },
+    {
+      "chunk_id": "chk_62d998f77b928b8a",
+      "document_id": "msft_fy25_q2_earnings",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "|                                                                                          | December 31,   | June 30,   |\n|------------------------------------------------------------------------------------------|----------------|------------|\n|                                                                                          | 2024           | 2024       |\n| Assets                                                                                   |                |            |\n| Current assets:                                                                          |                |            |\n| Cash and cash equivalents                                                                | $17,482        | $18,315    |\n| Short-term investments                                                                   | 54,073         | 57,228     |\n| Total cash, cash equivalents, and short-term investments                                 | 71,555         | 75,543     |\n| Accounts receivable, net of allowance for doubtful accounts of $662 and $830             | 48,188         | 56,924     |\n| Inventories                                                                              | 909            | 1,246      |\n| Other current assets                                                                     | 26,428         | 26,021     |\n| Total current assets                                                                     | 147,080        | 159,734    |\n| Property and equipment, net of accumulated depreciation of $82,820 and $76,421           | 166,902        | 135,591    |\n| Operating lease right-of-use assets                                                      | 22,816         | 18,961     |\n| Equity and other investments                                                             | 15,581         | 14,600     |\n| Goodwill                                                                                 | 119,191        | 119,220    |\n| Intangible assets, net                                                                   | 25,385         | 27,597     |\n| Other long-term assets                                                                   | 36,943         | 36,460     |\n| Total assets                                                                             | $533,898       | $512,163   |\n| Liabilities and stockholders' equity                                                     |                |            |\n| Current liabilities:                                                                     |                |            |\n| Accounts payable                                                                         | $22,608        | $21,996    |\n| Short-term debt                                                                          | 0              | 6,693      |\n| Current portion of long-term debt                                                        | 5,248          | 2,249      |\n| Accrued compensation                                                                     | 9,176          | 12,564     |\n| Short-term income taxes                                                                  | 6,056          | 5,017      |\n| Short-term unearned revenue                                                              | 45,508         | 57,582     |\n| Other current liabilities                                                                | 20,286         | 19,185     |\n| Total current liabilities                                                                | 108,882        | 125,286    |\n| Long-term debt                                                                           | 39,722         | 42,688     |\n| Long-term income taxes                                                                   | 24,389         | 27,931     |\n| Long-term unearned revenue                                                               | 2,537          | 2,602      |\n| Deferred income taxes                                                                    | 2,513          | 2,618      |\n| Operating lease liabilities                                                              | 17,254         | 15,497     |\n| Other long-term liabilities                                                              | 35,906         | 27,064     |\n| Total liabilities                                                                        | 231,203        | 243,686    |\n| Commitments and contingencies                                                            |                |            |\n| Stockholders' equity:                                                                    |                |            |\n| Common stock and paid-in capital - shares authorized 24,000; outstanding 7,435 and 7,434 | 104,829        | 100,923    |\n| Retained earnings                                                                        | 203,482        | 173,144    |",
+      "evidence_ids": [
+        "ev_ba72c3be"
+      ],
+      "page_start": 5,
+      "page_end": 5,
+      "section": null,
+      "chunk_type": "table",
+      "metadata": {
+        "version": "v1"
+      },
+      "bm25_score": 3.6363877069540065,
+      "bm25_rank": 9,
+      "rrf_score": 0.016666666666666666,
+      "rank": 14,
+      "dense_rank": null
+    },
+    {
+      "chunk_id": "chk_3e4df9afdc50c9b7",
+      "document_id": "msft_fy25_q2_earnings",
+      "workspace_id": "workspace_default",
+      "company_id": "microsoft",
+      "content": "|                                     | Three Months Ended   | Three Months Ended   | Six Months Ended December 31,   | Six Months Ended December 31,   |\n|-------------------------------------|----------------------|----------------------|---------------------------------|---------------------------------|\n|                                     | 2024                 | December 31, 2023    | 2024                            | 2023                            |\n| Revenue                             |                      |                      |                                 |                                 |\n| Productivity and Business Processes | $29,437              | $25,854              | $57,754                         | $51,080                         |\n| Intelligent Cloud                   | 25,544               | 21,525               | 49,636                          | 41,538                          |\n| More Personal Computing             | 14,651               | 14,641               | 27,827                          | 25,919                          |\n| Total                               | $69,632              | $62,020              | $135,217                        | $118,537                        |\n| Operating Income                    |                      |                      |                                 |                                 |\n| Productivity and Business Processes | $16,885              | $14,515              | $33,401                         | $28,812                         |\n| Intelligent Cloud                   | 10,851               | 9,555                | 21,354                          | 18,463                          |\n| More Personal Computing             | 3,917                | 2,962                | 7,450                           | 6,652                           |\n| Total                               | $31,653              | $27,032              | $62,205                         | $53,927                         |",
+      "evidence_ids": [
+        "ev_1563806e"
+      ],
+      "page_start": 7,
+      "page_end": 7,
+      "section": null,
+      "chunk_type": "table",
+      "metadata": {
+        "version": "v1"
+      },
+      "bm25_score": 3.4077829916126534,
+      "bm25_rank": 10,
+      "rrf_score": 0.016428571428571428,
+      "rank": 15,
+      "dense_rank": null
+    }
+  ],
+  "usage": {
+    "calls": [
+      {
+        "stage": "hirec_retrieve",
+        "provider": "groq",
+        "model": "qwen/qwen3.8-27b",
+        "status": "success",
+        "seconds": 0.2101766999985557,
+        "input_tokens": 57,
+        "output_tokens": 9,
+        "cached_input_tokens": null
+      },
+      {
+        "stage": "hirec_curate",
+        "provider": "groq",
+        "model": "qwen/qwen3.8-27b",
+        "status": "success",
+        "seconds": 60.96496919999845,
+        "input_tokens": 2393,
+        "output_tokens": 53,
+        "cached_input_tokens": null
+      },
+      {
+        "stage": "hirec_retrieve",
+        "provider": "groq",
+        "model": "qwen/qwen3.8-27b",
+        "status": "success",
+        "seconds": 0.11961320000045816,
+        "input_tokens": 52,
+        "output_tokens": 9,
+        "cached_input_tokens": null
+      },
+      {
+        "stage": "hirec_curate",
+        "provider": "groq",
+        "model": "qwen/qwen3.8-27b",
+        "status": "success",
+        "seconds": 61.2274010000001,
+        "input_tokens": 2393,
+        "output_tokens": 53,
+        "cached_input_tokens": null
+      },
+      {
+        "stage": "hirec_retrieve",
+        "provider": "groq",
+        "model": "qwen/qwen3.8-27b",
+        "status": "success",
+        "seconds": 0.10999869999795919,
+        "input_tokens": 52,
+        "output_tokens": 9,
+        "cached_input_tokens": null
+      },
+      {
+        "stage": "hirec_curate",
+        "provider": "groq",
+        "model": "qwen/qwen3.8-27b",
+        "status": "success",
+        "seconds": 61.21341820000089,
+        "input_tokens": 2393,
+        "output_tokens": 53,
+        "cached_input_tokens": null
+      },
+      {
+        "stage": "hirec_retrieve",
+        "provider": "groq",
+        "model": "qwen/qwen3.8-27b",
+        "status": "success",
+        "seconds": 0.11026020000281278,
+        "input_tokens": 52,
+        "output_tokens": 9,
+        "cached_input_tokens": null
+      },
+      {
+        "stage": "generate",
+        "provider": "groq",
+        "model": "qwen/qwen3.8-27b",
+        "status": "success",
+        "seconds": 61.5934210000014,
+        "input_tokens": 2425,
+        "output_tokens": 285,
+        "cached_input_tokens": null
+      }
+    ],
+    "api_attempts": 8,
+    "token_usage_complete": true,
+    "input_tokens": 9817,
+    "output_tokens": 480,
+    "wall_seconds": 250.31527479999932,
+    "cost_usd": null,
+    "cost_status": "requires_versioned_price_schedule"
+  },
+  "latency_seconds": 250.3154581000017,
+  "quota_wait_seconds": 242.67199999999866,
+  "service_latency_excluding_quota_wait_seconds": 7.643458100003045,
+  "model_call_budget_used": 8,
+  "review_status": "pending_human_review",
+  "standard_list_price_estimate_usd": 0.0097736
+}

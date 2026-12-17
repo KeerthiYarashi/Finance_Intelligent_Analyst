@@ -1,0 +1,52 @@
+{
+  "id": "Q02",
+  "system": "v1_no_ce",
+  "metric": "factual_correctness",
+  "trace_sha256": "0f94e299fc6711576f37362c73dd7d1c23dd808e5f652d42ecb403a373dc8c01",
+  "score": 0.0,
+  "status": "scored",
+  "judge_calls": [
+    {
+      "status": "success",
+      "input_tokens": 407,
+      "output_tokens": 105,
+      "seconds": 0.6880000000001019,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "79828701f52d706beea702340f10fd8a34285063c62f92195006c4f0d7a352d6",
+      "completion": "{\n  \"claims\": [\n    \"The speaker cannot provide a reliable answer.\",\n    \"The available evidence does not sufficiently support the requested claim.\"\n  ]\n}",
+      "finish_reason": "stop"
+    },
+    {
+      "status": "success",
+      "input_tokens": 399,
+      "output_tokens": 97,
+      "seconds": 0.7030000000004293,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "41df41be9481c26fde7bc7a6639175a2c23cce74e0c609634cf8060d7307a0c1",
+      "completion": "{\n  \"claims\": [\n    \"$38.458 billion is equivalent to $38,458 million.\"\n  ]\n}",
+      "finish_reason": "stop"
+    },
+    {
+      "status": "success",
+      "input_tokens": 907,
+      "output_tokens": 170,
+      "seconds": 0.875,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "a95aedb8a4a3914fbdcc0402e34513154e8354ef003dadbdd9e05f84e1f6f80a",
+      "completion": "{\n  \"statements\": [\n    {\n      \"statement\": \"$38.458 billion is equivalent to $38,458 million.\",\n      \"reason\": \"The context discusses the lack of evidence for a claim and does not provide any information about monetary conversions, so the equivalence cannot be inferred from the given context.\",\n      \"verdict\": 0\n    }\n  ]\n}",
+      "finish_reason": "stop"
+    },
+    {
+      "status": "success",
+      "input_tokens": 907,
+      "output_tokens": 160,
+      "seconds": 1.0,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "3b20fc56efe83d274f572079586752a2baa2d072e540dfcf1b8b94aa06686d4a",
+      "completion": "{\n  \"statements\": [\n    {\n      \"statement\": \"The speaker cannot provide a reliable answer.\",\n      \"reason\": \"The context only provides a monetary figure and contains no information about any speaker or their ability to answer, so this cannot be inferred.\",\n      \"verdict\": 0\n    },\n    {\n      \"statement\": \"The available evidence does not sufficiently support the requested claim.\",\n      \"reason\": \"The context consists solely of a numeric value and does not mention any evidence or claims, thus this statement cannot be inferred.\",\n      \"verdict\": 0\n    }\n  ]\n}",
+      "finish_reason": "stop"
+    }
+  ],
+  "human_review": false,
+  "wall_seconds": 25.67200000000048
+}

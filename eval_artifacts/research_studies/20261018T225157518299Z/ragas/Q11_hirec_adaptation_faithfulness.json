@@ -1,0 +1,38 @@
+{
+  "id": "Q11",
+  "system": "hirec_adaptation",
+  "metric": "faithfulness",
+  "trace_sha256": "879091265403c26339ec7eac1b24769b16b7140400d4f2536c3c751141badebb",
+  "score": null,
+  "status": "error",
+  "judge_calls": [
+    {
+      "status": "success",
+      "input_tokens": 567,
+      "output_tokens": 224,
+      "seconds": 0.8900000000012369,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "009e68836d64956ac0db3176e830c92055b2a569da71eb878fa7ea55990433da",
+      "completion": "{\n  \"statements\": [\n    \"Intelligent Cloud segment grew the fastest in Q3 FY26.\",\n    \"Intelligent Cloud segment reported a year-over-year growth of 30% on a GAAP basis.\",\n    \"Productivity and Business Processes segment reported a year-over-year growth of 17% on a GAAP basis.\",\n    \"More Personal Computing segment reported a year-over-year decline of 1% on a GAAP basis.\",\n    \"The fastest growing segment is Intelligent Cloud.\",\n    \"The growth rate for Intelligent Cloud is 30% year-over-year on a GAAP basis.\"\n  ]\n}",
+      "finish_reason": "stop"
+    },
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    },
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    },
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    }
+  ],
+  "human_review": false,
+  "error_class": "RateLimitError",
+  "wall_seconds": 133.1869999999999
+}

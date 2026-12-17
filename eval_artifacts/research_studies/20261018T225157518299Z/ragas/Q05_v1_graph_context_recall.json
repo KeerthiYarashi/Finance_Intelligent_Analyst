@@ -1,0 +1,22 @@
+{
+  "id": "Q05",
+  "system": "v1_graph",
+  "metric": "context_recall",
+  "trace_sha256": "2562546d77de5414cb85d9ea4b4fc1f0d352ab3b7a105e7046dcc4f7eab74740",
+  "score": 1.0,
+  "status": "scored",
+  "judge_calls": [
+    {
+      "status": "success",
+      "input_tokens": 2691,
+      "output_tokens": 145,
+      "seconds": 1.2969999999995707,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "4ee59804c0f8737ebd0d8d6af86d930cd54ad7e193981f65b28af829f05a427f",
+      "completion": "{\n  \"classifications\": [\n    {\n      \"statement\": \"$37 billion, up 123%\",\n      \"reason\": \"The context explicitly states that the AI business surpassed an annual revenue run rate of $37 billion, up 123% year-over-year.\",\n      \"attributed\": 1\n    }\n  ]\n}",
+      "finish_reason": "stop"
+    }
+  ],
+  "human_review": false,
+  "wall_seconds": 13.282000000000153
+}

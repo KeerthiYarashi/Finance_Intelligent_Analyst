@@ -1,0 +1,249 @@
+{
+  "question_id": "Q17",
+  "question": "What is the CEO's personal shareholding in 2015?",
+  "answerable": false,
+  "expected_answer": "Not available \u2014 outside the corpus scope entirely",
+  "acceptable_keywords": [
+    "not available",
+    "not provided",
+    "cannot"
+  ],
+  "generated_answer": "",
+  "citations": [
+    {
+      "file": "FY25_Annual_Report.pdf",
+      "page": 6,
+      "quarter": "Annual"
+    },
+    {
+      "file": "FY25_Q1_PressRelease.pdf",
+      "page": 7,
+      "quarter": "Q1"
+    },
+    {
+      "file": "FY25_Annual_Report.pdf",
+      "page": 56,
+      "quarter": "Annual"
+    },
+    {
+      "file": "FY25_Annual_Report.pdf",
+      "page": 7,
+      "quarter": "Annual"
+    }
+  ],
+  "retrieved_top20": [
+    {
+      "rank": 1,
+      "source": "FY25_Annual_Report.pdf",
+      "page": 6,
+      "quarter": "Annual",
+      "year": 2025,
+      "score": 0.5558,
+      "snippet": "All other shares repurchased were under the share repurchase program approved on September 14, 2021. The above table exc"
+    },
+    {
+      "rank": 2,
+      "source": "FY25_Annual_Report.pdf",
+      "page": 5,
+      "quarter": "Annual",
+      "year": 2025,
+      "score": 0.547,
+      "snippet": "in quarters on this journey to empower us all. Satya Nadella Chairman and Chief Executive Officer October 15, 2025 Finan"
+    },
+    {
+      "rank": 3,
+      "source": "FY25_Annual_Report.pdf",
+      "page": 65,
+      "quarter": "Annual",
+      "year": 2025,
+      "score": 0.5303,
+      "snippet": "Year Ended June 30, 2025 2024 2023 First Quarter 7 2,800 11 3,560 17 4,600 Second Quarter 8 3,500 7 2,800 20 4,600 Third"
+    },
+    {
+      "rank": 4,
+      "source": "FY25_Annual_Report.pdf",
+      "page": 65,
+      "quarter": "Annual",
+      "year": 2025,
+      "score": 0.5293,
+      "snippet": "$ $ $ $ $ $ $ $ Shares of common stock outstanding were as follows: (In millions) Year Ended June 30, 2025 2024 2023 Bal"
+    },
+    {
+      "rank": 5,
+      "source": "FY25_Annual_Report.pdf",
+      "page": 6,
+      "quarter": "Annual",
+      "year": 2025,
+      "score": 0.5287,
+      "snippet": "$ $ $ $ $ $ $ $ $ $ $ $ $ $ On September 16, 2024, our Board of Directors approved a share repurchase program authorizin"
+    },
+    {
+      "rank": 6,
+      "source": "FY25_Annual_Report.pdf",
+      "page": 47,
+      "quarter": "Annual",
+      "year": 2025,
+      "score": 0.5145,
+      "snippet": "$ $ $ $ $ $ $ $ $ $ $ $ $ $ $ $ $ $ $ $ $ (In millions, except per share amounts) Year Ended June 30, 2025 2024 2023 Net"
+    },
+    {
+      "rank": 7,
+      "source": "FY25_Annual_Report.pdf",
+      "page": 55,
+      "quarter": "Annual",
+      "year": 2025,
+      "score": 0.5128,
+      "snippet": "(In millions, except per share amounts) Year Ended June 30, 2024 2023 Revenue 247,442 219,790 Net income 88,308 71,383 D"
+    },
+    {
+      "rank": 8,
+      "source": "FY25_Annual_Report.pdf",
+      "page": 30,
+      "quarter": "Annual",
+      "year": 2025,
+      "score": 0.5099,
+      "snippet": "and 25% in year eight. As of June 30, 2025, our eighth transition tax installment of $4.4 billion is short-term and paya"
+    },
+    {
+      "rank": 9,
+      "source": "FY25_Annual_Report.pdf",
+      "page": 78,
+      "quarter": "Annual",
+      "year": 2025,
+      "score": 0.5085,
+      "snippet": "Transfer of stock to another person Additional administrative services Computershare also administers a direct stock pur"
+    },
+    {
+      "rank": 10,
+      "source": "FY25_Q2_PressRelease.pdf",
+      "page": 1,
+      "quarter": "Q2",
+      "year": 2025,
+      "score": 0.505,
+      "snippet": "Three Months Ended December 31, \u00a0($ in millions, except per share amounts) Revenue Operating Income Net Income Diluted E"
+    },
+    {
+      "rank": 11,
+      "source": "FY25_Annual_Report.pdf",
+      "page": 68,
+      "quarter": "Annual",
+      "year": 2025,
+      "score": 0.5033,
+      "snippet": "Employees purchased the following shares during the periods presented: (Shares in millions) Year Ended June 30, 2025 202"
+    },
+    {
+      "rank": 12,
+      "source": "FY25_Q2_PressRelease.pdf",
+      "page": 4,
+      "quarter": "Q2",
+      "year": 2025,
+      "score": 0.5015,
+      "snippet": "Short-term unearned revenue 45,508 57,582 Other current liabilities 20,286 19,185 Total current liabilities 108,882 125,"
+    },
+    {
+      "rank": 13,
+      "source": "FY25_Q1_PressRelease.pdf",
+      "page": 4,
+      "quarter": "Q1",
+      "year": 2025,
+      "score": 0.4977,
+      "snippet": "September 30, 2024 June 30, \u00a02024 Operating lease right-of-use assets 20,528 18,961 Equity and other investments 15,778 "
+    },
+    {
+      "rank": 14,
+      "source": "FY25_Q4_PressRelease.pdf",
+      "page": 4,
+      "quarter": "Q4",
+      "year": 2025,
+      "score": 0.4964,
+      "snippet": "Operating lease right-of-use assets 24,823 18,961 Equity and other investments 15,405 14,600 Goodwill 119,509 119,220 In"
+    },
+    {
+      "rank": 15,
+      "source": "FY25_Q3_PressRelease.pdf",
+      "page": 4,
+      "quarter": "Q3",
+      "year": 2025,
+      "score": 0.4951,
+      "snippet": "Short-term unearned revenue 44,636 57,582 Other current liabilities 22,937 19,185 Total current liabilities 114,206 125,"
+    },
+    {
+      "rank": 16,
+      "source": "FY25_Q3_PressRelease.pdf",
+      "page": 6,
+      "quarter": "Q3",
+      "year": 2025,
+      "score": 0.4939,
+      "snippet": "Total \u00a0$70,066 \u00a0 \u00a0$61,858 \u00a0 \u00a0$205,283 \u00a0 \u00a0$180,395 Operating Income \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 Productivity and Business Processes \u00a0$1"
+    },
+    {
+      "rank": 17,
+      "source": "FY25_Q3_PressRelease.pdf",
+      "page": 1,
+      "quarter": "Q3",
+      "year": 2025,
+      "score": 0.4914,
+      "snippet": "Three Months Ended March 31, \u00a0($ in millions, except per share amounts) Revenue Operating Income Net Income Diluted Earn"
+    },
+    {
+      "rank": 18,
+      "source": "FY25_Q1_PressRelease.pdf",
+      "page": 6,
+      "quarter": "Q1",
+      "year": 2025,
+      "score": 0.4902,
+      "snippet": "IMPORTANT NOTICE TO USERS (summary only, click here \u00a0for full text of notice);\u00a0All information is unaudited unless other"
+    },
+    {
+      "rank": 19,
+      "source": "FY26_Q4_PressRelease.pdf",
+      "page": 9,
+      "quarter": "Q4",
+      "year": 2026,
+      "score": 0.4897,
+      "snippet": "Accrued compensation 14,945  13,709      Short-term income taxes 2,534  7,211      Short-term unearned revenue 72,965  6"
+    },
+    {
+      "rank": 20,
+      "source": "FY25_Q1_PressRelease.pdf",
+      "page": 1,
+      "quarter": "Q1",
+      "year": 2025,
+      "score": 0.4893,
+      "snippet": "Three Months Ended September 30, \u00a0($ in millions, except per share amounts) Revenue Operating Income Net Income Diluted "
+    }
+  ],
+  "reranked_top4": [
+    {
+      "source": "FY25_Annual_Report.pdf",
+      "page": 5,
+      "quarter": "Annual",
+      "snippet": "in quarters on this journey to empower us all. Satya Nadella Chairman and Chief Executive Officer October 15, 2025 Finan"
+    },
+    {
+      "source": "FY25_Q1_PressRelease.pdf",
+      "page": 6,
+      "quarter": "Q1",
+      "snippet": "IMPORTANT NOTICE TO USERS (summary only, click here \u00a0for full text of notice);\u00a0All information is unaudited unless other"
+    },
+    {
+      "source": "FY25_Annual_Report.pdf",
+      "page": 55,
+      "quarter": "Annual",
+      "snippet": "(In millions, except per share amounts) Year Ended June 30, 2024 2023 Revenue 247,442 219,790 Net income 88,308 71,383 D"
+    },
+    {
+      "source": "FY25_Annual_Report.pdf",
+      "page": 6,
+      "quarter": "Annual",
+      "snippet": "All other shares repurchased were under the share repurchase program approved on September 14, 2021. The above table exc"
+    }
+  ],
+  "latency": {
+    "retrieval": 0.05151820182800293,
+    "reranking": 3.269556999206543,
+    "generation": 150.38285493850708,
+    "total": 153.70393013954163
+  },
+  "llm_model": "qwen/qwen3.8-27b (Groq)"
+}

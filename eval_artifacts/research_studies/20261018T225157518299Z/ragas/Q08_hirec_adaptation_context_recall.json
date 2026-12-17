@@ -1,0 +1,33 @@
+{
+  "id": "Q08",
+  "system": "hirec_adaptation",
+  "metric": "context_recall",
+  "trace_sha256": "693c256f3455aee12ac65ea41086b2b923436e1a5a42c0b1271cb2b61da777f0",
+  "score": null,
+  "status": "error",
+  "judge_calls": [
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    },
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    },
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    },
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    }
+  ],
+  "human_review": false,
+  "error_class": "RateLimitError",
+  "wall_seconds": 120.26600000000144
+}

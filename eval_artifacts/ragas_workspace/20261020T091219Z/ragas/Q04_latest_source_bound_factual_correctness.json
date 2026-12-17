@@ -1,0 +1,58 @@
+{
+  "id": "Q04",
+  "system": "latest_source_bound",
+  "metric": "factual_correctness",
+  "trace_sha256": "61454f923c4785196375895574dfbaf36ce8bf1e76b09ce1d5f5c7b6268df5c6",
+  "score": null,
+  "status": "error",
+  "judge_calls": [
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    },
+    {
+      "status": "success",
+      "input_tokens": 399,
+      "output_tokens": 77,
+      "seconds": 0.625,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "450bca4b57fabde0ff552ac2cda4b6f4567c8c63112bce3fb89e759c1d2e27bc",
+      "completion": "{\n  \"claims\": [\n    \"$331.8 billion equals $331,839 million.\"\n  ]\n}",
+      "finish_reason": "stop"
+    },
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    },
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    },
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    },
+    {
+      "status": "success",
+      "input_tokens": 407,
+      "output_tokens": 104,
+      "seconds": 122.09400000000096,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "79828701f52d706beea702340f10fd8a34285063c62f92195006c4f0d7a352d6",
+      "completion": "{\n  \"claims\": [\n    \"The speaker cannot provide a reliable answer.\",\n    \"The available evidence does not sufficiently support the requested claim.\"\n  ]\n}",
+      "finish_reason": "stop"
+    },
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    }
+  ],
+  "human_review": false,
+  "error_class": "RateLimitError",
+  "wall_seconds": 132.95300000000134
+}

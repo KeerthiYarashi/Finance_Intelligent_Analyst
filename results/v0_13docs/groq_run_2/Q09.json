@@ -1,0 +1,243 @@
+{
+  "question_id": "Q09",
+  "question": "What was total revenue in the latest quarter?",
+  "answerable": true,
+  "expected_answer": "$90.0 billion (Q4 FY26, Three Months Ended June 30, 2026)",
+  "acceptable_keywords": [
+    "90",
+    "Q4"
+  ],
+  "generated_answer": "The information is not available in the uploaded documents.\n\nThe provided context contains specific revenue figures for the \"Intelligent Cloud\" segment for FY25 Q1 ($24.1 billion) and FY25 Q2 ($25.5 billion), but it does not state the **total** revenue for any quarter, nor does it explicitly identify which quarter is the \"latest\" in a way that provides the total revenue figure for that specific period.",
+  "citations": [
+    {
+      "file": "FY25_Q2_PressRelease.pdf",
+      "page": 1,
+      "quarter": "Q2"
+    },
+    {
+      "file": "FY25_Q1_PressRelease.pdf",
+      "page": 1,
+      "quarter": "Q1"
+    },
+    {
+      "file": "FY25_Q4_PressRelease.pdf",
+      "page": 1,
+      "quarter": "Q4"
+    }
+  ],
+  "retrieved_top20": [
+    {
+      "rank": 1,
+      "source": "FY25_Annual_Report.pdf",
+      "page": 35,
+      "quarter": "Annual",
+      "year": 2025,
+      "score": 0.7085,
+      "snippet": "$ $ $ $ $ $ $ $ $ $ $ $ $ $ $ Total revenue 281,724 245,122 211,915 Cost of revenue: Product 13,501 15,272 17,804 Servic"
+    },
+    {
+      "rank": 2,
+      "source": "FY26_Q4_PressRelease.pdf",
+      "page": 11,
+      "quarter": "Q4",
+      "year": 2026,
+      "score": 0.6706,
+      "snippet": "Total                Revenue  $90,007     $76,441     $331,839     $281,724   Cost of revenue  29,525    24,014    106,3"
+    },
+    {
+      "rank": 3,
+      "source": "FY25_Q2_PressRelease.pdf",
+      "page": 1,
+      "quarter": "Q2",
+      "year": 2025,
+      "score": 0.6621,
+      "snippet": "Three Months Ended December 31, \u00a0($ in millions, except per share amounts) Revenue Operating Income Net Income Diluted E"
+    },
+    {
+      "rank": 4,
+      "source": "FY25_Q2_PressRelease.pdf",
+      "page": 3,
+      "quarter": "Q2",
+      "year": 2025,
+      "score": 0.6605,
+      "snippet": "Three Months Ended \u00a0December 31, Six Months Ended \u00a0December 31, \u00a0 2024 \u00a0 2023 \u00a0 2024 \u00a0 2023 Revenue: Product \u00a0$16,219 \u00a0$"
+    },
+    {
+      "rank": 5,
+      "source": "FY25_Q1_PressRelease.pdf",
+      "page": 1,
+      "quarter": "Q1",
+      "year": 2025,
+      "score": 0.6549,
+      "snippet": "Three Months Ended September 30, \u00a0($ in millions, except per share amounts) Revenue Operating Income Net Income Diluted "
+    },
+    {
+      "rank": 6,
+      "source": "FY25_Q3_PressRelease.pdf",
+      "page": 1,
+      "quarter": "Q3",
+      "year": 2025,
+      "score": 0.6503,
+      "snippet": "Three Months Ended March 31, \u00a0($ in millions, except per share amounts) Revenue Operating Income Net Income Diluted Earn"
+    },
+    {
+      "rank": 7,
+      "source": "FY26_Q1_PressRelease.pdf",
+      "page": 10,
+      "quarter": "Q1",
+      "year": 2026,
+      "score": 0.6489,
+      "snippet": "SEGMENT RESULTS  (In millions) (Unaudited)           Three Months Ended  September 30,      2025 2024  Productivity and "
+    },
+    {
+      "rank": 8,
+      "source": "FY26_Q2_PressRelease.pdf",
+      "page": 10,
+      "quarter": "Q2",
+      "year": 2026,
+      "score": 0.6482,
+      "snippet": "Total                Revenue $81,273    $69,632     $158,946     $135,217   Cost of revenue  25,978    21,799    50,021 "
+    },
+    {
+      "rank": 9,
+      "source": "FY26_Q2_PressRelease.pdf",
+      "page": 10,
+      "quarter": "Q2",
+      "year": 2026,
+      "score": 0.6458,
+      "snippet": "SEGMENT RESULTS  (In millions) (Unaudited)                     Three Months Ended  December 31,    Six Months Ended  Dec"
+    },
+    {
+      "rank": 10,
+      "source": "FY25_Q3_PressRelease.pdf",
+      "page": 3,
+      "quarter": "Q3",
+      "year": 2025,
+      "score": 0.6456,
+      "snippet": "Three Months Ended \u00a0March 31, Nine Months Ended \u00a0March 31, \u00a0 2025 \u00a0 2024 \u00a0 2025 \u00a0 2024 Revenue: Product \u00a0$15,319 \u00a0$17,08"
+    },
+    {
+      "rank": 11,
+      "source": "FY26_Q3_PressRelease.pdf",
+      "page": 10,
+      "quarter": "Q3",
+      "year": 2026,
+      "score": 0.6425,
+      "snippet": "Total                Revenue  $82,886     $70,066     $241,832     $205,283   Cost of revenue  26,828    21,919    76,84"
+    },
+    {
+      "rank": 12,
+      "source": "FY25_Q2_PressRelease.pdf",
+      "page": 0,
+      "quarter": "Q2",
+      "year": 2025,
+      "score": 0.6395,
+      "snippet": "\ue700 Investor Relations Browse Prior Earnings Releases: Fiscal Year 2025 Quarter Q2 GO RESET FILTER \ue721 \ue70d Press Release & Web"
+    },
+    {
+      "rank": 13,
+      "source": "FY25_Q4_PressRelease.pdf",
+      "page": 1,
+      "quarter": "Q4",
+      "year": 2025,
+      "score": 0.6384,
+      "snippet": "Twelve Months Ended June 30, \u00a0 \u00a0($ in millions, except per share amounts) Revenue Operating Income Net Income Diluted Ea"
+    },
+    {
+      "rank": 14,
+      "source": "FY26_Q4_PressRelease.pdf",
+      "page": 11,
+      "quarter": "Q4",
+      "year": 2026,
+      "score": 0.6333,
+      "snippet": "SEGMENT RESULTS  (In millions) (Unaudited)                     Three Months Ended  June 30,    Twelve Months Ended   Jun"
+    },
+    {
+      "rank": 15,
+      "source": "FY25_Q2_PressRelease.pdf",
+      "page": 0,
+      "quarter": "Q2",
+      "year": 2025,
+      "score": 0.6328,
+      "snippet": "Revenue in Intelligent Cloud was $25.5 billion and increased 19%, with the following business highlights: \u00b7         Serv"
+    },
+    {
+      "rank": 16,
+      "source": "FY26_Q3_PressRelease.pdf",
+      "page": 10,
+      "quarter": "Q3",
+      "year": 2026,
+      "score": 0.6313,
+      "snippet": "SEGMENT RESULTS  (In millions) (Unaudited)                     Three Months Ended  March 31,    Nine Months Ended  March"
+    },
+    {
+      "rank": 17,
+      "source": "FY25_Q4_PressRelease.pdf",
+      "page": 0,
+      "quarter": "Q4",
+      "year": 2025,
+      "score": 0.6307,
+      "snippet": "Microsoft returned $9.4 billion to shareholders in the form of dividends and share repurchases in the fourth quarter of "
+    },
+    {
+      "rank": 18,
+      "source": "FY25_Q4_PressRelease.pdf",
+      "page": 3,
+      "quarter": "Q4",
+      "year": 2025,
+      "score": 0.6304,
+      "snippet": "(In millions, except per share amounts) (Unaudited) Three Months Ended \u00a0June 30, Twelve Months Ended \u00a0June 30, \u00a0 2025 \u00a0 "
+    },
+    {
+      "rank": 19,
+      "source": "FY25_Q1_PressRelease.pdf",
+      "page": 0,
+      "quarter": "Q1",
+      "year": 2025,
+      "score": 0.6253,
+      "snippet": "Revenue in Intelligent Cloud was $24.1\u00a0billion and increased 20% (up 21% in constant currency), with the following busin"
+    },
+    {
+      "rank": 20,
+      "source": "FY25_Q4_PressRelease.pdf",
+      "page": 0,
+      "quarter": "Q4",
+      "year": 2025,
+      "score": 0.6215,
+      "snippet": "\ue700 Investor Relations Browse Prior Earnings Releases: Fiscal Year 2025 Quarter Q4 GO RESET FILTER \ue721 \ue70d Press Release & Web"
+    }
+  ],
+  "reranked_top4": [
+    {
+      "source": "FY25_Q2_PressRelease.pdf",
+      "page": 0,
+      "quarter": "Q2",
+      "snippet": "Revenue in Intelligent Cloud was $25.5 billion and increased 19%, with the following business highlights: \u00b7         Serv"
+    },
+    {
+      "source": "FY25_Q2_PressRelease.pdf",
+      "page": 0,
+      "quarter": "Q2",
+      "snippet": "\ue700 Investor Relations Browse Prior Earnings Releases: Fiscal Year 2025 Quarter Q2 GO RESET FILTER \ue721 \ue70d Press Release & Web"
+    },
+    {
+      "source": "FY25_Q1_PressRelease.pdf",
+      "page": 0,
+      "quarter": "Q1",
+      "snippet": "Revenue in Intelligent Cloud was $24.1\u00a0billion and increased 20% (up 21% in constant currency), with the following busin"
+    },
+    {
+      "source": "FY25_Q4_PressRelease.pdf",
+      "page": 0,
+      "quarter": "Q4",
+      "snippet": "\ue700 Investor Relations Browse Prior Earnings Releases: Fiscal Year 2025 Quarter Q4 GO RESET FILTER \ue721 \ue70d Press Release & Web"
+    }
+  ],
+  "latency": {
+    "retrieval": 0.053006649017333984,
+    "reranking": 3.778735399246216,
+    "generation": 8.383697509765625,
+    "total": 12.215439558029175
+  },
+  "llm_model": "qwen/qwen3.8-27b (Groq)"
+}

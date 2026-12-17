@@ -1,0 +1,32 @@
+{
+  "id": "Q05",
+  "system": "v1_graph",
+  "metric": "faithfulness",
+  "trace_sha256": "2562546d77de5414cb85d9ea4b4fc1f0d352ab3b7a105e7046dcc4f7eab74740",
+  "score": 1.0,
+  "status": "scored",
+  "judge_calls": [
+    {
+      "status": "success",
+      "input_tokens": 590,
+      "output_tokens": 179,
+      "seconds": 1.1089999999994689,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "43aeea18da87e69a92275e82f3dbc4e1bb0dc0133899216b03fb0254ae782249",
+      "completion": "{\n  \"statements\": [\n    \"Microsoft's AI business had an annual revenue run rate of $13 billion for the quarter ended December 31, 2024 (FY25 Q2).\",\n    \"The $13 billion figure represents a 175% year-over-year increase.\",\n    \"Microsoft's AI business had an annual revenue run rate of $37 billion for the quarter ended March 31, 2026 (FY26 Q3).\",\n    \"The $37 billion figure represents a 123% year-over-year increase.\",\n    \"The annual revenue run rate of Microsoft's AI business varies by fiscal period.\"\n  ]\n}",
+      "finish_reason": "stop"
+    },
+    {
+      "status": "success",
+      "input_tokens": 2749,
+      "output_tokens": 670,
+      "seconds": 2.313000000000102,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "90eccfd5a393e97cf25cebeafb50e238fb63b9cba70cf649e53556ff7bf91154",
+      "completion": "{\"statements\":[{\"statement\":\"Microsoft's AI business had an annual revenue run rate of $13 billion for the quarter ended December 31, 2024 (FY25 Q2).\",\"reason\":\"The context states, \\\"Already, our AI business has surpassed an annual revenue run rate of $13 billion\\\" in the section describing results for the quarter ended December 31, 2024.\",\"verdict\":1},{\"statement\":\"The $13 billion figure represents a 175% year-over-year increase.\",\"reason\":\"The same sentence includes \\\"up 175% year-over-year,\\\" directly linking the $13\u202fbillion run rate to a 175% increase.\",\"verdict\":1},{\"statement\":\"Microsoft's AI business had an annual revenue run rate of $37 billion for the quarter ended March 31, 2026 (FY26 Q3).\",\"reason\":\"Later in the text Satya Nadella says, \\\"Our AI business surpassed an annual revenue run rate of $37 billion, up 123% year-over-year,\\\" referring to the period ending March 31, 2026.\",\"verdict\":1},{\"statement\":\"The $37 billion figure represents a 123% year-over-year increase.\",\"reason\":\"The statement about the $37\u202fbillion run rate is immediately followed by \\\"up 123% year-over-year,\\\" confirming the percentage increase.\",\"verdict\":1},{\"statement\":\"The annual revenue run rate of Microsoft's AI business varies by fiscal period.\",\"reason\":\"The context provides two different AI revenue run rates ($13\u202fbillion and $37\u202fbillion) for different fiscal periods, indicating the run rate changes over time.\",\"verdict\":1}]}",
+      "finish_reason": "stop"
+    }
+  ],
+  "human_review": false,
+  "wall_seconds": 27.39099999999962
+}

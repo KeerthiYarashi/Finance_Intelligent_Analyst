@@ -1,0 +1,238 @@
+{
+  "question_id": "Q19",
+  "question": "What was the growth in the latest period?",
+  "answerable": true,
+  "expected_answer": "Should identify latest quarter as Q4 FY26 and report revenue growth of 18%",
+  "acceptable_keywords": [
+    "18%",
+    "Q4"
+  ],
+  "generated_answer": "The information is not available in the uploaded documents.",
+  "citations": [
+    {
+      "file": "FY25_Q1_PressRelease.pdf",
+      "page": 1,
+      "quarter": "Q1"
+    },
+    {
+      "file": "FY25_Q4_PressRelease.pdf",
+      "page": 1,
+      "quarter": "Q4"
+    }
+  ],
+  "retrieved_top20": [
+    {
+      "rank": 1,
+      "source": "FY25_Annual_Report.pdf",
+      "page": 65,
+      "quarter": "Annual",
+      "year": 2025,
+      "score": 0.5267,
+      "snippet": "March 11, 2025 May 15, 2025 June 12, 2025 0.83 6,169 Annual Report 2025 Discussion & Analysis   05/10/2026, 01:04 Micros"
+    },
+    {
+      "rank": 2,
+      "source": "FY25_Q2_PressRelease.pdf",
+      "page": 1,
+      "quarter": "Q2",
+      "year": 2025,
+      "score": 0.516,
+      "snippet": "Three Months Ended December 31, 2024 Percentage Change Y/Y (GAAP) Constant Currency Impact Percentage Change Y/Y Constan"
+    },
+    {
+      "rank": 3,
+      "source": "FY25_Q3_PressRelease.pdf",
+      "page": 1,
+      "quarter": "Q3",
+      "year": 2025,
+      "score": 0.5156,
+      "snippet": "Three Months Ended March 31, 2025 Percentage Change Y/Y (GAAP) Constant Currency Impact Percentage Change Y/Y Constant C"
+    },
+    {
+      "rank": 4,
+      "source": "FY25_Q1_PressRelease.pdf",
+      "page": 0,
+      "quarter": "Q1",
+      "year": 2025,
+      "score": 0.5093,
+      "snippet": "fluctuations. To present this information, current and comparative prior period results for entities reporting in curren"
+    },
+    {
+      "rank": 5,
+      "source": "FY25_Q2_PressRelease.pdf",
+      "page": 1,
+      "quarter": "Q2",
+      "year": 2025,
+      "score": 0.4993,
+      "snippet": "Three Months Ended December 31, \u00a0($ in millions, except per share amounts) Revenue Operating Income Net Income Diluted E"
+    },
+    {
+      "rank": 6,
+      "source": "FY25_Q1_PressRelease.pdf",
+      "page": 1,
+      "quarter": "Q1",
+      "year": 2025,
+      "score": 0.4974,
+      "snippet": "Three Months Ended September 30, \u00a0($ in millions, except per share amounts) Revenue Operating Income Net Income Diluted "
+    },
+    {
+      "rank": 7,
+      "source": "FY25_Q3_PressRelease.pdf",
+      "page": 1,
+      "quarter": "Q3",
+      "year": 2025,
+      "score": 0.4935,
+      "snippet": "Three Months Ended March 31, \u00a0($ in millions, except per share amounts) Revenue Operating Income Net Income Diluted Earn"
+    },
+    {
+      "rank": 8,
+      "source": "FY25_Q3_PressRelease.pdf",
+      "page": 0,
+      "quarter": "Q3",
+      "year": 2025,
+      "score": 0.4933,
+      "snippet": "10% (up 12% in constant currency) \u00b7        LinkedIn revenue increased 7% (up 8% in constant currency) \u00b7        Dynamics "
+    },
+    {
+      "rank": 9,
+      "source": "FY25_Annual_Report.pdf",
+      "page": 6,
+      "quarter": "Annual",
+      "year": 2025,
+      "score": 0.493,
+      "snippet": "Total 3.00 22,295 The dividend declared on June 10, 2025 was included in other current liabilities as of June 30, 2025. "
+    },
+    {
+      "rank": 10,
+      "source": "FY25_Q2_PressRelease.pdf",
+      "page": 6,
+      "quarter": "Q2",
+      "year": 2025,
+      "score": 0.4926,
+      "snippet": "Total \u00a0$31,653 \u00a0 \u00a0$27,032 \u00a0 \u00a0$62,205 \u00a0 \u00a0$53,927 We have recast certain prior period amounts to conform to the way we int"
+    },
+    {
+      "rank": 11,
+      "source": "FY25_Q4_PressRelease.pdf",
+      "page": 0,
+      "quarter": "Q4",
+      "year": 2025,
+      "score": 0.4903,
+      "snippet": "innovating across the tech stack to help customers adapt and grow in this new era, and this year, Azure surpassed $75 bi"
+    },
+    {
+      "rank": 12,
+      "source": "FY25_Annual_Report.pdf",
+      "page": 56,
+      "quarter": "Annual",
+      "year": 2025,
+      "score": 0.4875,
+      "snippet": "\uedd9 \uedda $ $ $ $ $ $ $ $ $ $ $ $ $ $ $ $ $ $ $ Intelligent Cloud 25,676 0 (28) 25,648 0 41 25,689 More Personal Computing 10,"
+    },
+    {
+      "rank": 13,
+      "source": "FY25_Q4_PressRelease.pdf",
+      "page": 6,
+      "quarter": "Q4",
+      "year": 2025,
+      "score": 0.4872,
+      "snippet": "Three Months Ended \u00a0June 30, Twelve Months Ended \u00a0June 30, 2025 \u00a0 2024 \u00a0 2025 \u00a0 2024  ther current liabilities 5,346 4,6"
+    },
+    {
+      "rank": 14,
+      "source": "FY25_Q4_PressRelease.pdf",
+      "page": 1,
+      "quarter": "Q4",
+      "year": 2025,
+      "score": 0.4841,
+      "snippet": "Twelve Months Ended June 30, \u00a0 \u00a0($ in millions, except per share amounts) Revenue Operating Income Net Income Diluted Ea"
+    },
+    {
+      "rank": 15,
+      "source": "FY25_Q3_PressRelease.pdf",
+      "page": 6,
+      "quarter": "Q3",
+      "year": 2025,
+      "score": 0.4834,
+      "snippet": "Three Months Ended \u00a0March 31, Nine Months Ended \u00a0March 31, \u00a0 2025 \u00a0 2024 \u00a0 2025 \u00a0 2024 Purchases of investments (4,474) "
+    },
+    {
+      "rank": 16,
+      "source": "FY25_Q4_PressRelease.pdf",
+      "page": 0,
+      "quarter": "Q4",
+      "year": 2025,
+      "score": 0.4829,
+      "snippet": "\ue700 Investor Relations Browse Prior Earnings Releases: Fiscal Year 2025 Quarter Q4 GO RESET FILTER \ue721 \ue70d Press Release & Web"
+    },
+    {
+      "rank": 17,
+      "source": "FY26_Q1_PressRelease.pdf",
+      "page": 1,
+      "quarter": "Q1",
+      "year": 2026,
+      "score": 0.482,
+      "snippet": "highlights:  \u2022 Windows OEM and Devices revenue increased 6%  \u2022 Xbox content and services revenue increased 1% (relativel"
+    },
+    {
+      "rank": 18,
+      "source": "FY25_Annual_Report.pdf",
+      "page": 29,
+      "quarter": "Annual",
+      "year": 2025,
+      "score": 0.4814,
+      "snippet": "include model validation, review of key model inputs, analysis of period-over-period fluctuations, and independent recal"
+    },
+    {
+      "rank": 19,
+      "source": "FY25_Q1_PressRelease.pdf",
+      "page": 1,
+      "quarter": "Q1",
+      "year": 2025,
+      "score": 0.4812,
+      "snippet": "Three Months Ended September 30, 2024 Percentage Change Y/Y (GAAP) Constant Currency Impact Percentage Change Y/Y Consta"
+    },
+    {
+      "rank": 20,
+      "source": "FY25_Q4_PressRelease.pdf",
+      "page": 0,
+      "quarter": "Q4",
+      "year": 2025,
+      "score": 0.4786,
+      "snippet": "Microsoft returned $9.4 billion to shareholders in the form of dividends and share repurchases in the fourth quarter of "
+    }
+  ],
+  "reranked_top4": [
+    {
+      "source": "FY25_Q1_PressRelease.pdf",
+      "page": 0,
+      "quarter": "Q1",
+      "snippet": "fluctuations. To present this information, current and comparative prior period results for entities reporting in curren"
+    },
+    {
+      "source": "FY25_Q4_PressRelease.pdf",
+      "page": 0,
+      "quarter": "Q4",
+      "snippet": "Microsoft returned $9.4 billion to shareholders in the form of dividends and share repurchases in the fourth quarter of "
+    },
+    {
+      "source": "FY25_Q4_PressRelease.pdf",
+      "page": 0,
+      "quarter": "Q4",
+      "snippet": "\ue700 Investor Relations Browse Prior Earnings Releases: Fiscal Year 2025 Quarter Q4 GO RESET FILTER \ue721 \ue70d Press Release & Web"
+    },
+    {
+      "source": "FY25_Q4_PressRelease.pdf",
+      "page": 0,
+      "quarter": "Q4",
+      "snippet": "innovating across the tech stack to help customers adapt and grow in this new era, and this year, Azure surpassed $75 bi"
+    }
+  ],
+  "latency": {
+    "retrieval": 0.04700040817260742,
+    "reranking": 4.301929473876953,
+    "generation": 2.196298360824585,
+    "total": 6.5452282428741455
+  },
+  "llm_model": "qwen/qwen3.8-27b (Groq)"
+}

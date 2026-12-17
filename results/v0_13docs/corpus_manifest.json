@@ -1,0 +1,80 @@
+[
+  {
+    "filename": "FY25_Annual_Report.pdf",
+    "path": "D:\\HACK\\college\\RM-IPR\\Finance-Intelligent-Analyst\\data\\raw\\v1\\microsoft\\annual_reports\\FY25_Annual_Report.pdf",
+    "size_bytes": 1852247,
+    "sha256": "781f02aff6f7f1a07291523b44ce130384363a1185cda79b3f67b3c6ac4ff6f9"
+  },
+  {
+    "filename": "FY26_Q1_Slides.pdf",
+    "path": "D:\\HACK\\college\\RM-IPR\\Finance-Intelligent-Analyst\\data\\raw\\v1\\microsoft\\earning\\FY26_Q1_Slides.pdf",
+    "size_bytes": 1586247,
+    "sha256": "c35abf65e2ba7feac96305a604e4a6f23a3a3734aeebbff49e8a46d8cc6dcd3f"
+  },
+  {
+    "filename": "FY26_Q2_Slides.pdf",
+    "path": "D:\\HACK\\college\\RM-IPR\\Finance-Intelligent-Analyst\\data\\raw\\v1\\microsoft\\earning\\FY26_Q2_Slides.pdf",
+    "size_bytes": 1606886,
+    "sha256": "be5081acb7521e3280ffa04b72a7eb6fc5a9c639db4eaa48e292dd90fd3b225f"
+  },
+  {
+    "filename": "FY26_Q3_Slides.pdf",
+    "path": "D:\\HACK\\college\\RM-IPR\\Finance-Intelligent-Analyst\\data\\raw\\v1\\microsoft\\earning\\FY26_Q3_Slides.pdf",
+    "size_bytes": 1626120,
+    "sha256": "952e09dcd2c0e0f2045e6a7dd0ff02cbf93495e28061015142510bab032845c5"
+  },
+  {
+    "filename": "FY26_Q4_Slides.pdf",
+    "path": "D:\\HACK\\college\\RM-IPR\\Finance-Intelligent-Analyst\\data\\raw\\v1\\microsoft\\earning\\FY26_Q4_Slides.pdf",
+    "size_bytes": 1845613,
+    "sha256": "be42fee999d035b48025e7b7c2af1da9c76e6c23c559588f67fcb2ba9f7f4eee"
+  },
+  {
+    "filename": "FY25_Q1_PressRelease.pdf",
+    "path": "D:\\HACK\\college\\RM-IPR\\Finance-Intelligent-Analyst\\data\\raw\\v1\\microsoft\\press\\FY25_Q1_PressRelease.pdf",
+    "size_bytes": 701559,
+    "sha256": "ddd7002d2b5550c2c3bdbd84fa8502cb98606d77135c3bb51307805daad70f20"
+  },
+  {
+    "filename": "FY25_Q2_PressRelease.pdf",
+    "path": "D:\\HACK\\college\\RM-IPR\\Finance-Intelligent-Analyst\\data\\raw\\v1\\microsoft\\press\\FY25_Q2_PressRelease.pdf",
+    "size_bytes": 819000,
+    "sha256": "aebb9384fbf3ab4b338a421d374d1986d3443549436b40a6e67f55291cb03a5f"
+  },
+  {
+    "filename": "FY25_Q3_PressRelease.pdf",
+    "path": "D:\\HACK\\college\\RM-IPR\\Finance-Intelligent-Analyst\\data\\raw\\v1\\microsoft\\press\\FY25_Q3_PressRelease.pdf",
+    "size_bytes": 818562,
+    "sha256": "87112f032ecc43306625eaf6abfa0f431896ac623ff6d48b53983b7cda9b4cbe"
+  },
+  {
+    "filename": "FY25_Q4_PressRelease.pdf",
+    "path": "D:\\HACK\\college\\RM-IPR\\Finance-Intelligent-Analyst\\data\\raw\\v1\\microsoft\\press\\FY25_Q4_PressRelease.pdf",
+    "size_bytes": 837355,
+    "sha256": "63e51774f7e793569c354b19b75ead8eae000c1de11ade1899ab66a81c5220c9"
+  },
+  {
+    "filename": "FY26_Q1_PressRelease.pdf",
+    "path": "D:\\HACK\\college\\RM-IPR\\Finance-Intelligent-Analyst\\data\\raw\\v1\\microsoft\\press\\FY26_Q1_PressRelease.pdf",
+    "size_bytes": 300808,
+    "sha256": "b5fb8499568de38c3c8f1ca0c6fa59c5ffdb7c41c8ac054de2d82b7a704d0c11"
+  },
+  {
+    "filename": "FY26_Q2_PressRelease.pdf",
+    "path": "D:\\HACK\\college\\RM-IPR\\Finance-Intelligent-Analyst\\data\\raw\\v1\\microsoft\\press\\FY26_Q2_PressRelease.pdf",
+    "size_bytes": 278070,
+    "sha256": "d9cc4e2ba522c8fb7850e0f1888ea76017cd4717324c6372d125a3ef1c006f19"
+  },
+  {
+    "filename": "FY26_Q3_PressRelease.pdf",
+    "path": "D:\\HACK\\college\\RM-IPR\\Finance-Intelligent-Analyst\\data\\raw\\v1\\microsoft\\press\\FY26_Q3_PressRelease.pdf",
+    "size_bytes": 291767,
+    "sha256": "e64a57188d7344ba1f77e55f5a65958d117190bd85e2e6a65a8c5c93a7c255fa"
+  },
+  {
+    "filename": "FY26_Q4_PressRelease.pdf",
+    "path": "D:\\HACK\\college\\RM-IPR\\Finance-Intelligent-Analyst\\data\\raw\\v1\\microsoft\\press\\FY26_Q4_PressRelease.pdf",
+    "size_bytes": 418962,
+    "sha256": "872cb2541545b2a4afa9c2e41e0bbc27d60ab2df07a51b2cf84eed576b679124"
+  }
+]

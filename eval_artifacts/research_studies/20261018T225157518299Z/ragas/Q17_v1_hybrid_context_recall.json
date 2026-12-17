@@ -1,0 +1,12 @@
+{
+  "id": "Q17",
+  "system": "v1_hybrid",
+  "metric": "context_recall",
+  "trace_sha256": "da055042c891bf8358bc8516e456e6110d0e2b3b59af15847db91b7ac2170ef9",
+  "score": null,
+  "status": "not_applicable",
+  "judge_calls": [],
+  "human_review": false,
+  "reason": "Unanswerable or clarification references do not define ordinary factual recall/correctness",
+  "wall_seconds": 0.0
+}

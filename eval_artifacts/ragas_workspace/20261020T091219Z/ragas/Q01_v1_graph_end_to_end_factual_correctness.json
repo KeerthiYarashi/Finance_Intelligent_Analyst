@@ -1,0 +1,52 @@
+{
+  "id": "Q01",
+  "system": "v1_graph_end_to_end",
+  "metric": "factual_correctness",
+  "trace_sha256": "bfd0d6d97c1ef78fbeb394d2dab4e6061daa8e7c97c67f8def4e2c82c73cde98",
+  "score": 0.29,
+  "status": "scored",
+  "judge_calls": [
+    {
+      "status": "success",
+      "input_tokens": 399,
+      "output_tokens": 90,
+      "seconds": 0.6880000000001019,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "29e8cd2a082401b79b9a08dc5a37774370ea8ee32b5a6dbe277adbadf30f6d10",
+      "completion": "{\"claims\":[\"$90.0\u202fbillion equals $90,007\u202fmillion.\"]}",
+      "finish_reason": "stop"
+    },
+    {
+      "status": "success",
+      "input_tokens": 632,
+      "output_tokens": 237,
+      "seconds": 1.0780000000004293,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "2c507a4e6f62f63fce42e6f6f7152691c5365024ae077edd379563f7a2a8136f",
+      "completion": "{\n  \"claims\": [\n    \"There is insufficient evidence to determine Microsoft's total revenue for Q4 FY26.\",\n    \"Source 1, Source 2, and Source 3 provide specific investor metrics but do not list the total company revenue for Q4 FY26.\",\n    \"Source 4 provides the total revenue for FY25 Q4, which is $76.4 billion.\",\n    \"Substituting the FY25 Q4 figure for FY26 Q4 would violate the temporal grounding guideline.\",\n    \"The answer cannot be derived from the given context.\"\n  ]\n}",
+      "finish_reason": "stop"
+    },
+    {
+      "status": "success",
+      "input_tokens": 1133,
+      "output_tokens": 147,
+      "seconds": 0.9210000000002765,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "611321bf55558be496ae06a4366b6491a0529402318ed224513221b0e72054c4",
+      "completion": "{\n  \"statements\": [\n    {\n      \"statement\": \"$90.0\u202fbillion equals $90,007\u202fmillion.\",\n      \"reason\": \"The context does not provide any information about the equivalence of $90.0\u202fbillion to $90,007\u202fmillion, so the statement cannot be inferred.\",\n      \"verdict\": 0\n    }\n  ]\n}",
+      "finish_reason": "stop"
+    },
+    {
+      "status": "success",
+      "input_tokens": 991,
+      "output_tokens": 398,
+      "seconds": 1.655999999999949,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "7ff4c42f7ce9a0fa1e72057a08455fa01afe949ae533b6f02af0ad8c74685abb",
+      "completion": "{\n    \"statements\": [\n        {\n            \"statement\": \"There is insufficient evidence to determine Microsoft's total revenue for Q4 FY26.\",\n            \"reason\": \"The context only provides a single monetary figure and does not mention Microsoft, fiscal quarters, or any revenue details, so the statement cannot be inferred.\",\n            \"verdict\": 0\n        },\n        {\n            \"statement\": \"Source 1, Source 2, and Source 3 provide specific investor metrics but do not list the total company revenue for Q4 FY26.\",\n            \"reason\": \"The context contains no information about any sources, investor metrics, or revenue listings, thus the statement cannot be derived.\",\n            \"verdict\": 0\n        },\n        {\n            \"statement\": \"Source 4 provides the total revenue for FY25 Q4, which is $76.4 billion.\",\n            \"reason\": \"The context does not mention any source numbers or a $76.4\u202fbillion figure, so this cannot be inferred.\",\n            \"verdict\": 0\n        },\n        {\n            \"statement\": \"Substituting the FY25 Q4 figure for FY26 Q4 would violate the temporal grounding guideline.\",\n            \"reason\": \"The context provides no data about FY25 or FY26 quarters or any guidelines, making the statement unsupported.\",\n            \"verdict\": 0\n        },\n        {\n            \"statement\": \"The answer cannot be derived from the given context.\",\n            \"reason\": \"The context contains only a single monetary amount unrelated to the statements, so none of the statements can be derived.\",\n            \"verdict\": 1\n        }\n    ]\n}",
+      "finish_reason": "stop"
+    }
+  ],
+  "human_review": false,
+  "wall_seconds": 26.70300000000043
+}

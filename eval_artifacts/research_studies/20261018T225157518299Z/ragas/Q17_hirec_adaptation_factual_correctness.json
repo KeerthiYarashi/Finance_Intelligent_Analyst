@@ -1,0 +1,12 @@
+{
+  "id": "Q17",
+  "system": "hirec_adaptation",
+  "metric": "factual_correctness",
+  "trace_sha256": "6791755f16422cbe419e85637d76d8fdadd01708abf1a261e2805699135590c1",
+  "score": null,
+  "status": "not_applicable",
+  "judge_calls": [],
+  "human_review": false,
+  "reason": "Unanswerable or clarification references do not define ordinary factual recall/correctness",
+  "wall_seconds": 0.0
+}

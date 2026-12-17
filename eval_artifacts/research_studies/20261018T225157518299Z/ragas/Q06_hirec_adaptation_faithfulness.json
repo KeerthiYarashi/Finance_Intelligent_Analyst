@@ -1,0 +1,32 @@
+{
+  "id": "Q06",
+  "system": "hirec_adaptation",
+  "metric": "faithfulness",
+  "trace_sha256": "0f40f47e194065ab2fcfdd74b9a8553b8d7ebd39adc2532b9b91c226376a53fb",
+  "score": 0.0,
+  "status": "scored",
+  "judge_calls": [
+    {
+      "status": "success",
+      "input_tokens": 827,
+      "output_tokens": 312,
+      "seconds": 1.2339999999994689,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "1cac29e14b914b3c814d0e53d81b0715dccf1e55eb8f585b192df8a8cc9c8aac",
+      "completion": "{\n  \"statements\": [\n    \"The provided context does not contain enough evidence to determine the operating margin for each quarter of Fiscal Year 2026.\",\n    \"The context only includes financial data for the first two quarters of Fiscal Year 2026 (Q1 and Q2) from Source 4.\",\n    \"Source 4 provides data for the period \\\"Three Months Ended December 31, 2025\\\" which corresponds to Fiscal Year 2026 Q2.\",\n    \"Source 4 provides data for the period \\\"Six Months Ended December 31, 2025\\\" which corresponds to Fiscal Year 2026 first half (Q1 and Q2).\",\n    \"Source 4 does not provide data for Fiscal Year 2026 Q3 or Q4.\",\n    \"Source 4 does not list a standalone figure for Fiscal Year 2026 Q1 (Three Months Ended September 30, 2025).\",\n    \"The operating margin for Fiscal Year 2026 Q1 cannot be directly verified from the provided tables.\",\n    \"Calculating the operating margin for Fiscal Year 2026 Q1 would require subtracting the Q2 figure from the six\u2011month total, which is not presented as a verified fact.\",\n    \"Because data for all four quarters of Fiscal Year 2026 is missing, a complete trend analysis for the entire fiscal year cannot be performed.\"\n  ]\n}",
+      "finish_reason": "stop"
+    },
+    {
+      "status": "success",
+      "input_tokens": 2721,
+      "output_tokens": 774,
+      "seconds": 2.8280000000004293,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "b4369dda362398eb3ead67df84afe5a7ca05788283d300afaf7658293346a231",
+      "completion": "{\n  \"statements\": [\n    {\n      \"statement\": \"The provided context does not contain enough evidence to determine the operating margin for each quarter of Fiscal Year 2026.\",\n      \"reason\": \"The context only includes financial data for fiscal year 2025 and does not mention Fiscal Year 2026 quarters or operating margins.\",\n      \"verdict\": 0\n    },\n    {\n      \"statement\": \"The context only includes financial data for the first two quarters of Fiscal Year 2026 (Q1 and Q2) from Source 4.\",\n      \"reason\": \"No data for Fiscal Year 2026 is present in the context; all figures refer to 2025 periods.\",\n      \"verdict\": 0\n    },\n    {\n      \"statement\": \"Source 4 provides data for the period \\\"Three Months Ended December 31, 2025\\\" which corresponds to Fiscal Year 2026 Q2.\",\n      \"reason\": \"The context does not label any source as \\\"Source 4\\\" nor link the three\u2011month period to Fiscal Year 2026; the period is described as 2025, not FY2026.\",\n      \"verdict\": 0\n    },\n    {\n      \"statement\": \"Source 4 provides data for the period \\\"Six Months Ended December 31, 2025\\\" which corresponds to Fiscal Year 2026 first half (Q1 and Q2).\",\n      \"reason\": \"The context does not identify a \\\"Source 4\\\" and does not map the six\u2011month period to Fiscal Year 2026; it only presents 2025 data.\",\n      \"verdict\": 0\n    },\n    {\n      \"statement\": \"Source 4 does not provide data for Fiscal Year 2026 Q3 or Q4.\",\n      \"reason\": \"There is no mention of a \\\"Source 4\\\" nor any Fiscal Year 2026 Q3/Q4 data in the provided context.\",\n      \"verdict\": 0\n    },\n    {\n      \"statement\": \"Source 4 does not list a standalone figure for Fiscal Year 2026 Q1 (Three Months Ended September 30, 2025).\",\n      \"reason\": \"The context lacks any reference to a \\\"Source 4\\\" or a September 30, 2025 three\u2011month figure tied to FY2026 Q1.\",\n      \"verdict\": 0\n    },\n    {\n      \"statement\": \"The operating margin for Fiscal Year 2026 Q1 cannot be directly verified from the provided tables.\",\n      \"reason\": \"The tables only contain 2025 financial data; no FY2026 Q1 operating margin is presented.\",\n      \"verdict\": 0\n    },\n    {\n      \"statement\": \"Calculating the operating margin for Fiscal Year 2026 Q1 would require subtracting the Q2 figure from the six\u2011month total, which is not presented as a verified fact.\",\n      \"reason\": \"The necessary FY2026 Q1 and Q2 figures are not present in the context, so this calculation cannot be verified.\",\n      \"verdict\": 0\n    },\n    {\n      \"statement\": \"Because data for all four quarters of Fiscal Year 2026 is missing, a complete trend analysis for the entire fiscal year cannot be performed.\",\n      \"reason\": \"The context provides only FY2025 data; there is no information for any FY2026 quarters, making a full FY2026 trend analysis impossible.\",\n      \"verdict\": 0\n    }\n  ]\n}",
+      "finish_reason": "stop"
+    }
+  ],
+  "human_review": false,
+  "wall_seconds": 28.03099999999995
+}

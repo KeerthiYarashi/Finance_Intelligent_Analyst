@@ -1,0 +1,142 @@
+[
+  {
+    "evidence_id": "ev_b7b21fed",
+    "company_id": "microsoft",
+    "workspace_id": "workspace_default",
+    "document_id": "msft_fy25_annual_annual",
+    "page_id": "msft_fy25_annual_annual_p1",
+    "source_file": "FY25_Annual_Report.pdf",
+    "source_type": "pdf",
+    "page": 1,
+    "section": null,
+    "element_type": "text",
+    "content": "Home",
+    "structured_data": {},
+    "caption": null,
+    "parent_evidence_id": null,
+    "previous_evidence_id": null,
+    "next_evidence_id": null,
+    "image_path": null,
+    "source_bbox": {
+      "l": 28.4999988125,
+      "t": 810.0471785936584,
+      "r": 58.651975193667596,
+      "b": 802.0381457242431
+    },
+    "provenance": {
+      "docling_type": "textitem"
+    }
+  },
+  {
+    "evidence_id": "ev_959703bc",
+    "company_id": "microsoft",
+    "workspace_id": "workspace_default",
+    "document_id": "msft_fy25_annual_annual",
+    "page_id": "msft_fy25_annual_annual_p1",
+    "source_file": "FY25_Annual_Report.pdf",
+    "source_type": "pdf",
+    "page": 1,
+    "section": null,
+    "element_type": "heading",
+    "content": "Shareholder Letter Annual Report 2025",
+    "structured_data": {},
+    "caption": null,
+    "parent_evidence_id": null,
+    "previous_evidence_id": null,
+    "next_evidence_id": null,
+    "image_path": null,
+    "source_bbox": {
+      "l": 28.4999988125,
+      "t": 800.8252551497802,
+      "r": 225.37499068437495,
+      "b": 778.9954220749817
+    },
+    "provenance": {
+      "docling_type": "sectionheaderitem"
+    }
+  },
+  {
+    "evidence_id": "ev_adb7351c",
+    "company_id": "microsoft",
+    "workspace_id": "workspace_default",
+    "document_id": "msft_fy25_annual_annual",
+    "page_id": "msft_fy25_annual_annual_p1",
+    "source_file": "FY25_Annual_Report.pdf",
+    "source_type": "pdf",
+    "page": 1,
+    "section": null,
+    "element_type": "text",
+    "content": "Financial Review",
+    "structured_data": {},
+    "caption": null,
+    "parent_evidence_id": null,
+    "previous_evidence_id": null,
+    "next_evidence_id": null,
+    "image_path": null,
+    "source_bbox": {
+      "l": 28.4999988125,
+      "t": 783.4976191530151,
+      "r": 109.03527408186339,
+      "b": 775.0381468492432
+    },
+    "provenance": {
+      "docling_type": "textitem"
+    }
+  },
+  {
+    "evidence_id": "ev_d51a62a4",
+    "company_id": "microsoft",
+    "workspace_id": "workspace_default",
+    "document_id": "msft_fy25_annual_annual",
+    "page_id": "msft_fy25_annual_annual_p1",
+    "source_file": "FY25_Annual_Report.pdf",
+    "source_type": "pdf",
+    "page": 1,
+    "section": null,
+    "element_type": "text",
+    "content": "Business General Operating Segments Human Capital Resources Operations Research & Development Distribution, Sales & Marketing Licensing Options Government Regulation Available Information Discussion & Analysis Market Risk Income Statements Balance Sheets Cash Flows Statements Stockholders' Equity Notes Accounting Policies Earnings Per Share Other Income (Expense), Net Investments Derivatives Property and Equipment Business Combinations Goodwill Intangible Assets Debt Income Taxes Unearned Revenue Leases Contingencies Stockholders' Equity Accumulated Other Comprehensive Income (Loss) Employee Stock and Savings Plans Segment Information & Geo Data Auditor's Report Controls & Procedures Directors & Officers Investor Relations Discussion & Analysis",
+    "structured_data": {},
+    "caption": null,
+    "parent_evidence_id": null,
+    "previous_evidence_id": null,
+    "next_evidence_id": null,
+    "image_path": null,
+    "source_bbox": {
+      "l": 28.4999988125,
+      "t": 773.7476195592651,
+      "r": 276.10985228292225,
+      "b": 248.5381687867432
+    },
+    "provenance": {
+      "docling_type": "textitem"
+    }
+  },
+  {
+    "evidence_id": "ev_5a5d137a",
+    "company_id": "microsoft",
+    "workspace_id": "workspace_default",
+    "document_id": "msft_fy25_annual_annual",
+    "page_id": "msft_fy25_annual_annual_p1",
+    "source_file": "FY25_Annual_Report.pdf",
+    "source_type": "pdf",
+    "page": 1,
+    "section": null,
+    "element_type": "heading",
+    "content": "Annual Report 2025",
+    "structured_data": {},
+    "caption": null,
+    "parent_evidence_id": null,
+    "previous_evidence_id": null,
+    "next_evidence_id": null,
+    "image_path": null,
+    "source_bbox": {
+      "l": 28.4999988125,
+      "t": 245.41145993264763,
+      "r": 176.15624252890623,
+      "b": 229.0390851265488
+    },
+    "provenance": {
+      "docling_type": "sectionheaderitem"
+    }
+  }
+]

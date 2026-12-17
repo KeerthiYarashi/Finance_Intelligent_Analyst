@@ -1,0 +1,241 @@
+{
+  "question_id": "Q04",
+  "question": "What was Microsoft's full-year FY26 revenue?",
+  "category": "numerical_extraction",
+  "answerable": true,
+  "expected_answer": "$331.8 billion ($331,839 million)",
+  "generated_answer": "The information is not available in the uploaded documents.\n\nThe provided context contains revenue figures for individual quarters of FY26:\n*   **Q1 FY26:** $77.7 billion (Source: PressReleaseFY26Q1.pdf, Page: 0)\n*   **Q2 FY26:** $81.3 billion (Source: PressReleaseFY26Q2.pdf, Page: 0)\n*   **Q4 FY26:** $90.0 billion (Source: PressReleaseFY26Q4.pdf, Page: 0)\n\nHowever, the document for **Q3 FY26** is not provided, and no document explicitly states the **full-year FY26** total revenue. Therefore, the full-year figure cannot be determined from the provided context.",
+  "citations": [
+    {
+      "file": "PressReleaseFY26Q4.pdf",
+      "page": 2,
+      "year": 2026,
+      "quarter": "Q4"
+    },
+    {
+      "file": "PressReleaseFY26Q4.pdf",
+      "page": 1,
+      "year": 2026,
+      "quarter": "Q4"
+    },
+    {
+      "file": "PressReleaseFY26Q1.pdf",
+      "page": 1,
+      "year": 2026,
+      "quarter": "Q1"
+    },
+    {
+      "file": "PressReleaseFY26Q2.pdf",
+      "page": 1,
+      "year": 2026,
+      "quarter": "Q2"
+    }
+  ],
+  "retrieved_top20": [
+    {
+      "rank": 1,
+      "source": "PressReleaseFY26Q3.pdf",
+      "page": 3,
+      "quarter": "Q3",
+      "score": 0.6826,
+      "snippet": "Productivity and Business Processes $35,013   $29,944   17% $1,325  13% \nIntelligent Cloud $34,681   $26,751   30% $506 "
+    },
+    {
+      "rank": 2,
+      "source": "PressReleaseFY26Q4.pdf",
+      "page": 1,
+      "quarter": "Q4",
+      "score": 0.6822,
+      "snippet": "Microsoft Cloud revenue was $59.3 billion and increased 27%, and commercial remaining performance \nobligation increased "
+    },
+    {
+      "rank": 3,
+      "source": "PressReleaseFY26Q2.pdf",
+      "page": 6,
+      "quarter": "Q2",
+      "score": 0.6753,
+      "snippet": "MICROSOFT CORPORATION        \n        \nINCOME STATEMENTS \n(In millions, except per share amounts) (Unaudited) \n        \n"
+    },
+    {
+      "rank": 4,
+      "source": "PressReleaseFY26Q4.pdf",
+      "page": 1,
+      "quarter": "Q4",
+      "score": 0.6712,
+      "snippet": "currency), with the following business highlights: \n\u2022 Windows OEM and Devices revenue decreased 7%  \n\u2022 XBOX content and "
+    },
+    {
+      "rank": 5,
+      "source": "PressReleaseFY26Q1.pdf",
+      "page": 1,
+      "quarter": "Q1",
+      "score": 0.6674,
+      "snippet": "Microsoft Cloud revenue was $49.1 billion and increased 26% (up 25% in constant currency), and \ncommercial remaining per"
+    },
+    {
+      "rank": 6,
+      "source": "PressReleaseFY26Q3.pdf",
+      "page": 1,
+      "quarter": "Q3",
+      "score": 0.666,
+      "snippet": "\u2022 Microsoft 365 Consumer cloud revenue increased 33% (up 29% in constant currency)  \n\u2022 LinkedIn revenue increased 12% (u"
+    },
+    {
+      "rank": 7,
+      "source": "PressReleaseFY26Q3.pdf",
+      "page": 6,
+      "quarter": "Q3",
+      "score": 0.6572,
+      "snippet": "MICROSOFT CORPORATION        \n        \nINCOME STATEMENTS \n(In millions, except per share amounts) (Unaudited) \n        \n"
+    },
+    {
+      "rank": 8,
+      "source": "PressReleaseFY26Q2.pdf",
+      "page": 1,
+      "quarter": "Q2",
+      "score": 0.6557,
+      "snippet": "Revenue in Productivity and Business Processes was $34.1 billion and increased 16% (up 14% in constant \ncurrency), with "
+    },
+    {
+      "rank": 9,
+      "source": "PressReleaseFY26Q4.pdf",
+      "page": 7,
+      "quarter": "Q4",
+      "score": 0.6529,
+      "snippet": "MICROSOFT CORPORATION       \n        \nINCOME STATEMENTS \n(In millions, except per share amounts) (Unaudited) \n        \n "
+    },
+    {
+      "rank": 10,
+      "source": "PressReleaseFY26Q1.pdf",
+      "page": 6,
+      "quarter": "Q1",
+      "score": 0.6511,
+      "snippet": "MICROSOFT CORPORATION    \n    \nINCOME STATEMENTS \n(In millions, except per share amounts) (Unaudited) \n    \n Three Month"
+    },
+    {
+      "rank": 11,
+      "source": "PressReleaseFY26Q4.pdf",
+      "page": 4,
+      "quarter": "Q4",
+      "score": 0.6499,
+      "snippet": "Windows OEM and Devices revenue (7)%  0%  (7)%  \nXBOX content and services revenue (10)%  0%  (10)%  \nSearch advertising"
+    },
+    {
+      "rank": 12,
+      "source": "PressReleaseFY26Q4.pdf",
+      "page": 0,
+      "quarter": "Q4",
+      "score": 0.6411,
+      "snippet": "These include a $3.2 billion gain from our investment in Anthropic and lower-than-expected expenses \nrelated to the Volu"
+    },
+    {
+      "rank": 13,
+      "source": "PressReleaseFY26Q1.pdf",
+      "page": 1,
+      "quarter": "Q1",
+      "score": 0.6395,
+      "snippet": "highlights: \n\u2022 Windows OEM and Devices revenue increased 6% \n\u2022 Xbox content and services revenue increased 1% (relativel"
+    },
+    {
+      "rank": 14,
+      "source": "PressReleaseFY26Q4.pdf",
+      "page": 0,
+      "quarter": "Q4",
+      "score": 0.6365,
+      "snippet": "Microsoft Cloud and AI Strength Fuels Fourth Quarter Results \nREDMOND, Wash. \u2014 July 29, 2026 \u2014 Microsoft Corp. today ann"
+    },
+    {
+      "rank": 15,
+      "source": "PressReleaseFY26Q2.pdf",
+      "page": 0,
+      "quarter": "Q2",
+      "score": 0.6248,
+      "snippet": "Microsoft Cloud and AI Strength Drives Second Quarter Results \nREDMOND, Wash. \u2014 January 28, 2026 \u2014 Microsoft Corp. today"
+    },
+    {
+      "rank": 16,
+      "source": "PressReleaseFY26Q2.pdf",
+      "page": 1,
+      "quarter": "Q2",
+      "score": 0.6243,
+      "snippet": "constant currency) \nMicrosoft returned $12.7 billion to shareholders in the form of dividends and share repurchases in t"
+    },
+    {
+      "rank": 17,
+      "source": "PressReleaseFY26Q4.pdf",
+      "page": 4,
+      "quarter": "Q4",
+      "score": 0.6188,
+      "snippet": "Segment Revenue Constant Currency Reconciliation \nThree Months Ended June 30, \n($ in millions) \n2026  2025  Percentage C"
+    },
+    {
+      "rank": 18,
+      "source": "PressReleaseFY26Q2.pdf",
+      "page": 0,
+      "quarter": "Q2",
+      "score": 0.6083,
+      "snippet": "Microsoft. \u201cWe are pushing the frontier across our entire AI stack to drive new value for our customers \nand partners.\u201d "
+    },
+    {
+      "rank": 19,
+      "source": "PressReleaseFY26Q3.pdf",
+      "page": 0,
+      "quarter": "Q3",
+      "score": 0.6059,
+      "snippet": "Microsoft Cloud and AI Strength Fuels Third Quarter Results \nREDMOND, Wash. \u2014 April 29, 2026 \u2014 Microsoft Corp. today ann"
+    },
+    {
+      "rank": 20,
+      "source": "PressReleaseFY26Q1.pdf",
+      "page": 0,
+      "quarter": "Q1",
+      "score": 0.5996,
+      "snippet": "Microsoft Cloud and AI Strength Drives First Quarter Results \nREDMOND, Wash. \u2014 October 29, 2025 \u2014 Microsoft Corp. today "
+    }
+  ],
+  "reranked_top4": [
+    {
+      "source": "PressReleaseFY26Q4.pdf",
+      "page": 1,
+      "quarter": "Q4",
+      "snippet": "Microsoft Cloud revenue was $59.3 billion and increased 27%, and commercial remaining performance \nobligation increased "
+    },
+    {
+      "source": "PressReleaseFY26Q4.pdf",
+      "page": 0,
+      "quarter": "Q4",
+      "snippet": "Microsoft Cloud and AI Strength Fuels Fourth Quarter Results \nREDMOND, Wash. \u2014 July 29, 2026 \u2014 Microsoft Corp. today ann"
+    },
+    {
+      "source": "PressReleaseFY26Q1.pdf",
+      "page": 0,
+      "quarter": "Q1",
+      "snippet": "Microsoft Cloud and AI Strength Drives First Quarter Results \nREDMOND, Wash. \u2014 October 29, 2025 \u2014 Microsoft Corp. today "
+    },
+    {
+      "source": "PressReleaseFY26Q2.pdf",
+      "page": 0,
+      "quarter": "Q2",
+      "snippet": "Microsoft Cloud and AI Strength Drives Second Quarter Results \nREDMOND, Wash. \u2014 January 28, 2026 \u2014 Microsoft Corp. today"
+    }
+  ],
+  "latency": {
+    "retrieval": 0.013522624969482422,
+    "reranking": 2.8873484134674072,
+    "generation": 0.5469100475311279,
+    "total": 3.4477810859680176
+  },
+  "answer_status": "Abstention-Incorrect",
+  "numerical_status": "Incorrect",
+  "temporal_status": "Correct",
+  "citation_status": "Correct",
+  "evidence_coverage": 1.0,
+  "retriever_found_gold": true,
+  "reranker_kept_gold": true,
+  "abstention_status": "False Abstention",
+  "error_types": [
+    "FALSE_ABSTENTION"
+  ],
+  "git_commit_hash": "1891c9a7395451dc8c686f5b110f49be8fa81d6e",
+  "config": "v0_baseline"
+}

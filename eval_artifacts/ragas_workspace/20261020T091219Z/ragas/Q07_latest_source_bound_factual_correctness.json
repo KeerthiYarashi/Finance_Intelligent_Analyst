@@ -1,0 +1,48 @@
+{
+  "id": "Q07",
+  "system": "latest_source_bound",
+  "metric": "factual_correctness",
+  "trace_sha256": "60b5e6882f551b834e859dbf07eab0cbe93301dc1ce983edf7aece0c6af3fe1d",
+  "score": null,
+  "status": "error",
+  "judge_calls": [
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    },
+    {
+      "status": "success",
+      "input_tokens": 501,
+      "output_tokens": 120,
+      "seconds": 0.6870000000017171,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "e8c26557991eb33d407381a89f7f7a9c1ae87a5cc9aa6cb3d13486cb539219a4",
+      "completion": "{\n  \"claims\": [\n    \"Microsoft's Q4 FY26 year-over-year revenue growth rate was 18%.\",\n    \"Microsoft's Q4 FY26 revenue was $90.0 billion.\"\n  ]\n}",
+      "finish_reason": "stop"
+    },
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    },
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    },
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    },
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    }
+  ],
+  "human_review": false,
+  "error_class": "RateLimitError",
+  "wall_seconds": 120.51499999999942
+}

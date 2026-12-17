@@ -1,0 +1,67 @@
+{
+  "accepted": [
+    {
+      "chunk_id": "chk_9e5246b619153a7c",
+      "metric": "revenue",
+      "metric_name": "Azure annual revenue",
+      "period": "FY25",
+      "value": "$75 billion",
+      "unit": "USD",
+      "quote": "surpassing $75 billion in annual Azure revenue for the first time",
+      "document_id": "msft_fy25_annual_annual",
+      "evidence_ids": [
+        "ev_b11e21ed",
+        "ev_c6129479",
+        "ev_dc6980e9"
+      ]
+    },
+    {
+      "chunk_id": "chk_f9a25f9845ffccfa",
+      "metric": "expense",
+      "metric_name": "Share repurchases for employee tax withholding",
+      "period": "FY25",
+      "value": "$5.4 billion",
+      "unit": "USD",
+      "quote": "shares repurchased to settle employee tax withholding related to the vesting of stock awards of $5.4 billion",
+      "document_id": "msft_fy25_annual_annual",
+      "evidence_ids": [
+        "ev_79581435",
+        "ev_9bfd7bce",
+        "ev_c3c63c19",
+        "ev_c7ec60d5"
+      ]
+    }
+  ],
+  "rejected": [
+    {
+      "fact": {
+        "chunk_id": "chk_16d9dc9619a3c542",
+        "metric": "expense",
+        "metric_name": "Total share repurchases",
+        "period": "FY25",
+        "value": "$ 13,000",
+        "unit": "millions",
+        "quote": "Total | 31 | $ 13,000"
+      },
+      "reason": "unsupported_quote_or_value"
+    },
+    {
+      "fact": {
+        "chunk_id": "chk_b1113666f5c459ad",
+        "metric": "expense",
+        "metric_name": "Total dividends paid",
+        "period": "FY25",
+        "value": "$ 24,678",
+        "unit": "millions",
+        "quote": "Total | | | $ 3.32 | $ 24,678"
+      },
+      "reason": "unsupported_quote_or_value"
+    }
+  ],
+  "raw_response": "{\n  \"facts\": [\n    {\n      \"chunk_id\": \"chk_9e5246b619153a7c\",\n      \"metric\": \"revenue\",\n      \"metric_name\": \"Azure annual revenue\",\n      \"period\": \"FY25\",\n      \"value\": \"$75 billion\",\n      \"unit\": \"USD\",\n      \"quote\": \"surpassing $75 billion in annual Azure revenue for the first time\"\n    },\n    {\n      \"chunk_id\": \"chk_16d9dc9619a3c542\",\n      \"metric\": \"expense\",\n      \"metric_name\": \"Total share repurchases\",\n      \"period\": \"FY25\",\n      \"value\": \"$ 13,000\",\n      \"unit\": \"millions\",\n      \"quote\": \"Total | 31 | $ 13,000\"\n    },\n    {\n      \"chunk_id\": \"chk_b1113666f5c459ad\",\n      \"metric\": \"expense\",\n      \"metric_name\": \"Total dividends paid\",\n      \"period\": \"FY25\",\n      \"value\": \"$ 24,678\",\n      \"unit\": \"millions\",\n      \"quote\": \"Total | | | $ 3.32 | $ 24,678\"\n    },\n    {\n      \"chunk_id\": \"chk_f9a25f9845ffccfa\",\n      \"metric\": \"expense\",\n      \"metric_name\": \"Share repurchases for employee tax withholding\",\n      \"period\": \"FY25\",\n      \"value\": \"$5.4 billion\",\n      \"unit\": \"USD\",\n      \"quote\": \"shares repurchased to settle employee tax withholding related to the vesting of stock awards of $5.4 billion\"\n    }\n  ]\n}",
+  "usage": {
+    "input_tokens": 4842,
+    "output_tokens": 437,
+    "total_tokens": 5279
+  }
+}

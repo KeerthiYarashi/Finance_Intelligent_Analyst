@@ -1,0 +1,18 @@
+{
+  "id": "Q11",
+  "stage": "answer",
+  "blind_label": "Response 3",
+  "source_checked": true,
+  "reviewed_by": "User-submitted review recommendations",
+  "reviewer_role": "user_submitted_ai_assisted_review",
+  "review_status": "ai_assisted_pending_human_confirmation",
+  "reviewed_at_utc": "2026-10-19T07:54:54.132236+00:00",
+  "not_external_expert_certification": true,
+  "source": "User-attested Q06-Q11 source review in chat, 2026-10-19",
+  "trace_sha256": "d591bf50bef6043d0c8eaacb04d71cb5caf168a74e576cd8dbcf865329f4eaca",
+  "note": "User reviewed: Intelligent Cloud segment grew 30%; Azure 40% is a product/service measure.",
+  "correct": false,
+  "supported": false,
+  "wrong_period": false,
+  "wrong_unit": false
+}

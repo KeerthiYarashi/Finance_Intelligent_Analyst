@@ -1,0 +1,57 @@
+{
+  "id": "Q06",
+  "system": "v1_graph",
+  "metric": "factual_correctness",
+  "trace_sha256": "6615ff6e76890d04950d2dc7ceda6514c298a07ab9e1cfc5c0643d760cfb0988",
+  "score": 0.0,
+  "status": "scored",
+  "judge_calls": [
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    },
+    {
+      "status": "success",
+      "input_tokens": 786,
+      "output_tokens": 429,
+      "seconds": 1.5780000000004293,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "1d22aed785fd9edeb59775416125d79c9429a85e51392648f4b1c37a214760a9",
+      "completion": "{\n  \"claims\": [\n    \"There is insufficient evidence to determine the operating margin for FY26 Q1, Q2, Q3, or Q4 or to establish the trend across the fiscal year.\",\n    \"Source 1 and Source 2 provide FY26 Q2 operating income of $38.3 billion and revenue of $81.3 billion but do not state the operating margin percentage.\",\n    \"Source 3 states that operating margins increased in FY26 Q3 but does not provide specific operating income or revenue figures.\",\n    \"Source 4 provides FY26 Q4 operating income of $40.6 billion, revenue of $90.0 billion, and explicitly states the operating income percentage is 45%.\",\n    \"Source 6 provides capital expenditures data and does not include operating income or revenue information.\",\n    \"Source 7 and Source 8 provide growth rates for specific segments and do not include total company operating margin data.\",\n    \"According to guidelines, when context lacks verified data for requested fiscal periods, the response must state that evidence is insufficient rather than substitute data or make assumptions.\"\n  ]\n}",
+      "finish_reason": "stop"
+    },
+    {
+      "status": "success",
+      "input_tokens": 1127,
+      "output_tokens": 759,
+      "seconds": 2.436999999999898,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "ffbee5c97f030160f26da0bd096a1b644003807a65ffe329770b940b54d664f4",
+      "completion": "{\n  \"statements\": [\n    {\n      \"statement\": \"There is insufficient evidence to determine the operating margin for FY26 Q1, Q2, Q3, or Q4 or to establish the trend across the fiscal year.\",\n      \"reason\": \"The context provides explicit margin percentages for each quarter (48.87%, 47.09%, 46.33%, 45.11%) and a decreasing trend, so evidence is sufficient.\",\n      \"verdict\": 0\n    },\n    {\n      \"statement\": \"Source 1 and Source 2 provide FY26 Q2 operating income of $38.3 billion and revenue of $81.3 billion but do not state the operating margin percentage.\",\n      \"reason\": \"The context does not mention any sources, operating income, or revenue figures, so this cannot be inferred.\",\n      \"verdict\": 0\n    },\n    {\n      \"statement\": \"Source 3 states that operating margins increased in FY26 Q3 but does not provide specific operating income or revenue figures.\",\n      \"reason\": \"The context indicates a decreasing trend and gives a specific margin for Q3 (46.33%); it does not mention any source or an increase, so this cannot be inferred.\",\n      \"verdict\": 0\n    },\n    {\n      \"statement\": \"Source 4 provides FY26 Q4 operating income of $40.6 billion, revenue of $90.0 billion, and explicitly states the operating income percentage is 45%.\",\n      \"reason\": \"The context only gives the Q4 margin as 45.11%; it does not mention any source, income, revenue, or a rounded 45% figure, so this cannot be inferred.\",\n      \"verdict\": 0\n    },\n    {\n      \"statement\": \"Source 6 provides capital expenditures data and does not include operating income or revenue information.\",\n      \"reason\": \"The context contains no information about any sources or capital expenditures, so this cannot be inferred.\",\n      \"verdict\": 0\n    },\n    {\n      \"statement\": \"Source 7 and Source 8 provide growth rates for specific segments and do not include total company operating margin data.\",\n      \"reason\": \"The context does not reference any sources or segment growth rates, thus this cannot be inferred.\",\n      \"verdict\": 0\n    },\n    {\n      \"statement\": \"According to guidelines, when context lacks verified data for requested fiscal periods, the response must state that evidence is insufficient rather than substitute data or make assumptions.\",\n      \"reason\": \"The context actually contains verified margin data for the fiscal periods, and no guidelines are mentioned, so this statement cannot be inferred.\",\n      \"verdict\": 0\n    }\n  ]\n}",
+      "finish_reason": "stop"
+    },
+    {
+      "status": "success",
+      "input_tokens": 426,
+      "output_tokens": 143,
+      "seconds": 60.89000000000033,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "0bd316be5496d8175fb576683add3141e7c445ac33fb5e9a102c94c24698a66f",
+      "completion": "{\n  \"claims\": [\n    \"Q1 was 48.87%.\",\n    \"Q2 was 47.09%.\",\n    \"Q3 was 46.33%.\",\n    \"Q4 was 45.11%.\",\n    \"The percentages decrease each quarter.\"\n  ]\n}",
+      "finish_reason": "stop"
+    },
+    {
+      "status": "success",
+      "input_tokens": 1323,
+      "output_tokens": 369,
+      "seconds": 1.875,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "37ddde18afb48fea2a6f89b32f473998545634e904308642bbfafd5aa8cf714a",
+      "completion": "{\n  \"statements\": [\n    {\n      \"statement\": \"Q1 was 48.87%.\",\n      \"reason\": \"The context states there is insufficient evidence for FY26 Q1 operating margin and provides no numeric value, so it cannot be inferred.\",\n      \"verdict\": 0\n    },\n    {\n      \"statement\": \"Q2 was 47.09%.\",\n      \"reason\": \"The context mentions FY26 Q2 operating income and revenue but does not give an operating margin percentage, thus the specific figure cannot be inferred.\",\n      \"verdict\": 0\n    },\n    {\n      \"statement\": \"Q3 was 46.33%.\",\n      \"reason\": \"The context notes that operating margins increased in FY26 Q3 but provides no numeric margin, so the statement cannot be inferred.\",\n      \"verdict\": 0\n    },\n    {\n      \"statement\": \"Q4 was 45.11%.\",\n      \"reason\": \"The context explicitly states the operating margin for FY26 Q4 is 45%, not 45.11%, and the exact figure 45.11% is not provided.\",\n      \"verdict\": 0\n    },\n    {\n      \"statement\": \"The percentages decrease each quarter.\",\n      \"reason\": \"The context does not provide complete margin percentages for Q1\u2011Q3, and only gives Q4 as 45%, so a decreasing trend cannot be established.\",\n      \"verdict\": 0\n    }\n  ]\n}",
+      "finish_reason": "stop"
+    }
+  ],
+  "human_review": false,
+  "wall_seconds": 86.73400000000038
+}

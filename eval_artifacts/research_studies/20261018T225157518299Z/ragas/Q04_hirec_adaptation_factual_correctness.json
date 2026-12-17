@@ -1,0 +1,52 @@
+{
+  "id": "Q04",
+  "system": "hirec_adaptation",
+  "metric": "factual_correctness",
+  "trace_sha256": "a7fd3eb2669f324cbeb99615621129c90aadf84c7e2793f4c7b9291861ee6331",
+  "score": 0.0,
+  "status": "scored",
+  "judge_calls": [
+    {
+      "status": "success",
+      "input_tokens": 399,
+      "output_tokens": 77,
+      "seconds": 0.5940000000000509,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "450bca4b57fabde0ff552ac2cda4b6f4567c8c63112bce3fb89e759c1d2e27bc",
+      "completion": "{\n  \"claims\": [\n    \"$331.8 billion equals $331,839 million.\"\n  ]\n}",
+      "finish_reason": "stop"
+    },
+    {
+      "status": "success",
+      "input_tokens": 740,
+      "output_tokens": 278,
+      "seconds": 1.4220000000004802,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "5a471194bd12dd3aba935ec605f24d290e7c5733f639e8fe5b1bd7e4bce88f5a",
+      "completion": "{\"claims\":[\"There is insufficient evidence to determine Microsoft's full-year FY26 revenue.\",\"The provided documents contain data for FY25 Q1, FY25 Q2, FY25 Q4, FY26 Q2, and FY26 Q3.\",\"To calculate full-year FY26 revenue, revenue for FY26 Q1 and FY26 Q4 is required but missing.\",\"Sources 3 and 6 refer to Fiscal Year 2025 results (FY25 Q4), not FY26 Q4.\",\"No document provides the revenue for FY26 Q1 (quarter ended September 30, 2025).\",\"No document provides the revenue for FY26 Q4 (quarter ended June 30, 2026).\"]}",
+      "finish_reason": "stop"
+    },
+    {
+      "status": "success",
+      "input_tokens": 1238,
+      "output_tokens": 121,
+      "seconds": 1.9530000000004293,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "09318c8c0d8aab08933c7669a66263fa59f152e2bdccb162429fab996bc6b8b4",
+      "completion": "{\n  \"statements\": [\n    {\n      \"statement\": \"$331.8 billion equals $331,839 million.\",\n      \"reason\": \"The context provides no information about any monetary values or conversions, so the statement cannot be inferred.\",\n      \"verdict\": 0\n    }\n  ]\n}",
+      "finish_reason": "stop"
+    },
+    {
+      "status": "success",
+      "input_tokens": 1035,
+      "output_tokens": 456,
+      "seconds": 1.344000000000051,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "f92761962a929a330bd32be965f8eb0c68e249e6e253d825162c06b04523db82",
+      "completion": "{\n  \"statements\": [\n    {\n      \"statement\": \"There is insufficient evidence to determine Microsoft's full-year FY26 revenue.\",\n      \"reason\": \"The context only provides a single monetary figure and does not mention Microsoft, FY26 revenue, or any evidence related to it.\",\n      \"verdict\": 0\n    },\n    {\n      \"statement\": \"The provided documents contain data for FY25 Q1, FY25 Q2, FY25 Q4, FY26 Q2, and FY26 Q3.\",\n      \"reason\": \"The context does not list any documents or quarters; it only shows a monetary amount, so this cannot be inferred.\",\n      \"verdict\": 0\n    },\n    {\n      \"statement\": \"To calculate full-year FY26 revenue, revenue for FY26 Q1 and FY26 Q4 is required but missing.\",\n      \"reason\": \"The context does not discuss FY26 quarters or revenue calculations, so this statement cannot be derived.\",\n      \"verdict\": 0\n    },\n    {\n      \"statement\": \"Sources 3 and 6 refer to Fiscal Year 2025 results (FY25 Q4), not FY26 Q4.\",\n      \"reason\": \"No information about sources or fiscal year references is present in the context.\",\n      \"verdict\": 0\n    },\n    {\n      \"statement\": \"No document provides the revenue for FY26 Q1 (quarter ended September 30, 2025).\",\n      \"reason\": \"The context contains only a single monetary figure and does not mention any documents or FY26 Q1 revenue.\",\n      \"verdict\": 0\n    },\n    {\n      \"statement\": \"No document provides the revenue for FY26 Q4 (quarter ended June 30, 2026).\",\n      \"reason\": \"The context does not reference any documents or FY26 Q4 revenue, so this cannot be inferred.\",\n      \"verdict\": 0\n    }\n  ]\n}",
+      "finish_reason": "stop"
+    }
+  ],
+  "human_review": false,
+  "wall_seconds": 26.73400000000038
+}

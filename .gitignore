@@ -1,7 +1,44 @@
-venv
-.env 
+# Virtual environments
+venv/
+.venv/
+.venv-ragas/
+env/
+
+# Environment variables & secrets
+.env
 **/.env
-chroma_db
-**/chroma_db
-__pycache__
+!.env.example
+
+# Python caches & build artifacts
+__pycache__/
+**/__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+*.egg-info/
+dist/
+build/
+
+# Node.js / Next.js frontend
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/.env*.local
+
+# Logs & temporary files
+*.log
+tmp/
+temp/
+data/temp_uploads/
+
+# Local databases, archives & raw vector stores
+chroma_db/
+**/chroma_db/
+chroma_db_v0/
+neo4j/
+neo4j.zip
 pdf/
+
+# OS & editor files
+.DS_Store
+Thumbs.db

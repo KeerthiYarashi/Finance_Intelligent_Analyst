@@ -1,0 +1,33 @@
+{
+  "id": "Q11",
+  "system": "v1_hybrid",
+  "metric": "context_recall",
+  "trace_sha256": "d591bf50bef6043d0c8eaacb04d71cb5caf168a74e576cd8dbcf865329f4eaca",
+  "score": null,
+  "status": "error",
+  "judge_calls": [
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    },
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    },
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    },
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    }
+  ],
+  "human_review": false,
+  "error_class": "RateLimitError",
+  "wall_seconds": 120.34399999999914
+}

@@ -1,0 +1,52 @@
+{
+  "id": "Q02",
+  "system": "v1_graph_fixed",
+  "metric": "context_precision",
+  "trace_sha256": "a81ef3aa77aebba328dedc516e26bdcfcef145936a634c0ace9099726bfd7256",
+  "score": 0.249999999975,
+  "status": "scored",
+  "judge_calls": [
+    {
+      "status": "success",
+      "input_tokens": 1250,
+      "output_tokens": 123,
+      "seconds": 0.6099999999996726,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "e6d8c0b87fe571cb562e5694cce658a6090a511315938f16e8c2bb01c8b9b134",
+      "completion": "{\"reason\":\"The context provides net income figures for 2024 and 2025, but the question asks for net income in Q2 FY26, which is not present in the given data. Therefore the context does not support the answer.\",\"verdict\":0}",
+      "finish_reason": "stop"
+    },
+    {
+      "status": "success",
+      "input_tokens": 1297,
+      "output_tokens": 118,
+      "seconds": 1.2650000000003274,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "76dd63d3db0f03b92e3f396afd9576298e56a33bd2da30bad98cce34e59ab0d4",
+      "completion": "{\n  \"reason\": \"The context provides net income figures for 2024 and 2025, but the question asks for net income in Q2 FY26, which is not present in the given data, so the context is not useful for answering the question.\",\n  \"verdict\": 0\n}",
+      "finish_reason": "stop"
+    },
+    {
+      "status": "success",
+      "input_tokens": 1095,
+      "output_tokens": 142,
+      "seconds": 0.9539999999997235,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "9c85d774c8dc2362d9fde7c5d9050e9ed8ce49361d045827b1221800926c980b",
+      "completion": "{\n    \"reason\": \"The context only mentions the impact of OpenAI investments on net income (an increase of $7.6\u202fbillion) but does not provide the actual net income figure for Q2 FY26. Therefore, it does not contain the $38.458\u202fbillion amount stated in the answer.\",\n    \"verdict\": 0\n}",
+      "finish_reason": "stop"
+    },
+    {
+      "status": "success",
+      "input_tokens": 1567,
+      "output_tokens": 124,
+      "seconds": 0.8119999999998981,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "ea25cd4c3a58ce0a69d99eb236907241b32119a6d40da352a79da60a1b0ca9f2",
+      "completion": "{\n    \"reason\": \"The context provides a table with the Net income figure for FY26 Q2 ($38.5 billion under GAAP), which directly supports the answer of $38.458 billion. Therefore the context was useful in deriving the answer.\",\n    \"verdict\": 1\n}",
+      "finish_reason": "stop"
+    }
+  ],
+  "human_review": false,
+  "wall_seconds": 51.60899999999947
+}

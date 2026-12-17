@@ -1,0 +1,32 @@
+{
+  "id": "Q01",
+  "system": "hirec_adaptation",
+  "metric": "faithfulness",
+  "trace_sha256": "a2a1e98ed0e3375c738cfd02fe2409749e4537ec179ced5efd07f5460e92a55e",
+  "score": 1.0,
+  "status": "scored",
+  "judge_calls": [
+    {
+      "status": "success",
+      "input_tokens": 705,
+      "output_tokens": 825,
+      "seconds": 2.25,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "a6f37099ac25b03b62a3281398436afb8f26199d7609f92d2dcf256c048e79eb",
+      "completion": "{\"statements\":[\"The specific total revenue figure for the fourth quarter of fiscal year 2026 (Q4 FY26) is not explicitly stated in the provided context.\",\"The context provides verified data points for the fiscal year ended June 30, 2026 (Full Year FY26) and for Q4 FY26 highlights.\",\"Full Year FY26 Net Income equals $133.7 billion, which represents a 31% increase on a GAAP basis.\",\"Q4 FY26 Microsoft Cloud Revenue equals $59.3 billion, which represents a 27% increase.\",\"Q4 FY26 Shareholder Returns equal $10.2 billion.\",\"The document mentions that Microsoft announced results for the fiscal year ended June 30, 2026, but the document does not provide the total consolidated revenue figure for the full year or for the specific fourth quarter.\",\"The tables provide total revenue figures only for the three- and six-month periods ended December 31, 2025, which correspond to Q2 FY26, not Q4 FY26.\",\"Based strictly on the provided context, the evidence is insufficient to state Microsoft total revenue for Q4 FY26.\"]}",
+      "finish_reason": "stop"
+    },
+    {
+      "status": "success",
+      "input_tokens": 2655,
+      "output_tokens": 1248,
+      "seconds": 3.375,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "eb37c7a3995ec12222d152e6b047a23e33428b66ff27068f57bbb18a6f31b657",
+      "completion": "{\n  \"statements\": [\n    {\n      \"statement\": \"The specific total revenue figure for the fourth quarter of fiscal year 2026 (Q4 FY26) is not explicitly stated in the provided context.\",\n      \"reason\": \"The context contains no explicit total revenue number for Q4 FY26; only segment revenues are given.\",\n      \"verdict\": 1\n    },\n    {\n      \"statement\": \"The context provides verified data points for the fiscal year ended June 30, 2026 (Full Year FY26) and for Q4 FY26 highlights.\",\n      \"reason\": \"The text includes FY26 data such as net income, cloud revenue, and shareholder returns, as well as specific Q4 FY26 highlights.\",\n      \"verdict\": 1\n    },\n    {\n      \"statement\": \"Full Year FY26 Net Income equals $133.7 billion, which represents a 31% increase on a GAAP basis.\",\n      \"reason\": \"The context states \\\"Net income was $133.7 billion and increased 31% on a GAAP basis\\\" in the section discussing FY26 results.\",\n      \"verdict\": 1\n    },\n    {\n      \"statement\": \"Q4 FY26 Microsoft Cloud Revenue equals $59.3 billion, which represents a 27% increase.\",\n      \"reason\": \"The context explicitly says \\\"Microsoft Cloud revenue was $59.3 billion and increased 27%\\\" in the Q4 FY26 discussion.\",\n      \"verdict\": 1\n    },\n    {\n      \"statement\": \"Q4 FY26 Shareholder Returns equal $10.2 billion.\",\n      \"reason\": \"The text notes \\\"Microsoft returned $10.2 billion to shareholders in the form of dividends and share repurchases in the fourth quarter of fiscal year 2026.\\\"\",\n      \"verdict\": 1\n    },\n    {\n      \"statement\": \"The document mentions that Microsoft announced results for the fiscal year ended June 30, 2026, but the document does not provide the total consolidated revenue figure for the full year or for the specific fourth quarter.\",\n      \"reason\": \"While the document references FY26 results, it never gives a total consolidated revenue number for either the full year or Q4.\",\n      \"verdict\": 1\n    },\n    {\n      \"statement\": \"The tables provide total revenue figures only for the three- and six-month periods ended December 31, 2025, which correspond to Q2 FY26, not Q4 FY26.\",\n      \"reason\": \"The tables list data for periods ending December 31, 2025, which are Q2 FY26 periods; no Q4 FY26 tables are present.\",\n      \"verdict\": 1\n    },\n    {\n      \"statement\": \"Based strictly on the provided context, the evidence is insufficient to state Microsoft total revenue for Q4 FY26.\",\n      \"reason\": \"No total revenue figure for Q4 FY26 is given in the context, only segment revenues.\",\n      \"verdict\": 1\n    }\n  ]\n}",
+      "finish_reason": "stop"
+    }
+  ],
+  "human_review": false,
+  "wall_seconds": 29.59400000000005
+}

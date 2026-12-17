@@ -1,0 +1,48 @@
+{
+  "id": "Q09",
+  "system": "v1_graph_fixed",
+  "metric": "factual_correctness",
+  "trace_sha256": "047ede6dde63afa0938a8e856e29d3f0b9a22807a075fc7a3c0466ea93c5c97c",
+  "score": null,
+  "status": "error",
+  "judge_calls": [
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    },
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    },
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    },
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    },
+    {
+      "status": "success",
+      "input_tokens": 411,
+      "output_tokens": 119,
+      "seconds": 121.26599999999962,
+      "model": "openai/gpt-oss-120b",
+      "prompt_sha256": "8d71e87957b3a0ee0919aca61cfc1a89d161318a774b813b9fecd5eb16fb8949",
+      "completion": "{\n  \"claims\": [\n    \"$90.0 billion was the amount reported for Q4 FY26 covering the three months ended June 30, 2026.\"\n  ]\n}",
+      "finish_reason": "stop"
+    },
+    {
+      "status": "rate_limit",
+      "input_tokens": null,
+      "output_tokens": null
+    }
+  ],
+  "human_review": false,
+  "error_class": "RateLimitError",
+  "wall_seconds": 121.34400000000096
+}

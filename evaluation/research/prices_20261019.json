@@ -1,0 +1,12 @@
+{
+  "version": "groq_list_prices_2026-10-19",
+  "currency": "USD",
+  "source": "https://console.groq.com/docs/models",
+  "checked_date": "2026-10-19",
+  "basis": "Standard list-price inference estimate; excludes discounts, embedding, hosting, ingestion and review costs. Not an invoice.",
+  "models": {
+    "groq/qwen/qwen3.8-27b": {"input_per_million_usd": 0.80, "output_per_million_usd": 4.00},
+    "groq/openai/gpt-oss-20b": {"input_per_million_usd": 0.075, "output_per_million_usd": 0.30},
+    "groq/openai/gpt-oss-120b": {"input_per_million_usd": 0.15, "output_per_million_usd": 0.60}
+  }
+}
